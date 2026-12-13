@@ -1,0 +1,216 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "topics",
+  "items": [
+    {
+      "id": "geo.poland.networks",
+      "department": "Transport",
+      "theme": "Infrastruktura techniczna",
+      "topic": "Sieci infrastruktury w Polsce",
+      "lesson": "Kolej łączy liczne miasta i ośrodki przemysłowe. Jej gęstość odzwierciedla też historię rozwoju regionów. Sieć najwyższych napięć łączy duże elektrownie ze stacjami zasilającymi regiony. Gazociągi biegną od punktów dostaw i złóż do odbiorców.",
+      "related_topic_ids": [],
+      "skills": [
+        "Porównaj gęstość sieci i kierunki głównych połączeń."
+      ],
+      "concepts": [
+        "węzeł",
+        "korytarz transportowy",
+        "sieć przesyłowa"
+      ],
+      "question_ids": [
+        "OG_052_II_P3_Q16_1",
+        "OG_052_II_P3_Q16_2",
+        "OG_052_II_P3_Q16_3",
+        "OG_052_II_P3_Q16_4"
+      ]
+    },
+    {
+      "id": "geo.poland.factories",
+      "department": "Przemysł",
+      "theme": "Lokalizacja produkcji",
+      "topic": "Ośrodki przemysłowe Polski",
+      "lesson": "Koszt transportu ciężkich surowców sprzyja lokalizacji cementowni przy złożu wapieni. W produkcji pojazdów większe znaczenie mają dostawcy części, kadra i połączenia transportowe. Koks powstaje przez ogrzewanie węgla bez dostępu powietrza i jest wykorzystywany w hutnictwie.",
+      "related_topic_ids": [],
+      "skills": [
+        "Powiąż produkt z surowcem lub marką producenta."
+      ],
+      "concepts": [
+        "baza surowcowa",
+        "koksownia",
+        "montownia"
+      ],
+      "question_ids": [
+        "OG_052_II_P3_Q17_1",
+        "OG_052_II_P3_Q17_2",
+        "OG_052_II_P3_Q17_3",
+        "OG_052_II_P3_Q17_4"
+      ]
+    },
+    {
+      "id": "geo.europe.heritage",
+      "department": "Przemysł",
+      "theme": "Dziedzictwo przemysłowe",
+      "topic": "Turystyka industrialna Europy",
+      "lesson": "Po zamknięciu zakładu jego budynki mogą służyć kulturze, rekreacji lub edukacji. Takie przekształcenia tworzą miejsca pracy w usługach. Również działające zakłady udostępniają wydzielone trasy turystyczne.",
+      "related_topic_ids": [],
+      "skills": [
+        "Odszukaj w opisie unikalny obiekt i powiąż go z regionem."
+      ],
+      "concepts": [
+        "rewitalizacja",
+        "dziedzictwo przemysłowe",
+        "restrukturyzacja"
+      ],
+      "question_ids": [
+        "OG_052_II_P3_Q18_1",
+        "OG_052_II_P3_Q18_2",
+        "OG_052_II_P3_Q18_3",
+        "OG_052_II_P3_Q18_4",
+        "OG_052_II_P3_Q18_5"
+      ]
+    },
+    {
+      "id": "geo.europe.venn",
+      "department": "Geografia polityczna",
+      "theme": "Integracja europejska",
+      "topic": "Państwa Europy na diagramie Venna",
+      "lesson": "Każde koło oznacza zbiór państw spełniających określony warunek. Obszar wspólny dwóch kół poza trzecim wymaga dwóch odpowiedzi twierdzących i jednej przeczącej. Poza kołami leżą obiekty niespełniające żadnego warunku.",
+      "related_topic_ids": [],
+      "skills": [
+        "Rozpatrz osobno czas zimowy, członkostwo w NATO i próg 7 mln ludności."
+      ],
+      "concepts": [
+        "część wspólna",
+        "UTC",
+        "NATO"
+      ],
+      "question_ids": [
+        "OG_052_II_P3_Q19_1",
+        "OG_052_II_P3_Q19_2",
+        "OG_052_II_P3_Q19_3",
+        "OG_052_II_P3_Q19_4",
+        "OG_052_II_P3_Q19_5",
+        "OG_052_II_P3_Q19_6",
+        "OG_052_II_P3_Q19_7"
+      ]
+    },
+    {
+      "id": "geo.europe.timber",
+      "department": "Leśnictwo",
+      "theme": "Gospodarka leśna",
+      "topic": "Pozyskanie drewna w Europie",
+      "lesson": "Na wykresie punktowym każdy punkt ma dwie współrzędne. W Skandynawii przeważają drzewostany iglaste. W cieplejszych regionach Europy większe znaczenie mają drzewa liściaste. Na całkowitą wielkość pozyskania wpływają także powierzchnia lasów i gospodarka leśna.",
+      "related_topic_ids": [],
+      "skills": [
+        "Porównaj najpierw położenie na osi drewna iglastego, potem na osi liściastego."
+      ],
+      "concepts": [
+        "tajga",
+        "lasy liściaste",
+        "pozyskanie drewna"
+      ],
+      "question_ids": [
+        "OG_052_II_P3_Q20_1",
+        "OG_052_II_P3_Q20_2",
+        "OG_052_II_P3_Q20_3",
+        "OG_052_II_P3_Q20_4",
+        "OG_052_II_P3_Q20_5"
+      ]
+    },
+    {
+      "id": "geo.poland.crops",
+      "department": "Rolnictwo",
+      "theme": "Wymagania roślin",
+      "topic": "Rośliny uprawne w Polsce",
+      "lesson": "Żyto toleruje ubogie gleby i chłód. Krzyżując je z pszenicą, hodowcy uzyskali pszenżyto. Ziemniak pochodzi z Andów, a jego częścią jadalną są bulwy. Nasiona słonecznika są surowcem olejarskim.",
+      "related_topic_ids": [],
+      "skills": [
+        "Porównaj pochodzenie rośliny, jej zastosowanie i wymagania glebowe."
+      ],
+      "concepts": [
+        "zboża",
+        "rośliny oleiste",
+        "rośliny okopowe"
+      ],
+      "question_ids": [
+        "OG_052_II_P3_Q21_A1",
+        "OG_052_II_P3_Q21_A2",
+        "OG_052_II_P3_Q21_A3",
+        "OG_052_II_P3_Q21_A4"
+      ]
+    },
+    {
+      "id": "geo.poland.sowing",
+      "department": "Rolnictwo",
+      "theme": "Analiza wykresu",
+      "topic": "Powierzchnia i dynamika zasiewów",
+      "lesson": "Wykres skumulowany pokazuje sumę powierzchni oraz jej podział. Wielkość uprawy odczytaj z etykiety segmentu. Jej udział oblicz, dzieląc tę wielkość przez wysokość całego słupka i mnożąc przez 100%. Aby porównać dynamikę, podziel stan końcowy przez początkowy.",
+      "related_topic_ids": [],
+      "skills": [
+        "Rozróżnij udział w całości, zmianę w hektarach i iloraz wartości."
+      ],
+      "concepts": [
+        "areał",
+        "udział procentowy",
+        "dynamika",
+        "oziminy"
+      ],
+      "question_ids": [
+        "OG_052_II_P3_Q21_B1",
+        "OG_052_II_P3_Q21_B2",
+        "OG_052_II_P3_Q21_B3",
+        "OG_052_II_P3_Q21_B4",
+        "OG_052_II_P3_Q21_B5",
+        "OG_052_II_P3_Q21_B6",
+        "OG_052_II_P3_Q21_B7",
+        "OG_052_II_P3_Q21_B8"
+      ]
+    },
+    {
+      "id": "geo.poland.grains",
+      "department": "Rolnictwo",
+      "theme": "Budowa kwiatostanów",
+      "topic": "Rozpoznawanie roślin na zdjęciach",
+      "lesson": "W kłosie kłoski osadzone są na osi głównej. Wiecha ma rozgałęzienia, na których znajdują się kłoski. Gryka jest rośliną dwuliścienną o szerokich liściach i drobnych kwiatach. Choć daje kaszę, nie należy do traw.",
+      "related_topic_ids": [],
+      "skills": [
+        "Rozpoznaj kwiatostan i sprawdź obecność długich ości."
+      ],
+      "concepts": [
+        "wiecha",
+        "kłos",
+        "ości",
+        "gryka"
+      ],
+      "question_ids": [
+        "OG_052_II_P3_Q21_C1",
+        "OG_052_II_P3_Q21_C2",
+        "OG_052_II_P3_Q21_C3",
+        "OG_052_II_P3_Q21_C4"
+      ]
+    },
+    {
+      "id": "geo.poland.choropleth",
+      "department": "Kartografia",
+      "theme": "Mapy tematyczne",
+      "topic": "Interpretacja kartogramów Polski",
+      "lesson": "Kartogram przypisuje jednostkom terytorialnym barwy odpowiadające przedziałom wartości. Przed analizą sprawdź jednostkę i mianownik wskaźnika. Wskaźniki na 1000 mieszkańców mogą być bardzo wysokie w słabo zaludnionych miejscowościach turystycznych.",
+      "related_topic_ids": [],
+      "skills": [
+        "Zlokalizuj najwyższe wartości i porównaj je z rozmieszczeniem miast, lasów i regionów turystycznych."
+      ],
+      "concepts": [
+        "kartogram",
+        "wskaźnik względny",
+        "lesistość"
+      ],
+      "question_ids": [
+        "OG_052_II_P3_Q22_1",
+        "OG_052_II_P3_Q22_2",
+        "OG_052_II_P3_Q22_3",
+        "OG_052_II_P3_Q22_4",
+        "OG_052_II_P3_Q22_5"
+      ]
+    }
+  ]
+}

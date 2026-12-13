@@ -99,6 +99,19 @@ export function scoreResponse(question: Question, response: Value | undefined): 
     return Number(Array.isArray(response) && JSON.stringify(answer.map(comparable)) === JSON.stringify(response.map(comparable)))
   }
   if (answer === null) return undefined
+  if (question.data && typeof question.data === 'object') {
+    const data = question.data
+    if (typeof answer === 'number' && 'range' in data && Array.isArray(data.range)) {
+      const [min, max] = data.range
+      if (typeof min === 'number' && typeof max === 'number' && min <= answer && answer <= max) {
+        const input = String(response).trim().replace(/\s*%$/, '').replace(',', '.')
+        const value = Number(input)
+        return Number(/^\d+(\.\d+)?$/.test(input) && value >= min && value <= max)
+      }
+    }
+    if ('aliases' in data && Array.isArray(data.aliases) && data.aliases.some(alias =>
+      typeof alias === 'string' && matchesResponse(alias, response))) return 1
+  }
   return Number(matchesResponse(answer, response))
 }
 export function answered(value: Value | undefined): boolean {

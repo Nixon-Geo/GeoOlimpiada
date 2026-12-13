@@ -88,6 +88,12 @@ function QuestionField({ q, fields, value, set, live, reviewScore }: { q: Questi
     const alternatives = key === 'city' ? Object.keys(record(data.options)) : q.id === 'OG_052_II_P1_Q07_A' ? [...'abcdefgh'] : undefined
     return <label key={key}>{label}{alternatives?.length ? select(label, current[key], alternatives, v => setField(key,v), mark(answer[key],current[key],live)) : <AnswerInput label={label} expected={answer[key]} value={current[key]} change={v => setField(key,v)} live={live} />}</label>
   })}</div>
+  if (data.answer_format === 'exact_text') {
+    const score = live && answered(value) ? scoreResponse(q, value) : undefined
+    return <input aria-label={q.prompt} inputMode={typeof q.answer === 'number' ? 'decimal' : 'text'}
+      {...indicator(score === undefined ? undefined : mark(1, score, true))}
+      value={String(value ?? '')} onChange={event => set(event.target.value)} />
+  }
   const verdict = reviewScore === undefined || !answered(value) ? undefined : mark(1, reviewScore, true)
   return <textarea {...indicator(verdict)} value={typeof value === 'string' ? value : ''} onChange={e => set(e.target.value)} rows={3} aria-label={q.prompt} placeholder="Wpisz odpowiedź…" />
 }

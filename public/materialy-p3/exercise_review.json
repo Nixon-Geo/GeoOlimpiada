@@ -1,0 +1,635 @@
+{
+  "version": 1,
+  "texts": {
+    "OG_052_II_P3_Q16": "Rozpoznaj sieci infrastruktury technicznej w Polsce w 2025 r. Dopasuj literę do każdej mapy. Jedna odpowiedź pozostanie niewykorzystana.",
+    "OG_052_II_P3_Q17": "Dopasuj do każdego produktu przetwórstwa przemysłowego jedną miejscowość w Polsce zgodnie z arkuszem LII OG.",
+    "OG_052_II_P3_Q18": "Rozpoznaj państwa Europy na podstawie opisów industrialnych atrakcji turystycznych. Wpisz ich polskie nazwy.",
+    "OG_052_II_P3_Q19": "Dopasuj oznaczenia z diagramu Venna do państw. H oznacza brak wszystkich trzech cech. Każdej litery A–H użyj najwyżej raz. Przyjmij stan z arkusza LII OG.",
+    "OG_052_II_P3_Q20": "Dopasuj państwa do punktów na wykresie pozyskania drewna przemysłowego i opałowego w 2023 r. Jedna litera pozostanie niewykorzystana.",
+    "OG_052_II_P3_Q21": "Wykonaj polecenia na podstawie wykresu i fotografii. A. Rozpoznaj rośliny A–D na podstawie opisów.",
+    "OG_052_II_P3_Q22": "Dopasuj do każdej legendy właściwy kartogram Polski. Wykorzystaj pięć spośród sześciu map A–F. Dane GUS dotyczą 2023 r."
+  },
+  "assets": {
+    "illustrations/q16-1-68.png": "illustrations/q16-1-68.png",
+    "illustrations/q19-3-245.png": "illustrations/q19-3-245.png",
+    "illustrations/q20-3-68.png": "illustrations/q20-3-68.png",
+    "illustrations/q21-4-68.png": "illustrations/q21-4-68.png",
+    "illustrations/q21-4-403.png": "illustrations/q21-4-403.png",
+    "illustrations/q22-6-68.png": "illustrations/q22-6-68.png"
+  },
+  "layouts": {
+    "OG_052_II_P3_Q16": [
+      {
+        "text": "Rozpoznaj sieci infrastruktury technicznej w Polsce w 2025 r. Dopasuj literę do każdej mapy. Jedna odpowiedź pozostanie niewykorzystana."
+      },
+      {
+        "art": "illustrations/q16-1-68.png"
+      },
+      {
+        "text": "1. Lewa górna mapa"
+      },
+      {
+        "part": "OG_052_II_P3_Q16_1",
+        "kind": "field"
+      },
+      {
+        "text": "2. Prawa górna mapa"
+      },
+      {
+        "part": "OG_052_II_P3_Q16_2",
+        "kind": "field"
+      },
+      {
+        "text": "3. Lewa dolna mapa"
+      },
+      {
+        "part": "OG_052_II_P3_Q16_3",
+        "kind": "field"
+      },
+      {
+        "text": "4. Prawa dolna mapa"
+      },
+      {
+        "part": "OG_052_II_P3_Q16_4",
+        "kind": "field"
+      }
+    ],
+    "OG_052_II_P3_Q17": [
+      {
+        "text": "Dopasuj do każdego produktu przetwórstwa przemysłowego jedną miejscowość w Polsce zgodnie z arkuszem LII OG."
+      },
+      {
+        "text": "1. Autobusy miejskie"
+      },
+      {
+        "part": "OG_052_II_P3_Q17_1",
+        "kind": "field"
+      },
+      {
+        "text": "2. Cement"
+      },
+      {
+        "part": "OG_052_II_P3_Q17_2",
+        "kind": "field"
+      },
+      {
+        "text": "3. Koks"
+      },
+      {
+        "part": "OG_052_II_P3_Q17_3",
+        "kind": "field"
+      },
+      {
+        "text": "4. Samochody osobowe"
+      },
+      {
+        "part": "OG_052_II_P3_Q17_4",
+        "kind": "field"
+      }
+    ],
+    "OG_052_II_P3_Q18": [
+      {
+        "text": "Rozpoznaj państwa Europy na podstawie opisów industrialnych atrakcji turystycznych. Wpisz ich polskie nazwy."
+      },
+      {
+        "text": "1. Państwo to znane jest m.in. z produkcji samochodów sportowych i luksusowych. Swoje siedziby i fabryki ma tutaj wiele firm specjalizujących się w produkcji takich aut. W jednym z miast na północy – czwartym co do wielkości w tym państwie – ciekawym obiektem turystycznym jest stara fabryka znanej marki samochodów z testowym torem wyścigowym zlokalizowanym na jej dachu."
+      },
+      {
+        "part": "OG_052_II_P3_Q18_1",
+        "kind": "field"
+      },
+      {
+        "text": "2. W państwie tym wydobywa się najwięcej rudy żelaza w UE. Surowiec ten jest eksportowany głównie przez znajdujący się w sąsiednim państwie port morski. Pomimo prowadzenia wydobycia istnieje możliwość zwiedzania części kopalni, która jest jedną z największych na świecie głębinowych kopalni rudy żelaza."
+      },
+      {
+        "part": "OG_052_II_P3_Q18_2",
+        "kind": "field"
+      },
+      {
+        "text": "3. W tym państwie można odwiedzić kolebkę przemysłu zegarmistrzowskiego. Swoje siedziby ma tutaj wielu znanych producentów, a dwa miasta w jego zachodniej części zostały wpisane na Listę światowego dziedzictwa UNESCO jako przykłady udanej symbiozy urbanistyki i tego specyficznego przemysłu."
+      },
+      {
+        "part": "OG_052_II_P3_Q18_3",
+        "kind": "field"
+      },
+      {
+        "text": "4. W południowej części tego państwa można zwiedzać wpisane na Listę światowego dziedzictwa UNESCO kopalnie soli kamiennej, jedne z najstarszych na świecie. Znajdziemy tam również kopalnie węgla kamiennego, z których wybrane – po zakończeniu eksploatacji surowca – przekształcono w atrakcje turystyczne."
+      },
+      {
+        "part": "OG_052_II_P3_Q18_4",
+        "kind": "field"
+      },
+      {
+        "text": "5. Położony w zachodniej części tego państwa okręg przemysłowy, przez który przepływają rzeki m.in. Emscher i Lippe, jest często przytaczany jako przykład udanej restrukturyzacji. W trakcie przemian poza rozwojem przemysłu high-tech zwiększono także znaczenie sektora usługowego, w tym turystyki. Odwiedzając dziś ten region można wykąpać się w basenie pośrodku dawnej koksowni Zollverein, czy podziwiać obrazy w budynkach dawnego portu śródlądowego."
+      },
+      {
+        "part": "OG_052_II_P3_Q18_5",
+        "kind": "field"
+      }
+    ],
+    "OG_052_II_P3_Q19": [
+      {
+        "text": "Dopasuj oznaczenia z diagramu Venna do państw. H oznacza brak wszystkich trzech cech. Każdej litery A–H użyj najwyżej raz. Przyjmij stan z arkusza LII OG."
+      },
+      {
+        "art": "illustrations/q19-3-245.png"
+      },
+      {
+        "text": "1. Albania"
+      },
+      {
+        "part": "OG_052_II_P3_Q19_1",
+        "kind": "field"
+      },
+      {
+        "text": "2. Białoruś"
+      },
+      {
+        "part": "OG_052_II_P3_Q19_2",
+        "kind": "field"
+      },
+      {
+        "text": "3. Irlandia"
+      },
+      {
+        "part": "OG_052_II_P3_Q19_3",
+        "kind": "field"
+      },
+      {
+        "text": "4. Łotwa"
+      },
+      {
+        "part": "OG_052_II_P3_Q19_4",
+        "kind": "field"
+      },
+      {
+        "text": "5. Rumunia"
+      },
+      {
+        "part": "OG_052_II_P3_Q19_5",
+        "kind": "field"
+      },
+      {
+        "text": "6. Szwajcaria"
+      },
+      {
+        "part": "OG_052_II_P3_Q19_6",
+        "kind": "field"
+      },
+      {
+        "text": "7. Szwecja"
+      },
+      {
+        "part": "OG_052_II_P3_Q19_7",
+        "kind": "field"
+      }
+    ],
+    "OG_052_II_P3_Q20": [
+      {
+        "text": "Dopasuj państwa do punktów na wykresie pozyskania drewna przemysłowego i opałowego w 2023 r. Jedna litera pozostanie niewykorzystana."
+      },
+      {
+        "art": "illustrations/q20-3-68.png"
+      },
+      {
+        "text": "1. Francja"
+      },
+      {
+        "part": "OG_052_II_P3_Q20_1",
+        "kind": "field"
+      },
+      {
+        "text": "2. Norwegia"
+      },
+      {
+        "part": "OG_052_II_P3_Q20_2",
+        "kind": "field"
+      },
+      {
+        "text": "3. Polska"
+      },
+      {
+        "part": "OG_052_II_P3_Q20_3",
+        "kind": "field"
+      },
+      {
+        "text": "4. Szwecja"
+      },
+      {
+        "part": "OG_052_II_P3_Q20_4",
+        "kind": "field"
+      },
+      {
+        "text": "5. Węgry"
+      },
+      {
+        "part": "OG_052_II_P3_Q20_5",
+        "kind": "field"
+      }
+    ],
+    "OG_052_II_P3_Q21": [
+      {
+        "text": "Wykonaj polecenia na podstawie wykresu i fotografii. A. Rozpoznaj rośliny A–D na podstawie opisów."
+      },
+      {
+        "art": "illustrations/q21-4-68.png"
+      },
+      {
+        "text": "A1. Roślina A — Polska, Niemcy i Francja odpowiadają za ponad połowę światowej produkcji tej rośliny. Najbardziej rozpowszechnioną w uprawie na świecie odmianę tej rośliny („Lasko”) wyhodowano w 1982 r."
+      },
+      {
+        "part": "OG_052_II_P3_Q21_A1",
+        "kind": "field"
+      },
+      {
+        "text": "A2. Roślina B — Roślina ta pochodzi z Bliskiego Wschodu, ale uprawiana jest głównie w środkowej i wschodniej Europie. Cechuje się dużą odpornością na mróz i małymi wymaganiami glebowymi i cieplnymi."
+      },
+      {
+        "part": "OG_052_II_P3_Q21_A2",
+        "kind": "field"
+      },
+      {
+        "text": "A3. Roślina C — Ta należąca do rodziny psiankowatych roślina pochodzi z Ameryki Południowej, a do Europy została przywieziona pod koniec XVI w."
+      },
+      {
+        "part": "OG_052_II_P3_Q21_A3",
+        "kind": "field"
+      },
+      {
+        "text": "A4. Roślina D — Roślina oleista, pastewna i ozdobna. Służy też jako zielony nawóz. W Polsce jest skupowana głównie przez zakłady olejarskie."
+      },
+      {
+        "part": "OG_052_II_P3_Q21_A4",
+        "kind": "field"
+      },
+      {
+        "text": "B. Odczytaj dane z wykresu, wykonaj obliczenie i uzupełnij odpowiedzi."
+      },
+      {
+        "text": "B1. W jakich jednostkach podano wartości na osi pionowej?"
+      },
+      {
+        "part": "OG_052_II_P3_Q21_B1",
+        "kind": "field"
+      },
+      {
+        "text": "B2. Które zboże oznaczono literą X? Wpisz nazwę."
+      },
+      {
+        "part": "OG_052_II_P3_Q21_B2",
+        "kind": "field"
+      },
+      {
+        "text": "B3. Jaki procent wszystkich zasiewów w 2024 r. stanowiła roślina X? Wpisz liczbę z dokładnością do jednego miejsca po przecinku."
+      },
+      {
+        "part": "OG_052_II_P3_Q21_B3",
+        "kind": "field"
+      },
+      {
+        "text": "B4. Kiedy zwykle wysiewa się ozimą formę tego zboża?"
+      },
+      {
+        "part": "OG_052_II_P3_Q21_B4",
+        "kind": "field"
+      },
+      {
+        "text": "B5. Jakie odmiany rośliny X przeważają w Polsce?"
+      },
+      {
+        "part": "OG_052_II_P3_Q21_B5",
+        "kind": "field"
+      },
+      {
+        "text": "B6. Która z wymienionych upraw niebędących zbożami zajmuje największy areał w Polsce?"
+      },
+      {
+        "part": "OG_052_II_P3_Q21_B6",
+        "kind": "field"
+      },
+      {
+        "text": "B7. Dla której uprawy odnotowano największy wzrost powierzchni w hektarach między 2005 a 2024 r.?"
+      },
+      {
+        "part": "OG_052_II_P3_Q21_B7",
+        "kind": "field"
+      },
+      {
+        "text": "B8. Która z wymienionych upraw miała największą dynamikę wzrostu powierzchni między 2005 a 2024 r.?"
+      },
+      {
+        "part": "OG_052_II_P3_Q21_B8",
+        "kind": "field"
+      },
+      {
+        "text": "C. Wpisz nazwy roślin z fotografii 1–4. Wykorzystaj nazwy z wykresu."
+      },
+      {
+        "art": "illustrations/q21-4-403.png"
+      },
+      {
+        "text": "C1. Fotografia 1"
+      },
+      {
+        "part": "OG_052_II_P3_Q21_C1",
+        "kind": "field"
+      },
+      {
+        "text": "C2. Fotografia 2"
+      },
+      {
+        "part": "OG_052_II_P3_Q21_C2",
+        "kind": "field"
+      },
+      {
+        "text": "C3. Fotografia 3"
+      },
+      {
+        "part": "OG_052_II_P3_Q21_C3",
+        "kind": "field"
+      },
+      {
+        "text": "C4. Fotografia 4"
+      },
+      {
+        "part": "OG_052_II_P3_Q21_C4",
+        "kind": "field"
+      }
+    ],
+    "OG_052_II_P3_Q22": [
+      {
+        "text": "Dopasuj do każdej legendy właściwy kartogram Polski. Wykorzystaj pięć spośród sześciu map A–F. Dane GUS dotyczą 2023 r."
+      },
+      {
+        "art": "illustrations/q22-6-68.png"
+      },
+      {
+        "text": "1. Rozwody ogółem na 10 000 ludności"
+      },
+      {
+        "part": "OG_052_II_P3_Q22_1",
+        "kind": "field"
+      },
+      {
+        "text": "2. Liczba mieszkańców na 1 km²"
+      },
+      {
+        "part": "OG_052_II_P3_Q22_2",
+        "kind": "field"
+      },
+      {
+        "text": "3. Udział lasów w powierzchni ogółem"
+      },
+      {
+        "part": "OG_052_II_P3_Q22_3",
+        "kind": "field"
+      },
+      {
+        "text": "4. Mieszkania oddane do użytkowania na 1000 ludności"
+      },
+      {
+        "part": "OG_052_II_P3_Q22_4",
+        "kind": "field"
+      },
+      {
+        "text": "5. Turystyczne miejsca noclegowe na 1000 ludności"
+      },
+      {
+        "part": "OG_052_II_P3_Q22_5",
+        "kind": "field"
+      }
+    ]
+  },
+  "coaching": {
+    "OG_052_II_P3_Q16_1": {
+      "hint": "Porównaj gęstość sieci i kierunki głównych połączeń.",
+      "reasoning": "Gęsta sieć z licznymi węzłami na Śląsku i zachodzie to kolej.",
+      "trap": "Pojedynczy przebieg równoleżnikowy może występować w kilku sieciach. Porównaj też odgałęzienia."
+    },
+    "OG_052_II_P3_Q16_2": {
+      "hint": "Porównaj gęstość sieci i kierunki głównych połączeń.",
+      "reasoning": "Wiele linii zbiega się w pobliżu dużych elektrowni, m.in. w rejonie Bełchatowa.",
+      "trap": "Pojedynczy przebieg równoleżnikowy może występować w kilku sieciach. Porównaj też odgałęzienia."
+    },
+    "OG_052_II_P3_Q16_3": {
+      "hint": "Porównaj gęstość sieci i kierunki głównych połączeń.",
+      "reasoning": "Widać magistralę tranzytową ze wschodu na zachód i liczne odnogi na Podkarpaciu, gdzie występuje gaz ziemny.",
+      "trap": "Pojedynczy przebieg równoleżnikowy może występować w kilku sieciach. Porównaj też odgałęzienia."
+    },
+    "OG_052_II_P3_Q16_4": {
+      "hint": "Porównaj gęstość sieci i kierunki głównych połączeń.",
+      "reasoning": "Rozpoznaj poziome trasy A2 i A4 oraz biegnącą z północy na południe A1.",
+      "trap": "Pojedynczy przebieg równoleżnikowy może występować w kilku sieciach. Porównaj też odgałęzienia."
+    },
+    "OG_052_II_P3_Q17_1": {
+      "hint": "Powiąż produkt z surowcem lub marką producenta.",
+      "reasoning": "W Bolechowie koło Poznania działa fabryka autobusów Solaris.",
+      "trap": "Profil produkcji zakładów zmienia się z czasem. Sprawdź okres, do którego odnosi się źródło."
+    },
+    "OG_052_II_P3_Q17_2": {
+      "hint": "Powiąż produkt z surowcem lub marką producenta.",
+      "reasoning": "Cementownia Małogoszcz wykorzystuje miejscową bazę skał węglanowych.",
+      "trap": "Profil produkcji zakładów zmienia się z czasem. Sprawdź okres, do którego odnosi się źródło."
+    },
+    "OG_052_II_P3_Q17_3": {
+      "hint": "Powiąż produkt z surowcem lub marką producenta.",
+      "reasoning": "W Zdzieszowicach nad Odrą działa duża koksownia.",
+      "trap": "Profil produkcji zakładów zmienia się z czasem. Sprawdź okres, do którego odnosi się źródło."
+    },
+    "OG_052_II_P3_Q17_4": {
+      "hint": "Powiąż produkt z surowcem lub marką producenta.",
+      "reasoning": "Klucz wskazuje Gliwice, gdzie produkowano m.in. Opla Astrę. W 2021 r. zakończono tam jej produkcję. Obecnie zakład specjalizuje się w samochodach dostawczych.",
+      "trap": "Profil produkcji zakładów zmienia się z czasem. Sprawdź okres, do którego odnosi się źródło."
+    },
+    "OG_052_II_P3_Q18_1": {
+      "hint": "Odszukaj w opisie unikalny obiekt i powiąż go z regionem.",
+      "reasoning": "Na dachu fabryki Fiata w dzielnicy Lingotto w Turynie powstał tor testowy.",
+      "trap": "Port wywozu i miejsce wydobycia surowca mogą leżeć w różnych państwach."
+    },
+    "OG_052_II_P3_Q18_2": {
+      "hint": "Odszukaj w opisie unikalny obiekt i powiąż go z regionem.",
+      "reasoning": "Rudę z Kiruny w Szwecji przewozi się koleją do norweskiego portu Narwik.",
+      "trap": "Port wywozu i miejsce wydobycia surowca mogą leżeć w różnych państwach."
+    },
+    "OG_052_II_P3_Q18_3": {
+      "hint": "Odszukaj w opisie unikalny obiekt i powiąż go z regionem.",
+      "reasoning": "La Chaux-de-Fonds i Le Locle w Jurze Szwajcarskiej rozwinęły układ ulic dostosowany do pracy zegarmistrzów.",
+      "trap": "Port wywozu i miejsce wydobycia surowca mogą leżeć w różnych państwach."
+    },
+    "OG_052_II_P3_Q18_4": {
+      "hint": "Odszukaj w opisie unikalny obiekt i powiąż go z regionem.",
+      "reasoning": "Kopalnie soli w Wieliczce i Bochni są wpisane na listę UNESCO. Na Górnym Śląsku można zwiedzać m.in. kopalnię Guido.",
+      "trap": "Port wywozu i miejsce wydobycia surowca mogą leżeć w różnych państwach."
+    },
+    "OG_052_II_P3_Q18_5": {
+      "hint": "Odszukaj w opisie unikalny obiekt i powiąż go z regionem.",
+      "reasoning": "Emscher i Lippe przepływają przez Zagłębie Ruhry. Kompleks Zollverein leży w Essen.",
+      "trap": "Port wywozu i miejsce wydobycia surowca mogą leżeć w różnych państwach."
+    },
+    "OG_052_II_P3_Q19_1": {
+      "hint": "Rozpatrz osobno czas zimowy, członkostwo w NATO i próg 7 mln ludności.",
+      "reasoning": "UTC+1 i NATO, ludność poniżej 7 mln.",
+      "trap": "Zimą czas środkowoeuropejski to UTC+1. Latem zegary są przesunięte o godzinę."
+    },
+    "OG_052_II_P3_Q19_2": {
+      "hint": "Rozpatrz osobno czas zimowy, członkostwo w NATO i próg 7 mln ludności.",
+      "reasoning": "Ponad 7 mln mieszkańców, czas UTC+3 i brak członkostwa w NATO.",
+      "trap": "Zimą czas środkowoeuropejski to UTC+1. Latem zegary są przesunięte o godzinę."
+    },
+    "OG_052_II_P3_Q19_3": {
+      "hint": "Rozpatrz osobno czas zimowy, członkostwo w NATO i próg 7 mln ludności.",
+      "reasoning": "Zimą UTC+0, poza NATO i poniżej 7 mln mieszkańców.",
+      "trap": "Zimą czas środkowoeuropejski to UTC+1. Latem zegary są przesunięte o godzinę."
+    },
+    "OG_052_II_P3_Q19_4": {
+      "hint": "Rozpatrz osobno czas zimowy, członkostwo w NATO i próg 7 mln ludności.",
+      "reasoning": "Należy do NATO, zimą stosuje UTC+2 i ma mniej niż 7 mln mieszkańców.",
+      "trap": "Zimą czas środkowoeuropejski to UTC+1. Latem zegary są przesunięte o godzinę."
+    },
+    "OG_052_II_P3_Q19_5": {
+      "hint": "Rozpatrz osobno czas zimowy, członkostwo w NATO i próg 7 mln ludności.",
+      "reasoning": "Należy do NATO i ma ponad 7 mln mieszkańców. Zimą stosuje UTC+2.",
+      "trap": "Zimą czas środkowoeuropejski to UTC+1. Latem zegary są przesunięte o godzinę."
+    },
+    "OG_052_II_P3_Q19_6": {
+      "hint": "Rozpatrz osobno czas zimowy, członkostwo w NATO i próg 7 mln ludności.",
+      "reasoning": "Czas UTC+1 zimą i ponad 7 mln mieszkańców. Pozostaje poza NATO.",
+      "trap": "Zimą czas środkowoeuropejski to UTC+1. Latem zegary są przesunięte o godzinę."
+    },
+    "OG_052_II_P3_Q19_7": {
+      "hint": "Rozpatrz osobno czas zimowy, członkostwo w NATO i próg 7 mln ludności.",
+      "reasoning": "Spełnia wszystkie warunki. Do NATO przystąpiła w marcu 2024 r.",
+      "trap": "Zimą czas środkowoeuropejski to UTC+1. Latem zegary są przesunięte o godzinę."
+    },
+    "OG_052_II_P3_Q20_1": {
+      "hint": "Porównaj najpierw położenie na osi drewna iglastego, potem na osi liściastego.",
+      "reasoning": "We Francji duże znaczenie mają lasy liściaste. Punkt B łączy wysoki odczyt na osi pionowej z około 20 mln m³ na poziomej.",
+      "trap": "Wysokość punktu pokazuje objętość drewna liściastego, a nie całkowite pozyskanie."
+    },
+    "OG_052_II_P3_Q20_2": {
+      "hint": "Porównaj najpierw położenie na osi drewna iglastego, potem na osi liściastego.",
+      "reasoning": "Dominuje drewno iglaste, ale pozyskuje się go znacznie mniej niż w Szwecji. Punkt F leży blisko osi poziomej.",
+      "trap": "Wysokość punktu pokazuje objętość drewna liściastego, a nie całkowite pozyskanie."
+    },
+    "OG_052_II_P3_Q20_3": {
+      "hint": "Porównaj najpierw położenie na osi drewna iglastego, potem na osi liściastego.",
+      "reasoning": "Przewaga sosny sprzyja dużemu pozyskaniu drewna iglastego. Punkt C leży między Norwegią a Szwecją na osi poziomej.",
+      "trap": "Wysokość punktu pokazuje objętość drewna liściastego, a nie całkowite pozyskanie."
+    },
+    "OG_052_II_P3_Q20_4": {
+      "hint": "Porównaj najpierw położenie na osi drewna iglastego, potem na osi liściastego.",
+      "reasoning": "Rozległe lasy borealne i rozwinięty przemysł drzewny odpowiadają skrajnemu położeniu D po prawej.",
+      "trap": "Wysokość punktu pokazuje objętość drewna liściastego, a nie całkowite pozyskanie."
+    },
+    "OG_052_II_P3_Q20_5": {
+      "hint": "Porównaj najpierw położenie na osi drewna iglastego, potem na osi liściastego.",
+      "reasoning": "Małe pozyskanie ogółem z przewagą gatunków liściastych wskazuje na punkt E.",
+      "trap": "Wysokość punktu pokazuje objętość drewna liściastego, a nie całkowite pozyskanie."
+    },
+    "OG_052_II_P3_Q21_A1": {
+      "hint": "Porównaj pochodzenie rośliny, jej zastosowanie i wymagania glebowe.",
+      "reasoning": "Lasko to odmiana pszenżyta, zboża powstałego z krzyżowania pszenicy z żytem.",
+      "trap": "Zastosowanie pastewne jest wspólne dla wielu roślin. Szukaj dodatkowej cechy rozpoznawczej."
+    },
+    "OG_052_II_P3_Q21_A2": {
+      "hint": "Porównaj pochodzenie rośliny, jej zastosowanie i wymagania glebowe.",
+      "reasoning": "Żyto dobrze znosi mróz oraz słabe gleby lekkie.",
+      "trap": "Zastosowanie pastewne jest wspólne dla wielu roślin. Szukaj dodatkowej cechy rozpoznawczej."
+    },
+    "OG_052_II_P3_Q21_A3": {
+      "hint": "Porównaj pochodzenie rośliny, jej zastosowanie i wymagania glebowe.",
+      "reasoning": "Ziemniak jest rośliną psiankowatą pochodzącą z Andów.",
+      "trap": "Zastosowanie pastewne jest wspólne dla wielu roślin. Szukaj dodatkowej cechy rozpoznawczej."
+    },
+    "OG_052_II_P3_Q21_A4": {
+      "hint": "Porównaj pochodzenie rośliny, jej zastosowanie i wymagania glebowe.",
+      "reasoning": "Z nasion słonecznika tłoczy się olej. Wyróżnia go również zastosowanie ozdobne.",
+      "trap": "Zastosowanie pastewne jest wspólne dla wielu roślin. Szukaj dodatkowej cechy rozpoznawczej."
+    },
+    "OG_052_II_P3_Q21_B1": {
+      "hint": "Rozróżnij udział w całości, zmianę w hektarach i iloraz wartości.",
+      "reasoning": "Łączna powierzchnia zasiewów w Polsce to około 10,8 mln ha. Na osi odpowiada jej około 10 800 tys. ha.",
+      "trap": "Wysoka dynamika może wynikać z bardzo małego areału początkowego."
+    },
+    "OG_052_II_P3_Q21_B2": {
+      "hint": "Rozróżnij udział w całości, zmianę w hektarach i iloraz wartości.",
+      "reasoning": "Największy areał zasiewów w Polsce ma pszenica. W 2024 r. zajmowała 2386 tys. ha.",
+      "trap": "Wysoka dynamika może wynikać z bardzo małego areału początkowego."
+    },
+    "OG_052_II_P3_Q21_B3": {
+      "hint": "Rozróżnij udział w całości, zmianę w hektarach i iloraz wartości.",
+      "reasoning": "2386 ÷ ok. 10 800 × 100% ≈ 22,1%. Ze względu na odczyt wysokości słupka uznawano wyniki od 21,5% do 22,7%.",
+      "trap": "Wysoka dynamika może wynikać z bardzo małego areału początkowego."
+    },
+    "OG_052_II_P3_Q21_B4": {
+      "hint": "Rozróżnij udział w całości, zmianę w hektarach i iloraz wartości.",
+      "reasoning": "Oziminy powinny się ukorzenić przed zimą. Typowy termin siewu pszenicy ozimej w Polsce to wrzesień i październik.",
+      "trap": "Wysoka dynamika może wynikać z bardzo małego areału początkowego."
+    },
+    "OG_052_II_P3_Q21_B5": {
+      "hint": "Rozróżnij udział w całości, zmianę w hektarach i iloraz wartości.",
+      "reasoning": "Pszenica ozima korzysta z zapasu wody po zimie i dłuższego okresu wzrostu. Przeważa w zasiewach pszenicy.",
+      "trap": "Wysoka dynamika może wynikać z bardzo małego areału początkowego."
+    },
+    "OG_052_II_P3_Q21_B6": {
+      "hint": "Rozróżnij udział w całości, zmianę w hektarach i iloraz wartości.",
+      "reasoning": "W 2024 r. rzepak i rzepik zajmowały 1010 tys. ha. Kukurydza na ziarno należy do zbóż.",
+      "trap": "Wysoka dynamika może wynikać z bardzo małego areału początkowego."
+    },
+    "OG_052_II_P3_Q21_B7": {
+      "hint": "Rozróżnij udział w całości, zmianę w hektarach i iloraz wartości.",
+      "reasoning": "Kukurydza na ziarno zyskała 1277 − 339 = 938 tys. ha. Dla rzepaku i rzepiku różnica wynosi 460 tys. ha.",
+      "trap": "Wysoka dynamika może wynikać z bardzo małego areału początkowego."
+    },
+    "OG_052_II_P3_Q21_B8": {
+      "hint": "Rozróżnij udział w całości, zmianę w hektarach i iloraz wartości.",
+      "reasoning": "Areał soi wzrósł z 0,3 do 31 tys. ha, czyli ponad stukrotnie. Dla prosa iloraz wyniósł 23 ÷ 4 = 5,75.",
+      "trap": "Wysoka dynamika może wynikać z bardzo małego areału początkowego."
+    },
+    "OG_052_II_P3_Q21_C1": {
+      "hint": "Rozpoznaj kwiatostan i sprawdź obecność długich ości.",
+      "reasoning": "Grykę wyróżniają szerokie liście i skupienia drobnych jasnych kwiatów.",
+      "trap": "Owies i proso tworzą wiechy. Porównaj ich zwartość i wielkość kłosków."
+    },
+    "OG_052_II_P3_Q21_C2": {
+      "hint": "Rozpoznaj kwiatostan i sprawdź obecność długich ości.",
+      "reasoning": "Kłos jęczmienia ma bardzo długie, równolegle ułożone ości.",
+      "trap": "Owies i proso tworzą wiechy. Porównaj ich zwartość i wielkość kłosków."
+    },
+    "OG_052_II_P3_Q21_C3": {
+      "hint": "Rozpoznaj kwiatostan i sprawdź obecność długich ości.",
+      "reasoning": "Luźna wiecha owsa ma duże zwisające kłoski na cienkich gałązkach.",
+      "trap": "Owies i proso tworzą wiechy. Porównaj ich zwartość i wielkość kłosków."
+    },
+    "OG_052_II_P3_Q21_C4": {
+      "hint": "Rozpoznaj kwiatostan i sprawdź obecność długich ości.",
+      "reasoning": "Proso na zdjęciu ma gęstą, przewieszoną wiechę z drobnymi ziarnami.",
+      "trap": "Owies i proso tworzą wiechy. Porównaj ich zwartość i wielkość kłosków."
+    },
+    "OG_052_II_P3_Q22_1": {
+      "hint": "Zlokalizuj najwyższe wartości i porównaj je z rozmieszczeniem miast, lasów i regionów turystycznych.",
+      "reasoning": "Mapa F pokazuje częstsze wysokie wartości na północy i zachodzie oraz niskie na południowym wschodzie. Potwierdź wybór przez eliminację pozostałych map.",
+      "trap": "Każda legenda ma własne granice klas. Ten sam odcień na dwóch mapach może oznaczać zupełnie inne wartości."
+    },
+    "OG_052_II_P3_Q22_2": {
+      "hint": "Zlokalizuj najwyższe wartości i porównaj je z rozmieszczeniem miast, lasów i regionów turystycznych.",
+      "reasoning": "Na mapie C wyróżniają się największe miasta oraz gęsto zaludniona konurbacja górnośląska.",
+      "trap": "Każda legenda ma własne granice klas. Ten sam odcień na dwóch mapach może oznaczać zupełnie inne wartości."
+    },
+    "OG_052_II_P3_Q22_3": {
+      "hint": "Zlokalizuj najwyższe wartości i porównaj je z rozmieszczeniem miast, lasów i regionów turystycznych.",
+      "reasoning": "Wysokie wartości na zachodzie w województwie lubuskim i w Bieszczadach odpowiadają dużej lesistości.",
+      "trap": "Każda legenda ma własne granice klas. Ten sam odcień na dwóch mapach może oznaczać zupełnie inne wartości."
+    },
+    "OG_052_II_P3_Q22_4": {
+      "hint": "Zlokalizuj najwyższe wartości i porównaj je z rozmieszczeniem miast, lasów i regionów turystycznych.",
+      "reasoning": "Na mapie B widać koncentrację budownictwa wokół dużych miast, m.in. Warszawy, Poznania i Wrocławia.",
+      "trap": "Każda legenda ma własne granice klas. Ten sam odcień na dwóch mapach może oznaczać zupełnie inne wartości."
+    },
+    "OG_052_II_P3_Q22_5": {
+      "hint": "Zlokalizuj najwyższe wartości i porównaj je z rozmieszczeniem miast, lasów i regionów turystycznych.",
+      "reasoning": "Pas wybrzeża, pojezierza i góry wyróżniają się dużą bazą noclegową w stosunku do liczby mieszkańców.",
+      "trap": "Każda legenda ma własne granice klas. Ten sam odcień na dwóch mapach może oznaczać zupełnie inne wartości."
+    }
+  }
+}

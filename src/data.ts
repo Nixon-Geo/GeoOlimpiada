@@ -1,8 +1,6 @@
 import Ajv2020 from 'ajv/dist/2020'
 import { strFromU8, unzipSync } from 'fflate'
 import schema from '../public/materialy/schema.json'
-import builtInQuestions from '../public/materialy/questions.json'
-import builtInReview from '../public/materialy/exercise_review.json'
 
 export type Value = string | number | boolean | null | Value[] | { [key: string]: Value }
 export interface Illustration { path: string; description: string; pdf_page: number }
@@ -185,15 +183,18 @@ export function parsePack(files: Record<string, unknown>, paths: Set<string>, as
   }
 }
 
-export async function builtInPack() {
-  const base = import.meta.env.BASE_URL + 'materialy/'
-  const files = Object.fromEntries(await Promise.all(required.filter(path => path !== 'questions.json').map(async path => {
+export async function builtInPacks() {
+  return Promise.all(['materialy/', 'materialy-p3/'].map(loadBuiltIn))
+}
+
+async function loadBuiltIn(folder: string) {
+  const base = import.meta.env.BASE_URL + folder
+  const files = Object.fromEntries(await Promise.all([...required, 'exercise_review.json'].map(async path => {
     const res = await fetch(base + path)
     if (!res.ok) throw Error('Brak materiału ' + path)
     return [path, await res.json()]
   })))
-  files['questions.json'] = builtInQuestions
-  files['exercise_review.json'] = builtInReview
+  const builtInReview = files['exercise_review.json'] as Review
   const paths = new Set(['source.pdf', ...Object.keys(builtInReview.assets), ...Object.values(builtInReview.assets)])
   return parsePack(files, paths, {}, base)
 }

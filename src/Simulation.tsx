@@ -30,7 +30,7 @@ export function Simulation(props: Props) {
     <div className="cards-grid">{packs.map(pack => {
       const current = exams.filter(e => e.packId === pack.id && !e.ended).sort((a,b) => b.started - a.started)[0]
       const ready = pack.parents.every(parent => isReady(pack,parent))
-      return <section className="panel padded" key={pack.id}><span className="icon-chip mint"><Clock3 size={21}/></span><h2>{pack.name}</h2><p className="muted">{pack.parents.length} zadań · {pack.review?.duration_minutes ? pack.review.duration_minutes + ' min' : 'brak oficjalnego limitu w pakiecie'}</p>
+      return <section className="panel padded" key={pack.id}><span className="icon-chip mint"><Clock3 size={21}/></span><h2>{pack.name} · część {pack.session}</h2><p className="muted">{pack.parents.length} zadań · {pack.review?.duration_minutes ? pack.review.duration_minutes + ' min' : 'brak oficjalnego limitu w pakiecie'}</p>
         {!ready ? <p className="warning">Arkusz wymaga sprawdzenia materiałów ćwiczeniowych.</p> : current ? <a href={'#/simulation/' + current.id} className="button primary">Wznów symulację <ArrowRight size={17} /></a> : <button disabled={starting} className="button primary" onClick={() => start(pack)}><Play size={16}/> Rozpocznij symulację</button>}
       </section>
     })}</div>

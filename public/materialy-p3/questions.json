@@ -1,0 +1,2361 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "questions",
+  "items": [
+    {
+      "id": "OG_052_II_P3_Q16_1",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 16,
+      "subpart_id": "1",
+      "pdf_page": 1,
+      "prompt": "Lewa górna mapa",
+      "data": {
+        "options": [
+          "A – drogi ekspresowe i autostrady",
+          "B – gazociągi przesyłowe i tranzytowe",
+          "C – linie kolejowe",
+          "D – przesyłowe linie elektroenergetyczne najwyższych napięć",
+          "E – rurociągi paliw płynnych"
+        ]
+      },
+      "answer": "C – linie kolejowe",
+      "solution_steps": [
+        "Gęsta sieć z licznymi węzłami na Śląsku i zachodzie to kolej."
+      ],
+      "geographic_explanation": "Gęsta sieć z licznymi węzłami na Śląsku i zachodzie to kolej.",
+      "topic_ids": [
+        "geo.poland.networks"
+      ],
+      "required_skills": [
+        "Porównaj gęstość sieci i kierunki głównych połączeń."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q16-1-68.png",
+          "pdf_page": 1,
+          "description": "Sieci w Polsce w 2025 r. · Geoportal i Gaz-System",
+          "bbox_pt": [
+            68,
+            352,
+            526,
+            701
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q16"
+    },
+    {
+      "id": "OG_052_II_P3_Q16_2",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 16,
+      "subpart_id": "2",
+      "pdf_page": 1,
+      "prompt": "Prawa górna mapa",
+      "data": {
+        "options": [
+          "A – drogi ekspresowe i autostrady",
+          "B – gazociągi przesyłowe i tranzytowe",
+          "C – linie kolejowe",
+          "D – przesyłowe linie elektroenergetyczne najwyższych napięć",
+          "E – rurociągi paliw płynnych"
+        ]
+      },
+      "answer": "D – przesyłowe linie elektroenergetyczne najwyższych napięć",
+      "solution_steps": [
+        "Wiele linii zbiega się w pobliżu dużych elektrowni, m.in. w rejonie Bełchatowa."
+      ],
+      "geographic_explanation": "Wiele linii zbiega się w pobliżu dużych elektrowni, m.in. w rejonie Bełchatowa.",
+      "topic_ids": [
+        "geo.poland.networks"
+      ],
+      "required_skills": [
+        "Porównaj gęstość sieci i kierunki głównych połączeń."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q16-1-68.png",
+          "pdf_page": 1,
+          "description": "Sieci w Polsce w 2025 r. · Geoportal i Gaz-System",
+          "bbox_pt": [
+            68,
+            352,
+            526,
+            701
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q16"
+    },
+    {
+      "id": "OG_052_II_P3_Q16_3",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 16,
+      "subpart_id": "3",
+      "pdf_page": 1,
+      "prompt": "Lewa dolna mapa",
+      "data": {
+        "options": [
+          "A – drogi ekspresowe i autostrady",
+          "B – gazociągi przesyłowe i tranzytowe",
+          "C – linie kolejowe",
+          "D – przesyłowe linie elektroenergetyczne najwyższych napięć",
+          "E – rurociągi paliw płynnych"
+        ]
+      },
+      "answer": "B – gazociągi przesyłowe i tranzytowe",
+      "solution_steps": [
+        "Widać magistralę tranzytową ze wschodu na zachód i liczne odnogi na Podkarpaciu, gdzie występuje gaz ziemny."
+      ],
+      "geographic_explanation": "Widać magistralę tranzytową ze wschodu na zachód i liczne odnogi na Podkarpaciu, gdzie występuje gaz ziemny.",
+      "topic_ids": [
+        "geo.poland.networks"
+      ],
+      "required_skills": [
+        "Porównaj gęstość sieci i kierunki głównych połączeń."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q16-1-68.png",
+          "pdf_page": 1,
+          "description": "Sieci w Polsce w 2025 r. · Geoportal i Gaz-System",
+          "bbox_pt": [
+            68,
+            352,
+            526,
+            701
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q16"
+    },
+    {
+      "id": "OG_052_II_P3_Q16_4",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 16,
+      "subpart_id": "4",
+      "pdf_page": 1,
+      "prompt": "Prawa dolna mapa",
+      "data": {
+        "options": [
+          "A – drogi ekspresowe i autostrady",
+          "B – gazociągi przesyłowe i tranzytowe",
+          "C – linie kolejowe",
+          "D – przesyłowe linie elektroenergetyczne najwyższych napięć",
+          "E – rurociągi paliw płynnych"
+        ]
+      },
+      "answer": "A – drogi ekspresowe i autostrady",
+      "solution_steps": [
+        "Rozpoznaj poziome trasy A2 i A4 oraz biegnącą z północy na południe A1."
+      ],
+      "geographic_explanation": "Rozpoznaj poziome trasy A2 i A4 oraz biegnącą z północy na południe A1.",
+      "topic_ids": [
+        "geo.poland.networks"
+      ],
+      "required_skills": [
+        "Porównaj gęstość sieci i kierunki głównych połączeń."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q16-1-68.png",
+          "pdf_page": 1,
+          "description": "Sieci w Polsce w 2025 r. · Geoportal i Gaz-System",
+          "bbox_pt": [
+            68,
+            352,
+            526,
+            701
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q16"
+    },
+    {
+      "id": "OG_052_II_P3_Q17_1",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 17,
+      "subpart_id": "1",
+      "pdf_page": 2,
+      "prompt": "Autobusy miejskie",
+      "data": {
+        "options": [
+          "Bolechowo k. Poznania",
+          "Gliwice",
+          "Małogoszcz",
+          "Trzebnica",
+          "Zdzieszowice"
+        ]
+      },
+      "answer": "Bolechowo k. Poznania",
+      "solution_steps": [
+        "W Bolechowie koło Poznania działa fabryka autobusów Solaris."
+      ],
+      "geographic_explanation": "W Bolechowie koło Poznania działa fabryka autobusów Solaris.",
+      "topic_ids": [
+        "geo.poland.factories"
+      ],
+      "required_skills": [
+        "Powiąż produkt z surowcem lub marką producenta."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 2,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q17"
+    },
+    {
+      "id": "OG_052_II_P3_Q17_2",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 17,
+      "subpart_id": "2",
+      "pdf_page": 2,
+      "prompt": "Cement",
+      "data": {
+        "options": [
+          "Bolechowo k. Poznania",
+          "Gliwice",
+          "Małogoszcz",
+          "Trzebnica",
+          "Zdzieszowice"
+        ]
+      },
+      "answer": "Małogoszcz",
+      "solution_steps": [
+        "Cementownia Małogoszcz wykorzystuje miejscową bazę skał węglanowych."
+      ],
+      "geographic_explanation": "Cementownia Małogoszcz wykorzystuje miejscową bazę skał węglanowych.",
+      "topic_ids": [
+        "geo.poland.factories"
+      ],
+      "required_skills": [
+        "Powiąż produkt z surowcem lub marką producenta."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 2,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q17"
+    },
+    {
+      "id": "OG_052_II_P3_Q17_3",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 17,
+      "subpart_id": "3",
+      "pdf_page": 2,
+      "prompt": "Koks",
+      "data": {
+        "options": [
+          "Bolechowo k. Poznania",
+          "Gliwice",
+          "Małogoszcz",
+          "Trzebnica",
+          "Zdzieszowice"
+        ]
+      },
+      "answer": "Zdzieszowice",
+      "solution_steps": [
+        "W Zdzieszowicach nad Odrą działa duża koksownia."
+      ],
+      "geographic_explanation": "W Zdzieszowicach nad Odrą działa duża koksownia.",
+      "topic_ids": [
+        "geo.poland.factories"
+      ],
+      "required_skills": [
+        "Powiąż produkt z surowcem lub marką producenta."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 2,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q17"
+    },
+    {
+      "id": "OG_052_II_P3_Q17_4",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 17,
+      "subpart_id": "4",
+      "pdf_page": 2,
+      "prompt": "Samochody osobowe",
+      "data": {
+        "options": [
+          "Bolechowo k. Poznania",
+          "Gliwice",
+          "Małogoszcz",
+          "Trzebnica",
+          "Zdzieszowice"
+        ]
+      },
+      "answer": "Gliwice",
+      "solution_steps": [
+        "Klucz wskazuje Gliwice, gdzie produkowano m.in. Opla Astrę. W 2021 r. zakończono tam jej produkcję. Obecnie zakład specjalizuje się w samochodach dostawczych."
+      ],
+      "geographic_explanation": "Klucz wskazuje Gliwice, gdzie produkowano m.in. Opla Astrę. W 2021 r. zakończono tam jej produkcję. Obecnie zakład specjalizuje się w samochodach dostawczych.",
+      "topic_ids": [
+        "geo.poland.factories"
+      ],
+      "required_skills": [
+        "Powiąż produkt z surowcem lub marką producenta."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 2,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q17"
+    },
+    {
+      "id": "OG_052_II_P3_Q18_1",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 18,
+      "subpart_id": "1",
+      "pdf_page": 2,
+      "prompt": "Państwo to znane jest m.in. z produkcji samochodów sportowych i luksusowych. Swoje siedziby i fabryki ma tutaj wiele firm specjalizujących się w produkcji takich aut. W jednym z miast na północy – czwartym co do wielkości w tym państwie – ciekawym obiektem turystycznym jest stara fabryka znanej marki samochodów z testowym torem wyścigowym zlokalizowanym na jej dachu.",
+      "data": {
+        "answer_format": "exact_text"
+      },
+      "answer": "Włochy",
+      "solution_steps": [
+        "Na dachu fabryki Fiata w dzielnicy Lingotto w Turynie powstał tor testowy."
+      ],
+      "geographic_explanation": "Na dachu fabryki Fiata w dzielnicy Lingotto w Turynie powstał tor testowy.",
+      "topic_ids": [
+        "geo.europe.heritage"
+      ],
+      "required_skills": [
+        "Odszukaj w opisie unikalny obiekt i powiąż go z regionem."
+      ],
+      "type": "otwarte",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q18"
+    },
+    {
+      "id": "OG_052_II_P3_Q18_2",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 18,
+      "subpart_id": "2",
+      "pdf_page": 2,
+      "prompt": "W państwie tym wydobywa się najwięcej rudy żelaza w UE. Surowiec ten jest eksportowany głównie przez znajdujący się w sąsiednim państwie port morski. Pomimo prowadzenia wydobycia istnieje możliwość zwiedzania części kopalni, która jest jedną z największych na świecie głębinowych kopalni rudy żelaza.",
+      "data": {
+        "answer_format": "exact_text"
+      },
+      "answer": "Szwecja",
+      "solution_steps": [
+        "Rudę z Kiruny w Szwecji przewozi się koleją do norweskiego portu Narwik."
+      ],
+      "geographic_explanation": "Rudę z Kiruny w Szwecji przewozi się koleją do norweskiego portu Narwik.",
+      "topic_ids": [
+        "geo.europe.heritage"
+      ],
+      "required_skills": [
+        "Odszukaj w opisie unikalny obiekt i powiąż go z regionem."
+      ],
+      "type": "otwarte",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q18"
+    },
+    {
+      "id": "OG_052_II_P3_Q18_3",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 18,
+      "subpart_id": "3",
+      "pdf_page": 2,
+      "prompt": "W tym państwie można odwiedzić kolebkę przemysłu zegarmistrzowskiego. Swoje siedziby ma tutaj wielu znanych producentów, a dwa miasta w jego zachodniej części zostały wpisane na Listę światowego dziedzictwa UNESCO jako przykłady udanej symbiozy urbanistyki i tego specyficznego przemysłu.",
+      "data": {
+        "answer_format": "exact_text"
+      },
+      "answer": "Szwajcaria",
+      "solution_steps": [
+        "La Chaux-de-Fonds i Le Locle w Jurze Szwajcarskiej rozwinęły układ ulic dostosowany do pracy zegarmistrzów."
+      ],
+      "geographic_explanation": "La Chaux-de-Fonds i Le Locle w Jurze Szwajcarskiej rozwinęły układ ulic dostosowany do pracy zegarmistrzów.",
+      "topic_ids": [
+        "geo.europe.heritage"
+      ],
+      "required_skills": [
+        "Odszukaj w opisie unikalny obiekt i powiąż go z regionem."
+      ],
+      "type": "otwarte",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q18"
+    },
+    {
+      "id": "OG_052_II_P3_Q18_4",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 18,
+      "subpart_id": "4",
+      "pdf_page": 2,
+      "prompt": "W południowej części tego państwa można zwiedzać wpisane na Listę światowego dziedzictwa UNESCO kopalnie soli kamiennej, jedne z najstarszych na świecie. Znajdziemy tam również kopalnie węgla kamiennego, z których wybrane – po zakończeniu eksploatacji surowca – przekształcono w atrakcje turystyczne.",
+      "data": {
+        "answer_format": "exact_text"
+      },
+      "answer": "Polska",
+      "solution_steps": [
+        "Kopalnie soli w Wieliczce i Bochni są wpisane na listę UNESCO. Na Górnym Śląsku można zwiedzać m.in. kopalnię Guido."
+      ],
+      "geographic_explanation": "Kopalnie soli w Wieliczce i Bochni są wpisane na listę UNESCO. Na Górnym Śląsku można zwiedzać m.in. kopalnię Guido.",
+      "topic_ids": [
+        "geo.europe.heritage"
+      ],
+      "required_skills": [
+        "Odszukaj w opisie unikalny obiekt i powiąż go z regionem."
+      ],
+      "type": "otwarte",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q18"
+    },
+    {
+      "id": "OG_052_II_P3_Q18_5",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 18,
+      "subpart_id": "5",
+      "pdf_page": 2,
+      "prompt": "Położony w zachodniej części tego państwa okręg przemysłowy, przez który przepływają rzeki m.in. Emscher i Lippe, jest często przytaczany jako przykład udanej restrukturyzacji. W trakcie przemian poza rozwojem przemysłu high-tech zwiększono także znaczenie sektora usługowego, w tym turystyki. Odwiedzając dziś ten region można wykąpać się w basenie pośrodku dawnej koksowni Zollverein, czy podziwiać obrazy w budynkach dawnego portu śródlądowego.",
+      "data": {
+        "answer_format": "exact_text",
+        "aliases": [
+          "RFN",
+          "Niemcy (RFN)",
+          "Republika Federalna Niemiec"
+        ]
+      },
+      "answer": "Niemcy",
+      "solution_steps": [
+        "Emscher i Lippe przepływają przez Zagłębie Ruhry. Kompleks Zollverein leży w Essen."
+      ],
+      "geographic_explanation": "Emscher i Lippe przepływają przez Zagłębie Ruhry. Kompleks Zollverein leży w Essen.",
+      "topic_ids": [
+        "geo.europe.heritage"
+      ],
+      "required_skills": [
+        "Odszukaj w opisie unikalny obiekt i powiąż go z regionem."
+      ],
+      "type": "otwarte",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q18"
+    },
+    {
+      "id": "OG_052_II_P3_Q19_1",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 19,
+      "subpart_id": "1",
+      "pdf_page": 3,
+      "prompt": "Albania",
+      "data": {
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H"
+        ]
+      },
+      "answer": "D",
+      "solution_steps": [
+        "UTC+1 i NATO, ludność poniżej 7 mln."
+      ],
+      "geographic_explanation": "UTC+1 i NATO, ludność poniżej 7 mln.",
+      "topic_ids": [
+        "geo.europe.venn"
+      ],
+      "required_skills": [
+        "Rozpatrz osobno czas zimowy, członkostwo w NATO i próg 7 mln ludności."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q19-3-245.png",
+          "pdf_page": 3,
+          "description": "Diagram Venna · trzy cechy państw",
+          "bbox_pt": [
+            245,
+            135,
+            525,
+            355
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q19"
+    },
+    {
+      "id": "OG_052_II_P3_Q19_2",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 19,
+      "subpart_id": "2",
+      "pdf_page": 3,
+      "prompt": "Białoruś",
+      "data": {
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H"
+        ]
+      },
+      "answer": "C",
+      "solution_steps": [
+        "Ponad 7 mln mieszkańców, czas UTC+3 i brak członkostwa w NATO."
+      ],
+      "geographic_explanation": "Ponad 7 mln mieszkańców, czas UTC+3 i brak członkostwa w NATO.",
+      "topic_ids": [
+        "geo.europe.venn"
+      ],
+      "required_skills": [
+        "Rozpatrz osobno czas zimowy, członkostwo w NATO i próg 7 mln ludności."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q19-3-245.png",
+          "pdf_page": 3,
+          "description": "Diagram Venna · trzy cechy państw",
+          "bbox_pt": [
+            245,
+            135,
+            525,
+            355
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q19"
+    },
+    {
+      "id": "OG_052_II_P3_Q19_3",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 19,
+      "subpart_id": "3",
+      "pdf_page": 3,
+      "prompt": "Irlandia",
+      "data": {
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H"
+        ]
+      },
+      "answer": "H",
+      "solution_steps": [
+        "Zimą UTC+0, poza NATO i poniżej 7 mln mieszkańców."
+      ],
+      "geographic_explanation": "Zimą UTC+0, poza NATO i poniżej 7 mln mieszkańców.",
+      "topic_ids": [
+        "geo.europe.venn"
+      ],
+      "required_skills": [
+        "Rozpatrz osobno czas zimowy, członkostwo w NATO i próg 7 mln ludności."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q19-3-245.png",
+          "pdf_page": 3,
+          "description": "Diagram Venna · trzy cechy państw",
+          "bbox_pt": [
+            245,
+            135,
+            525,
+            355
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q19"
+    },
+    {
+      "id": "OG_052_II_P3_Q19_4",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 19,
+      "subpart_id": "4",
+      "pdf_page": 3,
+      "prompt": "Łotwa",
+      "data": {
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H"
+        ]
+      },
+      "answer": "B",
+      "solution_steps": [
+        "Należy do NATO, zimą stosuje UTC+2 i ma mniej niż 7 mln mieszkańców."
+      ],
+      "geographic_explanation": "Należy do NATO, zimą stosuje UTC+2 i ma mniej niż 7 mln mieszkańców.",
+      "topic_ids": [
+        "geo.europe.venn"
+      ],
+      "required_skills": [
+        "Rozpatrz osobno czas zimowy, członkostwo w NATO i próg 7 mln ludności."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q19-3-245.png",
+          "pdf_page": 3,
+          "description": "Diagram Venna · trzy cechy państw",
+          "bbox_pt": [
+            245,
+            135,
+            525,
+            355
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q19"
+    },
+    {
+      "id": "OG_052_II_P3_Q19_5",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 19,
+      "subpart_id": "5",
+      "pdf_page": 3,
+      "prompt": "Rumunia",
+      "data": {
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H"
+        ]
+      },
+      "answer": "F",
+      "solution_steps": [
+        "Należy do NATO i ma ponad 7 mln mieszkańców. Zimą stosuje UTC+2."
+      ],
+      "geographic_explanation": "Należy do NATO i ma ponad 7 mln mieszkańców. Zimą stosuje UTC+2.",
+      "topic_ids": [
+        "geo.europe.venn"
+      ],
+      "required_skills": [
+        "Rozpatrz osobno czas zimowy, członkostwo w NATO i próg 7 mln ludności."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q19-3-245.png",
+          "pdf_page": 3,
+          "description": "Diagram Venna · trzy cechy państw",
+          "bbox_pt": [
+            245,
+            135,
+            525,
+            355
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q19"
+    },
+    {
+      "id": "OG_052_II_P3_Q19_6",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 19,
+      "subpart_id": "6",
+      "pdf_page": 3,
+      "prompt": "Szwajcaria",
+      "data": {
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H"
+        ]
+      },
+      "answer": "E",
+      "solution_steps": [
+        "Czas UTC+1 zimą i ponad 7 mln mieszkańców. Pozostaje poza NATO."
+      ],
+      "geographic_explanation": "Czas UTC+1 zimą i ponad 7 mln mieszkańców. Pozostaje poza NATO.",
+      "topic_ids": [
+        "geo.europe.venn"
+      ],
+      "required_skills": [
+        "Rozpatrz osobno czas zimowy, członkostwo w NATO i próg 7 mln ludności."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q19-3-245.png",
+          "pdf_page": 3,
+          "description": "Diagram Venna · trzy cechy państw",
+          "bbox_pt": [
+            245,
+            135,
+            525,
+            355
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q19"
+    },
+    {
+      "id": "OG_052_II_P3_Q19_7",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 19,
+      "subpart_id": "7",
+      "pdf_page": 3,
+      "prompt": "Szwecja",
+      "data": {
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H"
+        ]
+      },
+      "answer": "G",
+      "solution_steps": [
+        "Spełnia wszystkie warunki. Do NATO przystąpiła w marcu 2024 r."
+      ],
+      "geographic_explanation": "Spełnia wszystkie warunki. Do NATO przystąpiła w marcu 2024 r.",
+      "topic_ids": [
+        "geo.europe.venn"
+      ],
+      "required_skills": [
+        "Rozpatrz osobno czas zimowy, członkostwo w NATO i próg 7 mln ludności."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q19-3-245.png",
+          "pdf_page": 3,
+          "description": "Diagram Venna · trzy cechy państw",
+          "bbox_pt": [
+            245,
+            135,
+            525,
+            355
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q19"
+    },
+    {
+      "id": "OG_052_II_P3_Q20_1",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 20,
+      "subpart_id": "1",
+      "pdf_page": 3,
+      "prompt": "Francja",
+      "data": {
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ]
+      },
+      "answer": "B",
+      "solution_steps": [
+        "We Francji duże znaczenie mają lasy liściaste. Punkt B łączy wysoki odczyt na osi pionowej z około 20 mln m³ na poziomej."
+      ],
+      "geographic_explanation": "We Francji duże znaczenie mają lasy liściaste. Punkt B łączy wysoki odczyt na osi pionowej z około 20 mln m³ na poziomej.",
+      "topic_ids": [
+        "geo.europe.timber"
+      ],
+      "required_skills": [
+        "Porównaj najpierw położenie na osi drewna iglastego, potem na osi liściastego."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q20-3-68.png",
+          "pdf_page": 3,
+          "description": "Pozyskanie drewna w 2023 r. · FAO",
+          "bbox_pt": [
+            68,
+            480,
+            361,
+            697
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q20"
+    },
+    {
+      "id": "OG_052_II_P3_Q20_2",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 20,
+      "subpart_id": "2",
+      "pdf_page": 3,
+      "prompt": "Norwegia",
+      "data": {
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ]
+      },
+      "answer": "F",
+      "solution_steps": [
+        "Dominuje drewno iglaste, ale pozyskuje się go znacznie mniej niż w Szwecji. Punkt F leży blisko osi poziomej."
+      ],
+      "geographic_explanation": "Dominuje drewno iglaste, ale pozyskuje się go znacznie mniej niż w Szwecji. Punkt F leży blisko osi poziomej.",
+      "topic_ids": [
+        "geo.europe.timber"
+      ],
+      "required_skills": [
+        "Porównaj najpierw położenie na osi drewna iglastego, potem na osi liściastego."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q20-3-68.png",
+          "pdf_page": 3,
+          "description": "Pozyskanie drewna w 2023 r. · FAO",
+          "bbox_pt": [
+            68,
+            480,
+            361,
+            697
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q20"
+    },
+    {
+      "id": "OG_052_II_P3_Q20_3",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 20,
+      "subpart_id": "3",
+      "pdf_page": 3,
+      "prompt": "Polska",
+      "data": {
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ]
+      },
+      "answer": "C",
+      "solution_steps": [
+        "Przewaga sosny sprzyja dużemu pozyskaniu drewna iglastego. Punkt C leży między Norwegią a Szwecją na osi poziomej."
+      ],
+      "geographic_explanation": "Przewaga sosny sprzyja dużemu pozyskaniu drewna iglastego. Punkt C leży między Norwegią a Szwecją na osi poziomej.",
+      "topic_ids": [
+        "geo.europe.timber"
+      ],
+      "required_skills": [
+        "Porównaj najpierw położenie na osi drewna iglastego, potem na osi liściastego."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q20-3-68.png",
+          "pdf_page": 3,
+          "description": "Pozyskanie drewna w 2023 r. · FAO",
+          "bbox_pt": [
+            68,
+            480,
+            361,
+            697
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q20"
+    },
+    {
+      "id": "OG_052_II_P3_Q20_4",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 20,
+      "subpart_id": "4",
+      "pdf_page": 3,
+      "prompt": "Szwecja",
+      "data": {
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ]
+      },
+      "answer": "D",
+      "solution_steps": [
+        "Rozległe lasy borealne i rozwinięty przemysł drzewny odpowiadają skrajnemu położeniu D po prawej."
+      ],
+      "geographic_explanation": "Rozległe lasy borealne i rozwinięty przemysł drzewny odpowiadają skrajnemu położeniu D po prawej.",
+      "topic_ids": [
+        "geo.europe.timber"
+      ],
+      "required_skills": [
+        "Porównaj najpierw położenie na osi drewna iglastego, potem na osi liściastego."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q20-3-68.png",
+          "pdf_page": 3,
+          "description": "Pozyskanie drewna w 2023 r. · FAO",
+          "bbox_pt": [
+            68,
+            480,
+            361,
+            697
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q20"
+    },
+    {
+      "id": "OG_052_II_P3_Q20_5",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 20,
+      "subpart_id": "5",
+      "pdf_page": 3,
+      "prompt": "Węgry",
+      "data": {
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ]
+      },
+      "answer": "E",
+      "solution_steps": [
+        "Małe pozyskanie ogółem z przewagą gatunków liściastych wskazuje na punkt E."
+      ],
+      "geographic_explanation": "Małe pozyskanie ogółem z przewagą gatunków liściastych wskazuje na punkt E.",
+      "topic_ids": [
+        "geo.europe.timber"
+      ],
+      "required_skills": [
+        "Porównaj najpierw położenie na osi drewna iglastego, potem na osi liściastego."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q20-3-68.png",
+          "pdf_page": 3,
+          "description": "Pozyskanie drewna w 2023 r. · FAO",
+          "bbox_pt": [
+            68,
+            480,
+            361,
+            697
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q20"
+    },
+    {
+      "id": "OG_052_II_P3_Q21_A1",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 21,
+      "subpart_id": "A1",
+      "pdf_page": 5,
+      "prompt": "Roślina A — Polska, Niemcy i Francja odpowiadają za ponad połowę światowej produkcji tej rośliny. Najbardziej rozpowszechnioną w uprawie na świecie odmianę tej rośliny („Lasko”) wyhodowano w 1982 r.",
+      "data": {
+        "options": [
+          "burak pastewny",
+          "lucerna",
+          "łubin",
+          "pszenżyto",
+          "ryż",
+          "słonecznik",
+          "sorgo",
+          "ziemniak",
+          "żyto"
+        ]
+      },
+      "answer": "pszenżyto",
+      "solution_steps": [
+        "Lasko to odmiana pszenżyta, zboża powstałego z krzyżowania pszenicy z żytem."
+      ],
+      "geographic_explanation": "Lasko to odmiana pszenżyta, zboża powstałego z krzyżowania pszenicy z żytem.",
+      "topic_ids": [
+        "geo.poland.crops"
+      ],
+      "required_skills": [
+        "Porównaj pochodzenie rośliny, jej zastosowanie i wymagania glebowe."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q21-4-68.png",
+          "pdf_page": 4,
+          "description": "Powierzchnia zasiewów w Polsce w 2005 i 2024 r. · GUS",
+          "bbox_pt": [
+            68,
+            94,
+            393,
+            743
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q21"
+    },
+    {
+      "id": "OG_052_II_P3_Q21_A2",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 21,
+      "subpart_id": "A2",
+      "pdf_page": 5,
+      "prompt": "Roślina B — Roślina ta pochodzi z Bliskiego Wschodu, ale uprawiana jest głównie w środkowej i wschodniej Europie. Cechuje się dużą odpornością na mróz i małymi wymaganiami glebowymi i cieplnymi.",
+      "data": {
+        "options": [
+          "burak pastewny",
+          "lucerna",
+          "łubin",
+          "pszenżyto",
+          "ryż",
+          "słonecznik",
+          "sorgo",
+          "ziemniak",
+          "żyto"
+        ]
+      },
+      "answer": "żyto",
+      "solution_steps": [
+        "Żyto dobrze znosi mróz oraz słabe gleby lekkie."
+      ],
+      "geographic_explanation": "Żyto dobrze znosi mróz oraz słabe gleby lekkie.",
+      "topic_ids": [
+        "geo.poland.crops"
+      ],
+      "required_skills": [
+        "Porównaj pochodzenie rośliny, jej zastosowanie i wymagania glebowe."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q21-4-68.png",
+          "pdf_page": 4,
+          "description": "Powierzchnia zasiewów w Polsce w 2005 i 2024 r. · GUS",
+          "bbox_pt": [
+            68,
+            94,
+            393,
+            743
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q21"
+    },
+    {
+      "id": "OG_052_II_P3_Q21_A3",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 21,
+      "subpart_id": "A3",
+      "pdf_page": 5,
+      "prompt": "Roślina C — Ta należąca do rodziny psiankowatych roślina pochodzi z Ameryki Południowej, a do Europy została przywieziona pod koniec XVI w.",
+      "data": {
+        "options": [
+          "burak pastewny",
+          "lucerna",
+          "łubin",
+          "pszenżyto",
+          "ryż",
+          "słonecznik",
+          "sorgo",
+          "ziemniak",
+          "żyto"
+        ]
+      },
+      "answer": "ziemniak",
+      "solution_steps": [
+        "Ziemniak jest rośliną psiankowatą pochodzącą z Andów."
+      ],
+      "geographic_explanation": "Ziemniak jest rośliną psiankowatą pochodzącą z Andów.",
+      "topic_ids": [
+        "geo.poland.crops"
+      ],
+      "required_skills": [
+        "Porównaj pochodzenie rośliny, jej zastosowanie i wymagania glebowe."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q21-4-68.png",
+          "pdf_page": 4,
+          "description": "Powierzchnia zasiewów w Polsce w 2005 i 2024 r. · GUS",
+          "bbox_pt": [
+            68,
+            94,
+            393,
+            743
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q21"
+    },
+    {
+      "id": "OG_052_II_P3_Q21_A4",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 21,
+      "subpart_id": "A4",
+      "pdf_page": 5,
+      "prompt": "Roślina D — Roślina oleista, pastewna i ozdobna. Służy też jako zielony nawóz. W Polsce jest skupowana głównie przez zakłady olejarskie.",
+      "data": {
+        "options": [
+          "burak pastewny",
+          "lucerna",
+          "łubin",
+          "pszenżyto",
+          "ryż",
+          "słonecznik",
+          "sorgo",
+          "ziemniak",
+          "żyto"
+        ]
+      },
+      "answer": "słonecznik",
+      "solution_steps": [
+        "Z nasion słonecznika tłoczy się olej. Wyróżnia go również zastosowanie ozdobne."
+      ],
+      "geographic_explanation": "Z nasion słonecznika tłoczy się olej. Wyróżnia go również zastosowanie ozdobne.",
+      "topic_ids": [
+        "geo.poland.crops"
+      ],
+      "required_skills": [
+        "Porównaj pochodzenie rośliny, jej zastosowanie i wymagania glebowe."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q21-4-68.png",
+          "pdf_page": 4,
+          "description": "Powierzchnia zasiewów w Polsce w 2005 i 2024 r. · GUS",
+          "bbox_pt": [
+            68,
+            94,
+            393,
+            743
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q21"
+    },
+    {
+      "id": "OG_052_II_P3_Q21_B1",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 21,
+      "subpart_id": "B1",
+      "pdf_page": 5,
+      "prompt": "W jakich jednostkach podano wartości na osi pionowej?",
+      "data": {
+        "options": [
+          "hektary",
+          "dziesiątki hektarów",
+          "tysiące hektarów",
+          "kilometry kwadratowe"
+        ]
+      },
+      "answer": "tysiące hektarów",
+      "solution_steps": [
+        "Łączna powierzchnia zasiewów w Polsce to około 10,8 mln ha. Na osi odpowiada jej około 10 800 tys. ha."
+      ],
+      "geographic_explanation": "Łączna powierzchnia zasiewów w Polsce to około 10,8 mln ha. Na osi odpowiada jej około 10 800 tys. ha.",
+      "topic_ids": [
+        "geo.poland.sowing"
+      ],
+      "required_skills": [
+        "Rozróżnij udział w całości, zmianę w hektarach i iloraz wartości."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q21-4-68.png",
+          "pdf_page": 4,
+          "description": "Powierzchnia zasiewów w Polsce w 2005 i 2024 r. · GUS",
+          "bbox_pt": [
+            68,
+            94,
+            393,
+            743
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q21"
+    },
+    {
+      "id": "OG_052_II_P3_Q21_B2",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 21,
+      "subpart_id": "B2",
+      "pdf_page": 5,
+      "prompt": "Które zboże oznaczono literą X? Wpisz nazwę.",
+      "data": {
+        "answer_format": "exact_text"
+      },
+      "answer": "pszenica",
+      "solution_steps": [
+        "Największy areał zasiewów w Polsce ma pszenica. W 2024 r. zajmowała 2386 tys. ha."
+      ],
+      "geographic_explanation": "Największy areał zasiewów w Polsce ma pszenica. W 2024 r. zajmowała 2386 tys. ha.",
+      "topic_ids": [
+        "geo.poland.sowing"
+      ],
+      "required_skills": [
+        "Rozróżnij udział w całości, zmianę w hektarach i iloraz wartości."
+      ],
+      "type": "otwarte",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q21-4-68.png",
+          "pdf_page": 4,
+          "description": "Powierzchnia zasiewów w Polsce w 2005 i 2024 r. · GUS",
+          "bbox_pt": [
+            68,
+            94,
+            393,
+            743
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q21"
+    },
+    {
+      "id": "OG_052_II_P3_Q21_B3",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 21,
+      "subpart_id": "B3",
+      "pdf_page": 5,
+      "prompt": "Jaki procent wszystkich zasiewów w 2024 r. stanowiła roślina X? Wpisz liczbę z dokładnością do jednego miejsca po przecinku.",
+      "data": {
+        "answer_format": "exact_text",
+        "range": [
+          21.5,
+          22.7
+        ]
+      },
+      "answer": 22.1,
+      "solution_steps": [
+        "2386 ÷ ok. 10 800 × 100% ≈ 22,1%. Ze względu na odczyt wysokości słupka uznawano wyniki od 21,5% do 22,7%."
+      ],
+      "geographic_explanation": "2386 ÷ ok. 10 800 × 100% ≈ 22,1%. Ze względu na odczyt wysokości słupka uznawano wyniki od 21,5% do 22,7%.",
+      "topic_ids": [
+        "geo.poland.sowing"
+      ],
+      "required_skills": [
+        "Rozróżnij udział w całości, zmianę w hektarach i iloraz wartości."
+      ],
+      "type": "obliczeniowe",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q21-4-68.png",
+          "pdf_page": 4,
+          "description": "Powierzchnia zasiewów w Polsce w 2005 i 2024 r. · GUS",
+          "bbox_pt": [
+            68,
+            94,
+            393,
+            743
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q21"
+    },
+    {
+      "id": "OG_052_II_P3_Q21_B4",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 21,
+      "subpart_id": "B4",
+      "pdf_page": 5,
+      "prompt": "Kiedy zwykle wysiewa się ozimą formę tego zboża?",
+      "data": {
+        "options": [
+          "marzec i kwiecień",
+          "lipiec i sierpień",
+          "wrzesień i październik",
+          "listopad i grudzień"
+        ]
+      },
+      "answer": "wrzesień i październik",
+      "solution_steps": [
+        "Oziminy powinny się ukorzenić przed zimą. Typowy termin siewu pszenicy ozimej w Polsce to wrzesień i październik."
+      ],
+      "geographic_explanation": "Oziminy powinny się ukorzenić przed zimą. Typowy termin siewu pszenicy ozimej w Polsce to wrzesień i październik.",
+      "topic_ids": [
+        "geo.poland.sowing"
+      ],
+      "required_skills": [
+        "Rozróżnij udział w całości, zmianę w hektarach i iloraz wartości."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q21-4-68.png",
+          "pdf_page": 4,
+          "description": "Powierzchnia zasiewów w Polsce w 2005 i 2024 r. · GUS",
+          "bbox_pt": [
+            68,
+            94,
+            393,
+            743
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q21"
+    },
+    {
+      "id": "OG_052_II_P3_Q21_B5",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 21,
+      "subpart_id": "B5",
+      "pdf_page": 5,
+      "prompt": "Jakie odmiany rośliny X przeważają w Polsce?",
+      "data": {
+        "options": [
+          "jare",
+          "ozime",
+          "udziały odmian jarych i ozimych są wyrównane"
+        ]
+      },
+      "answer": "ozime",
+      "solution_steps": [
+        "Pszenica ozima korzysta z zapasu wody po zimie i dłuższego okresu wzrostu. Przeważa w zasiewach pszenicy."
+      ],
+      "geographic_explanation": "Pszenica ozima korzysta z zapasu wody po zimie i dłuższego okresu wzrostu. Przeważa w zasiewach pszenicy.",
+      "topic_ids": [
+        "geo.poland.sowing"
+      ],
+      "required_skills": [
+        "Rozróżnij udział w całości, zmianę w hektarach i iloraz wartości."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q21-4-68.png",
+          "pdf_page": 4,
+          "description": "Powierzchnia zasiewów w Polsce w 2005 i 2024 r. · GUS",
+          "bbox_pt": [
+            68,
+            94,
+            393,
+            743
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q21"
+    },
+    {
+      "id": "OG_052_II_P3_Q21_B6",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 21,
+      "subpart_id": "B6",
+      "pdf_page": 5,
+      "prompt": "Która z wymienionych upraw niebędących zbożami zajmuje największy areał w Polsce?",
+      "data": {
+        "options": [
+          "burak cukrowy",
+          "gryka",
+          "kukurydza na ziarno",
+          "rzepak i rzepik"
+        ]
+      },
+      "answer": "rzepak i rzepik",
+      "solution_steps": [
+        "W 2024 r. rzepak i rzepik zajmowały 1010 tys. ha. Kukurydza na ziarno należy do zbóż."
+      ],
+      "geographic_explanation": "W 2024 r. rzepak i rzepik zajmowały 1010 tys. ha. Kukurydza na ziarno należy do zbóż.",
+      "topic_ids": [
+        "geo.poland.sowing"
+      ],
+      "required_skills": [
+        "Rozróżnij udział w całości, zmianę w hektarach i iloraz wartości."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q21-4-68.png",
+          "pdf_page": 4,
+          "description": "Powierzchnia zasiewów w Polsce w 2005 i 2024 r. · GUS",
+          "bbox_pt": [
+            68,
+            94,
+            393,
+            743
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q21"
+    },
+    {
+      "id": "OG_052_II_P3_Q21_B7",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 21,
+      "subpart_id": "B7",
+      "pdf_page": 5,
+      "prompt": "Dla której uprawy odnotowano największy wzrost powierzchni w hektarach między 2005 a 2024 r.?",
+      "data": {
+        "options": [
+          "burak cukrowy",
+          "kukurydza na ziarno",
+          "soja",
+          "rzepak i rzepik"
+        ]
+      },
+      "answer": "kukurydza na ziarno",
+      "solution_steps": [
+        "Kukurydza na ziarno zyskała 1277 − 339 = 938 tys. ha. Dla rzepaku i rzepiku różnica wynosi 460 tys. ha."
+      ],
+      "geographic_explanation": "Kukurydza na ziarno zyskała 1277 − 339 = 938 tys. ha. Dla rzepaku i rzepiku różnica wynosi 460 tys. ha.",
+      "topic_ids": [
+        "geo.poland.sowing"
+      ],
+      "required_skills": [
+        "Rozróżnij udział w całości, zmianę w hektarach i iloraz wartości."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q21-4-68.png",
+          "pdf_page": 4,
+          "description": "Powierzchnia zasiewów w Polsce w 2005 i 2024 r. · GUS",
+          "bbox_pt": [
+            68,
+            94,
+            393,
+            743
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q21"
+    },
+    {
+      "id": "OG_052_II_P3_Q21_B8",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 21,
+      "subpart_id": "B8",
+      "pdf_page": 5,
+      "prompt": "Która z wymienionych upraw miała największą dynamikę wzrostu powierzchni między 2005 a 2024 r.?",
+      "data": {
+        "options": [
+          "jęczmień",
+          "kukurydza na ziarno",
+          "proso",
+          "soja"
+        ]
+      },
+      "answer": "soja",
+      "solution_steps": [
+        "Areał soi wzrósł z 0,3 do 31 tys. ha, czyli ponad stukrotnie. Dla prosa iloraz wyniósł 23 ÷ 4 = 5,75."
+      ],
+      "geographic_explanation": "Areał soi wzrósł z 0,3 do 31 tys. ha, czyli ponad stukrotnie. Dla prosa iloraz wyniósł 23 ÷ 4 = 5,75.",
+      "topic_ids": [
+        "geo.poland.sowing"
+      ],
+      "required_skills": [
+        "Rozróżnij udział w całości, zmianę w hektarach i iloraz wartości."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q21-4-68.png",
+          "pdf_page": 4,
+          "description": "Powierzchnia zasiewów w Polsce w 2005 i 2024 r. · GUS",
+          "bbox_pt": [
+            68,
+            94,
+            393,
+            743
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q21"
+    },
+    {
+      "id": "OG_052_II_P3_Q21_C1",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 21,
+      "subpart_id": "C1",
+      "pdf_page": 5,
+      "prompt": "Fotografia 1",
+      "data": {
+        "answer_format": "exact_text"
+      },
+      "answer": "gryka",
+      "solution_steps": [
+        "Grykę wyróżniają szerokie liście i skupienia drobnych jasnych kwiatów."
+      ],
+      "geographic_explanation": "Grykę wyróżniają szerokie liście i skupienia drobnych jasnych kwiatów.",
+      "topic_ids": [
+        "geo.poland.grains"
+      ],
+      "required_skills": [
+        "Rozpoznaj kwiatostan i sprawdź obecność długich ości."
+      ],
+      "type": "otwarte",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q21-4-403.png",
+          "pdf_page": 4,
+          "description": "Fotografie roślin 1–4 · LII OG",
+          "bbox_pt": [
+            403,
+            94,
+            566,
+            742
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q21"
+    },
+    {
+      "id": "OG_052_II_P3_Q21_C2",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 21,
+      "subpart_id": "C2",
+      "pdf_page": 5,
+      "prompt": "Fotografia 2",
+      "data": {
+        "answer_format": "exact_text"
+      },
+      "answer": "jęczmień",
+      "solution_steps": [
+        "Kłos jęczmienia ma bardzo długie, równolegle ułożone ości."
+      ],
+      "geographic_explanation": "Kłos jęczmienia ma bardzo długie, równolegle ułożone ości.",
+      "topic_ids": [
+        "geo.poland.grains"
+      ],
+      "required_skills": [
+        "Rozpoznaj kwiatostan i sprawdź obecność długich ości."
+      ],
+      "type": "otwarte",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q21-4-403.png",
+          "pdf_page": 4,
+          "description": "Fotografie roślin 1–4 · LII OG",
+          "bbox_pt": [
+            403,
+            94,
+            566,
+            742
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q21"
+    },
+    {
+      "id": "OG_052_II_P3_Q21_C3",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 21,
+      "subpart_id": "C3",
+      "pdf_page": 5,
+      "prompt": "Fotografia 3",
+      "data": {
+        "answer_format": "exact_text"
+      },
+      "answer": "owies",
+      "solution_steps": [
+        "Luźna wiecha owsa ma duże zwisające kłoski na cienkich gałązkach."
+      ],
+      "geographic_explanation": "Luźna wiecha owsa ma duże zwisające kłoski na cienkich gałązkach.",
+      "topic_ids": [
+        "geo.poland.grains"
+      ],
+      "required_skills": [
+        "Rozpoznaj kwiatostan i sprawdź obecność długich ości."
+      ],
+      "type": "otwarte",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q21-4-403.png",
+          "pdf_page": 4,
+          "description": "Fotografie roślin 1–4 · LII OG",
+          "bbox_pt": [
+            403,
+            94,
+            566,
+            742
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q21"
+    },
+    {
+      "id": "OG_052_II_P3_Q21_C4",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 21,
+      "subpart_id": "C4",
+      "pdf_page": 5,
+      "prompt": "Fotografia 4",
+      "data": {
+        "answer_format": "exact_text"
+      },
+      "answer": "proso",
+      "solution_steps": [
+        "Proso na zdjęciu ma gęstą, przewieszoną wiechę z drobnymi ziarnami."
+      ],
+      "geographic_explanation": "Proso na zdjęciu ma gęstą, przewieszoną wiechę z drobnymi ziarnami.",
+      "topic_ids": [
+        "geo.poland.grains"
+      ],
+      "required_skills": [
+        "Rozpoznaj kwiatostan i sprawdź obecność długich ości."
+      ],
+      "type": "otwarte",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q21-4-403.png",
+          "pdf_page": 4,
+          "description": "Fotografie roślin 1–4 · LII OG",
+          "bbox_pt": [
+            403,
+            94,
+            566,
+            742
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q21"
+    },
+    {
+      "id": "OG_052_II_P3_Q22_1",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 22,
+      "subpart_id": "1",
+      "pdf_page": 6,
+      "prompt": "Rozwody ogółem na 10 000 ludności",
+      "data": {
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ]
+      },
+      "answer": "F",
+      "solution_steps": [
+        "Mapa F pokazuje częstsze wysokie wartości na północy i zachodzie oraz niskie na południowym wschodzie. Potwierdź wybór przez eliminację pozostałych map."
+      ],
+      "geographic_explanation": "Mapa F pokazuje częstsze wysokie wartości na północy i zachodzie oraz niskie na południowym wschodzie. Potwierdź wybór przez eliminację pozostałych map.",
+      "topic_ids": [
+        "geo.poland.choropleth"
+      ],
+      "required_skills": [
+        "Zlokalizuj najwyższe wartości i porównaj je z rozmieszczeniem miast, lasów i regionów turystycznych."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 4,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q22-6-68.png",
+          "pdf_page": 6,
+          "description": "Kartogramy A–F i pięć legend · GUS, 2023",
+          "bbox_pt": [
+            68,
+            119,
+            535,
+            702
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q22"
+    },
+    {
+      "id": "OG_052_II_P3_Q22_2",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 22,
+      "subpart_id": "2",
+      "pdf_page": 6,
+      "prompt": "Liczba mieszkańców na 1 km²",
+      "data": {
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ]
+      },
+      "answer": "C",
+      "solution_steps": [
+        "Na mapie C wyróżniają się największe miasta oraz gęsto zaludniona konurbacja górnośląska."
+      ],
+      "geographic_explanation": "Na mapie C wyróżniają się największe miasta oraz gęsto zaludniona konurbacja górnośląska.",
+      "topic_ids": [
+        "geo.poland.choropleth"
+      ],
+      "required_skills": [
+        "Zlokalizuj najwyższe wartości i porównaj je z rozmieszczeniem miast, lasów i regionów turystycznych."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 4,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q22-6-68.png",
+          "pdf_page": 6,
+          "description": "Kartogramy A–F i pięć legend · GUS, 2023",
+          "bbox_pt": [
+            68,
+            119,
+            535,
+            702
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q22"
+    },
+    {
+      "id": "OG_052_II_P3_Q22_3",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 22,
+      "subpart_id": "3",
+      "pdf_page": 6,
+      "prompt": "Udział lasów w powierzchni ogółem",
+      "data": {
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ]
+      },
+      "answer": "A",
+      "solution_steps": [
+        "Wysokie wartości na zachodzie w województwie lubuskim i w Bieszczadach odpowiadają dużej lesistości."
+      ],
+      "geographic_explanation": "Wysokie wartości na zachodzie w województwie lubuskim i w Bieszczadach odpowiadają dużej lesistości.",
+      "topic_ids": [
+        "geo.poland.choropleth"
+      ],
+      "required_skills": [
+        "Zlokalizuj najwyższe wartości i porównaj je z rozmieszczeniem miast, lasów i regionów turystycznych."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 4,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q22-6-68.png",
+          "pdf_page": 6,
+          "description": "Kartogramy A–F i pięć legend · GUS, 2023",
+          "bbox_pt": [
+            68,
+            119,
+            535,
+            702
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q22"
+    },
+    {
+      "id": "OG_052_II_P3_Q22_4",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 22,
+      "subpart_id": "4",
+      "pdf_page": 6,
+      "prompt": "Mieszkania oddane do użytkowania na 1000 ludności",
+      "data": {
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ]
+      },
+      "answer": "B",
+      "solution_steps": [
+        "Na mapie B widać koncentrację budownictwa wokół dużych miast, m.in. Warszawy, Poznania i Wrocławia."
+      ],
+      "geographic_explanation": "Na mapie B widać koncentrację budownictwa wokół dużych miast, m.in. Warszawy, Poznania i Wrocławia.",
+      "topic_ids": [
+        "geo.poland.choropleth"
+      ],
+      "required_skills": [
+        "Zlokalizuj najwyższe wartości i porównaj je z rozmieszczeniem miast, lasów i regionów turystycznych."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 4,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q22-6-68.png",
+          "pdf_page": 6,
+          "description": "Kartogramy A–F i pięć legend · GUS, 2023",
+          "bbox_pt": [
+            68,
+            119,
+            535,
+            702
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q22"
+    },
+    {
+      "id": "OG_052_II_P3_Q22_5",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 3,
+      "question_number": 22,
+      "subpart_id": "5",
+      "pdf_page": 6,
+      "prompt": "Turystyczne miejsca noclegowe na 1000 ludności",
+      "data": {
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ]
+      },
+      "answer": "D",
+      "solution_steps": [
+        "Pas wybrzeża, pojezierza i góry wyróżniają się dużą bazą noclegową w stosunku do liczby mieszkańców."
+      ],
+      "geographic_explanation": "Pas wybrzeża, pojezierza i góry wyróżniają się dużą bazą noclegową w stosunku do liczby mieszkańców.",
+      "topic_ids": [
+        "geo.poland.choropleth"
+      ],
+      "required_skills": [
+        "Zlokalizuj najwyższe wartości i porównaj je z rozmieszczeniem miast, lasów i regionów turystycznych."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 4,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q22-6-68.png",
+          "pdf_page": 6,
+          "description": "Kartogramy A–F i pięć legend · GUS, 2023",
+          "bbox_pt": [
+            68,
+            119,
+            535,
+            702
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza LII OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P3_Q22"
+    }
+  ],
+  "edition_id": "OG_052",
+  "parents": [
+    {
+      "id": "OG_052_II_P3_Q16",
+      "edition_id": "OG_052",
+      "question_number": 16,
+      "pdf_pages": [
+        1
+      ],
+      "original_source_text_with_key": "Na mapach przedstawiono przebieg wybranych sieci infrastruktury technicznej na terytorium Polski w 2025 r. W kwadrat w lewym górnym rogu każdej z map wpisz literę odpowiadającą rodzajowi infrastruktury. A – drogi ekspresowe i autostrady B – gazociągi przesyłowe i tranzytowe C – linie kolejowe D – przesyłowe linie elektroenergetyczne najwyższych napięć E – rurociągi paliw płynnych C D B A Źródło: geoportal.gov.pl (kolej, drogi, sieć energetyczna), Gaz-System (gazociągi) -3r/2-",
+      "exercise_text": "Rozpoznaj sieci infrastruktury technicznej w Polsce w 2025 r. Dopasuj literę do każdej mapy. Jedna odpowiedź pozostanie niewykorzystana.",
+      "part_ids": [
+        "OG_052_II_P3_Q16_1",
+        "OG_052_II_P3_Q16_2",
+        "OG_052_II_P3_Q16_3",
+        "OG_052_II_P3_Q16_4"
+      ]
+    },
+    {
+      "id": "OG_052_II_P3_Q17",
+      "edition_id": "OG_052",
+      "question_number": 17,
+      "pdf_pages": [
+        2
+      ],
+      "original_source_text_with_key": "Do podanych w tabeli produktów przetwórstwa przemysłowego przyporządkuj miejscowość w Polsce, w której są one wytwarzane. Do każdego wiersza tabeli wpisz nazwę jednej miejscowości. Odpowiedzi wybierz spośród poniższych. Bolechowo k. Poznania, Gliwice, Małogoszcz, Trzebnica, Zdzieszowice Produkty przetwórstwa przemysłowego Miejscowość autobusy miejskie Bolechowo k. Poznania cement Małogoszcz koks Zdzieszowice samochody osobowe Gliwice",
+      "exercise_text": "Dopasuj do każdego produktu przetwórstwa przemysłowego jedną miejscowość w Polsce zgodnie z arkuszem LII OG.",
+      "part_ids": [
+        "OG_052_II_P3_Q17_1",
+        "OG_052_II_P3_Q17_2",
+        "OG_052_II_P3_Q17_3",
+        "OG_052_II_P3_Q17_4"
+      ]
+    },
+    {
+      "id": "OG_052_II_P3_Q18",
+      "edition_id": "OG_052",
+      "question_number": 18,
+      "pdf_pages": [
+        2
+      ],
+      "original_source_text_with_key": "Na podstawie opisów industrialnych atrakcji turystycznych rozpoznaj państwa Europy i wpisz ich nazwy do pierwszej kolumny tabeli. Państwo Opis industrialnych atrakcji turystycznych Państwo to znane jest m.in. z produkcji samochodów sportowych i luksusowych. Swoje siedziby i fabryki ma tutaj wiele firm specjalizujących się w produkcji takich Włochy aut. W jednym z miast na północy – czwartym co do wielkości w tym państwie – ciekawym obiektem turystycznym jest stara fabryka znanej marki samochodów z testowym torem wyścigowym zlokalizowanym na jej dachu. W państwie tym wydobywa się najwięcej rudy żelaza w UE. Surowiec ten jest eksportowany głównie przez znajdujący się w sąsiednim państwie port morski. Szwecja Pomimo prowadzenia wydobycia istnieje możliwość zwiedzania części kopalni, która jest jedną z największych na świecie głębinowych kopalni rudy żelaza. W tym państwie można odwiedzić kolebkę przemysłu zegarmistrzowskiego. Swoje siedziby ma tutaj wielu znanych producentów, a dwa miasta w jego zachodniej Szwajcaria części zostały wpisane na Listę światowego dziedzictwa UNESCO jako przykłady udanej symbiozy urbanistyki i tego specyficznego przemysłu. W południowej części tego państwa można zwiedzać wpisane na Listę światowego dziedzictwa UNESCO kopalnie soli kamiennej, jedne z najstarszych na świecie. Polska Znajdziemy tam również kopalnie węgla kamiennego, z których wybrane – po zakończeniu eksploatacji surowca – przekształcono w atrakcje turystyczne. Położony w zachodniej części tego państwa okręg przemysłowy, przez który przepływają rzeki m.in. Emscher i Lippe, jest często przytaczany jako przykład udanej restrukturyzacji. W trakcie przemian poza rozwojem przemysłu high-tech Niemcy (RFN) zwiększono także znaczenie sektora usługowego, w tym turystyki. Odwiedzając dziś ten region można wykąpać się w basenie pośrodku dawnej koksowni Zollverein, czy podziwiać obrazy w budynkach dawnego portu śródlądowego. -3r/3-",
+      "exercise_text": "Rozpoznaj państwa Europy na podstawie opisów industrialnych atrakcji turystycznych. Wpisz ich polskie nazwy.",
+      "part_ids": [
+        "OG_052_II_P3_Q18_1",
+        "OG_052_II_P3_Q18_2",
+        "OG_052_II_P3_Q18_3",
+        "OG_052_II_P3_Q18_4",
+        "OG_052_II_P3_Q18_5"
+      ]
+    },
+    {
+      "id": "OG_052_II_P3_Q19",
+      "edition_id": "OG_052",
+      "question_number": 19,
+      "pdf_pages": [
+        3
+      ],
+      "original_source_text_with_key": "Do podanych w tabeli nazw państw przyporządkuj właściwe oznaczenie literowe z diagramu Venna – w taki sposób, aby odpowiadało ono kombinacji cech danego państwa. Jeśli żadna z trzech charakterystyk przedstawionych na diagramie nie opisuje państwa, wpisz literę H. Uwaga! Każda z liter A-H powinna być wpisana do tabeli nie więcej niż jeden raz. Oznaczenie Państwo na diagramie Albania D Białoruś C Irlandia H Łotwa B Rumunia F Szwajcaria E Szwecja G",
+      "exercise_text": "Dopasuj oznaczenia z diagramu Venna do państw. H oznacza brak wszystkich trzech cech. Każdej litery A–H użyj najwyżej raz. Przyjmij stan z arkusza LII OG.",
+      "part_ids": [
+        "OG_052_II_P3_Q19_1",
+        "OG_052_II_P3_Q19_2",
+        "OG_052_II_P3_Q19_3",
+        "OG_052_II_P3_Q19_4",
+        "OG_052_II_P3_Q19_5",
+        "OG_052_II_P3_Q19_6",
+        "OG_052_II_P3_Q19_7"
+      ]
+    },
+    {
+      "id": "OG_052_II_P3_Q20",
+      "edition_id": "OG_052",
+      "question_number": 20,
+      "pdf_pages": [
+        3
+      ],
+      "original_source_text_with_key": "Na wykresie przedstawiono pozyskanie drewna (przemysłowego i opałowego) z gatunków iglastych i liściastych w 2023 r. Pięć z sześciu punktów reprezentuje wybrane państwa europejskie. Do każdej nazwy państwa podanej w tabeli przyporządkuj literę, którą oznaczono to państwo na wykresie. Jedna z liter nie ma swojego przyporządkowania. 60 Oznaczenie Państwo A na wykresie 50 drewno liściaste (mln m3) Francja B 40 30 B Norwegia F 20 Polska C 10 C D E Szwecja D 0 F 0 20 40 60 80 drewno iglaste (mln m3) Węgry E Źródło: FAO -3r/4-",
+      "exercise_text": "Dopasuj państwa do punktów na wykresie pozyskania drewna przemysłowego i opałowego w 2023 r. Jedna litera pozostanie niewykorzystana.",
+      "part_ids": [
+        "OG_052_II_P3_Q20_1",
+        "OG_052_II_P3_Q20_2",
+        "OG_052_II_P3_Q20_3",
+        "OG_052_II_P3_Q20_4",
+        "OG_052_II_P3_Q20_5"
+      ]
+    },
+    {
+      "id": "OG_052_II_P3_Q21",
+      "edition_id": "OG_052",
+      "question_number": 21,
+      "pdf_pages": [
+        4,
+        5
+      ],
+      "original_source_text_with_key": "Wykonaj polecenia odnoszące się do poniższego wykresu i fotografii. Źródło: dane GUS -3r/5- A. W tabeli podano opisy czterech roślin uprawianych w Polsce, które na wykresie (strona 4) oznaczono literami A-D. Rozpoznaj rośliny i wpisz ich nazwy do ostatniej kolumny tabeli. Odpowiedzi wybierz spośród poniższych. burak pastewny, lucerna, łubin, pszenżyto, ryż, słonecznik, sorgo, ziemniak, żyto Oznaczenie rośliny na Opis rośliny Nazwa rośliny wykresie Polska, Niemcy i Francja odpowiadają za ponad połowę światowej A produkcji tej rośliny. Najbardziej rozpowszechnioną w uprawie pszenżyto na świecie odmianę tej rośliny („Lasko”) wyhodowano w 1982 r. Roślina ta pochodzi z Bliskiego Wschodu, ale uprawiana jest głównie B w środkowej i wschodniej Europie. Cechuje się dużą odpornością żyto na mróz i małymi wymaganiami glebowymi i cieplnymi. Ta należąca do rodziny psiankowatych roślina pochodzi z Ameryki C ziemniak Południowej, a do Europy została przywieziona pod koniec XVI w. Roślina oleista, pastewna i ozdobna. Służy też jako zielony nawóz. D słonecznik W Polsce jest skupowana głównie przez zakłady olejarskie. B. Uzupełnij poniższe zdania, wpisując poprawną odpowiedź lub wstawiając znak „X” w kwadrat obok jednej, poprawnej odpowiedzi. • Na wykresie (strona 4) przedstawiono strukturę powierzchni zasiewów roślin w Polsce dla dwóch okresów. Skala osi pionowej została dobrana tak, że przedstawia zjawisko w: ☐ hektarach ☐ dziesiątkach hektarów ☒ tysiącach hektarów ☐ kilometrach kwadratowych • Największy udział w powierzchni upraw w Polsce (roślina X na wykresie) ma ........ pszenica ........ (wpisz nazwę zboża). Powierzchnia upraw tej rośliny stanowi ogółem w 2024 r. 22,1 % (uznawano odpowiedzi z przedziału 21,5-22,7) % (wpisz liczbę obliczoną na podstawie danych z wykresu z dokładnością do jednego miejsca po przecinku) wszystkich zasiewów w Polsce. Na ten odsetek składają się dwa podstawowe rodzaje tego zboża – ozime i jare. Okres zasiewu zboża ozimego przypada z reguły na: ☐ marzec i kwiecień ☐ lipiec i sierpień ☒ wrzesień i październik ☐ listopad i grudzień • Większość areału upraw rośliny X w Polsce stanowią odmiany: ☐ jare ☒ ozime ☐ stosunek odmian jarych i ozimych jest wyrównany • Wśród roślin niebędących zbożami największą powierzchnię w Polsce zajmuje: ☐ burak cukrowy ☐ gryka ☐ kukurydza na ziarno ☒ rzepak i rzepik • Między 2005 a 2024 r. w Polsce największy wzrost areału upraw wyrażony w hektarach odnotowano dla: ☐ buraka cukrowego ☒ kukurydzy na ziarno ☐ soi ☐ rzepaku i rzepiku • Wśród wymienionych roślin największą dynamikę wzrostu powierzchni upraw w Polsce między 2005 a 2024 r. odnotowano dla: ☐ jęczmienia ☐ kukurydzy na ziarno ☐ prosa ☒ soi C. W wykropkowane miejsca poniżej wpisz nazwy roślin odpowiadające fotografiom 1-4 (strona 4). Wykorzystaj nazwy roślin umieszczone na wykresie obok fotografii. 1 – .................. gryka .................. 2 – .................. jęczmień .................. 3 – .................. owies .................. 4 – ....................... proso ........................ -3r/6-",
+      "exercise_text": "Wykonaj polecenia na podstawie wykresu i fotografii. A. Rozpoznaj rośliny A–D na podstawie opisów.",
+      "part_ids": [
+        "OG_052_II_P3_Q21_A1",
+        "OG_052_II_P3_Q21_A2",
+        "OG_052_II_P3_Q21_A3",
+        "OG_052_II_P3_Q21_A4",
+        "OG_052_II_P3_Q21_B1",
+        "OG_052_II_P3_Q21_B2",
+        "OG_052_II_P3_Q21_B3",
+        "OG_052_II_P3_Q21_B4",
+        "OG_052_II_P3_Q21_B5",
+        "OG_052_II_P3_Q21_B6",
+        "OG_052_II_P3_Q21_B7",
+        "OG_052_II_P3_Q21_B8",
+        "OG_052_II_P3_Q21_C1",
+        "OG_052_II_P3_Q21_C2",
+        "OG_052_II_P3_Q21_C3",
+        "OG_052_II_P3_Q21_C4"
+      ]
+    },
+    {
+      "id": "OG_052_II_P3_Q22",
+      "edition_id": "OG_052",
+      "question_number": 22,
+      "pdf_pages": [
+        6
+      ],
+      "original_source_text_with_key": "Dopasuj do każdej z legend kartogramu właściwą mapę (pięć spośród sześciu oznaczonych literami A-F). W kwadrat poniżej każdej legendy wpisz odpowiednią literę. Wszystkie przedstawione na mapach zjawiska opracowano na podstawie danych GUS i dotyczą 2023 r. F C A B D",
+      "exercise_text": "Dopasuj do każdej legendy właściwy kartogram Polski. Wykorzystaj pięć spośród sześciu map A–F. Dane GUS dotyczą 2023 r.",
+      "part_ids": [
+        "OG_052_II_P3_Q22_1",
+        "OG_052_II_P3_Q22_2",
+        "OG_052_II_P3_Q22_3",
+        "OG_052_II_P3_Q22_4",
+        "OG_052_II_P3_Q22_5"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,14 @@
 # Stan projektu
 
+## Prywatny podgląd LII OG, część 3
+
+Wersja robocza na lokalnej gałęzi `preview/lii-p3`. Bez publikacji. Część 1 pozostaje w `public/materialy`. Drugi wbudowany pakiet w `public/materialy-p3` zawiera zadania 16–22 z pliku P3-odp_LII.pdf, 46 pól, 9 krótkich lekcji, 6 ilustracji ćwiczeniowych i klucz. Razem 14 zadań, 87 pól, 18 lekcji. Dotychczasowe identyfikatory i magazyny postępów pozostały bez zmian. Procent wykonania całej biblioteki ma większy mianownik. Dodatkowe pakiety ZIP pozostają lokalne.
+
+Procedura podglądu po testach: `npm run build -- --mode private-preview`, następnie serwuj tylko katalog dist na prywatnym porcie HTTP. Ten tryb wyłącza Firebase i rejestrację service workera. Używaj osobnego adresu. Wydanie produkcyjne korzysta z normalnej kompilacji, Google, Firebase Spark i PWA. Nie wysyłaj zmian na GitHub przed zgodą użytkownika.
+
+W 16 usunięto litery z map, w 22 odpowiedzi są poza kadrem. W 17 zachowano Gliwice zgodnie z kluczem i wyjaśniono zmianę produkcji. W 18 akceptowane są warianty nazwy Niemiec, a w 21 B3 przedział 21,5–22,7%. Brak oficjalnej punktacji i czasu. Opracowania autorskie bez niezależnej recenzji. Testy części 3 są w `tests/part3.spec.ts`.
+Weryfikacja 13.12.2026 — kompilacja produkcyjna i prywatna poprawne, 20/20 testów Chromium, w tym 46 odpowiedzi na ekranie 375 px i zapis symulacji offline. Podgląd lokalny wyświetlił 14 zadań, bez żądań zewnętrznych przy otwarciu zadania 16.
+
 ## Wdrożenie
 
 Nazwa w interfejsie i PWA to GeoOlympiad. Pliki logo, ikon i podglądu linku generuje `node scripts/brand.mjs`. Adres GitHub Pages i identyfikatory danych pozostają bez zmian.
@@ -46,12 +55,12 @@ Działa motyw jasny, ciemny i systemowy. Produkcja wspiera PWA i aktywny cache l
 
 - Pakiet nie dostarcza oficjalnych punktów, szczegółowych kryteriów ani limitu czasu. Wynik opiera się na odsetku i części poprawnych odpowiedzi. Data II etapu jest ustawiana ręcznie, domyślnie licznik orientacyjny kończy się 1 lutego 2027.
 - Rozpoznano podpisy klucza na wykresie 6 i zasłonięto je w kopii ćwiczeniowej. W zadaniu 4 usunięto pozostały ślad klucza z transkrypcji i odtworzono czytelne nagłówki macierzy z PDF. W zadaniu 1 rozszerzono kadr z PDF, aby była widoczna pełna skala gujotu. Oryginały pozostają w źródłach.
-- Jeden arkusz ogranicza wnioskowanie historyczne. Przy większej liczbie pakietów aplikacja przelicza pokrycie tematów i wielkość próby.
+- Dwa arkusze jednej edycji ograniczają wnioskowanie historyczne. Przy większej liczbie pakietów aplikacja przelicza pokrycie tematów i wielkość próby.
 - Atlas oferuje kraje, sprawdzone punkty i wybór ich warstwy. Brak pełnego indeksu nazw, dodatkowych warstw tematycznych, zasięgów zlodowaceń i pełnego pokrycia lokalizacji z arkusza.
-- Wymiana danych jest przez kopie JSON. Synchronizacja i wersjonowane zastępowanie pakietów są do dalszej rozbudowy. Nowe rodzaje zadań ponad obsługiwany format mogą wymagać osobnego dostosowania formularzy i oceny.
+- Kopie JSON uzupełniają synchronizację postępów przez Firebase. Wersjonowane zastępowanie pakietów pozostaje do rozbudowy. Nowe rodzaje zadań ponad obsługiwany format mogą wymagać osobnego dostosowania formularzy i oceny.
 - Pakiet zawiera autorskie opracowania zgodne z kluczem, bez niezależnej weryfikacji merytorycznej. W zadaniu 4D otwarte pozostaje uzasadnienie z mapą zasięgów zlodowaceń. Trudność pochodzi z oceny autora danych.
 - PWA sprawdzono w Chromium. Instalacja na fizycznym telefonie i obsługa w Safari pozostają do weryfikacji.
 
 ## Następny krok
 
-Zaimportować drugi przejrzany arkusz zgodnie z DATA_CONTRACT.md. Zweryfikować występujące w nim nowe układy odpowiedzi, scalanie tematów oraz zachowanie wcześniejszych wyników na rzeczywistych danych.
+Zebrać uwagi do prywatnego podglądu części 3, sprawdzić układ na fizycznym telefonie i wprowadzić poprawki. Dopiero po akceptacji użytkownika wysłać zatwierdzone zmiany na GitHub, uruchomić ręczne wdrożenie Pages i zweryfikować działanie pod dotychczasowym adresem.

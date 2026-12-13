@@ -10,6 +10,7 @@ function update(status: string) {
 }
 let auth: ReturnType<typeof getAuth>
 export async function initializeCloud() {
+  if (import.meta.env.MODE === 'private-preview') return
   const raw = import.meta.env.VITE_FIREBASE_CONFIG
   if (!raw && !import.meta.env.PROD) return
   // Firebase Web SDK identifiers are public. Firestore rules authorize each request.

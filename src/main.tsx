@@ -13,7 +13,7 @@ import '@fontsource/plus-jakarta-sans/latin-700.css'
 import '@fontsource/plus-jakarta-sans/latin-ext-700.css'
 import '@fontsource/plus-jakarta-sans/latin-800.css'
 import '@fontsource/plus-jakarta-sans/latin-ext-800.css'
-import { builtInPack, catalog, type Pack } from './data'
+import { builtInPacks, catalog, type Pack } from './data'
 import { all, defaults, get, persistAttempts, persistPack, put, type Attempt, type Exam, type Settings as Preferences } from './storage'
 import { evidence } from './learning'
 import { Analytics, Dashboard } from './Dashboard'
@@ -42,7 +42,7 @@ function App() {
   const [revision,setRevision] = useState(0)
   const [route,setRoute] = useState(readRoute)
   const [menu,setMenu] = useState(false)
-  const [base,setBase] = useState<Pack>()
+  const [base,setBase] = useState<Pack[]>([])
   const [imported,setImported] = useState<Pack[]>([])
   const [attempts,setAttempts] = useState<Attempt[]>([])
   const [exams,setExams] = useState<Exam[]>([])
@@ -53,7 +53,7 @@ function App() {
   const [offlineReady,setOfflineReady] = useState(Boolean(navigator.serviceWorker?.controller))
   const [now,setNow] = useState(Date.now())
   const [page,id,sub] = route
-  const packs = useMemo(() => [...(base?[base]:[]), ...imported], [base,imported])
+  const packs = useMemo(() => [...base, ...imported.filter(pack => !base.some(item => item.id === pack.id))], [base,imported])
   const data = useMemo(() => catalog(packs), [packs])
   const stats = useMemo(() => evidence(attempts.filter(a => data.questions.has(a.questionId)),now), [attempts,data,now])
 
@@ -79,7 +79,7 @@ function App() {
     setImported(packs);setAttempts(attempts);setExams(exams);setSettings(preferences ?? defaults)
   }
   useEffect(() => {
-    Promise.all([builtInPack().then(setBase),reload()]).then(() => setReady(true)).catch(e => setError(e instanceof Error ? e.message : 'Nie udało się otworzyć aplikacji.'))
+    Promise.all([builtInPacks().then(setBase),reload()]).then(() => setReady(true)).catch(e => setError(e instanceof Error ? e.message : 'Nie udało się otworzyć aplikacji.'))
   },[])
   useEffect(() => {
     function routeChange() {setRoute(readRoute());setMenu(false);setNow(Date.now());window.scrollTo(0,0)}
@@ -164,6 +164,6 @@ function App() {
 initializeCloud().catch(()=>{ cloud.configured=false }).finally(()=>{
   createRoot(document.getElementById('root')!).render(<App/>)
 })
-if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+if (import.meta.env.PROD && import.meta.env.MODE !== 'private-preview' && 'serviceWorker' in navigator) {
   navigator.serviceWorker.register(import.meta.env.BASE_URL + 'sw.js').catch(error => console.error('Rejestracja trybu offline',error))
 }
