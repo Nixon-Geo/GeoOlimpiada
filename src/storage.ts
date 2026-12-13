@@ -1,3 +1,4 @@
+import { openDB } from 'idb'
 import type { Pack, Value } from './data'
 export interface Attempt {
   id: string; questionId: string; parentId: string; at: number; score: number; hints: number;
@@ -10,56 +11,118 @@ export interface Exam {
 export interface Settings { minutes: number; date: string; theme: 'light' | 'dark' | 'system' }
 export const defaults: Settings = { minutes: 45, date: '', theme: 'light' }
 
-let database: Promise<IDBDatabase> | undefined
-function db() {
-  return database ??= new Promise((resolve, reject) => {
-    const open = indexedDB.open('geo-olimpiada', 1)
-    open.onupgradeneeded = () => {
-      for (const store of ['packs', 'attempts', 'exams', 'drafts', 'settings']) open.result.createObjectStore(store)
+type Store = 'packs' | 'attempts' | 'exams' | 'drafts' | 'settings'
+type Mutation = [Store, string, unknown]
+const localStores = ['packs', 'attempts', 'exams', 'drafts', 'settings']
+const guest = () => openDB('geo-olimpiada', 1, {
+  upgrade(db) { for (const store of localStores) db.createObjectStore(store) }
+})
+// A page uses one identity for its entire lifetime, including outstanding saves.
+let local: ReturnType<typeof guest> | undefined
+let account: ReturnType<typeof guest> | undefined
+export function openProfile(project: string, uid: string) {
+  if (account) throw Error('Profil jest już otwarty.')
+  account = openDB('geo-account:' + project + ':' + uid, 1, {
+    upgrade(db) {
+      for (const store of [...localStores.slice(1),'versions','pending','conflicts']) db.createObjectStore(store)
     }
-    open.onsuccess = () => resolve(open.result)
-    open.onerror = () => reject(open.error)
   })
 }
-type Store = 'packs' | 'attempts' | 'exams' | 'drafts' | 'settings'
+function db(store?: Store) {
+  if (account && store !== 'packs') return account
+  return local ??= guest()
+}
 export async function all<T>(store: Store): Promise<T[]> {
-  const database = await db()
-  return new Promise((resolve, reject) => {
-    const read = database.transaction(store).objectStore(store).getAll()
-    read.onsuccess = () => resolve(read.result)
-    read.onerror = () => reject(read.error)
-  })
+  return (await db(store)).getAll(store)
 }
 export async function get<T>(store: Store, id: string): Promise<T | undefined> {
-  const database = await db()
-  return new Promise((resolve, reject) => {
-    const read = database.transaction(store).objectStore(store).get(id)
-    read.onsuccess = () => resolve(read.result)
-    read.onerror = () => reject(read.error)
-  })
+  return (await db(store)).get(store,id)
 }
-type Mutation = [Store, string, unknown]
-async function write(entries: Mutation[], add = false) {
+export type Change = { body: string; rev: string; prev: string }
+export type Pending = Change & { flight?: string }
+export type Cursor = [number, number]
+export const syncEvents = new EventTarget()
+async function write(entries: Mutation[], missingOnly = false) {
   if (!entries.length) return
   const database = await db()
-  return new Promise<void>((resolve, reject) => {
-    const tx = database.transaction([...new Set(entries.map(e => e[0]))], 'readwrite')
-    tx.oncomplete = () => resolve()
-    tx.onabort = () => reject(tx.error ?? Error('Nie zapisano danych.'))
-    for (const [store, key, value] of entries) {
-      if (add) tx.objectStore(store).add(value, key)
-      else tx.objectStore(store).put(value, key)
+  const names = entries.map(e => e[0])
+  const tx = database.transaction([...new Set(account ? [...names,'pending','versions'] : names)], 'readwrite')
+  let changed = false
+  for (const [store, key, value] of entries) {
+    const target = tx.objectStore(store)
+    const old = await target.get(key)
+    // null is a tombstone: importing an old backup must not resurrect a completed draft.
+    if ((missingOnly && old !== undefined) || JSON.stringify(old) === JSON.stringify(value)) continue
+    await target.put(value,key)
+    if (account) {
+      const id = store + ':' + encodeURIComponent(key)
+      const pending = tx.objectStore('pending')
+      const previous: Pending | undefined = await pending.get(id)
+      const prev = await tx.objectStore('versions').get(id) ?? ''
+      await pending.put({body:JSON.stringify(value), rev:crypto.randomUUID(), prev, flight:previous?.flight},id)
+      changed = true
     }
-  })
+  }
+  await tx.done
+  if (changed) syncEvents.dispatchEvent(new Event('queued'))
+}
+export const persistPack = async (pack: Pack) => { await (await db('packs')).add('packs',pack,pack.id) }
+export async function pendingKeys() {
+  return (await db()).getAllKeys('pending',undefined,100) as Promise<string[]>
+}
+export async function sending(id: string): Promise<Pending | undefined> {
+  const tx = (await db()).transaction('pending','readwrite')
+  const item: Pending | undefined = await tx.store.get(id)
+  if (item) await tx.store.put({...item,flight:item.rev},id)
+  await tx.done
+  return item
+}
+export async function cursor(): Promise<Cursor | undefined> { return (await db()).get('versions','cursor') }
+export async function conflicts(): Promise<Mutation[]> { return (await db()).getAll('conflicts') }
+export async function applyRemote(id: string, item: Change, at?: Cursor) {
+  const [name,encoded] = id.split(':')
+  if (!localStores.slice(1).includes(name) || !encoded) throw Error('Nieznany wpis')
+  const key = decodeURIComponent(encoded)
+  const value = JSON.parse(item.body)
+  const tx = (await db()).transaction([name,'pending','versions','conflicts'],'readwrite')
+  const versions = tx.objectStore('versions')
+  const queue = tx.objectStore('pending')
+  const prev = await versions.get(id)
+  const pending: Pending | undefined = await queue.get(id)
+  let changed = false
+  if (at) {
+    const last: Cursor | undefined = await versions.get('cursor')
+    if (!last || at[0]>last[0] || (at[0]===last[0] && at[1]>last[1])) await versions.put(at,'cursor')
+  }
+  if (prev !== item.rev) {
+    if (pending && pending.flight === item.rev && pending.rev !== item.rev) {
+      // The user typed again while the previous write was travelling.
+      await queue.put({...pending,prev:item.rev,flight:undefined},id)
+    } else {
+      if (pending) {
+        if (pending.body !== item.body && key !== 'resume') {
+          await tx.objectStore('conflicts').put([name,key,JSON.parse(pending.body)],pending.rev)
+        }
+        await queue.delete(id)
+      }
+      const target = tx.objectStore(name)
+      if (JSON.stringify(await target.get(key)) !== item.body) {
+        await target.put(value,key)
+        changed = true
+      }
+    }
+    await versions.put(item.rev,id)
+  }
+  await tx.done
+  return changed
 }
 export const put = (store: Store, id: string, value: unknown) => write([[store, id, value]])
-export const persistPack = (pack: Pack) => write([['packs', pack.id, pack]], true)
 export const persistAttempts = (attempts: Attempt[], draft?: string, exam?: Exam) => write([
   ...attempts.map((a): Mutation => ['attempts', a.id, a]),
   ...(draft ? [['drafts', draft, null] as Mutation] : []),
   ...(exam ? [['exams', exam.id, exam] as Mutation] : []),
 ])
-export interface Backup { version: 1; attempts: Attempt[]; exams: Exam[]; settings: Settings; drafts: Draft[] }
+export interface Backup { resume?: string; version: 1; attempts: Attempt[]; exams: Exam[]; settings: Settings; drafts: Draft[] }
 export interface Draft { id: string; answers: Record<string, Value>; hints: number; partHints?: Record<string, number> }
 
 export async function practiceDraft(parentId: string, partIds: string[]) {
@@ -76,9 +139,21 @@ export async function practiceDraft(parentId: string, partIds: string[]) {
   return merged
 }
 
-export async function backup(): Promise<Backup> {
-  const [attempts, exams, drafts, settings] = await Promise.all([all<Attempt>('attempts'), all<Exam>('exams'), all<Draft | null>('drafts'), get<Settings>('settings', 'settings')])
-  return { version: 1, attempts, exams, settings: settings ?? defaults, drafts: drafts.filter((x): x is Draft => Boolean(x)) }
+export function validRoute(route: unknown): route is string {
+  return typeof route === 'string' && /^#\/(learn|tasks|simulation|atlas|reviews)(\/[^?#]*)?$/.test(route) && route.length < 1024
+}
+async function snapshot(database: Awaited<ReturnType<typeof db>>): Promise<Backup> {
+  const tx = database.transaction(localStores.slice(1))
+  const [attempts, exams, drafts, settings, resume] = await Promise.all([
+    tx.objectStore('attempts').getAll(), tx.objectStore('exams').getAll(), tx.objectStore('drafts').getAll(),
+    tx.objectStore('settings').get('settings'), tx.objectStore('settings').get('resume')
+  ])
+  return {version:1, attempts, exams, settings:settings ?? defaults, drafts:drafts.filter(Boolean), resume}
+}
+export async function backup() { return snapshot(await db()) }
+export async function migrateGuest() {
+  if (!account) throw Error('Zaloguj się do konta.')
+  await merge(await snapshot(await db('packs')))
 }
 export async function restore(file: File) {
   if (file.size > 25 * 1024 * 1024) throw Error('Kopia postępów przekracza 25 MB.')
@@ -90,13 +165,14 @@ export async function restore(file: File) {
     b.attempts.some(a => !a || typeof a.id !== 'string' || typeof a.questionId !== 'string' || typeof a.parentId !== 'string' || !Number.isFinite(a.at) || !Number.isFinite(a.score) || a.score < 0 || a.score > 1 || !Number.isInteger(a.hints) || a.hints < 0 || !['practice', 'simulation'].includes(a.mode)) ||
     b.exams.some(e => !e || typeof e.id !== 'string' || typeof e.packId !== 'string' || typeof e.active !== 'string' || !Number.isFinite(e.started) || !e.answers || typeof e.answers !== 'object' || !Array.isArray(e.flags)) ||
     b.drafts.some(d => !d || typeof d.id !== 'string' || !d.answers || typeof d.answers !== 'object' || !Number.isInteger(d.hints))) throw Error('Nieprawidłowa kopia postępów.')
-  const current = await backup()
-  const existing = <T extends { id: string }>(list: T[]) => new Set(list.map(item => item.id))
-  const attempts = existing(current.attempts), exams = existing(current.exams), drafts = existing(current.drafts)
+  await merge(b)
+}
+async function merge(b: Backup) {
   await write([
-    ...b.attempts.filter(a => !attempts.has(a.id)).map((a): Mutation => ['attempts', a.id, a]),
-    ...b.exams.filter(e => !exams.has(e.id)).map((e): Mutation => ['exams', e.id, e]),
-    ...b.drafts.filter(d => !drafts.has(d.id)).map((d): Mutation => ['drafts', d.id, d]),
-    ['settings', 'settings', s],
-  ])
+    ...b.attempts.map((a): Mutation => ['attempts', a.id, a]),
+    ...b.exams.map((e): Mutation => ['exams', e.id, e]),
+    ...b.drafts.map((d): Mutation => ['drafts', d.id, d]),
+    ['settings', 'settings', b.settings],
+    ...(validRoute(b.resume) ? [['settings','resume',b.resume] as Mutation] : []),
+  ], true)
 }
