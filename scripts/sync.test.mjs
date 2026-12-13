@@ -7,7 +7,6 @@ const env = await initializeTestEnvironment({projectId:'demo-geoolimpiada',fires
 }})
 const browser = await chromium.launch({executablePath:process.env.CHROMIUM_PATH})
 const base = 'http://localhost:5187/'
-const db = 'http://127.0.0.1:8181/v1/projects/demo-geoolimpiada/databases/(default)/documents/'
 async function open() {
   const page = await browser.newPage({ignoreHTTPSErrors:process.env.EMULATOR_PROXY==='1'})
   page.setDefaultTimeout(9000)
@@ -38,10 +37,6 @@ async function login(page,email) {
     window.snapshot = (await import(source.name)).backup
   })
 }
-async function allow(email) {
-  const res = await fetch(db+'approved/'+email,{method:'PATCH',headers:{Authorization:'Bearer owner','Content-Type':'application/json'},body:'{"fields":{"active":{"booleanValue":true}}}'})
-  if (!res.ok) throw Error(await res.text())
-}
 const synced = page=>expect(page.locator('.status-pill')).toHaveText('Zsynchronizowano',{timeout:15000})
 const minutes = page=>page.getByLabel('Minuty nauki dziennie')
 async function plan(page,time) {
@@ -52,7 +47,6 @@ async function plan(page,time) {
 }
 try {
   const email = 'a'+Date.now()+'@example.org'
-  await allow(email)
   const a = await open()
   await plan(a,'75')
   await login(a,email)
@@ -100,15 +94,9 @@ try {
   await expect(minutes(a)).toHaveValue('75')
   console.log('Guest intact')
   const second = 'b'+email
-  await allow(second)
   await login(a,second)
   await synced(a)
   await expect(minutes(a)).toHaveValue('45')
   await expect.poll(()=>a.evaluate(async()=> (await window.snapshot()).attempts.length)).toBe(0)
   console.log('Independent Google profile OK')
-  await a.getByText('Wyloguj',{exact:true}).click()
-  await login(a,'blocked'+email)
-  await expect(a.locator('.status-pill')).toHaveText('Brak dostępu',{timeout:15000})
-  await plan(a,'100')
-  console.log('Unapproved profile stays local')
 } finally { await browser.close(); await env.cleanup() }

@@ -47,7 +47,7 @@ export function Account({reload}: {reload:()=>Promise<void>}) {
     : !email ? <><p>Logowanie otworzy oddzielny profil. Po zalogowaniu możesz skopiować do niego swoje dotychczasowe postępy.</p>
       <div><button className="button primary" disabled={busy} onClick={()=>run(login)}>Zaloguj przez Google</button></div></>
     : <>
-      <p>{status==='Brak dostępu' ? 'Poproś właściciela o zatwierdzenie adresu Google. Zmiany pozostają na tym urządzeniu.' :
+      <p>{status==='Brak dostępu' ? 'Brak dostępu do synchronizacji. Sprawdź konto Google i połącz się ponownie. Zmiany pozostają na tym urządzeniu.' :
       'Wylogowanie przywróci profil lokalny. Niewysłane zmiany zostaną na urządzeniu do ponownego zalogowania na to samo konto.'}</p>
       <div className="task-actions">
         <button className="button secondary" disabled={busy} onClick={()=>run(logout)}>Wyloguj</button>
