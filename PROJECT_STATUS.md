@@ -2,7 +2,7 @@
 
 ## Wdrożenie
 
-Darmowe wdrożenie publiczne korzysta z GitHub Pages i procedury w `.github/workflows/pages.yml`. Build obsługuje podkatalog repozytorium. Postępy są zapisane lokalnie dla danego adresu. Przy migracji przenieś kopię postępów i osobno zaimportuj pliki ZIP dodatkowych arkuszy. Prywatne informacje o poprzednim wdrożeniu są w ignorowanym pliku `sites-wdrozenie.local`.
+Darmowe wdrożenie publiczne korzysta z GitHub Pages i procedury w `.github/workflows/pages.yml`. Build obsługuje podkatalog repozytorium. Bez zmiennej repozytorium `VITE_FIREBASE_CONFIG` (JSON konfiguracji aplikacji webowej) działa profil lokalny. Po konfiguracji Google Auth i publikacji `firestore.rules` na Spark dostęp mają konta z dokumentem `approved/{email}` i polem logicznym `active` ustawionym na true. Konto ma osobną bazę lokalną. W Ustawieniach można skopiować brakujące wpisy gościa. Dodatkowe arkusze ZIP trzeba importować osobno. Prywatne informacje o poprzednim wdrożeniu są w ignorowanym pliku `sites-wdrozenie.local`.
 
 ## Ilustracje przy wyjaśnieniach i moment sprawdzania
 

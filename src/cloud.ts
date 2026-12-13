@@ -1,6 +1,6 @@
 import { initializeApp } from 'firebase/app'
 import { getAuth, GoogleAuthProvider, onAuthStateChanged, signInWithPopup, signOut, connectAuthEmulator } from 'firebase/auth'
-import { collection, connectFirestoreEmulator, doc, getFirestore, onSnapshot, query, serverTimestamp, Timestamp, where, writeBatch, type Unsubscribe } from 'firebase/firestore'
+import { collection, connectFirestoreEmulator, doc, getFirestore, onSnapshot, orderBy, query, serverTimestamp, Timestamp, where, writeBatch, type Unsubscribe } from 'firebase/firestore'
 import { applyRemote, cursor, openProfile, pendingKeys, sending, syncEvents, type Change } from './storage'
 
 export const cloud = { email:'', status:'Zapis lokalny', allowed:false, configured:false }
@@ -18,7 +18,7 @@ export async function initializeCloud() {
   auth = getAuth(app)
   const db = getFirestore(app)
   if (import.meta.env.DEV && config.projectId === 'demo-geoolimpiada' && location.hostname === 'localhost') {
-    connectAuthEmulator(auth,'http://127.0.0.1:9099',{disableWarnings:true})
+    connectAuthEmulator(auth,'http://localhost:9099',{disableWarnings:true})
     connectFirestoreEmulator(db,'127.0.0.1',8181)
   }
   cloud.configured = true
@@ -51,6 +51,7 @@ function synchronize(records: ReturnType<typeof collection>) {
   let delay = 5000
   let retryTimer: number, saveTimer: number
   let lastEdit = 0
+  let writeRejected = false
   function fail(error: unknown) {
     ready = false
     stop?.()
@@ -89,9 +90,18 @@ function synchronize(records: ReturnType<typeof collection>) {
       }
       // The rules compare prev with the server revision atomically. Only a
       // confirmed listener snapshot may remove the durable local queue entry.
-      if (session === generation && size) await batch.commit()
+      if (session === generation && size) {
+        await batch.commit()
+        writeRejected = false
+      }
     } catch (error) {
-      if (session === generation) fail(error)
+      if (session !== generation) return
+      // A stale revision can be rejected just before the listener receives
+      // the other device's change. Read it once before reporting access loss.
+      if ((error as {code?:string}).code === 'permission-denied' && !writeRejected) {
+        writeRejected = true
+        void start()
+      } else fail(error)
     } finally {
       flushing = false
       if (ready && (await pendingKeys()).length) {
@@ -110,14 +120,19 @@ function synchronize(records: ReturnType<typeof collection>) {
     try {
       const at = await cursor()
       if (generation !== session) return
-      const changes = at ? query(records,where('updated','>=',new Timestamp(...at))) : records
+      const changes = at ? query(records,where('updated','>=',new Timestamp(...at))) : query(records,orderBy('updated'))
       let chain = Promise.resolve()
+      let initial = true
       stop = onSnapshot(changes,{includeMetadataChanges:true}, snapshot => {
         chain = chain.then(async () => {
           if (generation !== session) return
-          if (snapshot.metadata.fromCache) { ready = false; update('Zapis lokalny'); return }
+          if (snapshot.metadata.fromCache) { initial = true; ready = false; update('Zapis lokalny'); return }
           const changed = new Set<string>()
-          for (const {doc:row,type} of snapshot.docChanges({includeMetadataChanges:true})) {
+          // A cached snapshot may already have delivered "added" events.
+          // Reconcile all matching records on the first server response.
+          const rows = initial ? snapshot.docs.map(doc=>({doc,type:'added'})) : snapshot.docChanges({includeMetadataChanges:true})
+          initial = false
+          for (const {doc:row,type} of rows) {
             if (generation !== session) return
             if (type === 'removed' || row.metadata.hasPendingWrites) continue
             const item = row.data() as Change & {updated: Timestamp}

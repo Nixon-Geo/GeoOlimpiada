@@ -59,12 +59,12 @@ function App() {
 
   useEffect(()=>{
     const update = () => refresh(x=>x+1)
-    function remote(event: Event) {
+    async function remote(event: Event) {
       const ids = (event as CustomEvent<Set<string>>).detail
       const [page,id] = readRoute()
       const current = page === 'tasks' ? 'drafts:' : page === 'simulation' ? 'exams:' : ''
+      if ([...ids].some(key=>key.startsWith('attempts:') || key.startsWith('exams:') || key==='settings:settings')) await reload()
       if (current && id && ids.has(current+encodeURIComponent(id))) setRevision(x=>x+1)
-      if ([...ids].some(key=>key.startsWith('attempts:') || key.startsWith('exams:') || key==='settings:settings')) void reload()
       update()
     }
     syncEvents.addEventListener('status',update)
@@ -72,7 +72,7 @@ function App() {
     return ()=>{syncEvents.removeEventListener('status',update); syncEvents.removeEventListener('remote',remote)}
   },[])
   useEffect(()=>{
-    if (validRoute(location.hash)) void put('settings','resume',location.hash).catch(()=>setError('Nie zapisano miejsca nauki.'))
+    if (validRoute(location.hash) && route[1]) void put('settings','resume',location.hash).catch(()=>setError('Nie zapisano miejsca nauki.'))
   },[route])
   async function reload() {
     const [packs,attempts,exams,preferences] = await Promise.all([all<Pack>('packs'),all<Attempt>('attempts'),all<Exam>('exams'),get<Preferences>('settings','settings')])

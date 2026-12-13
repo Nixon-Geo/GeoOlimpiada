@@ -8,7 +8,7 @@ service cloud.firestore {
         && request.auth.token.email_verified == true
         && request.auth.token.email is string
         && request.auth.token.email.matches('[^/]+@[^/]+')
-        && exists(/databases/$(database)/documents/approved/$(request.auth.token.email));
+        && get(/databases/$(database)/documents/approved/$(request.auth.token.email)).data.active == true;
     }
     match /users/{uid}/progress/{id} {
       function valid() {

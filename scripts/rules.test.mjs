@@ -33,5 +33,8 @@ try {
     await assertFails(getDoc(doc(other,path+'drafts:1')))
     await assertFails(setDoc(doc(other,path+'drafts:2'),record()))
   }
+  await env.withSecurityRulesDisabled(c=>setDoc(doc(c.firestore(),allow),{active:false}))
+  await assertFails(getDoc(d))
+  await assertFails(setDoc(doc(db,path+'drafts:3'),record()))
   console.log('Rules OK')
 } finally { await env.cleanup() }

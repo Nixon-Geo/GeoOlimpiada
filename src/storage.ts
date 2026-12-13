@@ -88,6 +88,9 @@ export async function applyRemote(id: string, item: Change, at?: Cursor) {
   const versions = tx.objectStore('versions')
   const queue = tx.objectStore('pending')
   const prev = await versions.get(id)
+  const priorTime: Cursor | undefined = await versions.get('time:'+id)
+  // Another tab may already have applied a later server snapshot.
+  if (at && priorTime && (priorTime[0] > at[0] || (priorTime[0] === at[0] && priorTime[1] > at[1]))) return false
   const pending: Pending | undefined = await queue.get(id)
   let changed = false
   if (at) {
@@ -111,6 +114,7 @@ export async function applyRemote(id: string, item: Change, at?: Cursor) {
         changed = true
       }
     }
+    if (at) await versions.put(at,'time:'+id)
     await versions.put(item.rev,id)
   }
   await tx.done
