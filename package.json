@@ -6,7 +6,8 @@
     "test": "playwright test",
     "dev": "vite --host 0.0.0.0",
     "build": "tsc --noEmit && vite build",
-    "preview": "vite preview --host 0.0.0.0"
+    "preview": "vite preview --host 0.0.0.0",
+    "test:rules": "node scripts/rules.test.mjs"
   },
   "type": "module",
   "dependencies": {
@@ -14,12 +15,15 @@
     "@fontsource/plus-jakarta-sans": "^5.3.1",
     "ajv": "^8.20.0",
     "fflate": "^0.8.4",
+    "firebase": "^13.5.0",
+    "idb": "^8.0.4",
     "leaflet": "^1.9.4",
     "lucide-react": "^1.90.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
+    "@firebase/rules-unit-testing": "^6.0.0",
     "@playwright/test": "^1.66.0",
     "@types/leaflet": "^1.9.23",
     "@types/node": "^26.6.12",

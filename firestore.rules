@@ -1,0 +1,28 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Only the project owner manages approved/{Google email} in the console.
+    function owner(uid) {
+      return request.auth != null && request.auth.uid == uid
+        && request.auth.token.firebase.sign_in_provider == 'google.com'
+        && request.auth.token.email_verified == true
+        && request.auth.token.email is string
+        && request.auth.token.email.matches('[^/]+@[^/]+')
+        && exists(/databases/$(database)/documents/approved/$(request.auth.token.email));
+    }
+    match /users/{uid}/progress/{id} {
+      function valid() {
+        let d = request.resource.data;
+        return id.matches('(attempts|exams|drafts|settings):.+')
+          && d.keys().hasOnly(['body', 'rev', 'prev', 'updated'])
+          && d.body is string && d.body.size() < 900000
+          && d.rev is string && d.rev.size() == 36 && d.rev != d.prev
+          && d.updated == request.time;
+      }
+      allow read: if owner(uid);
+      allow create: if owner(uid) && valid() && request.resource.data.prev == '';
+      allow update: if owner(uid) && valid() && request.resource.data.prev == resource.data.rev
+        && !id.matches('attempts:.*');
+    }
+  }
+}
