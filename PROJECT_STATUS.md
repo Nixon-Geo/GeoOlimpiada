@@ -2,6 +2,8 @@
 
 ## Wdrożenie
 
+Nazwa w interfejsie i PWA to GeoOlympiad. Pliki logo, ikon i podglądu linku generuje `node scripts/brand.mjs`. Adres GitHub Pages i identyfikatory danych pozostają bez zmian.
+
 Darmowe wdrożenie publiczne korzysta z GitHub Pages i procedury w `.github/workflows/pages.yml`. Build obsługuje podkatalog repozytorium. Wersja produkcyjna używa publicznej konfiguracji Firebase `geoolimpiada-418d4`. Zmienna `VITE_FIREBASE_CONFIG` pozwala ją zastąpić. Serwer deweloperski bez tej zmiennej działa lokalnie. Każdy użytkownik ze zweryfikowanym kontem Google ma dostęp tylko do własnych postępów. Konto ma osobną bazę lokalną. W Ustawieniach można skopiować brakujące wpisy gościa. Dodatkowe arkusze ZIP trzeba importować osobno. Prywatne informacje o poprzednim wdrożeniu są w ignorowanym pliku `sites-wdrozenie.local`.
 
 ## Ilustracje przy wyjaśnieniach i moment sprawdzania

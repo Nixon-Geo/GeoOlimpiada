@@ -1,6 +1,6 @@
 import { lazy, Suspense, useEffect, useMemo, useState } from 'react'
 import { createRoot } from 'react-dom/client'
-import { BarChart3, BookOpen, ChevronRight, CircleCheck, Compass, FileText, House, Map as MapIcon, Menu, Moon, RotateCcw, Settings as Gear, Sun, Timer, WifiOff, X } from 'lucide-react'
+import { BarChart3, BookOpen, ChevronRight, CircleCheck, UserRound, FileText, House, Map as MapIcon, Menu, Moon, RotateCcw, Settings as Gear, Sun, Timer, WifiOff, X } from 'lucide-react'
 import '@fontsource/dm-sans/latin-400.css'
 import '@fontsource/dm-sans/latin-ext-400.css'
 import '@fontsource/dm-sans/latin-500.css'
@@ -96,7 +96,7 @@ function App() {
     update();media.addEventListener('change',update)
     return () => media.removeEventListener('change',update)
   },[settings.theme])
-  useEffect(() => {document.title = 'GeoOlimpiada — ' + menuTitle(page)},[page])
+  useEffect(() => {document.title = 'GeoOlympiad — ' + menuTitle(page)},[page])
 
   async function changeSettings(s: Preferences) {await put('settings','settings',s);setSettings(s)}
   function mergeAttempts(items: Attempt[]) {setAttempts(list => { const merged = new Map(list.map(a => [a.id,a])); items.forEach(a => merged.set(a.id,a)); return [...merged.values()] });setNow(Date.now())}
@@ -138,7 +138,7 @@ function App() {
     <a className="skip" href="#main-content" onClick={e=>{e.preventDefault();document.getElementById('main-content')?.focus()}}>Pomiń nawigację</a>
     {menu && <button className="mobile-backdrop" onClick={()=>setMenu(false)} aria-label="Zamknij menu"/>}
     <aside id="navigation" className={'sidebar' + (menu?' menu-open':'')}>
-      <a href="#/" className="brand" aria-label="GeoOlimpiada — centrum nauki" title="Centrum nauki"><span className="brand-mark"><Compass size={23} strokeWidth={1.7}/></span><span><strong>GeoOlimpiada<span>.</span></strong><small>PRACOWNIA OLIMPIJSKA</small></span></a>
+      <a href="#/" className="brand" aria-label="GeoOlympiad — centrum nauki" title="Centrum nauki"><img className="brand-mark" src={import.meta.env.BASE_URL + 'summit.svg'} alt=""/><span><strong><span>Geo</span>Olympiad</strong></span></a>
       <button className="icon-button mobile-close" onClick={()=>setMenu(false)} aria-label="Zamknij nawigację"><X size={20}/></button>
       <nav aria-label="Główna nawigacja">
         <div className="nav-label">PRZYGOTOWANIA</div>
@@ -148,7 +148,7 @@ function App() {
       </nav>
       <div className="sidebar-bottom">
         {link('settings','Ustawienia',Gear)}
-        <a href="#/settings" className="local-profile"><span className="profile-icon"><Compass size={19}/></span><div><strong>Moje konto</strong><small>{cloud.email ? cloud.status : 'Profil lokalny'}</small></div></a>
+        <a href="#/settings" className="local-profile"><span className="profile-icon"><UserRound size={19}/></span><div><strong>Moje konto</strong><small>{cloud.email ? cloud.status : 'Profil lokalny'}</small></div></a>
       </div>
     </aside>
     <div className="workspace">
