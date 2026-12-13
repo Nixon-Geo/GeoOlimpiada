@@ -1,0 +1,246 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "topics",
+  "items": [
+    {
+      "id": "geo.tourism.arrivals",
+      "department": "Transport",
+      "theme": "Turystyka międzynarodowa",
+      "topic": "Jak podróżni przekraczają granice",
+      "lesson": "Wykres struktury pokazuje udziały sposobów przekroczenia granicy. Każdy słupek obejmuje wszystkich odwiedzających jedno państwo. Dla archipelagów ważne są samoloty i statki, a w Europie kontynentalnej także podróże drogowe i kolejowe.",
+      "related_topic_ids": [],
+      "skills": [
+        "Sprawdź, czy państwo ma granicę lądową i jak daleko leży od głównych rynków turystycznych."
+      ],
+      "concepts": [
+        "odwiedzający",
+        "dostępność transportowa",
+        "ruch wycieczkowy"
+      ],
+      "question_ids": [
+        "OG_051_II_P1_Q01_1",
+        "OG_051_II_P1_Q01_2",
+        "OG_051_II_P1_Q01_3",
+        "OG_051_II_P1_Q01_4",
+        "OG_051_II_P1_Q01_5"
+      ]
+    },
+    {
+      "id": "geo.poland.agriculture",
+      "department": "Rolnictwo",
+      "theme": "Polska",
+      "topic": "Regionalne zróżnicowanie rolnictwa",
+      "lesson": "Klasa I oznacza najlepsze grunty orne. O strukturze zasiewów decydują też klimat, rynki zbytu i tradycje regionu. Produkcja towarowa obejmuje część przeznaczoną na sprzedaż. Duże znaczenie łąk i pastwisk sprzyja chowowi bydła.",
+      "related_topic_ids": [],
+      "skills": [
+        "Sprawdź kierunek każdej nierówności i rok odniesienia."
+      ],
+      "concepts": [
+        "bonitacja",
+        "produkcja towarowa",
+        "struktura agrarna"
+      ],
+      "question_ids": [
+        "OG_051_II_P1_Q02_1",
+        "OG_051_II_P1_Q02_2",
+        "OG_051_II_P1_Q02_3",
+        "OG_051_II_P1_Q02_4",
+        "OG_051_II_P1_Q02_5",
+        "OG_051_II_P1_Q02_6"
+      ]
+    },
+    {
+      "id": "geo.poland.reservoirs",
+      "department": "Hydrologia",
+      "theme": "Retencja",
+      "topic": "Zbiorniki zaporowe i ich rzeki",
+      "lesson": "Zapora podnosi poziom wody. Rezerwa powodziowa umożliwia przechwycenie części wezbrania, a spadek wody można wykorzystać w elektrowni. Inne funkcje zbiornika to zaopatrzenie w wodę i wyrównywanie przepływów.",
+      "related_topic_ids": [],
+      "skills": [
+        "Zlokalizuj wymienione miasta i sprawdź, która rzeka płynie przez region."
+      ],
+      "concepts": [
+        "retencja",
+        "zapora",
+        "dorzecze"
+      ],
+      "question_ids": [
+        "OG_051_II_P1_Q03_1a",
+        "OG_051_II_P1_Q03_1b",
+        "OG_051_II_P1_Q03_2a",
+        "OG_051_II_P1_Q03_2b",
+        "OG_051_II_P1_Q03_3a",
+        "OG_051_II_P1_Q03_3b",
+        "OG_051_II_P1_Q03_4a",
+        "OG_051_II_P1_Q03_4b",
+        "OG_051_II_P1_Q03_5a",
+        "OG_051_II_P1_Q03_5b"
+      ]
+    },
+    {
+      "id": "geo.poland.motorways",
+      "department": "Transport",
+      "theme": "Transport drogowy",
+      "topic": "Autostrady i drogi ekspresowe",
+      "lesson": "A1 biegnie z Pomorza w stronę Czech. A2 łączy granicę z Niemcami z centrum Polski, a A4 prowadzi na południu kraju od granicy niemieckiej do ukraińskiej. Numery autostrad pomagają rozróżnić ich przebieg.",
+      "related_topic_ids": [],
+      "skills": [
+        "Odtwórz na mapie trasę z północy na południe oraz szlak wzdłuż południowej granicy."
+      ],
+      "concepts": [
+        "korytarz transportowy",
+        "przebieg południkowy",
+        "węzeł"
+      ],
+      "question_ids": [
+        "OG_051_II_P1_Q04_1",
+        "OG_051_II_P1_Q04_2",
+        "OG_051_II_P1_Q04_3",
+        "OG_051_II_P1_Q04_4",
+        "OG_051_II_P1_Q04_5",
+        "OG_051_II_P1_Q04_6",
+        "OG_051_II_P1_Q04_7"
+      ]
+    },
+    {
+      "id": "geo.poland.railways",
+      "department": "Transport",
+      "theme": "Transport kolejowy",
+      "topic": "CMK i Linia Hutnicza Szerokotorowa",
+      "lesson": "CMK powstała dla sprawnego przewozu ładunków z południa kraju. Obecnie odgrywa dużą rolę w ruchu pasażerskim. LHS ma rozstaw szyn 1520 mm i pozwala przewozić ładunki od granicy ukraińskiej bez zmiany rozstawu kół.",
+      "related_topic_ids": [],
+      "skills": [
+        "Oddziel magistralę łączącą centrum kraju z południem od linii biegnącej od granicy wschodniej."
+      ],
+      "concepts": [
+        "magistrala",
+        "rozstaw szyn",
+        "przewozy towarowe"
+      ],
+      "question_ids": [
+        "OG_051_II_P1_Q04_K1",
+        "OG_051_II_P1_Q04_K2",
+        "OG_051_II_P1_Q04_K3",
+        "OG_051_II_P1_Q04_K4",
+        "OG_051_II_P1_Q04_K5"
+      ]
+    },
+    {
+      "id": "geo.europe.danube",
+      "department": "Geografia polityczna",
+      "theme": "Unia Europejska",
+      "topic": "Dunaj, euro i dostęp do morza",
+      "lesson": "Każde pole diagramu opisuje rozłączną grupę. Suma liczb wewnątrz jednego okręgu daje liczbę państw o wybranej cesze. Liczebność sumy zbiorów otrzymasz, dodając każde pole dokładnie raz. Skład strefy euro zmienia się w czasie.",
+      "related_topic_ids": [],
+      "skills": [
+        "Zsumuj cztery pola każdego koła, wliczając środek. Użyj stanu z arkusza LI OG."
+      ],
+      "concepts": [
+        "diagram Venna",
+        "państwo śródlądowe",
+        "strefa euro"
+      ],
+      "question_ids": [
+        "OG_051_II_P1_Q05_A1",
+        "OG_051_II_P1_Q05_A2",
+        "OG_051_II_P1_Q05_A3",
+        "OG_051_II_P1_Q05_B",
+        "OG_051_II_P1_Q05_C"
+      ]
+    },
+    {
+      "id": "geo.europe.ratios",
+      "department": "Geografia społeczno-ekonomiczna",
+      "theme": "Porównania liczbowe",
+      "topic": "Ludność, granice i gospodarka Europy",
+      "lesson": "W stosunku 1 do x pierwsza wielkość jest podstawą porównania. Jeżeli druga jest mniejsza, x przyjmuje wartość poniżej jedności. Przy porównywaniu gospodarek sprawdź rok, walutę i definicję PKB.",
+      "related_topic_ids": [],
+      "skills": [
+        "Podziel drugą wielkość przez pierwszą po sprowadzeniu ich do tych samych jednostek."
+      ],
+      "concepts": [
+        "proporcja",
+        "PKB nominalny",
+        "iloraz"
+      ],
+      "question_ids": [
+        "OG_051_II_P1_Q06_1",
+        "OG_051_II_P1_Q06_2",
+        "OG_051_II_P1_Q06_3",
+        "OG_051_II_P1_Q06_4",
+        "OG_051_II_P1_Q06_5"
+      ]
+    },
+    {
+      "id": "geo.cities.processes",
+      "department": "Osadnictwo",
+      "theme": "Geografia społeczna",
+      "topic": "Przemiany miast i migracje specjalistów",
+      "lesson": "Suburbanizacja przesuwa zabudowę i mieszkańców na przedmieścia. Rewitalizacja przywraca funkcje obszarom w kryzysie. Gentryfikacja wiąże się z napływem zamożniejszych mieszkańców i wzrostem kosztów życia. Odpływ wykwalifikowanych osób może prowadzić do drenażu mózgów.",
+      "related_topic_ids": [],
+      "skills": [
+        "Rozpoznaj, co się zmieniło: zasięg zabudowy, kwalifikacje ludności, funkcje terenu czy skład społeczny."
+      ],
+      "concepts": [
+        "suburbanizacja",
+        "migracje",
+        "rewitalizacja",
+        "gentryfikacja"
+      ],
+      "question_ids": [
+        "OG_051_II_P1_Q07_1",
+        "OG_051_II_P1_Q07_2",
+        "OG_051_II_P1_Q07_3",
+        "OG_051_II_P1_Q07_4"
+      ]
+    },
+    {
+      "id": "geo.tourism.distances",
+      "department": "Transport",
+      "theme": "Lotnictwo",
+      "topic": "Odległości między lotniskami",
+      "lesson": "Najkrótsza trasa po powierzchni kuli biegnie po łuku koła wielkiego. Mila morska to 1,852 km. Na mapie Merkatora ortodroma zwykle jest krzywą.",
+      "related_topic_ids": [],
+      "skills": [
+        "Uszereguj porty według odległości od Warszawy. Przelicz mile morskie na kilometry."
+      ],
+      "concepts": [
+        "mila morska",
+        "ortodroma",
+        "szerokość geograficzna"
+      ],
+      "question_ids": [
+        "OG_051_II_P1_Q08_1a",
+        "OG_051_II_P1_Q08_2a",
+        "OG_051_II_P1_Q08_3a",
+        "OG_051_II_P1_Q08_4a",
+        "OG_051_II_P1_Q08_5a",
+        "OG_051_II_P1_Q08_6a"
+      ]
+    },
+    {
+      "id": "geo.tourism.sights",
+      "department": "Turystyka",
+      "theme": "Miasta świata",
+      "topic": "Atrakcje w pobliżu lotnisk",
+      "lesson": "Kod IATA składa się z trzech liter i identyfikuje port lotniczy. Port może obsługiwać miasto oddalone od terminala o wiele kilometrów. Przy rozpoznawaniu celu podróży wykorzystaj język nazwy, historię regionu i charakterystyczne formy terenu.",
+      "related_topic_ids": [],
+      "skills": [
+        "Przypisz najpierw atrakcję do kraju, a następnie do miasta lub wyspy."
+      ],
+      "concepts": [
+        "muzeum",
+        "rezydencja",
+        "wulkan"
+      ],
+      "question_ids": [
+        "OG_051_II_P1_Q08_1b",
+        "OG_051_II_P1_Q08_2b",
+        "OG_051_II_P1_Q08_3b",
+        "OG_051_II_P1_Q08_4b",
+        "OG_051_II_P1_Q08_5b",
+        "OG_051_II_P1_Q08_6b"
+      ]
+    }
+  ]
+}

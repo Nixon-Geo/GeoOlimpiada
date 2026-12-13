@@ -1,5 +1,15 @@
 # Stan projektu
 
+## Prywatny podgląd LI, część 1 oraz LII, część 2
+
+Gałąź lokalna `preview/li-p1-lii-p2` powstała z `90d2c0f`. Do publikacji potrzebna jest akceptacja właściciela dla tej wersji.
+
+- `P1-odp.pdf` to LI OG, część 1, zadania 1–8. Pakiet `public/materialy-li-p1` ma 59 jednostek odpowiedzi. W zadaniu 3 PDF lokalizuje zbiornik powyżej Nowego Sącza. Zachowano oryginał, w omówieniu wyjaśniono rzeczywiste położenie Rożnowa poniżej miasta.
+- `P2_O_LII.pdf` to LII OG, część 2, zadania 8–15. Pakiet `public/materialy-p2` ma 53 jednostki odpowiedzi. W 13D nazwa Niagara oraz część państw były już wpisane w arkuszu. Uczestnik uzupełnia tylko puste pola.
+- Łącznie 4 arkusze, 30 zadań i 199 jednostek odpowiedzi. Doszło 20 krótkich lekcji i 16 ilustracji ćwiczeniowych. Klucze pochodzą z przekazanych rozwiązań. Oba arkusze nie podają punktacji ani limitu czasu.
+- `src/data.ts` waliduje wielokolumnowe tabele i pozycje pól na ilustracjach. `src/Task.tsx` wykorzystuje te same odpowiedzi w powiększeniu, ćwiczeniach i symulacji. `tests/editions.spec.ts` sprawdza poprawne odpowiedzi dla obu arkuszy, symulacje i niezależne szkice obu zadań nr 8 offline.
+- Kompilacje produkcyjna i prywatna oraz 26 testów Chromium zakończone powodzeniem. Sprawdzono szerokości 375 i 1280 px. Po akceptacji opublikować zgodnie z AGENTS.md.
+
 ## Wydanie LII OG, część 3
 
 Zasady kontynuowania projektu są w [AGENTS.md](AGENTS.md). W zadaniach 16–22 przywrócono pełne polecenia z PDF-u. W 17 widać wszystkie trzy zdania i pięć miejscowości. W zadaniach 17–20 i 21A odpowiedzi umieszczono w tabelach, które na telefonie układają się w pojedyncze wiersze z etykietami. W 21B warianty zachowują brzmienie z PDF-u oraz dotychczasowe wartości w szkicach. Zmiany dotyczą tylko części 3. Przy dodawaniu kolejnych arkuszy porównaj wszystkie polecenia i warianty z oryginałem.
@@ -59,7 +69,7 @@ Działa motyw jasny, ciemny i systemowy. Produkcja wspiera PWA i aktywny cache l
 
 - Pakiet nie dostarcza oficjalnych punktów, szczegółowych kryteriów ani limitu czasu. Wynik opiera się na odsetku i części poprawnych odpowiedzi. Data II etapu jest ustawiana ręcznie, domyślnie licznik orientacyjny kończy się 1 lutego 2027.
 - Rozpoznano podpisy klucza na wykresie 6 i zasłonięto je w kopii ćwiczeniowej. W zadaniu 4 usunięto pozostały ślad klucza z transkrypcji i odtworzono czytelne nagłówki macierzy z PDF. W zadaniu 1 rozszerzono kadr z PDF, aby była widoczna pełna skala gujotu. Oryginały pozostają w źródłach.
-- Dwa arkusze jednej edycji ograniczają wnioskowanie historyczne. Przy większej liczbie pakietów aplikacja przelicza pokrycie tematów i wielkość próby.
+- Cztery arkusze z dwóch edycji ograniczają wnioskowanie historyczne. Przy większej liczbie pakietów aplikacja przelicza pokrycie tematów i wielkość próby.
 - Atlas oferuje kraje, sprawdzone punkty i wybór ich warstwy. Brak pełnego indeksu nazw, dodatkowych warstw tematycznych, zasięgów zlodowaceń i pełnego pokrycia lokalizacji z arkusza.
 - Kopie JSON uzupełniają synchronizację postępów przez Firebase. Wersjonowane zastępowanie pakietów pozostaje do rozbudowy. Nowe rodzaje zadań ponad obsługiwany format mogą wymagać osobnego dostosowania formularzy i oceny.
 - Pakiet zawiera autorskie opracowania zgodne z kluczem, bez niezależnej weryfikacji merytorycznej. W zadaniu 4D otwarte pozostaje uzasadnienie z mapą zasięgów zlodowaceń. Trudność pochodzi z oceny autora danych.

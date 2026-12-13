@@ -1,0 +1,2858 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "questions",
+  "items": [
+    {
+      "id": "OG_052_II_P2_Q08_A1",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 8,
+      "subpart_id": "A1",
+      "pdf_page": 1,
+      "prompt": "Luka 1 · Dunaj / Pad / Ren / Rodan",
+      "data": {
+        "options": [
+          "Dunaj",
+          "Pad",
+          "Ren",
+          "Rodan"
+        ]
+      },
+      "answer": "Ren",
+      "solution_steps": [
+        "Ren alpejski wpływa od strony Alp, a Ren wysoki odprowadza wodę na zachód."
+      ],
+      "geographic_explanation": "Ren alpejski wpływa od strony Alp, a Ren wysoki odprowadza wodę na zachód.",
+      "topic_ids": [
+        "geo.europe.constance"
+      ],
+      "required_skills": [
+        "Ustal położenie Alp i kierunek przepływu wody. Do szacowania rozmiarów użyj podziałki."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q8-133-219.png",
+          "pdf_page": 1,
+          "description": "Jezioro Bodeńskie · podziałka i południki",
+          "bbox_pt": [
+            133,
+            219,
+            465,
+            418
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q08"
+    },
+    {
+      "id": "OG_052_II_P2_Q08_A2",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 8,
+      "subpart_id": "A2",
+      "pdf_page": 1,
+      "prompt": "Luka 2 · 320 / 540 / 730 / 890",
+      "data": {
+        "options": [
+          "320",
+          "540",
+          "730",
+          "890"
+        ]
+      },
+      "answer": "540",
+      "solution_steps": [
+        "Z podziałki można oszacować długość około 60 km. Przy zmiennej szerokości daje to około 540 km²."
+      ],
+      "geographic_explanation": "Z podziałki można oszacować długość około 60 km. Przy zmiennej szerokości daje to około 540 km².",
+      "topic_ids": [
+        "geo.europe.constance"
+      ],
+      "required_skills": [
+        "Ustal położenie Alp i kierunek przepływu wody. Do szacowania rozmiarów użyj podziałki."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q8-133-219.png",
+          "pdf_page": 1,
+          "description": "Jezioro Bodeńskie · podziałka i południki",
+          "bbox_pt": [
+            133,
+            219,
+            465,
+            418
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q08"
+    },
+    {
+      "id": "OG_052_II_P2_Q08_A3",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 8,
+      "subpart_id": "A3",
+      "pdf_page": 1,
+      "prompt": "Luka 3 · 135 / 180 / 275 / 415",
+      "data": {
+        "options": [
+          "135",
+          "180",
+          "275",
+          "415"
+        ]
+      },
+      "answer": "275",
+      "solution_steps": [
+        "Uwzględnij oba brzegi oraz odnogi jeziora. Linia brzegowa liczy około 275 km."
+      ],
+      "geographic_explanation": "Uwzględnij oba brzegi oraz odnogi jeziora. Linia brzegowa liczy około 275 km.",
+      "topic_ids": [
+        "geo.europe.constance"
+      ],
+      "required_skills": [
+        "Ustal położenie Alp i kierunek przepływu wody. Do szacowania rozmiarów użyj podziałki."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q8-133-219.png",
+          "pdf_page": 1,
+          "description": "Jezioro Bodeńskie · podziałka i południki",
+          "bbox_pt": [
+            133,
+            219,
+            465,
+            418
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q08"
+    },
+    {
+      "id": "OG_052_II_P2_Q08_A4",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 8,
+      "subpart_id": "A4",
+      "pdf_page": 1,
+      "prompt": "Luka 4 · 8°00' / 8°30' / 9°00' / 9°20'",
+      "data": {
+        "options": [
+          "8°00'",
+          "8°30'",
+          "9°00'",
+          "9°20'"
+        ]
+      },
+      "answer": "9°00'",
+      "solution_steps": [
+        "Na tej szerokości 1° długości geograficznej to około 75 km. Odstęp około 37 km odpowiada 30′, więc P leży na 9°00′E."
+      ],
+      "geographic_explanation": "Na tej szerokości 1° długości geograficznej to około 75 km. Odstęp około 37 km odpowiada 30′, więc P leży na 9°00′E.",
+      "topic_ids": [
+        "geo.europe.constance"
+      ],
+      "required_skills": [
+        "Ustal położenie Alp i kierunek przepływu wody. Do szacowania rozmiarów użyj podziałki."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q8-133-219.png",
+          "pdf_page": 1,
+          "description": "Jezioro Bodeńskie · podziałka i południki",
+          "bbox_pt": [
+            133,
+            219,
+            465,
+            418
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q08"
+    },
+    {
+      "id": "OG_052_II_P2_Q08_B1",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 8,
+      "subpart_id": "B1",
+      "pdf_page": 1,
+      "prompt": "Literą A na mapie oznaczono ...",
+      "data": {
+        "answer_format": "exact_text",
+        "aliases": [
+          "Szwajcarię"
+        ]
+      },
+      "answer": "Szwajcaria",
+      "solution_steps": [
+        "Południowy i południowo-zachodni brzeg należy do Szwajcarii."
+      ],
+      "geographic_explanation": "Południowy i południowo-zachodni brzeg należy do Szwajcarii.",
+      "topic_ids": [
+        "geo.europe.constance"
+      ],
+      "required_skills": [
+        "Ustal położenie Alp i kierunek przepływu wody. Do szacowania rozmiarów użyj podziałki."
+      ],
+      "type": "otwarte",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q8-133-219.png",
+          "pdf_page": 1,
+          "description": "Jezioro Bodeńskie · podziałka i południki",
+          "bbox_pt": [
+            133,
+            219,
+            465,
+            418
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q08"
+    },
+    {
+      "id": "OG_052_II_P2_Q08_B2",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 8,
+      "subpart_id": "B2",
+      "pdf_page": 1,
+      "prompt": "Literą B na mapie oznaczono ...",
+      "data": {
+        "answer_format": "exact_text",
+        "aliases": [
+          "RFN",
+          "Niemcy (RFN)"
+        ]
+      },
+      "answer": "Niemcy",
+      "solution_steps": [
+        "Północny brzeg leży w Niemczech, w Badenii-Wirtembergii i Bawarii."
+      ],
+      "geographic_explanation": "Północny brzeg leży w Niemczech, w Badenii-Wirtembergii i Bawarii.",
+      "topic_ids": [
+        "geo.europe.constance"
+      ],
+      "required_skills": [
+        "Ustal położenie Alp i kierunek przepływu wody. Do szacowania rozmiarów użyj podziałki."
+      ],
+      "type": "otwarte",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q8-133-219.png",
+          "pdf_page": 1,
+          "description": "Jezioro Bodeńskie · podziałka i południki",
+          "bbox_pt": [
+            133,
+            219,
+            465,
+            418
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q08"
+    },
+    {
+      "id": "OG_052_II_P2_Q08_B3",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 8,
+      "subpart_id": "B3",
+      "pdf_page": 1,
+      "prompt": "Literą C na mapie oznaczono ...",
+      "data": {
+        "answer_format": "exact_text",
+        "aliases": [
+          "Austrię"
+        ]
+      },
+      "answer": "Austria",
+      "solution_steps": [
+        "Krótki wschodni brzeg koło Bregencji należy do Austrii."
+      ],
+      "geographic_explanation": "Krótki wschodni brzeg koło Bregencji należy do Austrii.",
+      "topic_ids": [
+        "geo.europe.constance"
+      ],
+      "required_skills": [
+        "Ustal położenie Alp i kierunek przepływu wody. Do szacowania rozmiarów użyj podziałki."
+      ],
+      "type": "otwarte",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q8-133-219.png",
+          "pdf_page": 1,
+          "description": "Jezioro Bodeńskie · podziałka i południki",
+          "bbox_pt": [
+            133,
+            219,
+            465,
+            418
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q08"
+    },
+    {
+      "id": "OG_052_II_P2_Q08_C1",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 8,
+      "subpart_id": "C1",
+      "pdf_page": 1,
+      "prompt": "Jezioro Bodeńskie powstało po wybudowaniu tamy w miejscu oznaczonym na mapie literą D.",
+      "data": {
+        "options": [
+          "P",
+          "F"
+        ]
+      },
+      "answer": "F",
+      "solution_steps": [
+        "Jezioro jest naturalne i ma genezę polodowcową. D wskazuje odpływ Renu."
+      ],
+      "geographic_explanation": "Jezioro jest naturalne i ma genezę polodowcową. D wskazuje odpływ Renu.",
+      "topic_ids": [
+        "geo.europe.constance"
+      ],
+      "required_skills": [
+        "Ustal położenie Alp i kierunek przepływu wody. Do szacowania rozmiarów użyj podziałki."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q8-133-219.png",
+          "pdf_page": 1,
+          "description": "Jezioro Bodeńskie · podziałka i południki",
+          "bbox_pt": [
+            133,
+            219,
+            465,
+            418
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q08"
+    },
+    {
+      "id": "OG_052_II_P2_Q08_C2",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 8,
+      "subpart_id": "C2",
+      "pdf_page": 1,
+      "prompt": "W miejscu oznaczonym na mapie literą E do jeziora wpływa główna zasilająca je rzeka.",
+      "data": {
+        "options": [
+          "P",
+          "F"
+        ]
+      },
+      "answer": "P",
+      "solution_steps": [
+        "W pobliżu E rozpoznasz deltę Renu alpejskiego, głównego dopływu."
+      ],
+      "geographic_explanation": "W pobliżu E rozpoznasz deltę Renu alpejskiego, głównego dopływu.",
+      "topic_ids": [
+        "geo.europe.constance"
+      ],
+      "required_skills": [
+        "Ustal położenie Alp i kierunek przepływu wody. Do szacowania rozmiarów użyj podziałki."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q8-133-219.png",
+          "pdf_page": 1,
+          "description": "Jezioro Bodeńskie · podziałka i południki",
+          "bbox_pt": [
+            133,
+            219,
+            465,
+            418
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q08"
+    },
+    {
+      "id": "OG_052_II_P2_Q09_1",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 9,
+      "subpart_id": "1",
+      "pdf_page": 2,
+      "prompt": "Wiersz 1, kolumna 2",
+      "data": {
+        "options": [
+          "Barcelona",
+          "Bazylea",
+          "Berlin",
+          "Bilbao",
+          "Bolonia",
+          "Bonn",
+          "Brest",
+          "Bruksela",
+          "Budapeszt"
+        ]
+      },
+      "answer": "Bruksela",
+      "solution_steps": [
+        "Bruksela leży w przybliżeniu na 50,85°N, 4,35°E. Porównaj położenie z granicami pola."
+      ],
+      "geographic_explanation": "Bruksela leży w przybliżeniu na 50,85°N, 4,35°E. Porównaj położenie z granicami pola.",
+      "topic_ids": [
+        "geo.europe.coordinates"
+      ],
+      "required_skills": [
+        "Najpierw wybierz pas szerokości geograficznej, następnie przedział długości."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q9-155-122.png",
+          "pdf_page": 2,
+          "description": "Miasta Europy · 5°W–10°E, 40°N–55°N",
+          "bbox_pt": [
+            155,
+            122,
+            453,
+            405
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q09"
+    },
+    {
+      "id": "OG_052_II_P2_Q09_2",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 9,
+      "subpart_id": "2",
+      "pdf_page": 2,
+      "prompt": "Wiersz 1, kolumna 3",
+      "data": {
+        "options": [
+          "Barcelona",
+          "Bazylea",
+          "Berlin",
+          "Bilbao",
+          "Bolonia",
+          "Bonn",
+          "Brest",
+          "Bruksela",
+          "Budapeszt"
+        ]
+      },
+      "answer": "Bonn",
+      "solution_steps": [
+        "Bonn leży w przybliżeniu na 50,74°N, 7,1°E. Porównaj położenie z granicami pola."
+      ],
+      "geographic_explanation": "Bonn leży w przybliżeniu na 50,74°N, 7,1°E. Porównaj położenie z granicami pola.",
+      "topic_ids": [
+        "geo.europe.coordinates"
+      ],
+      "required_skills": [
+        "Najpierw wybierz pas szerokości geograficznej, następnie przedział długości."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q9-155-122.png",
+          "pdf_page": 2,
+          "description": "Miasta Europy · 5°W–10°E, 40°N–55°N",
+          "bbox_pt": [
+            155,
+            122,
+            453,
+            405
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q09"
+    },
+    {
+      "id": "OG_052_II_P2_Q09_3",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 9,
+      "subpart_id": "3",
+      "pdf_page": 2,
+      "prompt": "Wiersz 2, kolumna 1",
+      "data": {
+        "options": [
+          "Barcelona",
+          "Bazylea",
+          "Berlin",
+          "Bilbao",
+          "Bolonia",
+          "Bonn",
+          "Brest",
+          "Bruksela",
+          "Budapeszt"
+        ]
+      },
+      "answer": "Brest",
+      "solution_steps": [
+        "Brest leży w przybliżeniu na 48,4°N, 4,5°W (Bretania). Porównaj położenie z granicami pola."
+      ],
+      "geographic_explanation": "Brest leży w przybliżeniu na 48,4°N, 4,5°W (Bretania). Porównaj położenie z granicami pola.",
+      "topic_ids": [
+        "geo.europe.coordinates"
+      ],
+      "required_skills": [
+        "Najpierw wybierz pas szerokości geograficznej, następnie przedział długości."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q9-155-122.png",
+          "pdf_page": 2,
+          "description": "Miasta Europy · 5°W–10°E, 40°N–55°N",
+          "bbox_pt": [
+            155,
+            122,
+            453,
+            405
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q09"
+    },
+    {
+      "id": "OG_052_II_P2_Q09_4",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 9,
+      "subpart_id": "4",
+      "pdf_page": 2,
+      "prompt": "Wiersz 2, kolumna 3",
+      "data": {
+        "options": [
+          "Barcelona",
+          "Bazylea",
+          "Berlin",
+          "Bilbao",
+          "Bolonia",
+          "Bonn",
+          "Brest",
+          "Bruksela",
+          "Budapeszt"
+        ]
+      },
+      "answer": "Bazylea",
+      "solution_steps": [
+        "Bazylea leży w przybliżeniu na 47,6°N, 7,6°E. Porównaj położenie z granicami pola."
+      ],
+      "geographic_explanation": "Bazylea leży w przybliżeniu na 47,6°N, 7,6°E. Porównaj położenie z granicami pola.",
+      "topic_ids": [
+        "geo.europe.coordinates"
+      ],
+      "required_skills": [
+        "Najpierw wybierz pas szerokości geograficznej, następnie przedział długości."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q9-155-122.png",
+          "pdf_page": 2,
+          "description": "Miasta Europy · 5°W–10°E, 40°N–55°N",
+          "bbox_pt": [
+            155,
+            122,
+            453,
+            405
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q09"
+    },
+    {
+      "id": "OG_052_II_P2_Q09_5",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 9,
+      "subpart_id": "5",
+      "pdf_page": 2,
+      "prompt": "Wiersz 3, kolumna 1",
+      "data": {
+        "options": [
+          "Barcelona",
+          "Bazylea",
+          "Berlin",
+          "Bilbao",
+          "Bolonia",
+          "Bonn",
+          "Brest",
+          "Bruksela",
+          "Budapeszt"
+        ]
+      },
+      "answer": "Bilbao",
+      "solution_steps": [
+        "Bilbao leży w przybliżeniu na 43,3°N, 2,9°W. Porównaj położenie z granicami pola."
+      ],
+      "geographic_explanation": "Bilbao leży w przybliżeniu na 43,3°N, 2,9°W. Porównaj położenie z granicami pola.",
+      "topic_ids": [
+        "geo.europe.coordinates"
+      ],
+      "required_skills": [
+        "Najpierw wybierz pas szerokości geograficznej, następnie przedział długości."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q9-155-122.png",
+          "pdf_page": 2,
+          "description": "Miasta Europy · 5°W–10°E, 40°N–55°N",
+          "bbox_pt": [
+            155,
+            122,
+            453,
+            405
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q09"
+    },
+    {
+      "id": "OG_052_II_P2_Q09_6",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 9,
+      "subpart_id": "6",
+      "pdf_page": 2,
+      "prompt": "Wiersz 3, kolumna 2",
+      "data": {
+        "options": [
+          "Barcelona",
+          "Bazylea",
+          "Berlin",
+          "Bilbao",
+          "Bolonia",
+          "Bonn",
+          "Brest",
+          "Bruksela",
+          "Budapeszt"
+        ]
+      },
+      "answer": "Barcelona",
+      "solution_steps": [
+        "Barcelona leży w przybliżeniu na 41,4°N, 2,2°E. Porównaj położenie z granicami pola."
+      ],
+      "geographic_explanation": "Barcelona leży w przybliżeniu na 41,4°N, 2,2°E. Porównaj położenie z granicami pola.",
+      "topic_ids": [
+        "geo.europe.coordinates"
+      ],
+      "required_skills": [
+        "Najpierw wybierz pas szerokości geograficznej, następnie przedział długości."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q9-155-122.png",
+          "pdf_page": 2,
+          "description": "Miasta Europy · 5°W–10°E, 40°N–55°N",
+          "bbox_pt": [
+            155,
+            122,
+            453,
+            405
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q09"
+    },
+    {
+      "id": "OG_052_II_P2_Q10_A",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 10,
+      "subpart_id": "A",
+      "pdf_page": 2,
+      "prompt": "Miasta",
+      "data": {
+        "options": [
+          "Ateny",
+          "Kijów",
+          "Lizbona",
+          "Londyn",
+          "Moskwa",
+          "Rzym"
+        ]
+      },
+      "answer": [
+        "Lizbona",
+        "Londyn"
+      ],
+      "solution_steps": [
+        "26°E odpowiada UTC+2, więc w Greenwich była 04:19. Londyn leży w strefie UTC, a Lizbona w modelowej strefie UTC−1. W Rzymie było już 05:19."
+      ],
+      "geographic_explanation": "26°E odpowiada UTC+2, więc w Greenwich była 04:19. Londyn leży w strefie UTC, a Lizbona w modelowej strefie UTC−1. W Rzymie było już 05:19.",
+      "topic_ids": [
+        "geo.world.zones"
+      ],
+      "required_skills": [
+        "Wyznacz południk środkowy najbliższy 26°E. Sprowadź godzinę trzęsienia do UTC."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q10"
+    },
+    {
+      "id": "OG_052_II_P2_Q10_B1",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 10,
+      "subpart_id": "B1",
+      "pdf_page": 2,
+      "prompt": "Godzina w Tokio",
+      "data": {
+        "answer_format": "exact_text",
+        "aliases": [
+          "13.19"
+        ]
+      },
+      "answer": "13:19",
+      "solution_steps": [
+        "Południk 135°E odpowiada UTC+9. Do 04:19 dodaj 9 godzin."
+      ],
+      "geographic_explanation": "Południk 135°E odpowiada UTC+9. Do 04:19 dodaj 9 godzin.",
+      "topic_ids": [
+        "geo.world.zones"
+      ],
+      "required_skills": [
+        "Wyznacz południk środkowy najbliższy 26°E. Sprowadź godzinę trzęsienia do UTC."
+      ],
+      "type": "otwarte",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q10"
+    },
+    {
+      "id": "OG_052_II_P2_Q10_B2",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 10,
+      "subpart_id": "B2",
+      "pdf_page": 2,
+      "prompt": "Godzina w Montevideo",
+      "data": {
+        "answer_format": "exact_text",
+        "aliases": [
+          "00:19",
+          "0.19",
+          "00.19"
+        ]
+      },
+      "answer": "0:19",
+      "solution_steps": [
+        "Południk 60°W odpowiada UTC−4. Od 04:19 odejmij 4 godziny."
+      ],
+      "geographic_explanation": "Południk 60°W odpowiada UTC−4. Od 04:19 odejmij 4 godziny.",
+      "topic_ids": [
+        "geo.world.zones"
+      ],
+      "required_skills": [
+        "Wyznacz południk środkowy najbliższy 26°E. Sprowadź godzinę trzęsienia do UTC."
+      ],
+      "type": "otwarte",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q10"
+    },
+    {
+      "id": "OG_052_II_P2_Q11_A",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 11,
+      "subpart_id": "A",
+      "pdf_page": 3,
+      "prompt": "Stolica A",
+      "data": {
+        "answer_format": "exact_text",
+        "aliases": [
+          "Zagreb"
+        ]
+      },
+      "answer": "Zagrzeb",
+      "solution_steps": [
+        "Zagrzeb leży na południe od Wiednia i na południowy zachód od Budapesztu."
+      ],
+      "geographic_explanation": "Zagrzeb leży na południe od Wiednia i na południowy zachód od Budapesztu.",
+      "topic_ids": [
+        "geo.europe.capitals"
+      ],
+      "required_skills": [
+        "Za punkt odniesienia przyjmij środek wykresu. Sprawdź co najmniej dwa podpisane miasta."
+      ],
+      "type": "otwarte",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q11-105-106.png",
+          "pdf_page": 3,
+          "description": "Położenie stolic A i B",
+          "bbox_pt": [
+            105,
+            106,
+            348,
+            293
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q11"
+    },
+    {
+      "id": "OG_052_II_P2_Q11_B",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 11,
+      "subpart_id": "B",
+      "pdf_page": 3,
+      "prompt": "Stolica B",
+      "data": {
+        "answer_format": "exact_text",
+        "aliases": [
+          "Ljubljana"
+        ]
+      },
+      "answer": "Lublana",
+      "solution_steps": [
+        "Ze stolicy Chorwacji do Lublany kierujemy się na zachód z niewielkim odchyleniem ku północy."
+      ],
+      "geographic_explanation": "Ze stolicy Chorwacji do Lublany kierujemy się na zachód z niewielkim odchyleniem ku północy.",
+      "topic_ids": [
+        "geo.europe.capitals"
+      ],
+      "required_skills": [
+        "Za punkt odniesienia przyjmij środek wykresu. Sprawdź co najmniej dwa podpisane miasta."
+      ],
+      "type": "otwarte",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q11-105-106.png",
+          "pdf_page": 3,
+          "description": "Położenie stolic A i B",
+          "bbox_pt": [
+            105,
+            106,
+            348,
+            293
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q11"
+    },
+    {
+      "id": "OG_052_II_P2_Q11_C",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 11,
+      "subpart_id": "C",
+      "pdf_page": 3,
+      "prompt": "Stolica C",
+      "data": {
+        "answer_format": "exact_text",
+        "aliases": [
+          "Rīga",
+          "Riga"
+        ]
+      },
+      "answer": "Ryga",
+      "solution_steps": [
+        "Położenie na południe od Helsinek i na północny wschód od Warszawy pasuje do Rygi."
+      ],
+      "geographic_explanation": "Położenie na południe od Helsinek i na północny wschód od Warszawy pasuje do Rygi.",
+      "topic_ids": [
+        "geo.europe.capitals"
+      ],
+      "required_skills": [
+        "Za punkt odniesienia przyjmij środek wykresu. Sprawdź co najmniej dwa podpisane miasta."
+      ],
+      "type": "otwarte",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q11-105-295.png",
+          "pdf_page": 3,
+          "description": "Położenie stolic C i D",
+          "bbox_pt": [
+            105,
+            295,
+            348,
+            480
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q11"
+    },
+    {
+      "id": "OG_052_II_P2_Q11_D",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 11,
+      "subpart_id": "D",
+      "pdf_page": 3,
+      "prompt": "Stolica D",
+      "data": {
+        "answer_format": "exact_text",
+        "aliases": [
+          "Vilnius"
+        ]
+      },
+      "answer": "Wilno",
+      "solution_steps": [
+        "Wilno leży na południowy wschód od Rygi, w odległości około 260 km."
+      ],
+      "geographic_explanation": "Wilno leży na południowy wschód od Rygi, w odległości około 260 km.",
+      "topic_ids": [
+        "geo.europe.capitals"
+      ],
+      "required_skills": [
+        "Za punkt odniesienia przyjmij środek wykresu. Sprawdź co najmniej dwa podpisane miasta."
+      ],
+      "type": "otwarte",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q11-105-295.png",
+          "pdf_page": 3,
+          "description": "Położenie stolic C i D",
+          "bbox_pt": [
+            105,
+            295,
+            348,
+            480
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q11"
+    },
+    {
+      "id": "OG_052_II_P2_Q11_E",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 11,
+      "subpart_id": "E",
+      "pdf_page": 3,
+      "prompt": "Stolica E",
+      "data": {
+        "answer_format": "exact_text",
+        "aliases": [
+          "Bruxelles",
+          "Brussel",
+          "Brüssel"
+        ]
+      },
+      "answer": "Bruksela",
+      "solution_steps": [
+        "Między Londynem, Paryżem i Pragą, na północny wschód od Paryża, leży Bruksela."
+      ],
+      "geographic_explanation": "Między Londynem, Paryżem i Pragą, na północny wschód od Paryża, leży Bruksela.",
+      "topic_ids": [
+        "geo.europe.capitals"
+      ],
+      "required_skills": [
+        "Za punkt odniesienia przyjmij środek wykresu. Sprawdź co najmniej dwa podpisane miasta."
+      ],
+      "type": "otwarte",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q11-105-483.png",
+          "pdf_page": 3,
+          "description": "Położenie stolic E i F",
+          "bbox_pt": [
+            105,
+            483,
+            348,
+            737
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q11"
+    },
+    {
+      "id": "OG_052_II_P2_Q11_F",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 11,
+      "subpart_id": "F",
+      "pdf_page": 3,
+      "prompt": "Stolica F",
+      "data": {
+        "answer_format": "exact_text",
+        "aliases": [
+          "Luxembourg",
+          "Luxemburg",
+          "Lëtzebuerg"
+        ]
+      },
+      "answer": "Luksemburg",
+      "solution_steps": [
+        "Luksemburg leży około 190 km na południowy wschód od Brukseli."
+      ],
+      "geographic_explanation": "Luksemburg leży około 190 km na południowy wschód od Brukseli.",
+      "topic_ids": [
+        "geo.europe.capitals"
+      ],
+      "required_skills": [
+        "Za punkt odniesienia przyjmij środek wykresu. Sprawdź co najmniej dwa podpisane miasta."
+      ],
+      "type": "otwarte",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q11-105-483.png",
+          "pdf_page": 3,
+          "description": "Położenie stolic E i F",
+          "bbox_pt": [
+            105,
+            483,
+            348,
+            737
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q11"
+    },
+    {
+      "id": "OG_052_II_P2_Q12_A",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 12,
+      "subpart_id": "A",
+      "pdf_page": 4,
+      "prompt": "Sekwencja od góry",
+      "data": {
+        "options": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "answer": 4,
+      "solution_steps": [
+        "Zakres pływów maleje od wartości syzygijnych do kwadraturowych, po czym rośnie. Klucz wskazuje wiersz 4 z przejściem od pełni do ostatniej kwadry."
+      ],
+      "geographic_explanation": "Zakres pływów maleje od wartości syzygijnych do kwadraturowych, po czym rośnie. Klucz wskazuje wiersz 4 z przejściem od pełni do ostatniej kwadry.",
+      "topic_ids": [
+        "geo.ocean.tides"
+      ],
+      "required_skills": [
+        "Porównaj różnice między kolejnymi maksimami i minimami. Sprawdź, czy jasna część tarczy rośnie."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q12-66-124.png",
+          "pdf_page": 4,
+          "description": "Poziom morza we Francji · tide-forecast.com",
+          "bbox_pt": [
+            66,
+            124,
+            529,
+            392
+          ]
+        },
+        {
+          "path": "illustrations/q12-67-446.png",
+          "pdf_page": 4,
+          "description": "Fazy Księżyca od 7 do 16 XI",
+          "bbox_pt": [
+            67,
+            446,
+            530,
+            571
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q12"
+    },
+    {
+      "id": "OG_052_II_P2_Q12_B1",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 12,
+      "subpart_id": "B1",
+      "pdf_page": 4,
+      "prompt": "Luka 1 · korzystne / niekorzystne",
+      "data": {
+        "options": [
+          "korzystne",
+          "niekorzystne"
+        ]
+      },
+      "answer": "niekorzystne",
+      "solution_steps": [
+        "Wymiana wód Bałtyku z oceanem przez wąskie cieśniny ogranicza pływy."
+      ],
+      "geographic_explanation": "Wymiana wód Bałtyku z oceanem przez wąskie cieśniny ogranicza pływy.",
+      "topic_ids": [
+        "geo.ocean.power"
+      ],
+      "required_skills": [
+        "Odszukaj lejkowate ujście na wybrzeżu Bretanii. Porównaj zakres pływów z Bałtykiem."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q12-66-124.png",
+          "pdf_page": 4,
+          "description": "Poziom morza we Francji · tide-forecast.com",
+          "bbox_pt": [
+            66,
+            124,
+            529,
+            392
+          ]
+        },
+        {
+          "path": "illustrations/q12-67-446.png",
+          "pdf_page": 4,
+          "description": "Fazy Księżyca od 7 do 16 XI",
+          "bbox_pt": [
+            67,
+            446,
+            530,
+            571
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q12"
+    },
+    {
+      "id": "OG_052_II_P2_Q12_B2",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 12,
+      "subpart_id": "B2",
+      "pdf_page": 4,
+      "prompt": "Luka 2 · deltę / estuarium",
+      "data": {
+        "options": [
+          "deltę",
+          "estuarium"
+        ]
+      },
+      "answer": "estuarium",
+      "solution_steps": [
+        "Lejkowate ujście umożliwiło odgrodzenie zbiornika zaporą."
+      ],
+      "geographic_explanation": "Lejkowate ujście umożliwiło odgrodzenie zbiornika zaporą.",
+      "topic_ids": [
+        "geo.ocean.power"
+      ],
+      "required_skills": [
+        "Odszukaj lejkowate ujście na wybrzeżu Bretanii. Porównaj zakres pływów z Bałtykiem."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q12-66-124.png",
+          "pdf_page": 4,
+          "description": "Poziom morza we Francji · tide-forecast.com",
+          "bbox_pt": [
+            66,
+            124,
+            529,
+            392
+          ]
+        },
+        {
+          "path": "illustrations/q12-67-446.png",
+          "pdf_page": 4,
+          "description": "Fazy Księżyca od 7 do 16 XI",
+          "bbox_pt": [
+            67,
+            446,
+            530,
+            571
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q12"
+    },
+    {
+      "id": "OG_052_II_P2_Q12_B3",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 12,
+      "subpart_id": "B3",
+      "pdf_page": 4,
+      "prompt": "Luka 3 · Rance / Rodan",
+      "data": {
+        "options": [
+          "Rance",
+          "Rodan"
+        ]
+      },
+      "answer": "Rance",
+      "solution_steps": [
+        "Elektrownia wykorzystuje ujście rzeki Rance w Bretanii."
+      ],
+      "geographic_explanation": "Elektrownia wykorzystuje ujście rzeki Rance w Bretanii.",
+      "topic_ids": [
+        "geo.ocean.power"
+      ],
+      "required_skills": [
+        "Odszukaj lejkowate ujście na wybrzeżu Bretanii. Porównaj zakres pływów z Bałtykiem."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q12-66-124.png",
+          "pdf_page": 4,
+          "description": "Poziom morza we Francji · tide-forecast.com",
+          "bbox_pt": [
+            66,
+            124,
+            529,
+            392
+          ]
+        },
+        {
+          "path": "illustrations/q12-67-446.png",
+          "pdf_page": 4,
+          "description": "Fazy Księżyca od 7 do 16 XI",
+          "bbox_pt": [
+            67,
+            446,
+            530,
+            571
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q12"
+    },
+    {
+      "id": "OG_052_II_P2_Q12_B4",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 12,
+      "subpart_id": "B4",
+      "pdf_page": 4,
+      "prompt": "Luka 4 · IJsselmeer / La Manche",
+      "data": {
+        "options": [
+          "IJsselmeer",
+          "La Manche"
+        ]
+      },
+      "answer": "La Manche",
+      "solution_steps": [
+        "Rance uchodzi do kanału La Manche."
+      ],
+      "geographic_explanation": "Rance uchodzi do kanału La Manche.",
+      "topic_ids": [
+        "geo.ocean.power"
+      ],
+      "required_skills": [
+        "Odszukaj lejkowate ujście na wybrzeżu Bretanii. Porównaj zakres pływów z Bałtykiem."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q12-66-124.png",
+          "pdf_page": 4,
+          "description": "Poziom morza we Francji · tide-forecast.com",
+          "bbox_pt": [
+            66,
+            124,
+            529,
+            392
+          ]
+        },
+        {
+          "path": "illustrations/q12-67-446.png",
+          "pdf_page": 4,
+          "description": "Fazy Księżyca od 7 do 16 XI",
+          "bbox_pt": [
+            67,
+            446,
+            530,
+            571
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q12"
+    },
+    {
+      "id": "OG_052_II_P2_Q12_B5",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 12,
+      "subpart_id": "B5",
+      "pdf_page": 4,
+      "prompt": "Luka 5 · Saint-Malo / Saint-Tropez",
+      "data": {
+        "options": [
+          "Saint-Malo",
+          "Saint-Tropez"
+        ]
+      },
+      "answer": "Saint-Malo",
+      "solution_steps": [
+        "Saint-Malo leży nad ujściem Rance. Saint-Tropez znajduje się na wybrzeżu Morza Śródziemnego."
+      ],
+      "geographic_explanation": "Saint-Malo leży nad ujściem Rance. Saint-Tropez znajduje się na wybrzeżu Morza Śródziemnego.",
+      "topic_ids": [
+        "geo.ocean.power"
+      ],
+      "required_skills": [
+        "Odszukaj lejkowate ujście na wybrzeżu Bretanii. Porównaj zakres pływów z Bałtykiem."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q12-66-124.png",
+          "pdf_page": 4,
+          "description": "Poziom morza we Francji · tide-forecast.com",
+          "bbox_pt": [
+            66,
+            124,
+            529,
+            392
+          ]
+        },
+        {
+          "path": "illustrations/q12-67-446.png",
+          "pdf_page": 4,
+          "description": "Fazy Księżyca od 7 do 16 XI",
+          "bbox_pt": [
+            67,
+            446,
+            530,
+            571
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q12"
+    },
+    {
+      "id": "OG_052_II_P2_Q12_B6",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 12,
+      "subpart_id": "B6",
+      "pdf_page": 4,
+      "prompt": "Luka 6 · dwa / cztery",
+      "data": {
+        "options": [
+          "dwa",
+          "cztery"
+        ]
+      },
+      "answer": "cztery",
+      "solution_steps": [
+        "W pobliżu 14 XI różnica między około 9 m a 5 m wynosi 4 m."
+      ],
+      "geographic_explanation": "W pobliżu 14 XI różnica między około 9 m a 5 m wynosi 4 m.",
+      "topic_ids": [
+        "geo.ocean.power"
+      ],
+      "required_skills": [
+        "Odszukaj lejkowate ujście na wybrzeżu Bretanii. Porównaj zakres pływów z Bałtykiem."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q12-66-124.png",
+          "pdf_page": 4,
+          "description": "Poziom morza we Francji · tide-forecast.com",
+          "bbox_pt": [
+            66,
+            124,
+            529,
+            392
+          ]
+        },
+        {
+          "path": "illustrations/q12-67-446.png",
+          "pdf_page": 4,
+          "description": "Fazy Księżyca od 7 do 16 XI",
+          "bbox_pt": [
+            67,
+            446,
+            530,
+            571
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q12"
+    },
+    {
+      "id": "OG_052_II_P2_Q12_B7",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 12,
+      "subpart_id": "B7",
+      "pdf_page": 4,
+      "prompt": "Luka 7 · częściej / rzadziej",
+      "data": {
+        "options": [
+          "częściej",
+          "rzadziej"
+        ]
+      },
+      "answer": "rzadziej",
+      "solution_steps": [
+        "Dwa przypływy na dobę księżycową dzieli średnio około 12 godzin i 25 minut."
+      ],
+      "geographic_explanation": "Dwa przypływy na dobę księżycową dzieli średnio około 12 godzin i 25 minut.",
+      "topic_ids": [
+        "geo.ocean.power"
+      ],
+      "required_skills": [
+        "Odszukaj lejkowate ujście na wybrzeżu Bretanii. Porównaj zakres pływów z Bałtykiem."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q12-66-124.png",
+          "pdf_page": 4,
+          "description": "Poziom morza we Francji · tide-forecast.com",
+          "bbox_pt": [
+            66,
+            124,
+            529,
+            392
+          ]
+        },
+        {
+          "path": "illustrations/q12-67-446.png",
+          "pdf_page": 4,
+          "description": "Fazy Księżyca od 7 do 16 XI",
+          "bbox_pt": [
+            67,
+            446,
+            530,
+            571
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q12"
+    },
+    {
+      "id": "OG_052_II_P2_Q12_B8",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 12,
+      "subpart_id": "B8",
+      "pdf_page": 4,
+      "prompt": "Luka 8 · kwadraturowych / syzygijnych",
+      "data": {
+        "options": [
+          "kwadraturowych",
+          "syzygijnych"
+        ]
+      },
+      "answer": "syzygijnych",
+      "solution_steps": [
+        "W czasie pełni i nowiu działanie pływowe obu ciał niebieskich się wzmacnia."
+      ],
+      "geographic_explanation": "W czasie pełni i nowiu działanie pływowe obu ciał niebieskich się wzmacnia.",
+      "topic_ids": [
+        "geo.ocean.power"
+      ],
+      "required_skills": [
+        "Odszukaj lejkowate ujście na wybrzeżu Bretanii. Porównaj zakres pływów z Bałtykiem."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q12-66-124.png",
+          "pdf_page": 4,
+          "description": "Poziom morza we Francji · tide-forecast.com",
+          "bbox_pt": [
+            66,
+            124,
+            529,
+            392
+          ]
+        },
+        {
+          "path": "illustrations/q12-67-446.png",
+          "pdf_page": 4,
+          "description": "Fazy Księżyca od 7 do 16 XI",
+          "bbox_pt": [
+            67,
+            446,
+            530,
+            571
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q12"
+    },
+    {
+      "id": "OG_052_II_P2_Q13_A1",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 13,
+      "subpart_id": "A1",
+      "pdf_page": 5,
+      "prompt": "Mapa 1 od lewej",
+      "data": {
+        "options": [
+          "N",
+          "S",
+          "E",
+          "W"
+        ]
+      },
+      "answer": "N",
+      "solution_steps": [
+        "Na mapie Afryki rozpoznaj jeziora wschodnioafrykańskie i dorzecze Konga. Strzałka biegnie ku północy."
+      ],
+      "geographic_explanation": "Na mapie Afryki rozpoznaj jeziora wschodnioafrykańskie i dorzecze Konga. Strzałka biegnie ku północy.",
+      "topic_ids": [
+        "geo.cartography.orientation"
+      ],
+      "required_skills": [
+        "Rozpoznaj zarys Wielkich Jezior i ujścia wielkich rzek. Obróć w myślach każdą mapę osobno."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 4,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q13-69-95.png",
+          "pdf_page": 5,
+          "description": "Mapy w jednakowej skali · każda ramka ma ok. 5,1 cm szerokości w PDF",
+          "bbox_pt": [
+            69,
+            95,
+            526,
+            241
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q13"
+    },
+    {
+      "id": "OG_052_II_P2_Q13_A2",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 13,
+      "subpart_id": "A2",
+      "pdf_page": 5,
+      "prompt": "Mapa 2 od lewej",
+      "data": {
+        "options": [
+          "N",
+          "S",
+          "E",
+          "W"
+        ]
+      },
+      "answer": "E",
+      "solution_steps": [
+        "Na mapie Ameryki Południowej strzałka jest skierowana na wschód. Rozpoznaj ujście La Platy i dorzecze Parany."
+      ],
+      "geographic_explanation": "Na mapie Ameryki Południowej strzałka jest skierowana na wschód. Rozpoznaj ujście La Platy i dorzecze Parany.",
+      "topic_ids": [
+        "geo.cartography.orientation"
+      ],
+      "required_skills": [
+        "Rozpoznaj zarys Wielkich Jezior i ujścia wielkich rzek. Obróć w myślach każdą mapę osobno."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 4,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q13-69-95.png",
+          "pdf_page": 5,
+          "description": "Mapy w jednakowej skali · każda ramka ma ok. 5,1 cm szerokości w PDF",
+          "bbox_pt": [
+            69,
+            95,
+            526,
+            241
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q13"
+    },
+    {
+      "id": "OG_052_II_P2_Q13_A3",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 13,
+      "subpart_id": "A3",
+      "pdf_page": 5,
+      "prompt": "Mapa 3 od lewej",
+      "data": {
+        "options": [
+          "N",
+          "S",
+          "E",
+          "W"
+        ]
+      },
+      "answer": "S",
+      "solution_steps": [
+        "Po obróceniu mapy Wielkich Jezior do typowego położenia strzałka wskazuje południe."
+      ],
+      "geographic_explanation": "Po obróceniu mapy Wielkich Jezior do typowego położenia strzałka wskazuje południe.",
+      "topic_ids": [
+        "geo.cartography.orientation"
+      ],
+      "required_skills": [
+        "Rozpoznaj zarys Wielkich Jezior i ujścia wielkich rzek. Obróć w myślach każdą mapę osobno."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 4,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q13-69-95.png",
+          "pdf_page": 5,
+          "description": "Mapy w jednakowej skali · każda ramka ma ok. 5,1 cm szerokości w PDF",
+          "bbox_pt": [
+            69,
+            95,
+            526,
+            241
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q13"
+    },
+    {
+      "id": "OG_052_II_P2_Q13_B",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 13,
+      "subpart_id": "B",
+      "pdf_page": 5,
+      "prompt": "Skala map",
+      "data": {
+        "options": [
+          "1:1 000 000",
+          "1:2 500 000",
+          "1:5 000 000",
+          "1:12 000 000",
+          "1:45 000 000"
+        ]
+      },
+      "answer": "1:45 000 000",
+      "solution_steps": [
+        "Szerokość ramki w oryginale wynosi około 5 cm i obejmuje ponad 2000 km. W skali 1:45 000 000 jeden centymetr odpowiada 450 km."
+      ],
+      "geographic_explanation": "Szerokość ramki w oryginale wynosi około 5 cm i obejmuje ponad 2000 km. W skali 1:45 000 000 jeden centymetr odpowiada 450 km.",
+      "topic_ids": [
+        "geo.cartography.orientation"
+      ],
+      "required_skills": [
+        "Rozpoznaj zarys Wielkich Jezior i ujścia wielkich rzek. Obróć w myślach każdą mapę osobno."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 4,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q13-69-95.png",
+          "pdf_page": 5,
+          "description": "Mapy w jednakowej skali · każda ramka ma ok. 5,1 cm szerokości w PDF",
+          "bbox_pt": [
+            69,
+            95,
+            526,
+            241
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q13"
+    },
+    {
+      "id": "OG_052_II_P2_Q13_C1",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 13,
+      "subpart_id": "C1",
+      "pdf_page": 5,
+      "prompt": "Akwen słodkowodny oznaczono literą",
+      "data": {
+        "options": [
+          "X",
+          "Y",
+          "Z"
+        ]
+      },
+      "answer": "X",
+      "solution_steps": [
+        "X to Jezioro Wiktorii we wschodniej Afryce. Należy do systemu Nilu i zawiera wodę słodką."
+      ],
+      "geographic_explanation": "X to Jezioro Wiktorii we wschodniej Afryce. Należy do systemu Nilu i zawiera wodę słodką.",
+      "topic_ids": [
+        "geo.cartography.orientation"
+      ],
+      "required_skills": [
+        "Rozpoznaj zarys Wielkich Jezior i ujścia wielkich rzek. Obróć w myślach każdą mapę osobno."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 4,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q13-69-95.png",
+          "pdf_page": 5,
+          "description": "Mapy w jednakowej skali · każda ramka ma ok. 5,1 cm szerokości w PDF",
+          "bbox_pt": [
+            69,
+            95,
+            526,
+            241
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q13"
+    },
+    {
+      "id": "OG_052_II_P2_Q13_C2",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 13,
+      "subpart_id": "C2",
+      "pdf_page": 5,
+      "prompt": "Akwen o średnim zasoleniu od 20 do 30‰ oznaczono literą",
+      "data": {
+        "options": [
+          "X",
+          "Y",
+          "Z"
+        ]
+      },
+      "answer": "Z",
+      "solution_steps": [
+        "Z to Zatoka Hudsona. Dopływ wód rzecznych i topnienie lodu obniżają jej zasolenie względem otwartego oceanu."
+      ],
+      "geographic_explanation": "Z to Zatoka Hudsona. Dopływ wód rzecznych i topnienie lodu obniżają jej zasolenie względem otwartego oceanu.",
+      "topic_ids": [
+        "geo.cartography.orientation"
+      ],
+      "required_skills": [
+        "Rozpoznaj zarys Wielkich Jezior i ujścia wielkich rzek. Obróć w myślach każdą mapę osobno."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 4,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q13-69-95.png",
+          "pdf_page": 5,
+          "description": "Mapy w jednakowej skali · każda ramka ma ok. 5,1 cm szerokości w PDF",
+          "bbox_pt": [
+            69,
+            95,
+            526,
+            241
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q13"
+    },
+    {
+      "id": "OG_052_II_P2_Q13_D1b",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 13,
+      "subpart_id": "D1b",
+      "pdf_page": 5,
+      "prompt": "Położenie 1",
+      "data": {
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ]
+      },
+      "answer": "F",
+      "solution_steps": [
+        "Niagara leży na granicy kanadyjsko-amerykańskiej między jeziorami Erie i Ontario. Na trzeciej mapie oznaczono ją literą F."
+      ],
+      "geographic_explanation": "Niagara leży na granicy kanadyjsko-amerykańskiej między jeziorami Erie i Ontario. Na trzeciej mapie oznaczono ją literą F.",
+      "topic_ids": [
+        "geo.world.waterfalls"
+      ],
+      "required_skills": [
+        "Połącz wskazówkę geologiczną z rzeką i parą państw leżących na obu brzegach."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q13-69-95.png",
+          "pdf_page": 5,
+          "description": "Mapy w jednakowej skali · każda ramka ma ok. 5,1 cm szerokości w PDF",
+          "bbox_pt": [
+            69,
+            95,
+            526,
+            241
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q13"
+    },
+    {
+      "id": "OG_052_II_P2_Q13_D1c",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 13,
+      "subpart_id": "D1c",
+      "pdf_page": 5,
+      "prompt": "Państwa przy Niagarze",
+      "data": {
+        "pair": true,
+        "prefill": "",
+        "equivalents": {
+          "usa": "Stany Zjednoczone",
+          "stany zjednoczone ameryki": "Stany Zjednoczone",
+          "stany zjednoczone (usa)": "Stany Zjednoczone"
+        },
+        "answer_format": "exact_text"
+      },
+      "answer": [
+        "Kanada",
+        "Stany Zjednoczone"
+      ],
+      "solution_steps": [
+        "Niagara leży na granicy kanadyjsko-amerykańskiej między jeziorami Erie i Ontario. Na trzeciej mapie oznaczono ją literą F."
+      ],
+      "geographic_explanation": "Niagara leży na granicy kanadyjsko-amerykańskiej między jeziorami Erie i Ontario. Na trzeciej mapie oznaczono ją literą F.",
+      "topic_ids": [
+        "geo.world.waterfalls"
+      ],
+      "required_skills": [
+        "Połącz wskazówkę geologiczną z rzeką i parą państw leżących na obu brzegach."
+      ],
+      "type": "otwarte",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q13-69-95.png",
+          "pdf_page": 5,
+          "description": "Mapy w jednakowej skali · każda ramka ma ok. 5,1 cm szerokości w PDF",
+          "bbox_pt": [
+            69,
+            95,
+            526,
+            241
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q13"
+    },
+    {
+      "id": "OG_052_II_P2_Q13_D2a",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 13,
+      "subpart_id": "D2a",
+      "pdf_page": 5,
+      "prompt": "Wodospad 2",
+      "data": {
+        "options": [
+          "Iguaçu",
+          "Stanleya",
+          "Wiktorii"
+        ]
+      },
+      "answer": "Iguaçu",
+      "solution_steps": [
+        "Wodospady Iguaçu leżą między Argentyną i Brazylią, w pobliżu ujścia Iguaçu do Parany. Na drugiej mapie to punkt C."
+      ],
+      "geographic_explanation": "Wodospady Iguaçu leżą między Argentyną i Brazylią, w pobliżu ujścia Iguaçu do Parany. Na drugiej mapie to punkt C.",
+      "topic_ids": [
+        "geo.world.waterfalls"
+      ],
+      "required_skills": [
+        "Połącz wskazówkę geologiczną z rzeką i parą państw leżących na obu brzegach."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q13-69-95.png",
+          "pdf_page": 5,
+          "description": "Mapy w jednakowej skali · każda ramka ma ok. 5,1 cm szerokości w PDF",
+          "bbox_pt": [
+            69,
+            95,
+            526,
+            241
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q13"
+    },
+    {
+      "id": "OG_052_II_P2_Q13_D2b",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 13,
+      "subpart_id": "D2b",
+      "pdf_page": 5,
+      "prompt": "Położenie 2",
+      "data": {
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ]
+      },
+      "answer": "C",
+      "solution_steps": [
+        "Wodospady Iguaçu leżą między Argentyną i Brazylią, w pobliżu ujścia Iguaçu do Parany. Na drugiej mapie to punkt C."
+      ],
+      "geographic_explanation": "Wodospady Iguaçu leżą między Argentyną i Brazylią, w pobliżu ujścia Iguaçu do Parany. Na drugiej mapie to punkt C.",
+      "topic_ids": [
+        "geo.world.waterfalls"
+      ],
+      "required_skills": [
+        "Połącz wskazówkę geologiczną z rzeką i parą państw leżących na obu brzegach."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q13-69-95.png",
+          "pdf_page": 5,
+          "description": "Mapy w jednakowej skali · każda ramka ma ok. 5,1 cm szerokości w PDF",
+          "bbox_pt": [
+            69,
+            95,
+            526,
+            241
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q13"
+    },
+    {
+      "id": "OG_052_II_P2_Q13_D2c",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 13,
+      "subpart_id": "D2c",
+      "pdf_page": 5,
+      "prompt": "Drugie państwo przy Iguaçu",
+      "data": {
+        "pair": false,
+        "prefill": "Argentyna",
+        "equivalents": {},
+        "answer_format": "exact_text"
+      },
+      "answer": "Brazylia",
+      "solution_steps": [
+        "Wodospady Iguaçu leżą między Argentyną i Brazylią, w pobliżu ujścia Iguaçu do Parany. Na drugiej mapie to punkt C."
+      ],
+      "geographic_explanation": "Wodospady Iguaçu leżą między Argentyną i Brazylią, w pobliżu ujścia Iguaçu do Parany. Na drugiej mapie to punkt C.",
+      "topic_ids": [
+        "geo.world.waterfalls"
+      ],
+      "required_skills": [
+        "Połącz wskazówkę geologiczną z rzeką i parą państw leżących na obu brzegach."
+      ],
+      "type": "otwarte",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q13-69-95.png",
+          "pdf_page": 5,
+          "description": "Mapy w jednakowej skali · każda ramka ma ok. 5,1 cm szerokości w PDF",
+          "bbox_pt": [
+            69,
+            95,
+            526,
+            241
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q13"
+    },
+    {
+      "id": "OG_052_II_P2_Q13_D3a",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 13,
+      "subpart_id": "D3a",
+      "pdf_page": 5,
+      "prompt": "Wodospad 3",
+      "data": {
+        "options": [
+          "Iguaçu",
+          "Stanleya",
+          "Wiktorii"
+        ]
+      },
+      "answer": "Wiktorii",
+      "solution_steps": [
+        "Zambezi płynie tu na granicy Zambii i Zimbabwe. System szczelin w bazaltach warunkuje układ Wodospadów Wiktorii. Na pierwszej mapie to B."
+      ],
+      "geographic_explanation": "Zambezi płynie tu na granicy Zambii i Zimbabwe. System szczelin w bazaltach warunkuje układ Wodospadów Wiktorii. Na pierwszej mapie to B.",
+      "topic_ids": [
+        "geo.world.waterfalls"
+      ],
+      "required_skills": [
+        "Połącz wskazówkę geologiczną z rzeką i parą państw leżących na obu brzegach."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q13-69-95.png",
+          "pdf_page": 5,
+          "description": "Mapy w jednakowej skali · każda ramka ma ok. 5,1 cm szerokości w PDF",
+          "bbox_pt": [
+            69,
+            95,
+            526,
+            241
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q13"
+    },
+    {
+      "id": "OG_052_II_P2_Q13_D3b",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 13,
+      "subpart_id": "D3b",
+      "pdf_page": 5,
+      "prompt": "Położenie 3",
+      "data": {
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ]
+      },
+      "answer": "B",
+      "solution_steps": [
+        "Zambezi płynie tu na granicy Zambii i Zimbabwe. System szczelin w bazaltach warunkuje układ Wodospadów Wiktorii. Na pierwszej mapie to B."
+      ],
+      "geographic_explanation": "Zambezi płynie tu na granicy Zambii i Zimbabwe. System szczelin w bazaltach warunkuje układ Wodospadów Wiktorii. Na pierwszej mapie to B.",
+      "topic_ids": [
+        "geo.world.waterfalls"
+      ],
+      "required_skills": [
+        "Połącz wskazówkę geologiczną z rzeką i parą państw leżących na obu brzegach."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q13-69-95.png",
+          "pdf_page": 5,
+          "description": "Mapy w jednakowej skali · każda ramka ma ok. 5,1 cm szerokości w PDF",
+          "bbox_pt": [
+            69,
+            95,
+            526,
+            241
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q13"
+    },
+    {
+      "id": "OG_052_II_P2_Q14_1",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 14,
+      "subpart_id": "1",
+      "pdf_page": 6,
+      "prompt": "Nazwa obiektu",
+      "data": {
+        "options": [
+          "Dziki Wodospad",
+          "Kamieńczyk",
+          "Raczkową Siklawę",
+          "Wodogrzmoty Mickiewicza"
+        ]
+      },
+      "answer": "Dziki Wodospad",
+      "solution_steps": [
+        "Dziki Wodospad powstał na zaporze przeciwrumoszowej na Łomnicy w Karpaczu."
+      ],
+      "geographic_explanation": "Dziki Wodospad powstał na zaporze przeciwrumoszowej na Łomnicy w Karpaczu.",
+      "topic_ids": [
+        "geo.poland.debris"
+      ],
+      "required_skills": [
+        "Porównaj regularny próg ze skalnym wodospadem. Ustal, w której części Polski leży dolina Łomnicy."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q14-68-125.png",
+          "pdf_page": 6,
+          "description": "Zapora przeciwrumoszowa",
+          "bbox_pt": [
+            68,
+            125,
+            241,
+            257
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q14"
+    },
+    {
+      "id": "OG_052_II_P2_Q14_2",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 14,
+      "subpart_id": "2",
+      "pdf_page": 6,
+      "prompt": "Położenie na mapie",
+      "data": {
+        "options": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "answer": 1,
+      "solution_steps": [
+        "Karpacz leży we wschodniej części Karkonoszy. Na mapie Karkonosze leżą przy granicy z Czechami w zachodniej części Sudetów."
+      ],
+      "geographic_explanation": "Karpacz leży we wschodniej części Karkonoszy. Na mapie Karkonosze leżą przy granicy z Czechami w zachodniej części Sudetów.",
+      "topic_ids": [
+        "geo.poland.debris"
+      ],
+      "required_skills": [
+        "Porównaj regularny próg ze skalnym wodospadem. Ustal, w której części Polski leży dolina Łomnicy."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q14-274-125.png",
+          "pdf_page": 6,
+          "description": "Lokalizacje 1–4 w południowej Polsce",
+          "bbox_pt": [
+            274,
+            125,
+            529,
+            256
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q14"
+    },
+    {
+      "id": "OG_052_II_P2_Q15_A1",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 15,
+      "subpart_id": "A1",
+      "pdf_page": 6,
+      "prompt": "Miasto 1",
+      "data": {
+        "answer_format": "exact_text"
+      },
+      "answer": "Katowice",
+      "solution_steps": [
+        "Po lewej widać charakterystyczną, spłaszczoną bryłę katowickiego Spodka."
+      ],
+      "geographic_explanation": "Po lewej widać charakterystyczną, spłaszczoną bryłę katowickiego Spodka.",
+      "topic_ids": [
+        "geo.poland.landmarks"
+      ],
+      "required_skills": [
+        "Odszukaj wyróżniający się kształt hali, kościoła, spichlerza lub budynku portowego."
+      ],
+      "type": "otwarte",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q15-77-438.png",
+          "pdf_page": 6,
+          "description": "Panorama 1",
+          "bbox_pt": [
+            77,
+            438,
+            304,
+            501
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q15"
+    },
+    {
+      "id": "OG_052_II_P2_Q15_A2",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 15,
+      "subpart_id": "A2",
+      "pdf_page": 6,
+      "prompt": "Miasto 2",
+      "data": {
+        "answer_format": "exact_text"
+      },
+      "answer": "Bydgoszcz",
+      "solution_steps": [
+        "Zwróć uwagę na spichlerze nad Brdą i zaokrąglone fasady współczesnych budynków."
+      ],
+      "geographic_explanation": "Zwróć uwagę na spichlerze nad Brdą i zaokrąglone fasady współczesnych budynków.",
+      "topic_ids": [
+        "geo.poland.landmarks"
+      ],
+      "required_skills": [
+        "Odszukaj wyróżniający się kształt hali, kościoła, spichlerza lub budynku portowego."
+      ],
+      "type": "otwarte",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q15-311-438.png",
+          "pdf_page": 6,
+          "description": "Panorama 2",
+          "bbox_pt": [
+            311,
+            438,
+            529,
+            501
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q15"
+    },
+    {
+      "id": "OG_052_II_P2_Q15_A3",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 15,
+      "subpart_id": "A3",
+      "pdf_page": 6,
+      "prompt": "Miasto 3",
+      "data": {
+        "answer_format": "exact_text"
+      },
+      "answer": "Gdańsk",
+      "solution_steps": [
+        "W panoramie widać m.in. Żuraw nad Motławą i masywną sylwetkę bazyliki Mariackiej."
+      ],
+      "geographic_explanation": "W panoramie widać m.in. Żuraw nad Motławą i masywną sylwetkę bazyliki Mariackiej.",
+      "topic_ids": [
+        "geo.poland.landmarks"
+      ],
+      "required_skills": [
+        "Odszukaj wyróżniający się kształt hali, kościoła, spichlerza lub budynku portowego."
+      ],
+      "type": "otwarte",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q15-77-524.png",
+          "pdf_page": 6,
+          "description": "Panorama 3",
+          "bbox_pt": [
+            77,
+            524,
+            304,
+            584
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q15"
+    },
+    {
+      "id": "OG_052_II_P2_Q15_A4",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 15,
+      "subpart_id": "A4",
+      "pdf_page": 6,
+      "prompt": "Miasto 4",
+      "data": {
+        "answer_format": "exact_text"
+      },
+      "answer": "Poznań",
+      "solution_steps": [
+        "Rozpoznaj wieżę renesansowego ratusza i zabudowę Starego Rynku."
+      ],
+      "geographic_explanation": "Rozpoznaj wieżę renesansowego ratusza i zabudowę Starego Rynku.",
+      "topic_ids": [
+        "geo.poland.landmarks"
+      ],
+      "required_skills": [
+        "Odszukaj wyróżniający się kształt hali, kościoła, spichlerza lub budynku portowego."
+      ],
+      "type": "otwarte",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q15-311-524.png",
+          "pdf_page": 6,
+          "description": "Panorama 4",
+          "bbox_pt": [
+            311,
+            524,
+            529,
+            584
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q15"
+    },
+    {
+      "id": "OG_052_II_P2_Q15_B",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 2,
+      "question_number": 15,
+      "subpart_id": "B",
+      "pdf_page": 6,
+      "prompt": "Wyróżnienie miast",
+      "data": {
+        "options": [
+          "Europejską Nagrodą Przestrzeni Publicznych (European Prize for Urban Public Space)",
+          "tytułem Europejskiej Stolicy Kultury (European Capital of Culture)",
+          "tytułem Miasta Kreatywnego UNESCO w dziedzinie designu (Design City, UNESCO)",
+          "tytułem Miasta Przyjaznego Dzieciom UNICEF (Child-Friendly City, UNICEF)"
+        ]
+      },
+      "answer": "tytułem Europejskiej Stolicy Kultury (European Capital of Culture)",
+      "solution_steps": [
+        "Europejska Stolica Kultury to inicjatywa Unii Europejskiej. Kraków nosił ten tytuł w 2000 r., Wrocław w 2016 r., a Lublin wybrano na rok 2029."
+      ],
+      "geographic_explanation": "Europejska Stolica Kultury to inicjatywa Unii Europejskiej. Kraków nosił ten tytuł w 2000 r., Wrocław w 2016 r., a Lublin wybrano na rok 2029.",
+      "topic_ids": [
+        "geo.poland.landmarks"
+      ],
+      "required_skills": [
+        "Odszukaj wyróżniający się kształt hali, kościoła, spichlerza lub budynku portowego."
+      ],
+      "type": "dopasowanie",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/q15-311-524.png",
+          "pdf_page": 6,
+          "description": "Panorama 4",
+          "bbox_pt": [
+            311,
+            524,
+            529,
+            584
+          ]
+        }
+      ],
+      "explanation_provenance": "Opracowanie autorskie na podstawie klucza OG, bez niezależnej weryfikacji.",
+      "parent_id": "OG_052_II_P2_Q15"
+    }
+  ],
+  "edition_id": "OG_052",
+  "parents": [
+    {
+      "id": "OG_052_II_P2_Q08",
+      "edition_id": "OG_052",
+      "question_number": 8,
+      "pdf_pages": [
+        1
+      ],
+      "original_source_text_with_key": "Poniżej zamieszczono mapę Jeziora Bodeńskiego. A. Uzupełnij tekst, podkreślając jedną spośród czterech odpowiedzi podanych w nawiasach. Przez Jezioro Bodeńskie przepływa (Dunaj / Pad / Ren / Rodan). Powierzchnia tego jeziora to około (320 / 540 / 730 / 890) km2, a długość linii brzegowej to około (135 / 180 / 275 / 415) km. Długość geograficzna południka oznaczonego na mapie literą P to (8°00' / 8°30' / 9°00' / 9°20') E. B. Wskaż prawidłowe zakończenie każdego zdania, wpisując nazwę odpowiedniego państwa. Nazwa państwa Literą A na mapie oznaczono ... Szwajcarię (Szwajcaria) Literą B na mapie oznaczono ... Niemcy (RFN) Literą C na mapie oznaczono ... Austrię (Austria) C. Obok każdego zdania w tabeli wstaw znak „X” w kolumnie P (jeśli zdanie jest prawdziwe) lub w kolumnie F (jeśli zdanie jest fałszywe). P F Jezioro Bodeńskie powstało po wybudowaniu tamy w miejscu oznaczonym na mapie literą D. X W miejscu oznaczonym na mapie literą E do jeziora wpływa główna zasilająca je rzeka. X",
+      "exercise_text": "Poniżej zamieszczono mapę Jeziora Bodeńskiego.\nA. Uzupełnij tekst, podkreślając jedną spośród czterech odpowiedzi podanych w nawiasach. Przez Jezioro Bodeńskie przepływa ……. Powierzchnia tego jeziora to około …… km², a długość linii brzegowej to około …… km. Długość geograficzna południka oznaczonego na mapie literą P to …… E.\nB. Wskaż prawidłowe zakończenie każdego zdania, wpisując nazwę odpowiedniego państwa.\nC. Obok każdego zdania w tabeli wstaw znak „X” w kolumnie P (jeśli zdanie jest prawdziwe) lub w kolumnie F (jeśli zdanie jest fałszywe).",
+      "part_ids": [
+        "OG_052_II_P2_Q08_A1",
+        "OG_052_II_P2_Q08_A2",
+        "OG_052_II_P2_Q08_A3",
+        "OG_052_II_P2_Q08_A4",
+        "OG_052_II_P2_Q08_B1",
+        "OG_052_II_P2_Q08_B2",
+        "OG_052_II_P2_Q08_B3",
+        "OG_052_II_P2_Q08_C1",
+        "OG_052_II_P2_Q08_C2"
+      ]
+    },
+    {
+      "id": "OG_052_II_P2_Q09",
+      "edition_id": "OG_052",
+      "question_number": 9,
+      "pdf_pages": [
+        2
+      ],
+      "original_source_text_with_key": "Uzupełnij schemat. Do każdego pustego kwadratu wpisz nazwę jednego miasta. Odpowiedzi wybierz spośród poniższych. Barcelona, Bazylea, Berlin, Bilbao, Bolonia, Bonn, Brest, Bruksela, Budapeszt Bruksela Bonn Brest Bazylea Bilbao Barcelona",
+      "exercise_text": "Uzupełnij schemat. Do każdego pustego kwadratu wpisz nazwę jednego miasta. Odpowiedzi wybierz spośród poniższych.\n\nBarcelona, Bazylea, Berlin, Bilbao, Bolonia, Bonn, Brest, Bruksela, Budapeszt",
+      "part_ids": [
+        "OG_052_II_P2_Q09_1",
+        "OG_052_II_P2_Q09_2",
+        "OG_052_II_P2_Q09_3",
+        "OG_052_II_P2_Q09_4",
+        "OG_052_II_P2_Q09_5",
+        "OG_052_II_P2_Q09_6"
+      ]
+    },
+    {
+      "id": "OG_052_II_P2_Q10",
+      "edition_id": "OG_052",
+      "question_number": 10,
+      "pdf_pages": [
+        2
+      ],
+      "original_source_text_with_key": "22 maja 2025 r. o godzinie 06:19 wg czasu strefowego wystąpiło trzęsienie ziemi, którego epicentrum znajdowało się w miejscu o współrzędnych 36ºN, 26ºE – pod dnem morza, około 55 km na północny wschód od wybrzeży Krety. A. Uzupełnij poniższe zdanie, wpisując dwa przykłady miast spośród podanych w poniższej ramce. W momencie wystąpienia tego trzęsienia ziemi w miastach Lizbona i Londyn (kolejność dowolna) nie było jeszcze godziny 5:00 czasu strefowego. Ateny Kijów Lizbona Londyn Moskwa Rzym B. Która godzina czasu strefowego w momencie tego trzęsienia ziemi była w Tokio (140ºE), a która godzina była w Montevideo (56ºW)? Odpowiedź: W Tokio była wtedy godzina 13:19, a w Montevideo godzina 0:19 czasu strefowego.",
+      "exercise_text": "22 maja 2025 r. o godzinie 06:19 wg czasu strefowego wystąpiło trzęsienie ziemi, którego epicentrum znajdowało się w miejscu o współrzędnych 36ºN, 26ºE – pod dnem morza, około 55 km na północny wschód od wybrzeży Krety.\n\nA. Uzupełnij poniższe zdanie, wpisując dwa przykłady miast spośród podanych w poniższej ramce.\nW momencie wystąpienia tego trzęsienia ziemi w miastach ………… i ………… nie było jeszcze godziny 5:00 czasu strefowego.\nB. Która godzina czasu strefowego w momencie tego trzęsienia ziemi była w Tokio (140ºE), a która godzina była w Montevideo (56ºW)?\nOdpowiedź: W Tokio była wtedy godzina ……, a w Montevideo godzina …… czasu strefowego.",
+      "part_ids": [
+        "OG_052_II_P2_Q10_A",
+        "OG_052_II_P2_Q10_B1",
+        "OG_052_II_P2_Q10_B2"
+      ]
+    },
+    {
+      "id": "OG_052_II_P2_Q11",
+      "edition_id": "OG_052",
+      "question_number": 11,
+      "pdf_pages": [
+        3
+      ],
+      "original_source_text_with_key": "Na wykresach przedstawiono położenie wybranych stolic europejskich. Zachowano odległość i kierunek względem miasta A, C i E. Rozpoznaj pary miast A i B, C i D, E i F. Zagrzeb (Zagreb) Lublana (Ljubljana) Ryga (Rīga, Riga) Wilno (Vilnius) Bruksela (Bruxelles, Brussel, Brüssel) Luksemburg (Luxembourg, Luxemburg, Lëtzebuerg)",
+      "exercise_text": "Na wykresach przedstawiono położenie wybranych stolic europejskich. Zachowano odległość i kierunek względem miasta A, C i E. Rozpoznaj pary miast A i B, C i D, E i F.\nA – ……\nB – ……\nC – ……\nD – ……\nE – ……\nF – ……",
+      "part_ids": [
+        "OG_052_II_P2_Q11_A",
+        "OG_052_II_P2_Q11_B",
+        "OG_052_II_P2_Q11_C",
+        "OG_052_II_P2_Q11_D",
+        "OG_052_II_P2_Q11_E",
+        "OG_052_II_P2_Q11_F"
+      ]
+    },
+    {
+      "id": "OG_052_II_P2_Q12",
+      "edition_id": "OG_052",
+      "question_number": 12,
+      "pdf_pages": [
+        4
+      ],
+      "original_source_text_with_key": "Na wykresie przedstawiono zmiany poziomu morza względem ustalonego poziomu referencyjnego na wybrzeżu jednego z miast we Francji, w miejscu, gdzie wybudowano pierwszą na świecie elektrownię pływową. Źródło: www.tide-forecast.com A. Wybierz sekwencję zmian obrazów Księżyca widzianego z półkuli północnej, tak aby odpowiadała zmianom pływów przedstawionych na wykresie. Wstaw znak „X” w jednej z czterech pustych komórek z lewej strony tabeli. X B. Uzupełnij poniższy tekst, podkreślając jedną spośród dwóch odpowiedzi podanych w nawiasach. W Polsce występują (korzystne / niekorzystne) warunki dla funkcjonowania elektrowni pływowych. Do budowy pierwszej na świecie elektrowni pływowej wykorzystano (deltę / estuarium) rzeki (Rance / Rodan) uchodzącej do (IJsselmeer / La Manche) w sąsiedztwie miasta (Saint-Malo / Saint-Tropez). W tym miejscu w okresie pokazanym na wykresie najmniejsza dobowa amplituda pływów wynosiła około (dwa / cztery) metry, a przypływy występowały (częściej / rzadziej) niż raz na 12 godzin. Największe przypływy obserwujemy podczas pływów (kwadraturowych / syzygijnych).",
+      "exercise_text": "Na wykresie przedstawiono zmiany poziomu morza względem ustalonego poziomu referencyjnego na wybrzeżu jednego z miast we Francji, w miejscu, gdzie wybudowano pierwszą na świecie elektrownię pływową.\nA. Wybierz sekwencję zmian obrazów Księżyca widzianego z półkuli północnej, tak aby odpowiadała zmianom pływów przedstawionych na wykresie. Wstaw znak „X” w jednej z czterech pustych komórek z lewej strony tabeli.\nB. Uzupełnij poniższy tekst, podkreślając jedną spośród dwóch odpowiedzi podanych w nawiasach. W Polsce występują …… warunki dla funkcjonowania elektrowni pływowych. Do budowy pierwszej na świecie elektrowni pływowej wykorzystano …… rzeki …… uchodzącej do …… w sąsiedztwie miasta ……. W tym miejscu w okresie pokazanym na wykresie najmniejsza dobowa amplituda pływów wynosiła około …… metry, a przypływy występowały …… niż raz na 12 godzin. Największe przypływy obserwujemy podczas pływów …….",
+      "part_ids": [
+        "OG_052_II_P2_Q12_A",
+        "OG_052_II_P2_Q12_B1",
+        "OG_052_II_P2_Q12_B2",
+        "OG_052_II_P2_Q12_B3",
+        "OG_052_II_P2_Q12_B4",
+        "OG_052_II_P2_Q12_B5",
+        "OG_052_II_P2_Q12_B6",
+        "OG_052_II_P2_Q12_B7",
+        "OG_052_II_P2_Q12_B8"
+      ]
+    },
+    {
+      "id": "OG_052_II_P2_Q13",
+      "edition_id": "OG_052",
+      "question_number": 13,
+      "pdf_pages": [
+        5
+      ],
+      "original_source_text_with_key": "Poniższe mapy opracowano w tej samej skali, różnią się jednak orientacją. N E S A. W prawym dolnym rogu każdej mapy wpisz właściwy kierunek wskazywany przez strzałkę: N, S, E albo W. B. Oszacuj skalę, w której opracowano te mapy. Wstaw znak „X” w kwadrat obok jednej odpowiedzi, najbardziej zbliżonej do Twojego szacunku. ☐ 1:1 000 000 ☐ 1:2 500 000 ☐ 1:5 000 000 ☐ 1:12 000 000 ☒ 1:45 000 000 C. Uzupełnij poniższe zdania, wstawiając znak „X” w kwadrat obok jednej, poprawnej odpowiedzi. • Akwen słodkowodny oznaczono literą ☒ X ☐ Y ☐ Z. • Akwen o średnim zasoleniu od 20 do 30‰ oznaczono literą ☐ X ☐ Y ☒ Z. D. Uzupełnij poniższą tabelę: • do drugiej kolumny wpisz nazwy wodospadów, wybierając spośród: Iguaçu, Stanleya, Wiktorii; • do trzeciej kolumny wpisz odpowiednie litery (wybrane spośród A-F), określające położenie wodospadów na mapach; • do ostatniej kolumny wpisz nazwy państw, na granicy których znajdują się te wodospady. Położenie Nazwa Opis wodospadu wodospadu Nazwy państw wodospadu na mapie Powstał około 12 tys. lat temu. Na skutek Kanada erozji cofnął się około 11 km w górę rzeki, Niagara F pozostawiając ślad w postaci kanionu. Stany Zjednoczone (USA) Najbardziej malowniczy w czasie pory Argentyna deszczowej. Podczas suszy w 1978 r. przez Iguaçu C około miesiąc nie płynęła nim woda. Brazylia Ten system wodospadów powstał wskutek Zambia wlewania się wody z rzeki Zambezi do Wiktorii B szczelin tektonicznych. Zimbabwe",
+      "exercise_text": "Poniższe mapy opracowano w tej samej skali, różnią się jednak orientacją.\n\nA. W prawym dolnym rogu każdej mapy wpisz właściwy kierunek wskazywany przez strzałkę: N, S, E albo W.\nB. Oszacuj skalę, w której opracowano te mapy. Wstaw znak „X” w kwadrat obok jednej odpowiedzi, najbardziej zbliżonej do Twojego szacunku.\nC. Uzupełnij poniższe zdania, wstawiając znak „X” w kwadrat obok jednej, poprawnej odpowiedzi.\n• Akwen słodkowodny oznaczono literą\n• Akwen o średnim zasoleniu od 20 do 30‰ oznaczono literą\nD. Uzupełnij poniższą tabelę:\n• do drugiej kolumny wpisz nazwy wodospadów, wybierając spośród: Iguaçu, Stanleya, Wiktorii;\n• do trzeciej kolumny wpisz odpowiednie litery (wybrane spośród A-F), określające położenie wodospadów na mapach;\n• do ostatniej kolumny wpisz nazwy państw, na granicy których znajdują się te wodospady.",
+      "part_ids": [
+        "OG_052_II_P2_Q13_A1",
+        "OG_052_II_P2_Q13_A2",
+        "OG_052_II_P2_Q13_A3",
+        "OG_052_II_P2_Q13_B",
+        "OG_052_II_P2_Q13_C1",
+        "OG_052_II_P2_Q13_C2",
+        "OG_052_II_P2_Q13_D1b",
+        "OG_052_II_P2_Q13_D1c",
+        "OG_052_II_P2_Q13_D2a",
+        "OG_052_II_P2_Q13_D2b",
+        "OG_052_II_P2_Q13_D2c",
+        "OG_052_II_P2_Q13_D3a",
+        "OG_052_II_P2_Q13_D3b"
+      ]
+    },
+    {
+      "id": "OG_052_II_P2_Q14",
+      "edition_id": "OG_052",
+      "question_number": 14,
+      "pdf_pages": [
+        6
+      ],
+      "original_source_text_with_key": "Na fotografii przedstawiono zaporę przeciwrumoszową wybudowaną na początku XX wieku. Jest to jeden z obiektów, które powstały w celu ochrony przed skutkami nagłych wezbrań i spełniły swoją rolę m.in. podczas powodzi w 1997 roku. Uzupełnij poniższe zdania, wstawiając znak „X” w kwadrat obok jednej, poprawnej odpowiedzi. Na fotografii przedstawiono: Położenie tego wodospadu na mapie oznaczono liczbą: ☒ Dziki Wodospad ☒1 ☐2 ☐3 ☐4 ☐ Kamieńczyk ☐ Raczkową Siklawę ☐ Wodogrzmoty Mickiewicza",
+      "exercise_text": "Na fotografii przedstawiono zaporę przeciwrumoszową wybudowaną na początku XX wieku. Jest to jeden z obiektów, które powstały w celu ochrony przed skutkami nagłych wezbrań i spełniły swoją rolę m.in. podczas powodzi w 1997 roku. Uzupełnij poniższe zdania, wstawiając znak „X” w kwadrat obok jednej, poprawnej odpowiedzi.\nNa fotografii przedstawiono:\nPołożenie tego wodospadu na mapie oznaczono liczbą:",
+      "part_ids": [
+        "OG_052_II_P2_Q14_1",
+        "OG_052_II_P2_Q14_2"
+      ]
+    },
+    {
+      "id": "OG_052_II_P2_Q15",
+      "edition_id": "OG_052",
+      "question_number": 15,
+      "pdf_pages": [
+        6
+      ],
+      "original_source_text_with_key": "A. Na poniższych ilustracjach w symboliczny sposób (w tym bez zachowania skali i relacji przestrzennych) przedstawiono charakterystyczne obiekty znajdujące się w czterech miastach wojewódzkich w Polsce. Poniżej każdej ilustracji wpisz nazwę odpowiedniego miasta. Katowice Bydgoszcz Gdańsk Poznań B. Niektóre organizacje międzynarodowe w celu wyróżnienia i promocji wybranych miast przyznają im określone tytuły lub nagrody. Przykładowo Kraków (2000 r.), Wrocław (2016 r.) i Lublin (2029 r.) uhonorowano (wstaw znak „X” w kwadrat obok jednej, poprawnej odpowiedzi): ☐ Europejską Nagrodą Przestrzeni Publicznych (European Prize for Urban Public Space) ☒ tytułem Europejskiej Stolicy Kultury (European Capital of Culture) ☐ tytułem Miasta Kreatywnego UNESCO w dziedzinie designu (Design City, UNESCO) ☐ tytułem Miasta Przyjaznego Dzieciom UNICEF (Child-Friendly City, UNICEF)",
+      "exercise_text": "A. Na poniższych ilustracjach w symboliczny sposób (w tym bez zachowania skali i relacji przestrzennych) przedstawiono charakterystyczne obiekty znajdujące się w czterech miastach wojewódzkich w Polsce. Poniżej każdej ilustracji wpisz nazwę odpowiedniego miasta.\nB. Niektóre organizacje międzynarodowe w celu wyróżnienia i promocji wybranych miast przyznają im określone tytuły lub nagrody. Przykładowo Kraków (2000 r.), Wrocław (2016 r.) i Lublin (2029 r.) uhonorowano (wstaw znak „X” w kwadrat obok jednej, poprawnej odpowiedzi):",
+      "part_ids": [
+        "OG_052_II_P2_Q15_A1",
+        "OG_052_II_P2_Q15_A2",
+        "OG_052_II_P2_Q15_A3",
+        "OG_052_II_P2_Q15_A4",
+        "OG_052_II_P2_Q15_B"
+      ]
+    }
+  ]
+}

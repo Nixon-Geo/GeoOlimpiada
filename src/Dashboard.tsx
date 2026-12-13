@@ -1,5 +1,5 @@
 import { ArrowDownRight, ArrowRight, BookOpen, CalendarDays, ChevronRight, Clock3, FileText, History, ListChecks, RotateCcw, Target, TrendingUp } from 'lucide-react'
-import type { Catalog, Pack } from './data'
+import { packTitle, type Catalog, type Pack } from './data'
 import type { Exam, Settings } from './storage'
 import { day, examDays, dateLabel, mastery, mean, percent, plan, priorities, topicLevel, type Evidence } from './learning'
 import { Empty, Heading, Jump, Meter, TopicIcon } from './ui'
@@ -70,7 +70,7 @@ export function Dashboard({ data, packs, stats, settings, exams, updateMinutes }
             <span className="icon-chip mint"><ListChecks size={18} /></span><div className="row-copy"><strong>Zadanie {item.question.question_number} · {item.pack.name}</strong><small>{dateLabel(a.at)} · {a.mode === 'simulation' ? 'Symulacja' : 'Ćwiczenie'}</small></div><ChevronRight size={17} />
           </a> })}
           {exams.filter(e => e.ended).sort((a,b) => b.ended! - a.ended!).slice(0, 3).map(e => <a className="study-row" href={'#/simulation/' + e.id} key={e.id}>
-            <span className="icon-chip blue"><Clock3 size={18} /></span><div className="row-copy"><strong>Symulacja · {packs.find(p => p.id === e.packId)?.name ?? e.packId}</strong><small>{dateLabel(e.ended!)} · {percent(mean(stats.ordered.filter(a => a.id.startsWith(e.id + ':')).map(a => a.score)))}</small></div><ChevronRight size={17} />
+            <span className="icon-chip blue"><Clock3 size={18} /></span><div className="row-copy"><strong>Symulacja · {packTitle(packs,e.packId)}</strong><small>{dateLabel(e.ended!)} · {percent(mean(stats.ordered.filter(a => a.id.startsWith(e.id + ':')).map(a => a.score)))}</small></div><ChevronRight size={17} />
           </a>)}
         </div> : <Empty title="Twoja historia zaczyna się tutaj">Rozwiąż pierwsze zadanie, aby zobaczyć wyniki.</Empty>}
       </section>

@@ -101,6 +101,15 @@ export function scoreResponse(question: Question, response: Value | undefined): 
   if (answer === null) return undefined
   if (question.data && typeof question.data === 'object') {
     const data = question.data
+    if ('pair' in data && data.pair && Array.isArray(answer)) {
+      if (!Array.isArray(response)) return 0
+      const equivalents = 'equivalents' in data && typeof data.equivalents === 'object' ? data.equivalents : null
+      const names = response.map(v => {
+        const key = normalize(String(v))
+        return equivalents && Object.hasOwn(equivalents,key) ? (equivalents as Record<string, Value>)[key] : v
+      })
+      return Number(matchesResponse(answer,names))
+    }
     if (typeof answer === 'number' && 'range' in data && Array.isArray(data.range)) {
       const [min, max] = data.range
       if (typeof min === 'number' && typeof max === 'number' && min <= answer && answer <= max) {

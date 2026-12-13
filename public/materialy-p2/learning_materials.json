@@ -1,0 +1,279 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "learning_materials",
+  "items": [
+    {
+      "id": "lesson.geo.europe.constance",
+      "topic_id": "geo.europe.constance",
+      "scope": "tested_and_prerequisite",
+      "content": "Jezioro Bodeńskie zajmuje zagłębienie ukształtowane przez lodowiec alpejski. Ren wpływa do niego od południowego wschodu i wypływa na zachód. Wzdłuż brzegów rozciągają się obszary trzech państw.",
+      "verification_status": "source_aligned_not_externally_verified",
+      "recommended_extensions": [],
+      "worked_example": {
+        "title": "Przykład",
+        "text": "Jeśli dwa południki dzieli 30 minut długości geograficznej, odejmij pół stopnia od wartości wschodniego południka, aby znaleźć wartość zachodniego."
+      },
+      "skills": [
+        "Ustal położenie Alp i kierunek przepływu wody. Do szacowania rozmiarów użyj podziałki."
+      ],
+      "concepts": [
+        "Ren",
+        "jezioro polodowcowe",
+        "południk"
+      ],
+      "question_ids": [
+        "OG_052_II_P2_Q08_A1",
+        "OG_052_II_P2_Q08_A2",
+        "OG_052_II_P2_Q08_A3",
+        "OG_052_II_P2_Q08_A4",
+        "OG_052_II_P2_Q08_B1",
+        "OG_052_II_P2_Q08_B2",
+        "OG_052_II_P2_Q08_B3",
+        "OG_052_II_P2_Q08_C1",
+        "OG_052_II_P2_Q08_C2"
+      ]
+    },
+    {
+      "id": "lesson.geo.europe.coordinates",
+      "topic_id": "geo.europe.coordinates",
+      "scope": "tested_and_prerequisite",
+      "content": "Wiersze siatki wyznaczają przedziały szerokości, a kolumny przedziały długości geograficznej. Na zachód od Greenwich wartości zapisujemy z W. Im dalej na wschód od Greenwich, tym większa długość E.",
+      "verification_status": "source_aligned_not_externally_verified",
+      "recommended_extensions": [],
+      "worked_example": {
+        "title": "Przykład",
+        "text": "Bourges leży w pobliżu 47°N i 2°E, zatem między 45°N a 50°N oraz między 0° i 5°E."
+      },
+      "skills": [
+        "Najpierw wybierz pas szerokości geograficznej, następnie przedział długości."
+      ],
+      "concepts": [
+        "równoleżnik",
+        "południk zerowy",
+        "współrzędne"
+      ],
+      "question_ids": [
+        "OG_052_II_P2_Q09_1",
+        "OG_052_II_P2_Q09_2",
+        "OG_052_II_P2_Q09_3",
+        "OG_052_II_P2_Q09_4",
+        "OG_052_II_P2_Q09_5",
+        "OG_052_II_P2_Q09_6"
+      ]
+    },
+    {
+      "id": "lesson.geo.world.zones",
+      "topic_id": "geo.world.zones",
+      "scope": "tested_and_prerequisite",
+      "content": "Pełny obrót Ziemi o 360° trwa dobę, więc jednej godzinie odpowiada 15°. Strefa rozciąga się zwykle po 7,5° z obu stron południka środkowego. Na wschód od Greenwich czas strefowy wyprzedza UTC, na zachód jest wcześniejszy.",
+      "verification_status": "source_aligned_not_externally_verified",
+      "recommended_extensions": [],
+      "worked_example": {
+        "title": "Przykład",
+        "text": "Miejsce o długości 29°E należy do strefy południka 30°E. Gdy tam jest 10.00, na południku Greenwich jest 8.00."
+      },
+      "skills": [
+        "Wyznacz południk środkowy najbliższy 26°E. Sprowadź godzinę trzęsienia do UTC."
+      ],
+      "concepts": [
+        "UTC",
+        "południk środkowy",
+        "czas strefowy"
+      ],
+      "question_ids": [
+        "OG_052_II_P2_Q10_A",
+        "OG_052_II_P2_Q10_B1",
+        "OG_052_II_P2_Q10_B2"
+      ]
+    },
+    {
+      "id": "lesson.geo.europe.capitals",
+      "topic_id": "geo.europe.capitals",
+      "scope": "tested_and_prerequisite",
+      "content": "Wykres zachowuje kierunki i odległości mierzone od miasta pośrodku. Promień określa kierunek, a współśrodkowe okręgi pozwalają oszacować dystans. Po wyznaczeniu miasta centralnego sprawdź położenie drugiego miasta względem niego.",
+      "verification_status": "source_aligned_not_externally_verified",
+      "recommended_extensions": [],
+      "worked_example": {
+        "title": "Przykład",
+        "text": "Jeżeli miasto leży na zachód od Budapesztu i na południe od Wiednia, szukaj go w północnej części Półwyspu Bałkańskiego lub w jego sąsiedztwie."
+      },
+      "skills": [
+        "Za punkt odniesienia przyjmij środek wykresu. Sprawdź co najmniej dwa podpisane miasta."
+      ],
+      "concepts": [
+        "azymut",
+        "odległość",
+        "kierunki świata"
+      ],
+      "question_ids": [
+        "OG_052_II_P2_Q11_A",
+        "OG_052_II_P2_Q11_B",
+        "OG_052_II_P2_Q11_C",
+        "OG_052_II_P2_Q11_D",
+        "OG_052_II_P2_Q11_E",
+        "OG_052_II_P2_Q11_F"
+      ]
+    },
+    {
+      "id": "lesson.geo.ocean.tides",
+      "topic_id": "geo.ocean.tides",
+      "scope": "tested_and_prerequisite",
+      "content": "Gdy Słońce, Ziemia i Księżyc są ustawione w przybliżeniu w jednej linii, występują pływy syzygijne. W kwadrach działanie pływowe Słońca i Księżyca częściowo się znosi. W czasie doby księżycowej, trwającej około 24 h 50 min, w wielu portach obserwuje się dwa przypływy.",
+      "verification_status": "source_aligned_not_externally_verified",
+      "recommended_extensions": [],
+      "worked_example": {
+        "title": "Przykład",
+        "text": "Jeżeli poziom morza waha się od 5 do 9 m, różnica między wodą wysoką i niską wynosi 4 m. W zadaniu tę różnicę nazwano amplitudą."
+      },
+      "skills": [
+        "Porównaj różnice między kolejnymi maksimami i minimami. Sprawdź, czy jasna część tarczy rośnie."
+      ],
+      "concepts": [
+        "syzygia",
+        "kwadra",
+        "amplituda pływów"
+      ],
+      "question_ids": [
+        "OG_052_II_P2_Q12_A"
+      ]
+    },
+    {
+      "id": "lesson.geo.ocean.power",
+      "topic_id": "geo.ocean.power",
+      "scope": "tested_and_prerequisite",
+      "content": "Zapora w estuarium pozwala okresowo wytworzyć różnicę poziomów między zbiornikiem a morzem. Turbiny wykorzystują przepływ wywołany tą różnicą. W wąskich zatokach i estuariach zakres pływów może być szczególnie duży.",
+      "verification_status": "source_aligned_not_externally_verified",
+      "recommended_extensions": [],
+      "worked_example": {
+        "title": "Przykład",
+        "text": "W Bretanii różnica poziomów wody sięga wielu metrów. Na polskim wybrzeżu Bałtyku okresowe pływy są znacznie słabsze od zmian wywołanych wiatrem."
+      },
+      "skills": [
+        "Odszukaj lejkowate ujście na wybrzeżu Bretanii. Porównaj zakres pływów z Bałtykiem."
+      ],
+      "concepts": [
+        "estuarium",
+        "energia pływowa",
+        "pływ półdobowy"
+      ],
+      "question_ids": [
+        "OG_052_II_P2_Q12_B1",
+        "OG_052_II_P2_Q12_B2",
+        "OG_052_II_P2_Q12_B3",
+        "OG_052_II_P2_Q12_B4",
+        "OG_052_II_P2_Q12_B5",
+        "OG_052_II_P2_Q12_B6",
+        "OG_052_II_P2_Q12_B7",
+        "OG_052_II_P2_Q12_B8"
+      ]
+    },
+    {
+      "id": "lesson.geo.cartography.orientation",
+      "topic_id": "geo.cartography.orientation",
+      "scope": "tested_and_prerequisite",
+      "content": "Kierunek wskazywany przez strzałkę zależy od obrotu mapy. Najpierw rozpoznaj charakterystyczny kontur, a dopiero potem ustal północ. Skalę liczbową oszacujesz, dzieląc odległość rzeczywistą przez długość na oryginalnym wydruku w tych samych jednostkach.",
+      "verification_status": "source_aligned_not_externally_verified",
+      "recommended_extensions": [],
+      "worked_example": {
+        "title": "Przykład",
+        "text": "Gdy odcinkowi 2 cm odpowiada 900 km, na 1 cm przypada 450 km. Po zamianie na centymetry otrzymujesz 1 do 45 milionów."
+      },
+      "skills": [
+        "Rozpoznaj zarys Wielkich Jezior i ujścia wielkich rzek. Obróć w myślach każdą mapę osobno."
+      ],
+      "concepts": [
+        "kierunki świata",
+        "skala liczbowa",
+        "zasolenie"
+      ],
+      "question_ids": [
+        "OG_052_II_P2_Q13_A1",
+        "OG_052_II_P2_Q13_A2",
+        "OG_052_II_P2_Q13_A3",
+        "OG_052_II_P2_Q13_B",
+        "OG_052_II_P2_Q13_C1",
+        "OG_052_II_P2_Q13_C2"
+      ]
+    },
+    {
+      "id": "lesson.geo.world.waterfalls",
+      "topic_id": "geo.world.waterfalls",
+      "scope": "tested_and_prerequisite",
+      "content": "Woda spadająca z progu podcina skały u jego podstawy. Górna warstwa traci podparcie i obrywa się, a próg stopniowo cofa się w górę rzeki. Wodospady mogą też powstawać wzdłuż systemu spękań skał.",
+      "verification_status": "source_aligned_not_externally_verified",
+      "recommended_extensions": [],
+      "worked_example": {
+        "title": "Przykład",
+        "text": "Niagara odprowadza wodę z jeziora Erie do Ontario. Kanion poniżej wodospadu dokumentuje przemieszczanie się progu."
+      },
+      "skills": [
+        "Połącz wskazówkę geologiczną z rzeką i parą państw leżących na obu brzegach."
+      ],
+      "concepts": [
+        "erozja wsteczna",
+        "próg skalny",
+        "uskok"
+      ],
+      "question_ids": [
+        "OG_052_II_P2_Q13_D1b",
+        "OG_052_II_P2_Q13_D1c",
+        "OG_052_II_P2_Q13_D2a",
+        "OG_052_II_P2_Q13_D2b",
+        "OG_052_II_P2_Q13_D2c",
+        "OG_052_II_P2_Q13_D3a",
+        "OG_052_II_P2_Q13_D3b"
+      ]
+    },
+    {
+      "id": "lesson.geo.poland.debris",
+      "topic_id": "geo.poland.debris",
+      "scope": "tested_and_prerequisite",
+      "content": "Górski potok podczas wezbrania przenosi głazy, żwir i pnie drzew. Zapora przeciwrumoszowa wyłapuje część materiału, ograniczając zagrożenie dla położonych niżej mostów i zabudowań. Woda przelewa się przez próg.",
+      "verification_status": "source_aligned_not_externally_verified",
+      "recommended_extensions": [],
+      "worked_example": {
+        "title": "Przykład",
+        "text": "Po wezbraniu za zaporą odkłada się rumowisko. Zmniejsza ono przestrzeń do zatrzymania kolejnej porcji materiału."
+      },
+      "skills": [
+        "Porównaj regularny próg ze skalnym wodospadem. Ustal, w której części Polski leży dolina Łomnicy."
+      ],
+      "concepts": [
+        "rumowisko",
+        "wezbranie",
+        "zapora"
+      ],
+      "question_ids": [
+        "OG_052_II_P2_Q14_1",
+        "OG_052_II_P2_Q14_2"
+      ]
+    },
+    {
+      "id": "lesson.geo.poland.landmarks",
+      "topic_id": "geo.poland.landmarks",
+      "scope": "tested_and_prerequisite",
+      "content": "Panorama symboliczna zestawia charakterystyczne budowle miasta. Ich wzajemna odległość może być zmieniona. Najpewniejszą wskazówką jest połączenie kilku obiektów z historią i funkcją danego ośrodka.",
+      "verification_status": "source_aligned_not_externally_verified",
+      "recommended_extensions": [],
+      "worked_example": {
+        "title": "Przykład",
+        "text": "Żuraw nad Motławą wskazuje na przeładunek towarów w dawnym porcie. Zestawienie go z sylwetką bazyliki Mariackiej pozwala rozpoznać Gdańsk."
+      },
+      "skills": [
+        "Odszukaj wyróżniający się kształt hali, kościoła, spichlerza lub budynku portowego."
+      ],
+      "concepts": [
+        "panorama",
+        "dominanta",
+        "dziedzictwo kulturowe"
+      ],
+      "question_ids": [
+        "OG_052_II_P2_Q15_A1",
+        "OG_052_II_P2_Q15_A2",
+        "OG_052_II_P2_Q15_A3",
+        "OG_052_II_P2_Q15_A4",
+        "OG_052_II_P2_Q15_B"
+      ]
+    }
+  ]
+}

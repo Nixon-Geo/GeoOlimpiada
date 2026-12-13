@@ -1,0 +1,286 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "learning_materials",
+  "items": [
+    {
+      "id": "lesson.geo.tourism.arrivals",
+      "topic_id": "geo.tourism.arrivals",
+      "scope": "tested_and_prerequisite",
+      "content": "Wykres struktury pokazuje udziały sposobów przekroczenia granicy. Każdy słupek obejmuje wszystkich odwiedzających jedno państwo. Dla archipelagów ważne są samoloty i statki, a w Europie kontynentalnej także podróże drogowe i kolejowe.",
+      "verification_status": "source_aligned_not_externally_verified",
+      "recommended_extensions": [],
+      "worked_example": {
+        "title": "Przykład",
+        "text": "Bliskość dużego portu wycieczkowego może powodować przewagę przyjazdów drogą morską nawet w państwie z międzynarodowym lotniskiem."
+      },
+      "skills": [
+        "Sprawdź, czy państwo ma granicę lądową i jak daleko leży od głównych rynków turystycznych."
+      ],
+      "concepts": [
+        "odwiedzający",
+        "dostępność transportowa",
+        "ruch wycieczkowy"
+      ],
+      "question_ids": [
+        "OG_051_II_P1_Q01_1",
+        "OG_051_II_P1_Q01_2",
+        "OG_051_II_P1_Q01_3",
+        "OG_051_II_P1_Q01_4",
+        "OG_051_II_P1_Q01_5"
+      ]
+    },
+    {
+      "id": "lesson.geo.poland.agriculture",
+      "topic_id": "geo.poland.agriculture",
+      "scope": "tested_and_prerequisite",
+      "content": "Klasa I oznacza najlepsze grunty orne. O strukturze zasiewów decydują też klimat, rynki zbytu i tradycje regionu. Produkcja towarowa obejmuje część przeznaczoną na sprzedaż. Duże znaczenie łąk i pastwisk sprzyja chowowi bydła.",
+      "verification_status": "source_aligned_not_externally_verified",
+      "recommended_extensions": [],
+      "worked_example": {
+        "title": "Przykład",
+        "text": "Województwo może mieć dużą powierzchnię użytków rolnych, a zarazem małe gospodarstwa. Średnią uzyskasz po podzieleniu tej powierzchni przez liczbę gospodarstw."
+      },
+      "skills": [
+        "Sprawdź kierunek każdej nierówności i rok odniesienia."
+      ],
+      "concepts": [
+        "bonitacja",
+        "produkcja towarowa",
+        "struktura agrarna"
+      ],
+      "question_ids": [
+        "OG_051_II_P1_Q02_1",
+        "OG_051_II_P1_Q02_2",
+        "OG_051_II_P1_Q02_3",
+        "OG_051_II_P1_Q02_4",
+        "OG_051_II_P1_Q02_5",
+        "OG_051_II_P1_Q02_6"
+      ]
+    },
+    {
+      "id": "lesson.geo.poland.reservoirs",
+      "topic_id": "geo.poland.reservoirs",
+      "scope": "tested_and_prerequisite",
+      "content": "Zapora podnosi poziom wody. Rezerwa powodziowa umożliwia przechwycenie części wezbrania, a spadek wody można wykorzystać w elektrowni. Inne funkcje zbiornika to zaopatrzenie w wodę i wyrównywanie przepływów.",
+      "verification_status": "source_aligned_not_externally_verified",
+      "recommended_extensions": [],
+      "worked_example": {
+        "title": "Przykład",
+        "text": "Dla ochrony miasta przed falą wezbraniową zbiornik musi przechwycić wodę powyżej miasta, na głównej rzece lub jej dopływie."
+      },
+      "skills": [
+        "Zlokalizuj wymienione miasta i sprawdź, która rzeka płynie przez region."
+      ],
+      "concepts": [
+        "retencja",
+        "zapora",
+        "dorzecze"
+      ],
+      "question_ids": [
+        "OG_051_II_P1_Q03_1a",
+        "OG_051_II_P1_Q03_1b",
+        "OG_051_II_P1_Q03_2a",
+        "OG_051_II_P1_Q03_2b",
+        "OG_051_II_P1_Q03_3a",
+        "OG_051_II_P1_Q03_3b",
+        "OG_051_II_P1_Q03_4a",
+        "OG_051_II_P1_Q03_4b",
+        "OG_051_II_P1_Q03_5a",
+        "OG_051_II_P1_Q03_5b"
+      ]
+    },
+    {
+      "id": "lesson.geo.poland.motorways",
+      "topic_id": "geo.poland.motorways",
+      "scope": "tested_and_prerequisite",
+      "content": "A1 biegnie z Pomorza w stronę Czech. A2 łączy granicę z Niemcami z centrum Polski, a A4 prowadzi na południu kraju od granicy niemieckiej do ukraińskiej. Numery autostrad pomagają rozróżnić ich przebieg.",
+      "verification_status": "source_aligned_not_externally_verified",
+      "recommended_extensions": [],
+      "worked_example": {
+        "title": "Przykład",
+        "text": "Podróż z Gdańska przez Toruń do Łodzi odbywa się wzdłuż osi północ–południe. W okolicach Strykowa A1 przecina A2."
+      },
+      "skills": [
+        "Odtwórz na mapie trasę z północy na południe oraz szlak wzdłuż południowej granicy."
+      ],
+      "concepts": [
+        "korytarz transportowy",
+        "przebieg południkowy",
+        "węzeł"
+      ],
+      "question_ids": [
+        "OG_051_II_P1_Q04_1",
+        "OG_051_II_P1_Q04_2",
+        "OG_051_II_P1_Q04_3",
+        "OG_051_II_P1_Q04_4",
+        "OG_051_II_P1_Q04_5",
+        "OG_051_II_P1_Q04_6",
+        "OG_051_II_P1_Q04_7"
+      ]
+    },
+    {
+      "id": "lesson.geo.poland.railways",
+      "topic_id": "geo.poland.railways",
+      "scope": "tested_and_prerequisite",
+      "content": "CMK powstała dla sprawnego przewozu ładunków z południa kraju. Obecnie odgrywa dużą rolę w ruchu pasażerskim. LHS ma rozstaw szyn 1520 mm i pozwala przewozić ładunki od granicy ukraińskiej bez zmiany rozstawu kół.",
+      "verification_status": "source_aligned_not_externally_verified",
+      "recommended_extensions": [],
+      "worked_example": {
+        "title": "Przykład",
+        "text": "Wagon szerokotorowy z Ukrainy może dotrzeć do terminalu w Sławkowie. Dalszy transport na zachód zwykle wymaga przeładunku."
+      },
+      "skills": [
+        "Oddziel magistralę łączącą centrum kraju z południem od linii biegnącej od granicy wschodniej."
+      ],
+      "concepts": [
+        "magistrala",
+        "rozstaw szyn",
+        "przewozy towarowe"
+      ],
+      "question_ids": [
+        "OG_051_II_P1_Q04_K1",
+        "OG_051_II_P1_Q04_K2",
+        "OG_051_II_P1_Q04_K3",
+        "OG_051_II_P1_Q04_K4",
+        "OG_051_II_P1_Q04_K5"
+      ]
+    },
+    {
+      "id": "lesson.geo.europe.danube",
+      "topic_id": "geo.europe.danube",
+      "scope": "tested_and_prerequisite",
+      "content": "Każde pole diagramu opisuje rozłączną grupę. Suma liczb wewnątrz jednego okręgu daje liczbę państw o wybranej cesze. Liczebność sumy zbiorów otrzymasz, dodając każde pole dokładnie raz. Skład strefy euro zmienia się w czasie.",
+      "verification_status": "source_aligned_not_externally_verified",
+      "recommended_extensions": [],
+      "worked_example": {
+        "title": "Przykład",
+        "text": "Jeśli jedno pole wspólne zawiera dwa państwa, do liczebności każdego odpowiedniego zbioru wliczasz oba. Przy liczeniu unikalnych państw dodajesz to pole tylko raz."
+      },
+      "skills": [
+        "Zsumuj cztery pola każdego koła, wliczając środek. Użyj stanu z arkusza LI OG."
+      ],
+      "concepts": [
+        "diagram Venna",
+        "państwo śródlądowe",
+        "strefa euro"
+      ],
+      "question_ids": [
+        "OG_051_II_P1_Q05_A1",
+        "OG_051_II_P1_Q05_A2",
+        "OG_051_II_P1_Q05_A3",
+        "OG_051_II_P1_Q05_B",
+        "OG_051_II_P1_Q05_C"
+      ]
+    },
+    {
+      "id": "lesson.geo.europe.ratios",
+      "topic_id": "geo.europe.ratios",
+      "scope": "tested_and_prerequisite",
+      "content": "W stosunku 1 do x pierwsza wielkość jest podstawą porównania. Jeżeli druga jest mniejsza, x przyjmuje wartość poniżej jedności. Przy porównywaniu gospodarek sprawdź rok, walutę i definicję PKB.",
+      "verification_status": "source_aligned_not_externally_verified",
+      "recommended_extensions": [],
+      "worked_example": {
+        "title": "Przykład",
+        "text": "Jeżeli odcinki mają 60 i 240 km, po podzieleniu obu wartości przez 60 uzyskasz stosunek 1 do 4."
+      },
+      "skills": [
+        "Podziel drugą wielkość przez pierwszą po sprowadzeniu ich do tych samych jednostek."
+      ],
+      "concepts": [
+        "proporcja",
+        "PKB nominalny",
+        "iloraz"
+      ],
+      "question_ids": [
+        "OG_051_II_P1_Q06_1",
+        "OG_051_II_P1_Q06_2",
+        "OG_051_II_P1_Q06_3",
+        "OG_051_II_P1_Q06_4",
+        "OG_051_II_P1_Q06_5"
+      ]
+    },
+    {
+      "id": "lesson.geo.cities.processes",
+      "topic_id": "geo.cities.processes",
+      "scope": "tested_and_prerequisite",
+      "content": "Suburbanizacja przesuwa zabudowę i mieszkańców na przedmieścia. Rewitalizacja przywraca funkcje obszarom w kryzysie. Gentryfikacja wiąże się z napływem zamożniejszych mieszkańców i wzrostem kosztów życia. Odpływ wykwalifikowanych osób może prowadzić do drenażu mózgów.",
+      "verification_status": "source_aligned_not_externally_verified",
+      "recommended_extensions": [],
+      "worked_example": {
+        "title": "Przykład",
+        "text": "Otwarcie centrum kultury w dawnej fabryce ilustruje zmianę funkcji miejsca. Aby wykazać gentryfikację, szukaj też informacji o zmianie struktury społecznej mieszkańców."
+      },
+      "skills": [
+        "Rozpoznaj, co się zmieniło: zasięg zabudowy, kwalifikacje ludności, funkcje terenu czy skład społeczny."
+      ],
+      "concepts": [
+        "suburbanizacja",
+        "migracje",
+        "rewitalizacja",
+        "gentryfikacja"
+      ],
+      "question_ids": [
+        "OG_051_II_P1_Q07_1",
+        "OG_051_II_P1_Q07_2",
+        "OG_051_II_P1_Q07_3",
+        "OG_051_II_P1_Q07_4"
+      ]
+    },
+    {
+      "id": "lesson.geo.tourism.distances",
+      "topic_id": "geo.tourism.distances",
+      "scope": "tested_and_prerequisite",
+      "content": "Najkrótsza trasa po powierzchni kuli biegnie po łuku koła wielkiego. Mila morska to 1,852 km. Na mapie Merkatora ortodroma zwykle jest krzywą.",
+      "verification_status": "source_aligned_not_externally_verified",
+      "recommended_extensions": [],
+      "worked_example": {
+        "title": "Przykład",
+        "text": "Lot o długości 2000 mil morskich odpowiada 3704 km. Dla szybkiego oszacowania pomnóż liczbę mil przez dwa i odejmij około 7% wyniku."
+      },
+      "skills": [
+        "Uszereguj porty według odległości od Warszawy. Przelicz mile morskie na kilometry."
+      ],
+      "concepts": [
+        "mila morska",
+        "ortodroma",
+        "szerokość geograficzna"
+      ],
+      "question_ids": [
+        "OG_051_II_P1_Q08_1a",
+        "OG_051_II_P1_Q08_2a",
+        "OG_051_II_P1_Q08_3a",
+        "OG_051_II_P1_Q08_4a",
+        "OG_051_II_P1_Q08_5a",
+        "OG_051_II_P1_Q08_6a"
+      ]
+    },
+    {
+      "id": "lesson.geo.tourism.sights",
+      "topic_id": "geo.tourism.sights",
+      "scope": "tested_and_prerequisite",
+      "content": "Kod IATA składa się z trzech liter i identyfikuje port lotniczy. Port może obsługiwać miasto oddalone od terminala o wiele kilometrów. Przy rozpoznawaniu celu podróży wykorzystaj język nazwy, historię regionu i charakterystyczne formy terenu.",
+      "verification_status": "source_aligned_not_externally_verified",
+      "recommended_extensions": [],
+      "worked_example": {
+        "title": "Przykład",
+        "text": "Pico del Teide jest wulkanem na Teneryfie. Z Madrytu również można do niego dolecieć, lecz zadanie wymaga wyboru najbliższego z podanych portów."
+      },
+      "skills": [
+        "Przypisz najpierw atrakcję do kraju, a następnie do miasta lub wyspy."
+      ],
+      "concepts": [
+        "muzeum",
+        "rezydencja",
+        "wulkan"
+      ],
+      "question_ids": [
+        "OG_051_II_P1_Q08_1b",
+        "OG_051_II_P1_Q08_2b",
+        "OG_051_II_P1_Q08_3b",
+        "OG_051_II_P1_Q08_4b",
+        "OG_051_II_P1_Q08_5b",
+        "OG_051_II_P1_Q08_6b"
+      ]
+    }
+  ]
+}

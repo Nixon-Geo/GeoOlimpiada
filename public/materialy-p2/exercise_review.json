@@ -1,0 +1,629 @@
+{
+  "version": 1,
+  "texts": {
+    "OG_052_II_P2_Q08": "Poniżej zamieszczono mapę Jeziora Bodeńskiego.\nA. Uzupełnij tekst, podkreślając jedną spośród czterech odpowiedzi podanych w nawiasach. Przez Jezioro Bodeńskie przepływa ……. Powierzchnia tego jeziora to około …… km², a długość linii brzegowej to około …… km. Długość geograficzna południka oznaczonego na mapie literą P to …… E.\nB. Wskaż prawidłowe zakończenie każdego zdania, wpisując nazwę odpowiedniego państwa.\nC. Obok każdego zdania w tabeli wstaw znak „X” w kolumnie P (jeśli zdanie jest prawdziwe) lub w kolumnie F (jeśli zdanie jest fałszywe).",
+    "OG_052_II_P2_Q09": "Uzupełnij schemat. Do każdego pustego kwadratu wpisz nazwę jednego miasta. Odpowiedzi wybierz spośród poniższych.\n\nBarcelona, Bazylea, Berlin, Bilbao, Bolonia, Bonn, Brest, Bruksela, Budapeszt",
+    "OG_052_II_P2_Q10": "22 maja 2025 r. o godzinie 06:19 wg czasu strefowego wystąpiło trzęsienie ziemi, którego epicentrum znajdowało się w miejscu o współrzędnych 36ºN, 26ºE – pod dnem morza, około 55 km na północny wschód od wybrzeży Krety.\n\nA. Uzupełnij poniższe zdanie, wpisując dwa przykłady miast spośród podanych w poniższej ramce.\nW momencie wystąpienia tego trzęsienia ziemi w miastach ………… i ………… nie było jeszcze godziny 5:00 czasu strefowego.\nB. Która godzina czasu strefowego w momencie tego trzęsienia ziemi była w Tokio (140ºE), a która godzina była w Montevideo (56ºW)?\nOdpowiedź: W Tokio była wtedy godzina ……, a w Montevideo godzina …… czasu strefowego.",
+    "OG_052_II_P2_Q11": "Na wykresach przedstawiono położenie wybranych stolic europejskich. Zachowano odległość i kierunek względem miasta A, C i E. Rozpoznaj pary miast A i B, C i D, E i F.\nA – ……\nB – ……\nC – ……\nD – ……\nE – ……\nF – ……",
+    "OG_052_II_P2_Q12": "Na wykresie przedstawiono zmiany poziomu morza względem ustalonego poziomu referencyjnego na wybrzeżu jednego z miast we Francji, w miejscu, gdzie wybudowano pierwszą na świecie elektrownię pływową.\nA. Wybierz sekwencję zmian obrazów Księżyca widzianego z półkuli północnej, tak aby odpowiadała zmianom pływów przedstawionych na wykresie. Wstaw znak „X” w jednej z czterech pustych komórek z lewej strony tabeli.\nB. Uzupełnij poniższy tekst, podkreślając jedną spośród dwóch odpowiedzi podanych w nawiasach. W Polsce występują …… warunki dla funkcjonowania elektrowni pływowych. Do budowy pierwszej na świecie elektrowni pływowej wykorzystano …… rzeki …… uchodzącej do …… w sąsiedztwie miasta ……. W tym miejscu w okresie pokazanym na wykresie najmniejsza dobowa amplituda pływów wynosiła około …… metry, a przypływy występowały …… niż raz na 12 godzin. Największe przypływy obserwujemy podczas pływów …….",
+    "OG_052_II_P2_Q13": "Poniższe mapy opracowano w tej samej skali, różnią się jednak orientacją.\n\nA. W prawym dolnym rogu każdej mapy wpisz właściwy kierunek wskazywany przez strzałkę: N, S, E albo W.\nB. Oszacuj skalę, w której opracowano te mapy. Wstaw znak „X” w kwadrat obok jednej odpowiedzi, najbardziej zbliżonej do Twojego szacunku.\nC. Uzupełnij poniższe zdania, wstawiając znak „X” w kwadrat obok jednej, poprawnej odpowiedzi.\n• Akwen słodkowodny oznaczono literą\n• Akwen o średnim zasoleniu od 20 do 30‰ oznaczono literą\nD. Uzupełnij poniższą tabelę:\n• do drugiej kolumny wpisz nazwy wodospadów, wybierając spośród: Iguaçu, Stanleya, Wiktorii;\n• do trzeciej kolumny wpisz odpowiednie litery (wybrane spośród A-F), określające położenie wodospadów na mapach;\n• do ostatniej kolumny wpisz nazwy państw, na granicy których znajdują się te wodospady.",
+    "OG_052_II_P2_Q14": "Na fotografii przedstawiono zaporę przeciwrumoszową wybudowaną na początku XX wieku. Jest to jeden z obiektów, które powstały w celu ochrony przed skutkami nagłych wezbrań i spełniły swoją rolę m.in. podczas powodzi w 1997 roku. Uzupełnij poniższe zdania, wstawiając znak „X” w kwadrat obok jednej, poprawnej odpowiedzi.\nNa fotografii przedstawiono:\nPołożenie tego wodospadu na mapie oznaczono liczbą:",
+    "OG_052_II_P2_Q15": "A. Na poniższych ilustracjach w symboliczny sposób (w tym bez zachowania skali i relacji przestrzennych) przedstawiono charakterystyczne obiekty znajdujące się w czterech miastach wojewódzkich w Polsce. Poniżej każdej ilustracji wpisz nazwę odpowiedniego miasta.\nB. Niektóre organizacje międzynarodowe w celu wyróżnienia i promocji wybranych miast przyznają im określone tytuły lub nagrody. Przykładowo Kraków (2000 r.), Wrocław (2016 r.) i Lublin (2029 r.) uhonorowano (wstaw znak „X” w kwadrat obok jednej, poprawnej odpowiedzi):"
+  },
+  "layouts": {
+    "OG_052_II_P2_Q08": [
+      {
+        "text": "Poniżej zamieszczono mapę Jeziora Bodeńskiego."
+      },
+      {
+        "art": "illustrations/q8-133-219.png"
+      },
+      {
+        "text": "A. Uzupełnij tekst, podkreślając jedną spośród czterech odpowiedzi podanych w nawiasach. Przez Jezioro Bodeńskie przepływa {{OG_052_II_P2_Q08_A1}}. Powierzchnia tego jeziora to około {{OG_052_II_P2_Q08_A2}} km², a długość linii brzegowej to około {{OG_052_II_P2_Q08_A3}} km. Długość geograficzna południka oznaczonego na mapie literą P to {{OG_052_II_P2_Q08_A4}} E."
+      },
+      {
+        "text": "B. Wskaż prawidłowe zakończenie każdego zdania, wpisując nazwę odpowiedniego państwa."
+      },
+      {
+        "rows": [
+          "OG_052_II_P2_Q08_B1",
+          "OG_052_II_P2_Q08_B2",
+          "OG_052_II_P2_Q08_B3"
+        ],
+        "headers": [
+          "Zdanie",
+          "Nazwa państwa"
+        ],
+        "answerFirst": false
+      },
+      {
+        "text": "C. Obok każdego zdania w tabeli wstaw znak „X” w kolumnie P (jeśli zdanie jest prawdziwe) lub w kolumnie F (jeśli zdanie jest fałszywe)."
+      },
+      {
+        "rows": [
+          "OG_052_II_P2_Q08_C1",
+          "OG_052_II_P2_Q08_C2"
+        ],
+        "headers": [
+          "Zdanie",
+          "P / F"
+        ],
+        "answerFirst": false
+      }
+    ],
+    "OG_052_II_P2_Q09": [
+      {
+        "text": "Uzupełnij schemat. Do każdego pustego kwadratu wpisz nazwę jednego miasta. Odpowiedzi wybierz spośród poniższych.\n\nBarcelona, Bazylea, Berlin, Bilbao, Bolonia, Bonn, Brest, Bruksela, Budapeszt"
+      },
+      {
+        "diagram": "illustrations/q9-155-122.png",
+        "slots": [
+          [
+            "OG_052_II_P2_Q09_1",
+            46.6,
+            22.7,
+            26
+          ],
+          [
+            "OG_052_II_P2_Q09_2",
+            74,
+            22.7,
+            26
+          ],
+          [
+            "OG_052_II_P2_Q09_3",
+            19,
+            51.5,
+            26
+          ],
+          [
+            "OG_052_II_P2_Q09_4",
+            74,
+            51.5,
+            26
+          ],
+          [
+            "OG_052_II_P2_Q09_5",
+            19,
+            80.3,
+            26
+          ],
+          [
+            "OG_052_II_P2_Q09_6",
+            46.6,
+            80.3,
+            26
+          ]
+        ]
+      }
+    ],
+    "OG_052_II_P2_Q10": [
+      {
+        "text": "22 maja 2025 r. o godzinie 06:19 wg czasu strefowego wystąpiło trzęsienie ziemi, którego epicentrum znajdowało się w miejscu o współrzędnych 36ºN, 26ºE – pod dnem morza, około 55 km na północny wschód od wybrzeży Krety.\n\nA. Uzupełnij poniższe zdanie, wpisując dwa przykłady miast spośród podanych w poniższej ramce."
+      },
+      {
+        "text": "W momencie wystąpienia tego trzęsienia ziemi w miastach ………… i ………… nie było jeszcze godziny 5:00 czasu strefowego."
+      },
+      {
+        "part": "OG_052_II_P2_Q10_A",
+        "kind": "field"
+      },
+      {
+        "text": "B. Która godzina czasu strefowego w momencie tego trzęsienia ziemi była w Tokio (140ºE), a która godzina była w Montevideo (56ºW)?"
+      },
+      {
+        "text": "Odpowiedź: W Tokio była wtedy godzina {{OG_052_II_P2_Q10_B1}}, a w Montevideo godzina {{OG_052_II_P2_Q10_B2}} czasu strefowego."
+      }
+    ],
+    "OG_052_II_P2_Q11": [
+      {
+        "text": "Na wykresach przedstawiono położenie wybranych stolic europejskich. Zachowano odległość i kierunek względem miasta A, C i E. Rozpoznaj pary miast A i B, C i D, E i F."
+      },
+      {
+        "art": "illustrations/q11-105-106.png"
+      },
+      {
+        "text": "A – {{OG_052_II_P2_Q11_A}}"
+      },
+      {
+        "text": "B – {{OG_052_II_P2_Q11_B}}"
+      },
+      {
+        "art": "illustrations/q11-105-295.png"
+      },
+      {
+        "text": "C – {{OG_052_II_P2_Q11_C}}"
+      },
+      {
+        "text": "D – {{OG_052_II_P2_Q11_D}}"
+      },
+      {
+        "art": "illustrations/q11-105-483.png"
+      },
+      {
+        "text": "E – {{OG_052_II_P2_Q11_E}}"
+      },
+      {
+        "text": "F – {{OG_052_II_P2_Q11_F}}"
+      }
+    ],
+    "OG_052_II_P2_Q12": [
+      {
+        "text": "Na wykresie przedstawiono zmiany poziomu morza względem ustalonego poziomu referencyjnego na wybrzeżu jednego z miast we Francji, w miejscu, gdzie wybudowano pierwszą na świecie elektrownię pływową."
+      },
+      {
+        "art": "illustrations/q12-66-124.png"
+      },
+      {
+        "text": "A. Wybierz sekwencję zmian obrazów Księżyca widzianego z półkuli północnej, tak aby odpowiadała zmianom pływów przedstawionych na wykresie. Wstaw znak „X” w jednej z czterech pustych komórek z lewej strony tabeli."
+      },
+      {
+        "diagram": "illustrations/q12-67-446.png",
+        "slots": [
+          [
+            "OG_052_II_P2_Q12_A",
+            5.7,
+            30,
+            7,
+            1
+          ],
+          [
+            "OG_052_II_P2_Q12_A",
+            5.7,
+            49,
+            7,
+            2
+          ],
+          [
+            "OG_052_II_P2_Q12_A",
+            5.7,
+            68,
+            7,
+            3
+          ],
+          [
+            "OG_052_II_P2_Q12_A",
+            5.7,
+            87,
+            7,
+            4
+          ]
+        ]
+      },
+      {
+        "text": "B. Uzupełnij poniższy tekst, podkreślając jedną spośród dwóch odpowiedzi podanych w nawiasach. W Polsce występują {{OG_052_II_P2_Q12_B1}} warunki dla funkcjonowania elektrowni pływowych. Do budowy pierwszej na świecie elektrowni pływowej wykorzystano {{OG_052_II_P2_Q12_B2}} rzeki {{OG_052_II_P2_Q12_B3}} uchodzącej do {{OG_052_II_P2_Q12_B4}} w sąsiedztwie miasta {{OG_052_II_P2_Q12_B5}}. W tym miejscu w okresie pokazanym na wykresie najmniejsza dobowa amplituda pływów wynosiła około {{OG_052_II_P2_Q12_B6}} metry, a przypływy występowały {{OG_052_II_P2_Q12_B7}} niż raz na 12 godzin. Największe przypływy obserwujemy podczas pływów {{OG_052_II_P2_Q12_B8}}."
+      }
+    ],
+    "OG_052_II_P2_Q13": [
+      {
+        "text": "Poniższe mapy opracowano w tej samej skali, różnią się jednak orientacją.\n\nA. W prawym dolnym rogu każdej mapy wpisz właściwy kierunek wskazywany przez strzałkę: N, S, E albo W."
+      },
+      {
+        "diagram": "illustrations/q13-69-95.png",
+        "slots": [
+          [
+            "OG_052_II_P2_Q13_A1",
+            21.5,
+            93,
+            9
+          ],
+          [
+            "OG_052_II_P2_Q13_A2",
+            54.8,
+            93,
+            9
+          ],
+          [
+            "OG_052_II_P2_Q13_A3",
+            88.3,
+            93,
+            9
+          ]
+        ]
+      },
+      {
+        "text": "B. Oszacuj skalę, w której opracowano te mapy. Wstaw znak „X” w kwadrat obok jednej odpowiedzi, najbardziej zbliżonej do Twojego szacunku."
+      },
+      {
+        "part": "OG_052_II_P2_Q13_B",
+        "kind": "options"
+      },
+      {
+        "text": "C. Uzupełnij poniższe zdania, wstawiając znak „X” w kwadrat obok jednej, poprawnej odpowiedzi."
+      },
+      {
+        "text": "• Akwen słodkowodny oznaczono literą"
+      },
+      {
+        "part": "OG_052_II_P2_Q13_C1",
+        "kind": "options"
+      },
+      {
+        "text": "• Akwen o średnim zasoleniu od 20 do 30‰ oznaczono literą"
+      },
+      {
+        "part": "OG_052_II_P2_Q13_C2",
+        "kind": "options"
+      },
+      {
+        "text": "D. Uzupełnij poniższą tabelę:\n• do drugiej kolumny wpisz nazwy wodospadów, wybierając spośród: Iguaçu, Stanleya, Wiktorii;\n• do trzeciej kolumny wpisz odpowiednie litery (wybrane spośród A-F), określające położenie wodospadów na mapach;\n• do ostatniej kolumny wpisz nazwy państw, na granicy których znajdują się te wodospady."
+      },
+      {
+        "columns": [
+          "Opis wodospadu",
+          "Nazwa wodospadu",
+          "Położenie wodospadu na mapie",
+          "Nazwy państw"
+        ],
+        "body": [
+          [
+            "Powstał około 12 tys. lat temu. Na skutek erozji cofnął się około 11 km w górę rzeki, pozostawiając ślad w postaci kanionu.",
+            "Niagara",
+            "@OG_052_II_P2_Q13_D1b",
+            "@OG_052_II_P2_Q13_D1c"
+          ],
+          [
+            "Najbardziej malowniczy w czasie pory deszczowej. Podczas suszy w 1978 r. przez około miesiąc nie płynęła nim woda.",
+            "@OG_052_II_P2_Q13_D2a",
+            "@OG_052_II_P2_Q13_D2b",
+            "@OG_052_II_P2_Q13_D2c"
+          ],
+          [
+            "Ten system wodospadów powstał wskutek wlewania się wody z rzeki Zambezi do szczelin tektonicznych.",
+            "@OG_052_II_P2_Q13_D3a",
+            "@OG_052_II_P2_Q13_D3b",
+            "Zambia · Zimbabwe"
+          ]
+        ]
+      }
+    ],
+    "OG_052_II_P2_Q14": [
+      {
+        "text": "Na fotografii przedstawiono zaporę przeciwrumoszową wybudowaną na początku XX wieku. Jest to jeden z obiektów, które powstały w celu ochrony przed skutkami nagłych wezbrań i spełniły swoją rolę m.in. podczas powodzi w 1997 roku. Uzupełnij poniższe zdania, wstawiając znak „X” w kwadrat obok jednej, poprawnej odpowiedzi."
+      },
+      {
+        "art": "illustrations/q14-68-125.png"
+      },
+      {
+        "text": "Na fotografii przedstawiono:"
+      },
+      {
+        "part": "OG_052_II_P2_Q14_1",
+        "kind": "options"
+      },
+      {
+        "art": "illustrations/q14-274-125.png"
+      },
+      {
+        "text": "Położenie tego wodospadu na mapie oznaczono liczbą:"
+      },
+      {
+        "part": "OG_052_II_P2_Q14_2",
+        "kind": "options"
+      }
+    ],
+    "OG_052_II_P2_Q15": [
+      {
+        "text": "A. Na poniższych ilustracjach w symboliczny sposób (w tym bez zachowania skali i relacji przestrzennych) przedstawiono charakterystyczne obiekty znajdujące się w czterech miastach wojewódzkich w Polsce. Poniżej każdej ilustracji wpisz nazwę odpowiedniego miasta."
+      },
+      {
+        "art": "illustrations/q15-77-438.png"
+      },
+      {
+        "part": "OG_052_II_P2_Q15_A1",
+        "kind": "field"
+      },
+      {
+        "art": "illustrations/q15-311-438.png"
+      },
+      {
+        "part": "OG_052_II_P2_Q15_A2",
+        "kind": "field"
+      },
+      {
+        "art": "illustrations/q15-77-524.png"
+      },
+      {
+        "part": "OG_052_II_P2_Q15_A3",
+        "kind": "field"
+      },
+      {
+        "art": "illustrations/q15-311-524.png"
+      },
+      {
+        "part": "OG_052_II_P2_Q15_A4",
+        "kind": "field"
+      },
+      {
+        "text": "B. Niektóre organizacje międzynarodowe w celu wyróżnienia i promocji wybranych miast przyznają im określone tytuły lub nagrody. Przykładowo Kraków (2000 r.), Wrocław (2016 r.) i Lublin (2029 r.) uhonorowano (wstaw znak „X” w kwadrat obok jednej, poprawnej odpowiedzi):"
+      },
+      {
+        "part": "OG_052_II_P2_Q15_B",
+        "kind": "options"
+      }
+    ]
+  },
+  "assets": {
+    "illustrations/q8-133-219.png": "illustrations/q8-133-219.png",
+    "illustrations/q9-155-122.png": "illustrations/q9-155-122.png",
+    "illustrations/q11-105-106.png": "illustrations/q11-105-106.png",
+    "illustrations/q11-105-295.png": "illustrations/q11-105-295.png",
+    "illustrations/q11-105-483.png": "illustrations/q11-105-483.png",
+    "illustrations/q12-66-124.png": "illustrations/q12-66-124.png",
+    "illustrations/q12-67-446.png": "illustrations/q12-67-446.png",
+    "illustrations/q13-69-95.png": "illustrations/q13-69-95.png",
+    "illustrations/q14-68-125.png": "illustrations/q14-68-125.png",
+    "illustrations/q14-274-125.png": "illustrations/q14-274-125.png",
+    "illustrations/q15-77-438.png": "illustrations/q15-77-438.png",
+    "illustrations/q15-311-438.png": "illustrations/q15-311-438.png",
+    "illustrations/q15-77-524.png": "illustrations/q15-77-524.png",
+    "illustrations/q15-311-524.png": "illustrations/q15-311-524.png"
+  },
+  "coaching": {
+    "OG_052_II_P2_Q08_A1": {
+      "hint": "Ustal położenie Alp i kierunek przepływu wody. Do szacowania rozmiarów użyj podziałki.",
+      "reasoning": "Ren alpejski wpływa od strony Alp, a Ren wysoki odprowadza wodę na zachód.",
+      "trap": "Długość linii brzegowej uwzględnia zatoki i półwyspy. Jest większa od długości osi jeziora."
+    },
+    "OG_052_II_P2_Q08_A2": {
+      "hint": "Ustal położenie Alp i kierunek przepływu wody. Do szacowania rozmiarów użyj podziałki.",
+      "reasoning": "Z podziałki można oszacować długość około 60 km. Przy zmiennej szerokości daje to około 540 km².",
+      "trap": "Długość linii brzegowej uwzględnia zatoki i półwyspy. Jest większa od długości osi jeziora."
+    },
+    "OG_052_II_P2_Q08_A3": {
+      "hint": "Ustal położenie Alp i kierunek przepływu wody. Do szacowania rozmiarów użyj podziałki.",
+      "reasoning": "Uwzględnij oba brzegi oraz odnogi jeziora. Linia brzegowa liczy około 275 km.",
+      "trap": "Długość linii brzegowej uwzględnia zatoki i półwyspy. Jest większa od długości osi jeziora."
+    },
+    "OG_052_II_P2_Q08_A4": {
+      "hint": "Ustal położenie Alp i kierunek przepływu wody. Do szacowania rozmiarów użyj podziałki.",
+      "reasoning": "Na tej szerokości 1° długości geograficznej to około 75 km. Odstęp około 37 km odpowiada 30′, więc P leży na 9°00′E.",
+      "trap": "Długość linii brzegowej uwzględnia zatoki i półwyspy. Jest większa od długości osi jeziora."
+    },
+    "OG_052_II_P2_Q08_B1": {
+      "hint": "Ustal położenie Alp i kierunek przepływu wody. Do szacowania rozmiarów użyj podziałki.",
+      "reasoning": "Południowy i południowo-zachodni brzeg należy do Szwajcarii.",
+      "trap": "Długość linii brzegowej uwzględnia zatoki i półwyspy. Jest większa od długości osi jeziora."
+    },
+    "OG_052_II_P2_Q08_B2": {
+      "hint": "Ustal położenie Alp i kierunek przepływu wody. Do szacowania rozmiarów użyj podziałki.",
+      "reasoning": "Północny brzeg leży w Niemczech, w Badenii-Wirtembergii i Bawarii.",
+      "trap": "Długość linii brzegowej uwzględnia zatoki i półwyspy. Jest większa od długości osi jeziora."
+    },
+    "OG_052_II_P2_Q08_B3": {
+      "hint": "Ustal położenie Alp i kierunek przepływu wody. Do szacowania rozmiarów użyj podziałki.",
+      "reasoning": "Krótki wschodni brzeg koło Bregencji należy do Austrii.",
+      "trap": "Długość linii brzegowej uwzględnia zatoki i półwyspy. Jest większa od długości osi jeziora."
+    },
+    "OG_052_II_P2_Q08_C1": {
+      "hint": "Ustal położenie Alp i kierunek przepływu wody. Do szacowania rozmiarów użyj podziałki.",
+      "reasoning": "Jezioro jest naturalne i ma genezę polodowcową. D wskazuje odpływ Renu.",
+      "trap": "Długość linii brzegowej uwzględnia zatoki i półwyspy. Jest większa od długości osi jeziora."
+    },
+    "OG_052_II_P2_Q08_C2": {
+      "hint": "Ustal położenie Alp i kierunek przepływu wody. Do szacowania rozmiarów użyj podziałki.",
+      "reasoning": "W pobliżu E rozpoznasz deltę Renu alpejskiego, głównego dopływu.",
+      "trap": "Długość linii brzegowej uwzględnia zatoki i półwyspy. Jest większa od długości osi jeziora."
+    },
+    "OG_052_II_P2_Q09_1": {
+      "hint": "Najpierw wybierz pas szerokości geograficznej, następnie przedział długości.",
+      "reasoning": "Bruksela leży w przybliżeniu na 50,85°N, 4,35°E. Porównaj położenie z granicami pola.",
+      "trap": "Położenie państwa może obejmować kilka pól. Rozstrzygają współrzędne konkretnego miasta."
+    },
+    "OG_052_II_P2_Q09_2": {
+      "hint": "Najpierw wybierz pas szerokości geograficznej, następnie przedział długości.",
+      "reasoning": "Bonn leży w przybliżeniu na 50,74°N, 7,1°E. Porównaj położenie z granicami pola.",
+      "trap": "Położenie państwa może obejmować kilka pól. Rozstrzygają współrzędne konkretnego miasta."
+    },
+    "OG_052_II_P2_Q09_3": {
+      "hint": "Najpierw wybierz pas szerokości geograficznej, następnie przedział długości.",
+      "reasoning": "Brest leży w przybliżeniu na 48,4°N, 4,5°W (Bretania). Porównaj położenie z granicami pola.",
+      "trap": "Położenie państwa może obejmować kilka pól. Rozstrzygają współrzędne konkretnego miasta."
+    },
+    "OG_052_II_P2_Q09_4": {
+      "hint": "Najpierw wybierz pas szerokości geograficznej, następnie przedział długości.",
+      "reasoning": "Bazylea leży w przybliżeniu na 47,6°N, 7,6°E. Porównaj położenie z granicami pola.",
+      "trap": "Położenie państwa może obejmować kilka pól. Rozstrzygają współrzędne konkretnego miasta."
+    },
+    "OG_052_II_P2_Q09_5": {
+      "hint": "Najpierw wybierz pas szerokości geograficznej, następnie przedział długości.",
+      "reasoning": "Bilbao leży w przybliżeniu na 43,3°N, 2,9°W. Porównaj położenie z granicami pola.",
+      "trap": "Położenie państwa może obejmować kilka pól. Rozstrzygają współrzędne konkretnego miasta."
+    },
+    "OG_052_II_P2_Q09_6": {
+      "hint": "Najpierw wybierz pas szerokości geograficznej, następnie przedział długości.",
+      "reasoning": "Barcelona leży w przybliżeniu na 41,4°N, 2,2°E. Porównaj położenie z granicami pola.",
+      "trap": "Położenie państwa może obejmować kilka pól. Rozstrzygają współrzędne konkretnego miasta."
+    },
+    "OG_052_II_P2_Q10_A": {
+      "hint": "Wyznacz południk środkowy najbliższy 26°E. Sprowadź godzinę trzęsienia do UTC.",
+      "reasoning": "26°E odpowiada UTC+2, więc w Greenwich była 04:19. Londyn leży w strefie UTC, a Lizbona w modelowej strefie UTC−1. W Rzymie było już 05:19.",
+      "trap": "W zadaniu obowiązuje modelowy czas strefowy. Zmiana na czas letni dotyczy czasu urzędowego."
+    },
+    "OG_052_II_P2_Q10_B1": {
+      "hint": "Wyznacz południk środkowy najbliższy 26°E. Sprowadź godzinę trzęsienia do UTC.",
+      "reasoning": "Południk 135°E odpowiada UTC+9. Do 04:19 dodaj 9 godzin.",
+      "trap": "W zadaniu obowiązuje modelowy czas strefowy. Zmiana na czas letni dotyczy czasu urzędowego."
+    },
+    "OG_052_II_P2_Q10_B2": {
+      "hint": "Wyznacz południk środkowy najbliższy 26°E. Sprowadź godzinę trzęsienia do UTC.",
+      "reasoning": "Południk 60°W odpowiada UTC−4. Od 04:19 odejmij 4 godziny.",
+      "trap": "W zadaniu obowiązuje modelowy czas strefowy. Zmiana na czas letni dotyczy czasu urzędowego."
+    },
+    "OG_052_II_P2_Q11_A": {
+      "hint": "Za punkt odniesienia przyjmij środek wykresu. Sprawdź co najmniej dwa podpisane miasta.",
+      "reasoning": "Zagrzeb leży na południe od Wiednia i na południowy zachód od Budapesztu.",
+      "trap": "Odczytaj skalę na każdym wykresie osobno. Odstępy między okręgami mogą oznaczać różne odległości."
+    },
+    "OG_052_II_P2_Q11_B": {
+      "hint": "Za punkt odniesienia przyjmij środek wykresu. Sprawdź co najmniej dwa podpisane miasta.",
+      "reasoning": "Ze stolicy Chorwacji do Lublany kierujemy się na zachód z niewielkim odchyleniem ku północy.",
+      "trap": "Odczytaj skalę na każdym wykresie osobno. Odstępy między okręgami mogą oznaczać różne odległości."
+    },
+    "OG_052_II_P2_Q11_C": {
+      "hint": "Za punkt odniesienia przyjmij środek wykresu. Sprawdź co najmniej dwa podpisane miasta.",
+      "reasoning": "Położenie na południe od Helsinek i na północny wschód od Warszawy pasuje do Rygi.",
+      "trap": "Odczytaj skalę na każdym wykresie osobno. Odstępy między okręgami mogą oznaczać różne odległości."
+    },
+    "OG_052_II_P2_Q11_D": {
+      "hint": "Za punkt odniesienia przyjmij środek wykresu. Sprawdź co najmniej dwa podpisane miasta.",
+      "reasoning": "Wilno leży na południowy wschód od Rygi, w odległości około 260 km.",
+      "trap": "Odczytaj skalę na każdym wykresie osobno. Odstępy między okręgami mogą oznaczać różne odległości."
+    },
+    "OG_052_II_P2_Q11_E": {
+      "hint": "Za punkt odniesienia przyjmij środek wykresu. Sprawdź co najmniej dwa podpisane miasta.",
+      "reasoning": "Między Londynem, Paryżem i Pragą, na północny wschód od Paryża, leży Bruksela.",
+      "trap": "Odczytaj skalę na każdym wykresie osobno. Odstępy między okręgami mogą oznaczać różne odległości."
+    },
+    "OG_052_II_P2_Q11_F": {
+      "hint": "Za punkt odniesienia przyjmij środek wykresu. Sprawdź co najmniej dwa podpisane miasta.",
+      "reasoning": "Luksemburg leży około 190 km na południowy wschód od Brukseli.",
+      "trap": "Odczytaj skalę na każdym wykresie osobno. Odstępy między okręgami mogą oznaczać różne odległości."
+    },
+    "OG_052_II_P2_Q12_A": {
+      "hint": "Porównaj różnice między kolejnymi maksimami i minimami. Sprawdź, czy jasna część tarczy rośnie.",
+      "reasoning": "Zakres pływów maleje od wartości syzygijnych do kwadraturowych, po czym rośnie. Klucz wskazuje wiersz 4 z przejściem od pełni do ostatniej kwadry.",
+      "trap": "Każda sekwencja ma własny kierunek zmian. Sprawdź obie skrajne daty oraz moment najmniejszego zakresu pływów."
+    },
+    "OG_052_II_P2_Q12_B1": {
+      "hint": "Odszukaj lejkowate ujście na wybrzeżu Bretanii. Porównaj zakres pływów z Bałtykiem.",
+      "reasoning": "Wymiana wód Bałtyku z oceanem przez wąskie cieśniny ogranicza pływy.",
+      "trap": "Delta rozdziela rzekę na ramiona. W estuarium rzeka uchodzi szerokim lejkowatym ujściem."
+    },
+    "OG_052_II_P2_Q12_B2": {
+      "hint": "Odszukaj lejkowate ujście na wybrzeżu Bretanii. Porównaj zakres pływów z Bałtykiem.",
+      "reasoning": "Lejkowate ujście umożliwiło odgrodzenie zbiornika zaporą.",
+      "trap": "Delta rozdziela rzekę na ramiona. W estuarium rzeka uchodzi szerokim lejkowatym ujściem."
+    },
+    "OG_052_II_P2_Q12_B3": {
+      "hint": "Odszukaj lejkowate ujście na wybrzeżu Bretanii. Porównaj zakres pływów z Bałtykiem.",
+      "reasoning": "Elektrownia wykorzystuje ujście rzeki Rance w Bretanii.",
+      "trap": "Delta rozdziela rzekę na ramiona. W estuarium rzeka uchodzi szerokim lejkowatym ujściem."
+    },
+    "OG_052_II_P2_Q12_B4": {
+      "hint": "Odszukaj lejkowate ujście na wybrzeżu Bretanii. Porównaj zakres pływów z Bałtykiem.",
+      "reasoning": "Rance uchodzi do kanału La Manche.",
+      "trap": "Delta rozdziela rzekę na ramiona. W estuarium rzeka uchodzi szerokim lejkowatym ujściem."
+    },
+    "OG_052_II_P2_Q12_B5": {
+      "hint": "Odszukaj lejkowate ujście na wybrzeżu Bretanii. Porównaj zakres pływów z Bałtykiem.",
+      "reasoning": "Saint-Malo leży nad ujściem Rance. Saint-Tropez znajduje się na wybrzeżu Morza Śródziemnego.",
+      "trap": "Delta rozdziela rzekę na ramiona. W estuarium rzeka uchodzi szerokim lejkowatym ujściem."
+    },
+    "OG_052_II_P2_Q12_B6": {
+      "hint": "Odszukaj lejkowate ujście na wybrzeżu Bretanii. Porównaj zakres pływów z Bałtykiem.",
+      "reasoning": "W pobliżu 14 XI różnica między około 9 m a 5 m wynosi 4 m.",
+      "trap": "Delta rozdziela rzekę na ramiona. W estuarium rzeka uchodzi szerokim lejkowatym ujściem."
+    },
+    "OG_052_II_P2_Q12_B7": {
+      "hint": "Odszukaj lejkowate ujście na wybrzeżu Bretanii. Porównaj zakres pływów z Bałtykiem.",
+      "reasoning": "Dwa przypływy na dobę księżycową dzieli średnio około 12 godzin i 25 minut.",
+      "trap": "Delta rozdziela rzekę na ramiona. W estuarium rzeka uchodzi szerokim lejkowatym ujściem."
+    },
+    "OG_052_II_P2_Q12_B8": {
+      "hint": "Odszukaj lejkowate ujście na wybrzeżu Bretanii. Porównaj zakres pływów z Bałtykiem.",
+      "reasoning": "W czasie pełni i nowiu działanie pływowe obu ciał niebieskich się wzmacnia.",
+      "trap": "Delta rozdziela rzekę na ramiona. W estuarium rzeka uchodzi szerokim lejkowatym ujściem."
+    },
+    "OG_052_II_P2_Q13_A1": {
+      "hint": "Rozpoznaj zarys Wielkich Jezior i ujścia wielkich rzek. Obróć w myślach każdą mapę osobno.",
+      "reasoning": "Na mapie Afryki rozpoznaj jeziora wschodnioafrykańskie i dorzecze Konga. Strzałka biegnie ku północy.",
+      "trap": "Powiększenie ekranu zmienia długości mierzone linijką. Użyj wymiarów oryginalnego wydruku."
+    },
+    "OG_052_II_P2_Q13_A2": {
+      "hint": "Rozpoznaj zarys Wielkich Jezior i ujścia wielkich rzek. Obróć w myślach każdą mapę osobno.",
+      "reasoning": "Na mapie Ameryki Południowej strzałka jest skierowana na wschód. Rozpoznaj ujście La Platy i dorzecze Parany.",
+      "trap": "Powiększenie ekranu zmienia długości mierzone linijką. Użyj wymiarów oryginalnego wydruku."
+    },
+    "OG_052_II_P2_Q13_A3": {
+      "hint": "Rozpoznaj zarys Wielkich Jezior i ujścia wielkich rzek. Obróć w myślach każdą mapę osobno.",
+      "reasoning": "Po obróceniu mapy Wielkich Jezior do typowego położenia strzałka wskazuje południe.",
+      "trap": "Powiększenie ekranu zmienia długości mierzone linijką. Użyj wymiarów oryginalnego wydruku."
+    },
+    "OG_052_II_P2_Q13_B": {
+      "hint": "Rozpoznaj zarys Wielkich Jezior i ujścia wielkich rzek. Obróć w myślach każdą mapę osobno.",
+      "reasoning": "Szerokość ramki w oryginale wynosi około 5 cm i obejmuje ponad 2000 km. W skali 1:45 000 000 jeden centymetr odpowiada 450 km.",
+      "trap": "Powiększenie ekranu zmienia długości mierzone linijką. Użyj wymiarów oryginalnego wydruku."
+    },
+    "OG_052_II_P2_Q13_C1": {
+      "hint": "Rozpoznaj zarys Wielkich Jezior i ujścia wielkich rzek. Obróć w myślach każdą mapę osobno.",
+      "reasoning": "X to Jezioro Wiktorii we wschodniej Afryce. Należy do systemu Nilu i zawiera wodę słodką.",
+      "trap": "Powiększenie ekranu zmienia długości mierzone linijką. Użyj wymiarów oryginalnego wydruku."
+    },
+    "OG_052_II_P2_Q13_C2": {
+      "hint": "Rozpoznaj zarys Wielkich Jezior i ujścia wielkich rzek. Obróć w myślach każdą mapę osobno.",
+      "reasoning": "Z to Zatoka Hudsona. Dopływ wód rzecznych i topnienie lodu obniżają jej zasolenie względem otwartego oceanu.",
+      "trap": "Powiększenie ekranu zmienia długości mierzone linijką. Użyj wymiarów oryginalnego wydruku."
+    },
+    "OG_052_II_P2_Q13_D1b": {
+      "hint": "Połącz wskazówkę geologiczną z rzeką i parą państw leżących na obu brzegach.",
+      "reasoning": "Niagara leży na granicy kanadyjsko-amerykańskiej między jeziorami Erie i Ontario. Na trzeciej mapie oznaczono ją literą F.",
+      "trap": "Litera przy rzece wskazuje konkretny odcinek. Prześledź przebieg granicy i rozpoznaj dopływy."
+    },
+    "OG_052_II_P2_Q13_D1c": {
+      "hint": "Połącz wskazówkę geologiczną z rzeką i parą państw leżących na obu brzegach.",
+      "reasoning": "Niagara leży na granicy kanadyjsko-amerykańskiej między jeziorami Erie i Ontario. Na trzeciej mapie oznaczono ją literą F.",
+      "trap": "Litera przy rzece wskazuje konkretny odcinek. Prześledź przebieg granicy i rozpoznaj dopływy."
+    },
+    "OG_052_II_P2_Q13_D2a": {
+      "hint": "Połącz wskazówkę geologiczną z rzeką i parą państw leżących na obu brzegach.",
+      "reasoning": "Wodospady Iguaçu leżą między Argentyną i Brazylią, w pobliżu ujścia Iguaçu do Parany. Na drugiej mapie to punkt C.",
+      "trap": "Litera przy rzece wskazuje konkretny odcinek. Prześledź przebieg granicy i rozpoznaj dopływy."
+    },
+    "OG_052_II_P2_Q13_D2b": {
+      "hint": "Połącz wskazówkę geologiczną z rzeką i parą państw leżących na obu brzegach.",
+      "reasoning": "Wodospady Iguaçu leżą między Argentyną i Brazylią, w pobliżu ujścia Iguaçu do Parany. Na drugiej mapie to punkt C.",
+      "trap": "Litera przy rzece wskazuje konkretny odcinek. Prześledź przebieg granicy i rozpoznaj dopływy."
+    },
+    "OG_052_II_P2_Q13_D2c": {
+      "hint": "Połącz wskazówkę geologiczną z rzeką i parą państw leżących na obu brzegach.",
+      "reasoning": "Wodospady Iguaçu leżą między Argentyną i Brazylią, w pobliżu ujścia Iguaçu do Parany. Na drugiej mapie to punkt C.",
+      "trap": "Litera przy rzece wskazuje konkretny odcinek. Prześledź przebieg granicy i rozpoznaj dopływy."
+    },
+    "OG_052_II_P2_Q13_D3a": {
+      "hint": "Połącz wskazówkę geologiczną z rzeką i parą państw leżących na obu brzegach.",
+      "reasoning": "Zambezi płynie tu na granicy Zambii i Zimbabwe. System szczelin w bazaltach warunkuje układ Wodospadów Wiktorii. Na pierwszej mapie to B.",
+      "trap": "Litera przy rzece wskazuje konkretny odcinek. Prześledź przebieg granicy i rozpoznaj dopływy."
+    },
+    "OG_052_II_P2_Q13_D3b": {
+      "hint": "Połącz wskazówkę geologiczną z rzeką i parą państw leżących na obu brzegach.",
+      "reasoning": "Zambezi płynie tu na granicy Zambii i Zimbabwe. System szczelin w bazaltach warunkuje układ Wodospadów Wiktorii. Na pierwszej mapie to B.",
+      "trap": "Litera przy rzece wskazuje konkretny odcinek. Prześledź przebieg granicy i rozpoznaj dopływy."
+    },
+    "OG_052_II_P2_Q14_1": {
+      "hint": "Porównaj regularny próg ze skalnym wodospadem. Ustal, w której części Polski leży dolina Łomnicy.",
+      "reasoning": "Dziki Wodospad powstał na zaporze przeciwrumoszowej na Łomnicy w Karpaczu.",
+      "trap": "Regularna krawędź progu i kamienne umocnienia świadczą o udziale człowieka w jego powstaniu."
+    },
+    "OG_052_II_P2_Q14_2": {
+      "hint": "Porównaj regularny próg ze skalnym wodospadem. Ustal, w której części Polski leży dolina Łomnicy.",
+      "reasoning": "Karpacz leży we wschodniej części Karkonoszy. Na mapie Karkonosze leżą przy granicy z Czechami w zachodniej części Sudetów.",
+      "trap": "Regularna krawędź progu i kamienne umocnienia świadczą o udziale człowieka w jego powstaniu."
+    },
+    "OG_052_II_P2_Q15_A1": {
+      "hint": "Odszukaj wyróżniający się kształt hali, kościoła, spichlerza lub budynku portowego.",
+      "reasoning": "Po lewej widać charakterystyczną, spłaszczoną bryłę katowickiego Spodka.",
+      "trap": "Podobne wieże kościelne występują w wielu miastach. Potwierdź wybór na podstawie innego obiektu."
+    },
+    "OG_052_II_P2_Q15_A2": {
+      "hint": "Odszukaj wyróżniający się kształt hali, kościoła, spichlerza lub budynku portowego.",
+      "reasoning": "Zwróć uwagę na spichlerze nad Brdą i zaokrąglone fasady współczesnych budynków.",
+      "trap": "Podobne wieże kościelne występują w wielu miastach. Potwierdź wybór na podstawie innego obiektu."
+    },
+    "OG_052_II_P2_Q15_A3": {
+      "hint": "Odszukaj wyróżniający się kształt hali, kościoła, spichlerza lub budynku portowego.",
+      "reasoning": "W panoramie widać m.in. Żuraw nad Motławą i masywną sylwetkę bazyliki Mariackiej.",
+      "trap": "Podobne wieże kościelne występują w wielu miastach. Potwierdź wybór na podstawie innego obiektu."
+    },
+    "OG_052_II_P2_Q15_A4": {
+      "hint": "Odszukaj wyróżniający się kształt hali, kościoła, spichlerza lub budynku portowego.",
+      "reasoning": "Rozpoznaj wieżę renesansowego ratusza i zabudowę Starego Rynku.",
+      "trap": "Podobne wieże kościelne występują w wielu miastach. Potwierdź wybór na podstawie innego obiektu."
+    },
+    "OG_052_II_P2_Q15_B": {
+      "hint": "Odszukaj wyróżniający się kształt hali, kościoła, spichlerza lub budynku portowego.",
+      "reasoning": "Europejska Stolica Kultury to inicjatywa Unii Europejskiej. Kraków nosił ten tytuł w 2000 r., Wrocław w 2016 r., a Lublin wybrano na rok 2029.",
+      "trap": "Podobne wieże kościelne występują w wielu miastach. Potwierdź wybór na podstawie innego obiektu."
+    }
+  }
+}

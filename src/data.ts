@@ -28,6 +28,8 @@ export interface Lesson {
 export interface Coaching { hint: string; reasoning: string; trap: string }
 export type LayoutBlock =
   | { text: string }
+  | { columns: string[]; body: string[][] }
+  | { diagram: string; slots: [string, number, number, number, number?][] }
   | { art: string }
   | { table: true }
   | { rows: string[]; headers: [string, string]; answerFirst: boolean }
@@ -110,6 +112,28 @@ function readReview(raw: unknown, parents: Map<string, Parent>, questions: Map<s
           const answer = questions.get(part)!.answer
           if (field && !(Array.isArray(answer) ? /^\d+$/.test(field) && Number(field) < answer.length : Object.hasOwn(record(answer), field))) throw Error('Nieznane pole odpowiedzi ' + part)
         }
+      } else if (Array.isArray(block.columns)) {
+        const columns = block.columns
+        if (!columns.length || columns.some(c => typeof c !== 'string') || !Array.isArray(block.body) || !block.body.length)
+          throw Error('Błędne nagłówki tabeli ' + id)
+        for (const row of block.body) {
+          if (!Array.isArray(row) || row.length !== columns.length) throw Error('Niespójne kolumny ' + id)
+          for (const cell of row) {
+            if (typeof cell !== 'string') throw Error('Błędna komórka ' + id)
+            if (cell.startsWith('@')) add(cell.slice(1))
+          }
+        }
+      } else if (typeof block.diagram === 'string') {
+        checkArt(block.diagram)
+        if (!Array.isArray(block.slots) || !block.slots.length) throw Error('Brak pól diagramu ' + id)
+        for (const slot of block.slots) {
+          if (!Array.isArray(slot) || typeof slot[0] !== 'string' || slot.length < 4 || slot.length > 5 ||
+              slot.slice(1,4).some(v => typeof v !== 'number' || v < 0 || v > 100)) throw Error('Błędne położenie pola ' + id)
+          add(slot[0])
+          const options = record(questions.get(slot[0])!.data).options
+          if (!Array.isArray(options) || (slot.length === 5 && (typeof slot[4] !== 'number' || !options.includes(slot[4]))))
+            throw Error('Błędne opcje diagramu ' + id)
+        }
       } else if (typeof block.art === 'string') checkArt(block.art)
       else if (Array.isArray(block.rows)) {
         if (!block.rows.length || !Array.isArray(block.headers) || block.headers.length !== 2 ||
@@ -186,13 +210,18 @@ export function parsePack(files: Record<string, unknown>, paths: Set<string>, as
   if (!review?.duration_minutes) warnings.add('Pakiet nie podaje oficjalnego limitu czasu.')
   return {
     id: [q.edition_id, first.stage, first.session].join(':'), edition: q.edition_id, stage: first.stage, session: first.session,
-    name: q.edition_id === 'OG_052' ? 'LII Olimpiada Geograficzna' : q.edition_id,
+    name: q.edition_id === 'OG_051' ? 'LI Olimpiada Geograficzna' : q.edition_id === 'OG_052' ? 'LII Olimpiada Geograficzna' : q.edition_id,
     parents: q.parents, questions: q.items, topics: t, lessons: l, review, assets, base, warnings: [...warnings],
   }
 }
 
+export function packTitle(packs: Pack[], id: string) {
+  const pack = packs.find(item => item.id === id)
+  return pack ? pack.name + ' · część ' + pack.session : id
+}
+
 export async function builtInPacks() {
-  return Promise.all(['materialy/', 'materialy-p3/'].map(loadBuiltIn))
+  return Promise.all(['materialy/', 'materialy-p2/', 'materialy-p3/', 'materialy-li-p1/'].map(loadBuiltIn))
 }
 
 async function loadBuiltIn(folder: string) {
@@ -261,7 +290,7 @@ export function assetUrl(pack: Pack, path: string) {
 }
 
 function layoutAssets(blocks: LayoutBlock[]) {
-  return blocks.flatMap(block => 'art' in block ? [block.art] : 'charts' in block ? Object.values(block.charts) : [])
+  return blocks.flatMap(block => 'diagram' in block ? [block.diagram] : 'art' in block ? [block.art] : 'charts' in block ? Object.values(block.charts) : [])
 }
 
 export function isReady(pack: Pack, parent: Parent) {

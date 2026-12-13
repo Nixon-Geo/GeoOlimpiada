@@ -1,0 +1,552 @@
+{
+  "version": 1,
+  "texts": {
+    "OG_051_II_P1_Q01": "Na wykresie przedstawiono, w jaki sposób osoby odwiedzające dane państwo, a przybywające z zagranicy, przekroczyły w 2022 r. jego granicę – drogą wodną, lądową albo powietrzną. W wykropkowane miejsca pod wykresem wpisz nazwy odpowiednich państw, wybierając odpowiedzi spośród podanych.\n\nUwaga! Odwiedzający (inbound visitor) to ktoś, kto przybył do danego państwa, wyjeżdżając ze swojego stałego miejsca pobytu na okres mniej niż roku, w dowolnym celu, innym niż podjęcie pracy.\n\nBahamy, Egipt, Japonia, Polska, Włochy",
+    "OG_051_II_P1_Q02": "Wśród poniższych zdań są stwierdzenia prawdziwe i fałszywe. Podziel je na dwie grupy, wpisując w odpowiednich miejscach liczby odpowiadające zdaniom.",
+    "OG_051_II_P1_Q03": "Do podanych w tabeli opisów przyporządkuj nazwy sztucznych zbiorników wodnych w Polsce (pięć spośród sześciu podanych poniżej) i wpisz je do środkowej kolumny. Następnie do ostatniej kolumny wpisz nazwę głównej rzeki, na której znajdują się poszczególne zbiorniki.\n\nJeziorsko, Jez. Dobczyckie, Jez. Mucharskie (Świnna Poręba), Jez. Pilchowickie, Jez. Rożnowskie, Jez. Sulejowskie",
+    "OG_051_II_P1_Q04": "Uzupełnij tekst, podkreślając jedną spośród czterech propozycji odpowiedzi podanych w nawiasach.\nDuże wydarzenia sportowe zwykle są poprzedzane inwestycjami w infrastrukturę transportową. Na przykład w Polsce, która była współgospodarzem EURO 2012, rządowy program budowy dróg ekspresowych i autostrad, realizowany w latach 2008-2012 sprawił, że długość tego typu szlaków transportowych wzrosła ponad dwukrotnie – do około …… km. Kolejne dziesięciolecie przyniosło dalszy rozwój sieci dróg ekspresowych i autostrad w Polsce – do końca 2022 r. było ich już około …… km. W tym samym okresie długość eksploatowanych linii kolejowych w Polsce spadała.\nJedyną Polską autostradą o przebiegu południkowym jest autostrada ……, zwana również Autostradą ……. Łączy ona Pomorze Gdańskie z Górnym Śląskiem i dalej Czechami, przebiegając w pobliżu miast takich jak ……. Z kolei najdłuższa polska autostrada – A4, rozpoczyna swój bieg na granicy z Niemcami w Jędrzychowicach w okolicy ……, a kończy się na przejściu granicznym w …….\nWażną rolę w transporcie kolejowym pełni Centralna Magistrala Kolejowa, oddana do użytku w latach …… Biegnie ona od …… do ……. Najdłuższa linia szerokotorowa w Polsce (LHS) została oddana do użytku w latach …… i ma znaczenie dla przewozów towarowych. Rozpoczyna swój bieg na granicy polsko-ukraińskiej, a kończy w Sławkowie …….",
+    "OG_051_II_P1_Q05": "A. Poniższy diagram Venna przedstawia trzy zbiory państw UE i ich części wspólne. Liczby wewnątrz pól diagramu oznaczają liczbę państw spełniających kryteria przynależności do poszczególnych zbiorów lub ich części wspólnych. Przeanalizuj diagram i dopasuj do każdego z trzech okręgów odpowiednią nazwę zbioru spośród podanych poniżej – w każdy kwadrat na okręgach wpisz jedną literę spośród A-D.\nA – naddunajskie państwa UE (mające dostęp do przynajmniej jednego z brzegów Dunaju)\nB – państwa UE należące do strefy euro\nC – państwa UE nieposiadające bezpośredniego dostępu do morza\nD – państwa UE, w których w 2021 r. wytwarzano energię elektryczną w elektrowniach atomowych\nB. Dwa państwa spełniają wszystkie z charakterystyk – podaj ich nazwy.\nC. Ile państw-członków UE nie pasuje do żadnej z wybranych charakterystyk? Odpowiedź (wpisz liczbę):",
+    "OG_051_II_P1_Q06": "Do każdego opisu podanego w tabeli przyporządkuj literę odpowiadającą stosunkowi dwóch porównywanych wielkości. Odpowiedzi wybierz spośród poniższych.\nA – 1 do 0,4 B – 1 do 1,1 C – 1 do 2,3 D – 1 do 4 E – 1 do 8,4 F – 1 do 12",
+    "OG_051_II_P1_Q07": "W tabeli zamieszczono fragmenty artykułów z mediów internetowych. Rozpoznaj opisane w nich procesy (zjawiska) społeczno-gospodarcze i wpisz ich nazwy do tabeli. Podane zostały pierwsze litery słów, a liczba wolnych miejsc do wypełnienia odpowiada liczbie liter w nazwach procesów.",
+    "OG_051_II_P1_Q08": "Młody Geograf zastanawia się, dokąd polecieć na wakacyjny wypoczynek. Pomóż mu, dopasowując do docelowych portów lotniczych w tabeli po sześć prawidłowych odpowiedzi spośród siedmiu podanych:\n• odległości (w milach morskich), liczone najkrótszą drogą z Portu Lotniczego im. Chopina w Warszawie (WAW): 460, 1225, 2215, 3700, 4650, 5600, 8470\n• atrakcje turystyczne, które znajdują się w pobliżu docelowego portu lotniczego:\n1 – MoMa (The Museum of Modern Art)\n2 – Muzeum Prado\n3 – Muzeum Vasa\n4 – Pałac Cesarski\n5 – Pico del Teide\n6 – Plaża Copacabana\n7 – Zakazane Miasto"
+  },
+  "layouts": {
+    "OG_051_II_P1_Q01": [
+      {
+        "text": "Na wykresie przedstawiono, w jaki sposób osoby odwiedzające dane państwo, a przybywające z zagranicy, przekroczyły w 2022 r. jego granicę – drogą wodną, lądową albo powietrzną. W wykropkowane miejsca pod wykresem wpisz nazwy odpowiednich państw, wybierając odpowiedzi spośród podanych.\n\nUwaga! Odwiedzający (inbound visitor) to ktoś, kto przybył do danego państwa, wyjeżdżając ze swojego stałego miejsca pobytu na okres mniej niż roku, w dowolnym celu, innym niż podjęcie pracy.\n\nBahamy, Egipt, Japonia, Polska, Włochy"
+      },
+      {
+        "diagram": "illustrations/q1-135-314.png",
+        "slots": [
+          [
+            "OG_051_II_P1_Q01_1",
+            18.5,
+            86,
+            17
+          ],
+          [
+            "OG_051_II_P1_Q01_2",
+            36,
+            86,
+            17
+          ],
+          [
+            "OG_051_II_P1_Q01_3",
+            53.7,
+            86,
+            17
+          ],
+          [
+            "OG_051_II_P1_Q01_4",
+            71.5,
+            86,
+            17
+          ],
+          [
+            "OG_051_II_P1_Q01_5",
+            89,
+            86,
+            17
+          ]
+        ]
+      }
+    ],
+    "OG_051_II_P1_Q02": [
+      {
+        "text": "Wśród poniższych zdań są stwierdzenia prawdziwe i fałszywe. Podziel je na dwie grupy, wpisując w odpowiednich miejscach liczby odpowiadające zdaniom."
+      },
+      {
+        "rows": [
+          "OG_051_II_P1_Q02_1",
+          "OG_051_II_P1_Q02_2",
+          "OG_051_II_P1_Q02_3",
+          "OG_051_II_P1_Q02_4",
+          "OG_051_II_P1_Q02_5",
+          "OG_051_II_P1_Q02_6"
+        ],
+        "headers": [
+          "Zdanie",
+          "Grupa"
+        ],
+        "answerFirst": false
+      }
+    ],
+    "OG_051_II_P1_Q03": [
+      {
+        "text": "Do podanych w tabeli opisów przyporządkuj nazwy sztucznych zbiorników wodnych w Polsce (pięć spośród sześciu podanych poniżej) i wpisz je do środkowej kolumny. Następnie do ostatniej kolumny wpisz nazwę głównej rzeki, na której znajdują się poszczególne zbiorniki.\n\nJeziorsko, Jez. Dobczyckie, Jez. Mucharskie (Świnna Poręba), Jez. Pilchowickie, Jez. Rożnowskie, Jez. Sulejowskie"
+      },
+      {
+        "columns": [
+          "Opis zbiornika",
+          "Nazwa zbiornika",
+          "Nazwa rzeki"
+        ],
+        "body": [
+          [
+            "Budowę zbiornika rozpoczęto przed II wojną światową, na przełomie rzeki powyżej Nowego Sącza. W zaporę wbudowano elektrownie wodną należąca obecnie do grupy Tauron.",
+            "@OG_051_II_P1_Q03_1a",
+            "@OG_051_II_P1_Q03_1b"
+          ],
+          [
+            "Poza zapewnieniem ochrony przeciwpowodziowej, celem budowy tego zbiornika była retencja wody dla systemów chłodniczych elektrowni w Pątnowie, Adamowie i Koninie.",
+            "@OG_051_II_P1_Q03_2a",
+            "@OG_051_II_P1_Q03_2b"
+          ],
+          [
+            "Zbiornik na terenie powiatów wadowickiego i suskiego, oddany do użytku w ostatniej dekadzie. Już w czasie budowy spełnił swoją rolę przeciwpowodziową chroniąc Kraków.",
+            "@OG_051_II_P1_Q03_3a",
+            "@OG_051_II_P1_Q03_3b"
+          ],
+          [
+            "Zbiornik wybudowany na początku XX w. na rzece spływającej z Karkonoszy. Zapora piętrząca wody w tym zbiorniku jest drugą pod względem wysokości po zaporze w Solinie.",
+            "@OG_051_II_P1_Q03_4a",
+            "@OG_051_II_P1_Q03_4b"
+          ],
+          [
+            "Zbiornik wybudowany w okresie PRL, którego jedną z głównych funkcji jest retencjonowanie wody na potrzeby wodociągów w Łodzi i Tomaszowie Mazowieckim.",
+            "@OG_051_II_P1_Q03_5a",
+            "@OG_051_II_P1_Q03_5b"
+          ]
+        ]
+      }
+    ],
+    "OG_051_II_P1_Q04": [
+      {
+        "text": "Uzupełnij tekst, podkreślając jedną spośród czterech propozycji odpowiedzi podanych w nawiasach."
+      },
+      {
+        "text": "Duże wydarzenia sportowe zwykle są poprzedzane inwestycjami w infrastrukturę transportową. Na przykład w Polsce, która była współgospodarzem EURO 2012, rządowy program budowy dróg ekspresowych i autostrad, realizowany w latach 2008-2012 sprawił, że długość tego typu szlaków transportowych wzrosła ponad dwukrotnie – do około {{OG_051_II_P1_Q04_1}} km. Kolejne dziesięciolecie przyniosło dalszy rozwój sieci dróg ekspresowych i autostrad w Polsce – do końca 2022 r. było ich już około {{OG_051_II_P1_Q04_2}} km. W tym samym okresie długość eksploatowanych linii kolejowych w Polsce spadała."
+      },
+      {
+        "text": "Jedyną Polską autostradą o przebiegu południkowym jest autostrada {{OG_051_II_P1_Q04_3}}, zwana również Autostradą {{OG_051_II_P1_Q04_4}}. Łączy ona Pomorze Gdańskie z Górnym Śląskiem i dalej Czechami, przebiegając w pobliżu miast takich jak {{OG_051_II_P1_Q04_5}}. Z kolei najdłuższa polska autostrada – A4, rozpoczyna swój bieg na granicy z Niemcami w Jędrzychowicach w okolicy {{OG_051_II_P1_Q04_6}}, a kończy się na przejściu granicznym w {{OG_051_II_P1_Q04_7}}."
+      },
+      {
+        "text": "Ważną rolę w transporcie kolejowym pełni Centralna Magistrala Kolejowa, oddana do użytku w latach {{OG_051_II_P1_Q04_K1}} Biegnie ona od {{OG_051_II_P1_Q04_K2}} do {{OG_051_II_P1_Q04_K3}}. Najdłuższa linia szerokotorowa w Polsce (LHS) została oddana do użytku w latach {{OG_051_II_P1_Q04_K4}} i ma znaczenie dla przewozów towarowych. Rozpoczyna swój bieg na granicy polsko-ukraińskiej, a kończy w Sławkowie {{OG_051_II_P1_Q04_K5}}."
+      }
+    ],
+    "OG_051_II_P1_Q05": [
+      {
+        "text": "A. Poniższy diagram Venna przedstawia trzy zbiory państw UE i ich części wspólne. Liczby wewnątrz pól diagramu oznaczają liczbę państw spełniających kryteria przynależności do poszczególnych zbiorów lub ich części wspólnych. Przeanalizuj diagram i dopasuj do każdego z trzech okręgów odpowiednią nazwę zbioru spośród podanych poniżej – w każdy kwadrat na okręgach wpisz jedną literę spośród A-D.\nA – naddunajskie państwa UE (mające dostęp do przynajmniej jednego z brzegów Dunaju)\nB – państwa UE należące do strefy euro\nC – państwa UE nieposiadające bezpośredniego dostępu do morza\nD – państwa UE, w których w 2021 r. wytwarzano energię elektryczną w elektrowniach atomowych"
+      },
+      {
+        "diagram": "illustrations/q5-174-186.png",
+        "slots": [
+          [
+            "OG_051_II_P1_Q05_A1",
+            49.5,
+            9.2,
+            16
+          ],
+          [
+            "OG_051_II_P1_Q05_A2",
+            8.5,
+            66.5,
+            16
+          ],
+          [
+            "OG_051_II_P1_Q05_A3",
+            91,
+            66,
+            16
+          ]
+        ]
+      },
+      {
+        "text": "B. Dwa państwa spełniają wszystkie z charakterystyk – podaj ich nazwy."
+      },
+      {
+        "part": "OG_051_II_P1_Q05_B",
+        "kind": "field"
+      },
+      {
+        "text": "C. Ile państw-członków UE nie pasuje do żadnej z wybranych charakterystyk? Odpowiedź (wpisz liczbę):"
+      },
+      {
+        "part": "OG_051_II_P1_Q05_C",
+        "kind": "field"
+      }
+    ],
+    "OG_051_II_P1_Q06": [
+      {
+        "text": "Do każdego opisu podanego w tabeli przyporządkuj literę odpowiadającą stosunkowi dwóch porównywanych wielkości. Odpowiedzi wybierz spośród poniższych.\nA – 1 do 0,4 B – 1 do 1,1 C – 1 do 2,3 D – 1 do 4 E – 1 do 8,4 F – 1 do 12"
+      },
+      {
+        "rows": [
+          "OG_051_II_P1_Q06_1",
+          "OG_051_II_P1_Q06_2",
+          "OG_051_II_P1_Q06_3",
+          "OG_051_II_P1_Q06_4",
+          "OG_051_II_P1_Q06_5"
+        ],
+        "headers": [
+          "Opis",
+          "Stosunek liczbowy (wpisz pięć spośród sześciu liter A-F)"
+        ],
+        "answerFirst": false
+      }
+    ],
+    "OG_051_II_P1_Q07": [
+      {
+        "text": "W tabeli zamieszczono fragmenty artykułów z mediów internetowych. Rozpoznaj opisane w nich procesy (zjawiska) społeczno-gospodarcze i wpisz ich nazwy do tabeli. Podane zostały pierwsze litery słów, a liczba wolnych miejsc do wypełnienia odpowiada liczbie liter w nazwach procesów."
+      },
+      {
+        "rows": [
+          "OG_051_II_P1_Q07_1",
+          "OG_051_II_P1_Q07_2",
+          "OG_051_II_P1_Q07_3",
+          "OG_051_II_P1_Q07_4"
+        ],
+        "headers": [
+          "Fragmenty artykułów",
+          "Proces (zjawisko)"
+        ],
+        "answerFirst": false
+      }
+    ],
+    "OG_051_II_P1_Q08": [
+      {
+        "text": "Młody Geograf zastanawia się, dokąd polecieć na wakacyjny wypoczynek. Pomóż mu, dopasowując do docelowych portów lotniczych w tabeli po sześć prawidłowych odpowiedzi spośród siedmiu podanych:\n• odległości (w milach morskich), liczone najkrótszą drogą z Portu Lotniczego im. Chopina w Warszawie (WAW): 460, 1225, 2215, 3700, 4650, 5600, 8470\n• atrakcje turystyczne, które znajdują się w pobliżu docelowego portu lotniczego:\n1 – MoMa (The Museum of Modern Art)\n2 – Muzeum Prado\n3 – Muzeum Vasa\n4 – Pałac Cesarski\n5 – Pico del Teide\n6 – Plaża Copacabana\n7 – Zakazane Miasto"
+      },
+      {
+        "columns": [
+          "Lotnisko docelowe",
+          "Odległość z Warszawy do lotniska docelowego (mile morskie)",
+          "Atrakcja turystyczna (wpisz wybrane liczby spośród 1-7)"
+        ],
+        "body": [
+          [
+            "Madryt-Barajas (MAD)",
+            "@OG_051_II_P1_Q08_1a",
+            "@OG_051_II_P1_Q08_1b"
+          ],
+          [
+            "Nowy Jork (JFK)",
+            "@OG_051_II_P1_Q08_2a",
+            "@OG_051_II_P1_Q08_2b"
+          ],
+          [
+            "Rio de Janeiro (GIG)",
+            "@OG_051_II_P1_Q08_3a",
+            "@OG_051_II_P1_Q08_3b"
+          ],
+          [
+            "Sztokholm-Arlanda (ARN)",
+            "@OG_051_II_P1_Q08_4a",
+            "@OG_051_II_P1_Q08_4b"
+          ],
+          [
+            "Teneryfa (TFS)",
+            "@OG_051_II_P1_Q08_5a",
+            "@OG_051_II_P1_Q08_5b"
+          ],
+          [
+            "Tokio-Narita (NRT)",
+            "@OG_051_II_P1_Q08_6a",
+            "@OG_051_II_P1_Q08_6b"
+          ]
+        ]
+      }
+    ]
+  },
+  "assets": {
+    "illustrations/q1-135-314.png": "illustrations/q1-135-314.png",
+    "illustrations/q5-174-186.png": "illustrations/q5-174-186.png"
+  },
+  "coaching": {
+    "OG_051_II_P1_Q01_1": {
+      "hint": "Sprawdź, czy państwo ma granicę lądową i jak daleko leży od głównych rynków turystycznych.",
+      "reasoning": "W Polsce przeważają przyjazdy przez granice lądowe z sąsiadami.",
+      "trap": "Odwiedzający może wrócić tego samego dnia. Nie każdy korzysta z noclegu."
+    },
+    "OG_051_II_P1_Q01_2": {
+      "hint": "Sprawdź, czy państwo ma granicę lądową i jak daleko leży od głównych rynków turystycznych.",
+      "reasoning": "Bahamy przyjmują licznych pasażerów statków wycieczkowych z pobliskiej Florydy.",
+      "trap": "Odwiedzający może wrócić tego samego dnia. Nie każdy korzysta z noclegu."
+    },
+    "OG_051_II_P1_Q01_3": {
+      "hint": "Sprawdź, czy państwo ma granicę lądową i jak daleko leży od głównych rynków turystycznych.",
+      "reasoning": "Do Włoch można dojechać przez Alpy. Duży udział mają też połączenia lotnicze.",
+      "trap": "Odwiedzający może wrócić tego samego dnia. Nie każdy korzysta z noclegu."
+    },
+    "OG_051_II_P1_Q01_4": {
+      "hint": "Sprawdź, czy państwo ma granicę lądową i jak daleko leży od głównych rynków turystycznych.",
+      "reasoning": "Do egipskich kurortów nad Morzem Czerwonym turyści zagraniczni docierają głównie samolotem.",
+      "trap": "Odwiedzający może wrócić tego samego dnia. Nie każdy korzysta z noclegu."
+    },
+    "OG_051_II_P1_Q01_5": {
+      "hint": "Sprawdź, czy państwo ma granicę lądową i jak daleko leży od głównych rynków turystycznych.",
+      "reasoning": "Japonia leży na wyspach. W 2022 r. prawie wszyscy odwiedzający przybyli samolotem.",
+      "trap": "Odwiedzający może wrócić tego samego dnia. Nie każdy korzysta z noclegu."
+    },
+    "OG_051_II_P1_Q02_1": {
+      "hint": "Sprawdź kierunek każdej nierówności i rok odniesienia.",
+      "reasoning": "Klasa II zapewnia lepsze warunki uprawy niż IIIb.",
+      "trap": "Udział w produkcji towarowej i wielkość produkcji ogółem to dwie różne wielkości."
+    },
+    "OG_051_II_P1_Q02_2": {
+      "hint": "Sprawdź kierunek każdej nierówności i rok odniesienia.",
+      "reasoning": "Na żyznych madach Żuław pszenica zajmuje większy areał niż buraki cukrowe.",
+      "trap": "Udział w produkcji towarowej i wielkość produkcji ogółem to dwie różne wielkości."
+    },
+    "OG_051_II_P1_Q02_3": {
+      "hint": "Sprawdź kierunek każdej nierówności i rok odniesienia.",
+      "reasoning": "Na Warmii i Mazurach duże znaczenie ma chów bydła, a na Dolnym Śląsku przeważa produkcja roślinna.",
+      "trap": "Udział w produkcji towarowej i wielkość produkcji ogółem to dwie różne wielkości."
+    },
+    "OG_051_II_P1_Q02_4": {
+      "hint": "Sprawdź kierunek każdej nierówności i rok odniesienia.",
+      "reasoning": "W latach 2010–2020 areał kukurydzy na ziarno wzrósł. Rosło m.in. znaczenie tej rośliny jako paszy.",
+      "trap": "Udział w produkcji towarowej i wielkość produkcji ogółem to dwie różne wielkości."
+    },
+    "OG_051_II_P1_Q02_5": {
+      "hint": "Sprawdź kierunek każdej nierówności i rok odniesienia.",
+      "reasoning": "W Polsce dominuje pszenica ozima, która ma dłuższy okres wegetacji.",
+      "trap": "Udział w produkcji towarowej i wielkość produkcji ogółem to dwie różne wielkości."
+    },
+    "OG_051_II_P1_Q02_6": {
+      "hint": "Sprawdź kierunek każdej nierówności i rok odniesienia.",
+      "reasoning": "Według spisu z 2020 r. największa średnia powierzchnia użytków rolnych przypadała na gospodarstwa w województwie zachodniopomorskim.",
+      "trap": "Udział w produkcji towarowej i wielkość produkcji ogółem to dwie różne wielkości."
+    },
+    "OG_051_II_P1_Q03_1a": {
+      "hint": "Zlokalizuj wymienione miasta i sprawdź, która rzeka płynie przez region.",
+      "reasoning": "Klucz wskazuje zaporę w Rożnowie na Dunajcu. W poleceniu jest błąd kierunku. Rożnów leży poniżej Nowego Sącza w biegu rzeki.",
+      "trap": "Miasto korzystające z wody może leżeć poza doliną rzeki, na której zbudowano zaporę."
+    },
+    "OG_051_II_P1_Q03_1b": {
+      "hint": "Zlokalizuj wymienione miasta i sprawdź, która rzeka płynie przez region.",
+      "reasoning": "Klucz wskazuje zaporę w Rożnowie na Dunajcu. W poleceniu jest błąd kierunku. Rożnów leży poniżej Nowego Sącza w biegu rzeki.",
+      "trap": "Miasto korzystające z wody może leżeć poza doliną rzeki, na której zbudowano zaporę."
+    },
+    "OG_051_II_P1_Q03_2a": {
+      "hint": "Zlokalizuj wymienione miasta i sprawdź, która rzeka płynie przez region.",
+      "reasoning": "Jeziorsko reguluje przepływy Warty powyżej Konina.",
+      "trap": "Miasto korzystające z wody może leżeć poza doliną rzeki, na której zbudowano zaporę."
+    },
+    "OG_051_II_P1_Q03_2b": {
+      "hint": "Zlokalizuj wymienione miasta i sprawdź, która rzeka płynie przez region.",
+      "reasoning": "Jeziorsko reguluje przepływy Warty powyżej Konina.",
+      "trap": "Miasto korzystające z wody może leżeć poza doliną rzeki, na której zbudowano zaporę."
+    },
+    "OG_051_II_P1_Q03_3a": {
+      "hint": "Zlokalizuj wymienione miasta i sprawdź, która rzeka płynie przez region.",
+      "reasoning": "Zapora w Świnnej Porębie piętrzy Skawę, dopływ Wisły uchodzący powyżej Krakowa.",
+      "trap": "Miasto korzystające z wody może leżeć poza doliną rzeki, na której zbudowano zaporę."
+    },
+    "OG_051_II_P1_Q03_3b": {
+      "hint": "Zlokalizuj wymienione miasta i sprawdź, która rzeka płynie przez region.",
+      "reasoning": "Zapora w Świnnej Porębie piętrzy Skawę, dopływ Wisły uchodzący powyżej Krakowa.",
+      "trap": "Miasto korzystające z wody może leżeć poza doliną rzeki, na której zbudowano zaporę."
+    },
+    "OG_051_II_P1_Q03_4a": {
+      "hint": "Zlokalizuj wymienione miasta i sprawdź, która rzeka płynie przez region.",
+      "reasoning": "Bóbr wypływa w Sudetach i zbiera wody z Karkonoszy. Zapora w Pilchowicach leży poniżej Jeleniej Góry.",
+      "trap": "Miasto korzystające z wody może leżeć poza doliną rzeki, na której zbudowano zaporę."
+    },
+    "OG_051_II_P1_Q03_4b": {
+      "hint": "Zlokalizuj wymienione miasta i sprawdź, która rzeka płynie przez region.",
+      "reasoning": "Bóbr wypływa w Sudetach i zbiera wody z Karkonoszy. Zapora w Pilchowicach leży poniżej Jeleniej Góry.",
+      "trap": "Miasto korzystające z wody może leżeć poza doliną rzeki, na której zbudowano zaporę."
+    },
+    "OG_051_II_P1_Q03_5a": {
+      "hint": "Zlokalizuj wymienione miasta i sprawdź, która rzeka płynie przez region.",
+      "reasoning": "Pilica przepływa przez Sulejów, a poniżej zbiornika przez Tomaszów Mazowiecki.",
+      "trap": "Miasto korzystające z wody może leżeć poza doliną rzeki, na której zbudowano zaporę."
+    },
+    "OG_051_II_P1_Q03_5b": {
+      "hint": "Zlokalizuj wymienione miasta i sprawdź, która rzeka płynie przez region.",
+      "reasoning": "Pilica przepływa przez Sulejów, a poniżej zbiornika przez Tomaszów Mazowiecki.",
+      "trap": "Miasto korzystające z wody może leżeć poza doliną rzeki, na której zbudowano zaporę."
+    },
+    "OG_051_II_P1_Q04_1": {
+      "hint": "Odtwórz na mapie trasę z północy na południe oraz szlak wzdłuż południowej granicy.",
+      "reasoning": "Po inwestycjach przed EURO 2012 długość sieci zbliżyła się do 2500 km.",
+      "trap": "Przy porównaniu długości sieci uwzględnij zarówno autostrady, jak i drogi ekspresowe."
+    },
+    "OG_051_II_P1_Q04_2": {
+      "hint": "Odtwórz na mapie trasę z północy na południe oraz szlak wzdłuż południowej granicy.",
+      "reasoning": "Do końca 2022 r. łączna długość wzrosła do około 5000 km.",
+      "trap": "Przy porównaniu długości sieci uwzględnij zarówno autostrady, jak i drogi ekspresowe."
+    },
+    "OG_051_II_P1_Q04_3": {
+      "hint": "Odtwórz na mapie trasę z północy na południe oraz szlak wzdłuż południowej granicy.",
+      "reasoning": "A1 ma przebieg południkowy od Pomorza ku granicy czeskiej.",
+      "trap": "Przy porównaniu długości sieci uwzględnij zarówno autostrady, jak i drogi ekspresowe."
+    },
+    "OG_051_II_P1_Q04_4": {
+      "hint": "Odtwórz na mapie trasę z północy na południe oraz szlak wzdłuż południowej granicy.",
+      "reasoning": "Nazwa nawiązuje do dawnego szlaku bursztynowego.",
+      "trap": "Przy porównaniu długości sieci uwzględnij zarówno autostrady, jak i drogi ekspresowe."
+    },
+    "OG_051_II_P1_Q04_5": {
+      "hint": "Odtwórz na mapie trasę z północy na południe oraz szlak wzdłuż południowej granicy.",
+      "reasoning": "A1 omija Toruń i biegnie po wschodniej stronie Łodzi.",
+      "trap": "Przy porównaniu długości sieci uwzględnij zarówno autostrady, jak i drogi ekspresowe."
+    },
+    "OG_051_II_P1_Q04_6": {
+      "hint": "Odtwórz na mapie trasę z północy na południe oraz szlak wzdłuż południowej granicy.",
+      "reasoning": "Jędrzychowice sąsiadują ze Zgorzelcem na granicy z Niemcami.",
+      "trap": "Przy porównaniu długości sieci uwzględnij zarówno autostrady, jak i drogi ekspresowe."
+    },
+    "OG_051_II_P1_Q04_7": {
+      "hint": "Odtwórz na mapie trasę z północy na południe oraz szlak wzdłuż południowej granicy.",
+      "reasoning": "A4 dociera do granicy z Ukrainą w Korczowej.",
+      "trap": "Przy porównaniu długości sieci uwzględnij zarówno autostrady, jak i drogi ekspresowe."
+    },
+    "OG_051_II_P1_Q04_K1": {
+      "hint": "Oddziel magistralę łączącą centrum kraju z południem od linii biegnącej od granicy wschodniej.",
+      "reasoning": "CMK uruchamiano etapami w latach siedemdziesiątych XX w.",
+      "trap": "Koniec linii kolejowej i końcowa stacja konkretnego pociągu mogą być różne."
+    },
+    "OG_051_II_P1_Q04_K2": {
+      "hint": "Oddziel magistralę łączącą centrum kraju z południem od linii biegnącej od granicy wschodniej.",
+      "reasoning": "Północny początek CMK to Grodzisk Mazowiecki.",
+      "trap": "Koniec linii kolejowej i końcowa stacja konkretnego pociągu mogą być różne."
+    },
+    "OG_051_II_P1_Q04_K3": {
+      "hint": "Oddziel magistralę łączącą centrum kraju z południem od linii biegnącej od granicy wschodniej.",
+      "reasoning": "W Zawierciu CMK łączy się z linią prowadzącą w kierunku Katowic.",
+      "trap": "Koniec linii kolejowej i końcowa stacja konkretnego pociągu mogą być różne."
+    },
+    "OG_051_II_P1_Q04_K4": {
+      "hint": "Oddziel magistralę łączącą centrum kraju z południem od linii biegnącej od granicy wschodniej.",
+      "reasoning": "LHS otwarto w 1979 r. dla przewozów surowców do przemysłu hutniczego.",
+      "trap": "Koniec linii kolejowej i końcowa stacja konkretnego pociągu mogą być różne."
+    },
+    "OG_051_II_P1_Q04_K5": {
+      "hint": "Oddziel magistralę łączącą centrum kraju z południem od linii biegnącej od granicy wschodniej.",
+      "reasoning": "Sławków należy do Zagłębia Dąbrowskiego, choć administracyjnie leży w województwie śląskim.",
+      "trap": "Koniec linii kolejowej i końcowa stacja konkretnego pociągu mogą być różne."
+    },
+    "OG_051_II_P1_Q05_A1": {
+      "hint": "Zsumuj cztery pola każdego koła, wliczając środek. Użyj stanu z arkusza LI OG.",
+      "reasoning": "Suma 2 + 1 + 2 + 2 = 7 odpowiada siedmiu państwom UE nad Dunajem.",
+      "trap": "Zastosuj stan z okresu zawodów. Wtedy strefa euro obejmowała 20 państw UE."
+    },
+    "OG_051_II_P1_Q05_A2": {
+      "hint": "Zsumuj cztery pola każdego koła, wliczając środek. Użyj stanu z arkusza LI OG.",
+      "reasoning": "Do sześciu śródlądowych państw UE należały Austria, Czechy, Luksemburg, Słowacja, Węgry i Słowenia.",
+      "trap": "Zastosuj stan z okresu zawodów. Wtedy strefa euro obejmowała 20 państw UE."
+    },
+    "OG_051_II_P1_Q05_A3": {
+      "hint": "Zsumuj cztery pola każdego koła, wliczając środek. Użyj stanu z arkusza LI OG.",
+      "reasoning": "15 + 2 + 1 + 2 = 20. Tyle państw UE używało euro w czasie LI OG.",
+      "trap": "Zastosuj stan z okresu zawodów. Wtedy strefa euro obejmowała 20 państw UE."
+    },
+    "OG_051_II_P1_Q05_B": {
+      "hint": "Zsumuj cztery pola każdego koła, wliczając środek. Użyj stanu z arkusza LI OG.",
+      "reasoning": "Austria i Słowacja leżą nad Dunajem, używają euro i są śródlądowe.",
+      "trap": "Zastosuj stan z okresu zawodów. Wtedy strefa euro obejmowała 20 państw UE."
+    },
+    "OG_051_II_P1_Q05_C": {
+      "hint": "Zsumuj cztery pola każdego koła, wliczając środek. Użyj stanu z arkusza LI OG.",
+      "reasoning": "W kołach jest łącznie 24 różnych państw. Pozostaje 27 − 24 = 3.",
+      "trap": "Zastosuj stan z okresu zawodów. Wtedy strefa euro obejmowała 20 państw UE."
+    },
+    "OG_051_II_P1_Q06_1": {
+      "hint": "Podziel drugą wielkość przez pierwszą po sprowadzeniu ich do tych samych jednostek.",
+      "reasoning": "Około 418 km podzielone przez 104 km daje w przybliżeniu 4.",
+      "trap": "Odwrócenie kolejności wielkości zmienia iloraz."
+    },
+    "OG_051_II_P1_Q06_2": {
+      "hint": "Podziel drugą wielkość przez pierwszą po sprowadzeniu ich do tych samych jednostek.",
+      "reasoning": "Około 449 mln mieszkańców UE wobec około 37 mln w Polsce daje stosunek bliski 1 do 12.",
+      "trap": "Odwrócenie kolejności wielkości zmienia iloraz."
+    },
+    "OG_051_II_P1_Q06_3": {
+      "hint": "Podziel drugą wielkość przez pierwszą po sprowadzeniu ich do tych samych jednostek.",
+      "reasoning": "Około 84 mln mieszkańców Niemiec podzielone przez około 37 mln w Polsce daje 2,3.",
+      "trap": "Odwrócenie kolejności wielkości zmienia iloraz."
+    },
+    "OG_051_II_P1_Q06_4": {
+      "hint": "Podziel drugą wielkość przez pierwszą po sprowadzeniu ich do tych samych jednostek.",
+      "reasoning": "Nominalny PKB Czech stanowił około 40% PKB Polski.",
+      "trap": "Odwrócenie kolejności wielkości zmienia iloraz."
+    },
+    "OG_051_II_P1_Q06_5": {
+      "hint": "Podziel drugą wielkość przez pierwszą po sprowadzeniu ich do tych samych jednostek.",
+      "reasoning": "Około 358 tys. km² wobec 313 tys. km² daje około 1,1.",
+      "trap": "Odwrócenie kolejności wielkości zmienia iloraz."
+    },
+    "OG_051_II_P1_Q07_1": {
+      "hint": "Rozpoznaj, co się zmieniło: zasięg zabudowy, kwalifikacje ludności, funkcje terenu czy skład społeczny.",
+      "reasoning": "Zabudowa mieszkaniowa zajmuje podmiejskie pola.",
+      "trap": "Samo odnowienie budynków nie wystarcza do rozpoznania gentryfikacji."
+    },
+    "OG_051_II_P1_Q07_2": {
+      "hint": "Rozpoznaj, co się zmieniło: zasięg zabudowy, kwalifikacje ludności, funkcje terenu czy skład społeczny.",
+      "reasoning": "Z perspektywy państw pochodzenia emigracja specjalistów oznacza utratę wykwalifikowanych pracowników.",
+      "trap": "Samo odnowienie budynków nie wystarcza do rozpoznania gentryfikacji."
+    },
+    "OG_051_II_P1_Q07_3": {
+      "hint": "Rozpoznaj, co się zmieniło: zasięg zabudowy, kwalifikacje ludności, funkcje terenu czy skład społeczny.",
+      "reasoning": "Dawny teren kopalni zyskuje nowe funkcje społeczne, kulturalne i gospodarcze.",
+      "trap": "Samo odnowienie budynków nie wystarcza do rozpoznania gentryfikacji."
+    },
+    "OG_051_II_P1_Q07_4": {
+      "hint": "Rozpoznaj, co się zmieniło: zasięg zabudowy, kwalifikacje ludności, funkcje terenu czy skład społeczny.",
+      "reasoning": "Wzrost cen i presja na wyprowadzkę dotychczasowych mieszkańców wskazują na wymianę społeczną.",
+      "trap": "Samo odnowienie budynków nie wystarcza do rozpoznania gentryfikacji."
+    },
+    "OG_051_II_P1_Q08_1a": {
+      "hint": "Uszereguj porty według odległości od Warszawy. Przelicz mile morskie na kilometry.",
+      "reasoning": "1225 mil morskich × 1,852 to około 2269 km z Warszawy do portu Madryt-Barajas (MAD).",
+      "trap": "Odległość na płaskiej mapie świata może być silnie zniekształcona."
+    },
+    "OG_051_II_P1_Q08_2a": {
+      "hint": "Uszereguj porty według odległości od Warszawy. Przelicz mile morskie na kilometry.",
+      "reasoning": "3700 mil morskich × 1,852 to około 6852 km z Warszawy do portu Nowy Jork (JFK).",
+      "trap": "Odległość na płaskiej mapie świata może być silnie zniekształcona."
+    },
+    "OG_051_II_P1_Q08_3a": {
+      "hint": "Uszereguj porty według odległości od Warszawy. Przelicz mile morskie na kilometry.",
+      "reasoning": "5600 mil morskich × 1,852 to około 10371 km z Warszawy do portu Rio de Janeiro (GIG).",
+      "trap": "Odległość na płaskiej mapie świata może być silnie zniekształcona."
+    },
+    "OG_051_II_P1_Q08_4a": {
+      "hint": "Uszereguj porty według odległości od Warszawy. Przelicz mile morskie na kilometry.",
+      "reasoning": "460 mil morskich × 1,852 to około 852 km z Warszawy do portu Sztokholm-Arlanda (ARN).",
+      "trap": "Odległość na płaskiej mapie świata może być silnie zniekształcona."
+    },
+    "OG_051_II_P1_Q08_5a": {
+      "hint": "Uszereguj porty według odległości od Warszawy. Przelicz mile morskie na kilometry.",
+      "reasoning": "2215 mil morskich × 1,852 to około 4102 km z Warszawy do portu Teneryfa (TFS).",
+      "trap": "Odległość na płaskiej mapie świata może być silnie zniekształcona."
+    },
+    "OG_051_II_P1_Q08_6a": {
+      "hint": "Uszereguj porty według odległości od Warszawy. Przelicz mile morskie na kilometry.",
+      "reasoning": "4650 mil morskich × 1,852 to około 8612 km z Warszawy do portu Tokio-Narita (NRT).",
+      "trap": "Odległość na płaskiej mapie świata może być silnie zniekształcona."
+    },
+    "OG_051_II_P1_Q08_1b": {
+      "hint": "Przypisz najpierw atrakcję do kraju, a następnie do miasta lub wyspy.",
+      "reasoning": "Prado to muzeum malarstwa w Madrycie.",
+      "trap": "Wśród atrakcji występuje także miejsce spoza listy sześciu celów podróży."
+    },
+    "OG_051_II_P1_Q08_2b": {
+      "hint": "Przypisz najpierw atrakcję do kraju, a następnie do miasta lub wyspy.",
+      "reasoning": "Museum of Modern Art mieści się na Manhattanie.",
+      "trap": "Wśród atrakcji występuje także miejsce spoza listy sześciu celów podróży."
+    },
+    "OG_051_II_P1_Q08_3b": {
+      "hint": "Przypisz najpierw atrakcję do kraju, a następnie do miasta lub wyspy.",
+      "reasoning": "Copacabana to plaża w Rio de Janeiro.",
+      "trap": "Wśród atrakcji występuje także miejsce spoza listy sześciu celów podróży."
+    },
+    "OG_051_II_P1_Q08_4b": {
+      "hint": "Przypisz najpierw atrakcję do kraju, a następnie do miasta lub wyspy.",
+      "reasoning": "Muzeum Vasa w Sztokholmie eksponuje XVII-wieczny okręt.",
+      "trap": "Wśród atrakcji występuje także miejsce spoza listy sześciu celów podróży."
+    },
+    "OG_051_II_P1_Q08_5b": {
+      "hint": "Przypisz najpierw atrakcję do kraju, a następnie do miasta lub wyspy.",
+      "reasoning": "Teide jest wulkanem na Teneryfie.",
+      "trap": "Wśród atrakcji występuje także miejsce spoza listy sześciu celów podróży."
+    },
+    "OG_051_II_P1_Q08_6b": {
+      "hint": "Przypisz najpierw atrakcję do kraju, a następnie do miasta lub wyspy.",
+      "reasoning": "Pałac Cesarski znajduje się w Tokio. Zakazane Miasto leży w Pekinie.",
+      "trap": "Wśród atrakcji występuje także miejsce spoza listy sześciu celów podróży."
+    }
+  }
+}

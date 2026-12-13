@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { ArrowLeft, ArrowRight, Check, Clock3, Flag, Play } from 'lucide-react'
-import { isReady, type Pack } from './data'
+import { isReady, packTitle, type Pack } from './data'
 import { answered, dateLabel, mean, percent } from './learning'
 import { type Attempt, type Exam } from './storage'
 import { AnswerLegend, attemptsFor, Exercise, Feedback, missingGrades, questionGroup } from './Task'
@@ -35,7 +35,7 @@ export function Simulation(props: Props) {
       </section>
     })}</div>
     {error && <p role="alert" className="warning">{error}</p>}
-    <section className="panel padded archive"><h2>Wyniki symulacji</h2>{exams.some(e => e.ended) ? exams.filter(e => e.ended).sort((a,b) => b.ended! - a.ended!).map(e => <a key={e.id} className="study-row" href={'#/simulation/' + e.id}><Clock3 size={18}/><div className="row-copy"><strong>{packs.find(p => p.id === e.packId)?.name ?? e.packId}</strong><small>{dateLabel(e.ended!)}</small></div><ArrowRight size={17}/></a>) : <Empty title="Brak zakończonych symulacji" />}</section>
+    <section className="panel padded archive"><h2>Wyniki symulacji</h2>{exams.some(e => e.ended) ? exams.filter(e => e.ended).sort((a,b) => b.ended! - a.ended!).map(e => <a key={e.id} className="study-row" href={'#/simulation/' + e.id}><Clock3 size={18}/><div className="row-copy"><strong>{packTitle(packs,e.packId)}</strong><small>{dateLabel(e.ended!)}</small></div><ArrowRight size={17}/></a>) : <Empty title="Brak zakończonych symulacji" />}</section>
   </>
 }
 function ExamSession({ pack, exam: initial, update, attempts }: Props & { pack: Pack; exam: Exam }) {

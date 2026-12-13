@@ -434,3 +434,37 @@ dialog .network-tile {margin:12px auto;max-width: min(100%,60vh)}
   .matching-table tbody tr {display:flex;flex-direction:column}
   .matching-table td {order:1;width:100%;min-width:0}
 }
+
+.interactive-diagram {min-width:0;text-align:center}
+.interactive-diagram .button {margin-top:10px;height:auto;white-space:normal}
+.diagram-scroll {overflow:auto;padding:14px 0}
+.diagram-board {position:relative;margin:auto;max-width:660px;background:white;container-type:inline-size}
+.diagram-board img {display:block;width:100%}
+.diagram-board:has(.diagram-slot:nth-of-type(6)) {max-width:530px}
+.interactive-diagram dialog .diagram-board {min-width:650px;max-width:100%}
+.diagram-slot {position:absolute;transform:translate(-50%,-50%);display:flex;justify-content:center;align-items:center}
+.diagram-slot select {width:100%;font-size:clamp(11px,3.55cqw,16px);text-align:center;appearance:none;padding:0 1px;min-height:32px;font-weight:700;color:var(--mint-ink);background:var(--mint);border:2px solid var(--green)}
+.diagram-slot select:hover {border-color:var(--green-hover)}
+.diagram-slot input[type=radio] {appearance:none;display:grid;place-items:center;width:clamp(13px,4.7cqw,26px);aspect-ratio:1;min-height:0;margin:0;padding:0;cursor:pointer;border:2px solid var(--green);border-radius:4px;background:var(--surface)}
+.diagram-slot input:checked::after {content:'×';font:bold clamp(11px,3.8cqw,20px)/1 sans-serif}
+.diagram-slot input[data-verdict=correct] {color:var(--mint-ink);background:var(--mint);border-color:var(--answer-right-border)}
+.diagram-slot input[data-verdict=incorrect] {color:var(--answer-wrong);background:var(--answer-wrong-bg);border-color:var(--answer-wrong-border)}
+.paired-inputs {display:grid;gap:8px}
+.word-pattern {white-space:pre-wrap;overflow-wrap:anywhere;margin-bottom:8px;font-weight:bold}
+.sheet-table {container-type:inline-size}
+.sheet-table table {table-layout:fixed;font-size:14px;line-height:1.55}
+.sheet-table :is(input,select) {width:100%;min-width:0;min-height:44px;font-size:15px}
+@container (max-width:590px) {
+  .sheet-table :is(table,tbody) {display:block}
+  .sheet-table thead {position:absolute;clip-path:inset(50%);height:1px;overflow:hidden}
+  .sheet-table tr {display:grid;margin-bottom:10px;border:1px solid var(--line);border-radius:8px;padding:8px}
+  .sheet-table td {border:0;min-width:0;padding:5px}
+  .sheet-table td::before {content:attr(data-label);font-size:13px;font-weight:700;display:block;margin-bottom:4px}
+  .sheet-table :is(input,select) {font-size:16px}
+}
+.diagram-board:has(select) {min-width:288px}
+.diagram-slot select:focus-visible {outline-offset:0}
+.diagram-slot select:disabled {opacity:1}
+@media (max-width:730px) {
+  .interactive-diagram .button {width:100%;font-size:13px}
+}

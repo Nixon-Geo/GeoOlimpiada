@@ -24,9 +24,10 @@ const task = (n:number) => '#/tasks/OG_052_II_P1_Q0' + n
 test('dashboard renders real counts, lesson and illustration zoom', async ({page}) => {
   await page.goto('/')
   await head(page,'Centrum nauki')
-  await expect(page.getByText('0 z 87 jedn. odpowiedzi')).toBeVisible()
+  await expect(page.getByText('0 z 199 jedn. odpowiedzi')).toBeVisible()
   await page.getByRole('link',{name:'Rozpocznij naukę'}).click()
-  await head(page,'Powierzchnia i dynamika zasiewów')
+  await head(page,'Zbiorniki zaporowe i ich rzeki')
+  await page.goto('#/learn/geo.poland.sowing')
   await expect(page.getByText('Wykres skumulowany pokazuje sumę', {exact:false})).toBeVisible()
   await page.getByRole('button',{name:/Powiększ/}).first().click()
   await expect(page.getByRole('dialog')).toBeVisible()
@@ -53,7 +54,7 @@ test('practice persists draft, records result, prepares review, and rejects dupl
   await expect(page.getByRole('alert')).toContainText('jest już w bibliotece')
   await page.reload()
   await page.getByRole('link',{name:'Centrum nauki',exact:true}).click()
-  await expect(page.getByText('10 z 87 jedn. odpowiedzi')).toBeVisible()
+  await expect(page.getByText('10 z 199 jedn. odpowiedzi')).toBeVisible()
 })
 
 test('complex tasks grade tables, units, and open answers appropriately', async ({page}) => {
@@ -98,12 +99,12 @@ test('ZIP validates version, reports missing art, merges themes and keeps import
   await page.goto('#/tasks/OG_053_II_P1_Q01')
   await expect(page.getByText('Zadanie wymaga przeglądu',{exact:true})).toBeVisible()
   await page.goto('#/analytics')
-  await expect(page.getByText(/Próba: 3 ark. · 128/)).toBeVisible()
+  await expect(page.getByText(/Próba: 5 ark. · 240/)).toBeVisible()
 })
 
 test('simulation keeps flags after reload and shows results after ending',async ({page}) => {
   await page.goto('#/simulation')
-  await page.locator('section').filter({hasText:'część 1'}).getByRole('button',{name:'Rozpocznij symulację'}).click()
+  await page.locator('section').filter({hasText:'LII Olimpiada Geograficzna · część 1'}).getByRole('button',{name:'Rozpocznij symulację'}).click()
   await head(page,'Symulacja arkusza')
   await expect(page.getByText('Podpowiedzi',{exact:true})).toHaveCount(0)
   await page.getByRole('button',{name:'Oznacz do sprawdzenia'}).click()
@@ -167,7 +168,7 @@ test('backup restores answers and settings into another browser profile',async (
     await next.getByLabel('Przywróć kopię').setInputFiles(path!)
     await expect(next.getByRole('status')).toContainText('Przywrócono postępy')
     await next.getByRole('link',{name:'Centrum nauki',exact:true}).click()
-    await expect(next.getByText('1 z 87 jedn. odpowiedzi')).toBeVisible()
+    await expect(next.getByText('1 z 199 jedn. odpowiedzi')).toBeVisible()
     await expect(next.getByText('50%',{exact:true})).toBeVisible()
   } finally { await other.close() }
 })
@@ -397,5 +398,5 @@ test('a complete second pack is usable and preserves results and drafts from the
   await page.goto(task(1))
   await expect(originalDraft).toHaveValue('bazaltów')
   await page.goto('#/')
-  await expect(page.getByText('2 z 128 jedn. odpowiedzi')).toBeVisible()
+  await expect(page.getByText('2 z 240 jedn. odpowiedzi')).toBeVisible()
 })

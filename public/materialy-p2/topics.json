@@ -1,0 +1,239 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "topics",
+  "items": [
+    {
+      "id": "geo.europe.constance",
+      "department": "Hydrologia",
+      "theme": "Jeziora Europy",
+      "topic": "Jezioro Bodeńskie na mapie",
+      "lesson": "Jezioro Bodeńskie zajmuje zagłębienie ukształtowane przez lodowiec alpejski. Ren wpływa do niego od południowego wschodu i wypływa na zachód. Wzdłuż brzegów rozciągają się obszary trzech państw.",
+      "related_topic_ids": [],
+      "skills": [
+        "Ustal położenie Alp i kierunek przepływu wody. Do szacowania rozmiarów użyj podziałki."
+      ],
+      "concepts": [
+        "Ren",
+        "jezioro polodowcowe",
+        "południk"
+      ],
+      "question_ids": [
+        "OG_052_II_P2_Q08_A1",
+        "OG_052_II_P2_Q08_A2",
+        "OG_052_II_P2_Q08_A3",
+        "OG_052_II_P2_Q08_A4",
+        "OG_052_II_P2_Q08_B1",
+        "OG_052_II_P2_Q08_B2",
+        "OG_052_II_P2_Q08_B3",
+        "OG_052_II_P2_Q08_C1",
+        "OG_052_II_P2_Q08_C2"
+      ]
+    },
+    {
+      "id": "geo.europe.coordinates",
+      "department": "Kartografia",
+      "theme": "Siatka geograficzna",
+      "topic": "Europejskie miasta między południkami",
+      "lesson": "Wiersze siatki wyznaczają przedziały szerokości, a kolumny przedziały długości geograficznej. Na zachód od Greenwich wartości zapisujemy z W. Im dalej na wschód od Greenwich, tym większa długość E.",
+      "related_topic_ids": [],
+      "skills": [
+        "Najpierw wybierz pas szerokości geograficznej, następnie przedział długości."
+      ],
+      "concepts": [
+        "równoleżnik",
+        "południk zerowy",
+        "współrzędne"
+      ],
+      "question_ids": [
+        "OG_052_II_P2_Q09_1",
+        "OG_052_II_P2_Q09_2",
+        "OG_052_II_P2_Q09_3",
+        "OG_052_II_P2_Q09_4",
+        "OG_052_II_P2_Q09_5",
+        "OG_052_II_P2_Q09_6"
+      ]
+    },
+    {
+      "id": "geo.world.zones",
+      "department": "Kartografia",
+      "theme": "Rachuba czasu",
+      "topic": "Czas strefowy na świecie",
+      "lesson": "Pełny obrót Ziemi o 360° trwa dobę, więc jednej godzinie odpowiada 15°. Strefa rozciąga się zwykle po 7,5° z obu stron południka środkowego. Na wschód od Greenwich czas strefowy wyprzedza UTC, na zachód jest wcześniejszy.",
+      "related_topic_ids": [],
+      "skills": [
+        "Wyznacz południk środkowy najbliższy 26°E. Sprowadź godzinę trzęsienia do UTC."
+      ],
+      "concepts": [
+        "UTC",
+        "południk środkowy",
+        "czas strefowy"
+      ],
+      "question_ids": [
+        "OG_052_II_P2_Q10_A",
+        "OG_052_II_P2_Q10_B1",
+        "OG_052_II_P2_Q10_B2"
+      ]
+    },
+    {
+      "id": "geo.europe.capitals",
+      "department": "Kartografia",
+      "theme": "Orientacja przestrzenna",
+      "topic": "Kierunki i odległości między stolicami",
+      "lesson": "Wykres zachowuje kierunki i odległości mierzone od miasta pośrodku. Promień określa kierunek, a współśrodkowe okręgi pozwalają oszacować dystans. Po wyznaczeniu miasta centralnego sprawdź położenie drugiego miasta względem niego.",
+      "related_topic_ids": [],
+      "skills": [
+        "Za punkt odniesienia przyjmij środek wykresu. Sprawdź co najmniej dwa podpisane miasta."
+      ],
+      "concepts": [
+        "azymut",
+        "odległość",
+        "kierunki świata"
+      ],
+      "question_ids": [
+        "OG_052_II_P2_Q11_A",
+        "OG_052_II_P2_Q11_B",
+        "OG_052_II_P2_Q11_C",
+        "OG_052_II_P2_Q11_D",
+        "OG_052_II_P2_Q11_E",
+        "OG_052_II_P2_Q11_F"
+      ]
+    },
+    {
+      "id": "geo.ocean.tides",
+      "department": "Hydrologia",
+      "theme": "Oceanografia",
+      "topic": "Pływy morskie i fazy Księżyca",
+      "lesson": "Gdy Słońce, Ziemia i Księżyc są ustawione w przybliżeniu w jednej linii, występują pływy syzygijne. W kwadrach działanie pływowe Słońca i Księżyca częściowo się znosi. W czasie doby księżycowej, trwającej około 24 h 50 min, w wielu portach obserwuje się dwa przypływy.",
+      "related_topic_ids": [],
+      "skills": [
+        "Porównaj różnice między kolejnymi maksimami i minimami. Sprawdź, czy jasna część tarczy rośnie."
+      ],
+      "concepts": [
+        "syzygia",
+        "kwadra",
+        "amplituda pływów"
+      ],
+      "question_ids": [
+        "OG_052_II_P2_Q12_A"
+      ]
+    },
+    {
+      "id": "geo.ocean.power",
+      "department": "Energetyka",
+      "theme": "Energetyka wodna",
+      "topic": "Elektrownia pływowa na Rance",
+      "lesson": "Zapora w estuarium pozwala okresowo wytworzyć różnicę poziomów między zbiornikiem a morzem. Turbiny wykorzystują przepływ wywołany tą różnicą. W wąskich zatokach i estuariach zakres pływów może być szczególnie duży.",
+      "related_topic_ids": [],
+      "skills": [
+        "Odszukaj lejkowate ujście na wybrzeżu Bretanii. Porównaj zakres pływów z Bałtykiem."
+      ],
+      "concepts": [
+        "estuarium",
+        "energia pływowa",
+        "pływ półdobowy"
+      ],
+      "question_ids": [
+        "OG_052_II_P2_Q12_B1",
+        "OG_052_II_P2_Q12_B2",
+        "OG_052_II_P2_Q12_B3",
+        "OG_052_II_P2_Q12_B4",
+        "OG_052_II_P2_Q12_B5",
+        "OG_052_II_P2_Q12_B6",
+        "OG_052_II_P2_Q12_B7",
+        "OG_052_II_P2_Q12_B8"
+      ]
+    },
+    {
+      "id": "geo.cartography.orientation",
+      "department": "Kartografia",
+      "theme": "Mapy świata",
+      "topic": "Orientacja map i skala",
+      "lesson": "Kierunek wskazywany przez strzałkę zależy od obrotu mapy. Najpierw rozpoznaj charakterystyczny kontur, a dopiero potem ustal północ. Skalę liczbową oszacujesz, dzieląc odległość rzeczywistą przez długość na oryginalnym wydruku w tych samych jednostkach.",
+      "related_topic_ids": [],
+      "skills": [
+        "Rozpoznaj zarys Wielkich Jezior i ujścia wielkich rzek. Obróć w myślach każdą mapę osobno."
+      ],
+      "concepts": [
+        "kierunki świata",
+        "skala liczbowa",
+        "zasolenie"
+      ],
+      "question_ids": [
+        "OG_052_II_P2_Q13_A1",
+        "OG_052_II_P2_Q13_A2",
+        "OG_052_II_P2_Q13_A3",
+        "OG_052_II_P2_Q13_B",
+        "OG_052_II_P2_Q13_C1",
+        "OG_052_II_P2_Q13_C2"
+      ]
+    },
+    {
+      "id": "geo.world.waterfalls",
+      "department": "Hydrologia",
+      "theme": "Rzeki świata",
+      "topic": "Wodospady na granicach państw",
+      "lesson": "Woda spadająca z progu podcina skały u jego podstawy. Górna warstwa traci podparcie i obrywa się, a próg stopniowo cofa się w górę rzeki. Wodospady mogą też powstawać wzdłuż systemu spękań skał.",
+      "related_topic_ids": [],
+      "skills": [
+        "Połącz wskazówkę geologiczną z rzeką i parą państw leżących na obu brzegach."
+      ],
+      "concepts": [
+        "erozja wsteczna",
+        "próg skalny",
+        "uskok"
+      ],
+      "question_ids": [
+        "OG_052_II_P2_Q13_D1b",
+        "OG_052_II_P2_Q13_D1c",
+        "OG_052_II_P2_Q13_D2a",
+        "OG_052_II_P2_Q13_D2b",
+        "OG_052_II_P2_Q13_D2c",
+        "OG_052_II_P2_Q13_D3a",
+        "OG_052_II_P2_Q13_D3b"
+      ]
+    },
+    {
+      "id": "geo.poland.debris",
+      "department": "Hydrologia",
+      "theme": "Zagrożenia powodziowe",
+      "topic": "Zapory przeciwrumoszowe w Sudetach",
+      "lesson": "Górski potok podczas wezbrania przenosi głazy, żwir i pnie drzew. Zapora przeciwrumoszowa wyłapuje część materiału, ograniczając zagrożenie dla położonych niżej mostów i zabudowań. Woda przelewa się przez próg.",
+      "related_topic_ids": [],
+      "skills": [
+        "Porównaj regularny próg ze skalnym wodospadem. Ustal, w której części Polski leży dolina Łomnicy."
+      ],
+      "concepts": [
+        "rumowisko",
+        "wezbranie",
+        "zapora"
+      ],
+      "question_ids": [
+        "OG_052_II_P2_Q14_1",
+        "OG_052_II_P2_Q14_2"
+      ]
+    },
+    {
+      "id": "geo.poland.landmarks",
+      "department": "Osadnictwo",
+      "theme": "Polskie miasta",
+      "topic": "Rozpoznawanie panoram miast",
+      "lesson": "Panorama symboliczna zestawia charakterystyczne budowle miasta. Ich wzajemna odległość może być zmieniona. Najpewniejszą wskazówką jest połączenie kilku obiektów z historią i funkcją danego ośrodka.",
+      "related_topic_ids": [],
+      "skills": [
+        "Odszukaj wyróżniający się kształt hali, kościoła, spichlerza lub budynku portowego."
+      ],
+      "concepts": [
+        "panorama",
+        "dominanta",
+        "dziedzictwo kulturowe"
+      ],
+      "question_ids": [
+        "OG_052_II_P2_Q15_A1",
+        "OG_052_II_P2_Q15_A2",
+        "OG_052_II_P2_Q15_A3",
+        "OG_052_II_P2_Q15_A4",
+        "OG_052_II_P2_Q15_B"
+      ]
+    }
+  ]
+}

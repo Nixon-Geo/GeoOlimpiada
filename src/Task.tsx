@@ -63,6 +63,18 @@ function QuestionField({ q, fields, value, set, live, reviewScore }: { q: Questi
           {absence && <td data-label="Nie ma na profilu"><input type="checkbox" aria-label={label + ' — nie ma na profilu'} {...indicator(mark(null, answer[field], live, current[field] === null))} checked={Object.hasOwn(current, field) && current[field] === null} onChange={e => setField(field, e.target.checked ? null : [])} /></td>}</tr>
       })}</tbody></table></div>
   }
+  if (data.pair && Array.isArray(q.answer)) {
+    const pair = Array.isArray(value) ? value : ['', '']
+    const score = live && answered(value) ? scoreResponse(q,value) : undefined
+    return <div className="paired-inputs">{[0,1].map(i =>
+      <input key={i} aria-label={q.prompt + ' · państwo ' + (i+1)} placeholder={'Państwo ' + (i+1)}
+        value={String(pair[i] ?? '')} {...indicator(mark(1, score, live))}
+        onChange={event => {
+          const next = [...pair]
+          next[i] = event.target.value
+          set(next)
+        }} />)}</div>
+  }
   if (Array.isArray(data.options)) {
     if (q.type === 'ustalanie kolejności') {
       return <div className="field-grid">{data.options.map((_, index) => <label key={index}>Pozycja {index + 1}{select('Pozycja ' + (index + 1), Array.isArray(value) ? value[index] : undefined, data.options as Value[], v => {
@@ -90,9 +102,13 @@ function QuestionField({ q, fields, value, set, live, reviewScore }: { q: Questi
   })}</div>
   if (data.answer_format === 'exact_text') {
     const score = live && answered(value) ? scoreResponse(q, value) : undefined
-    return <input aria-label={q.prompt} inputMode={typeof q.answer === 'number' ? 'decimal' : 'text'}
+    return <>
+      {typeof data.pattern === 'string' && <div className="word-pattern">{data.pattern}</div>}
+      {typeof data.prefill === 'string' && data.prefill && <div>{data.prefill}</div>}
+      <input aria-label={q.prompt} inputMode={typeof q.answer === 'number' ? 'decimal' : 'text'}
       {...indicator(score === undefined ? undefined : mark(1, score, true))}
       value={String(value ?? '')} onChange={event => set(event.target.value)} />
+    </>
   }
   const verdict = reviewScore === undefined || !answered(value) ? undefined : mark(1, reviewScore, true)
   return <textarea {...indicator(verdict)} value={typeof value === 'string' ? value : ''} onChange={e => set(e.target.value)} rows={3} aria-label={q.prompt} placeholder="Wpisz odpowiedź…" />
@@ -148,6 +164,11 @@ function InlineField({ question: q, field, value, change, live, focusId }: {
     {select(q.prompt, value, options, change, mark(expected,value,live), true)}
     {String(value ?? '').length > 32 && <span className="cloze-value" aria-hidden="true">{String(value).replace(/\s+/g,' ')}</span>}
   </span>
+  if (!field && record(q.data).answer_format === 'exact_text') {
+    return <span id={q.id} className={className + ' inline-input'}>
+      <QuestionField q={q} value={value} set={change} live={live} />
+    </span>
+  }
   return <span id={field === 'height_m' ? undefined : q.id} className={className + ' inline-input'}>
     <AnswerInput label={field ? labels[field] ?? field : q.prompt} expected={expected} value={current} change={write}
       live={live && (field !== undefined || record(q.data).answer_format === 'exact_text')} />
@@ -187,6 +208,77 @@ function Stages({ q, fields, value, change, live }: {
   </div>)}</div>
 }
 
+type SheetProps = {
+  pack: Pack
+  answers: Answers
+  change: (id: string, value: Value) => void
+  live: boolean
+  locked?: boolean
+  focusId?: string
+  parts: Map<string,Question>
+}
+
+function Diagram({ block, label, pack, parts, answers, change, live, locked, focusId }: SheetProps & {
+  block: Extract<LayoutBlock, { diagram: string }>
+  label: string
+}) {
+  const [zoom, setZoom] = useState(false)
+  const [url, setUrl] = useState('')
+  useEffect(() => {
+    const src = assetUrl(pack, pack.review!.assets[block.diagram])
+    setUrl(src)
+    return () => { if (!pack.base) URL.revokeObjectURL(src) }
+  }, [pack,block.diagram])
+  function draw(expanded: boolean) {
+    return <div className="diagram-scroll"><div className="diagram-board">
+      {url && <img src={url} alt={label}/>}
+      {block.slots.map(([id,x,y,width,option],index) => {
+        const q = parts.get(id)!
+        const value = answers[id]
+        const selected = value === option
+        const options = record(q.data).options as Value[]
+        const first = block.slots.findIndex(slot => slot[0] === id) === index
+        return <span key={index} id={!expanded && first ? id : undefined}
+          className={'diagram-slot' + (id === focusId ? ' focus-part' : '')}
+          style={{left:x+'%', top:y+'%', width:width+'%'}}>
+          {option === undefined
+            ? <select aria-label={q.prompt} disabled={locked} value={String(value ?? '')}
+                {...indicator(mark(q.answer,value,live))}
+                onChange={event => change(id, options.find(v => String(v) === event.target.value) ?? '')}>
+                <option value="">–</option>
+                {options.map(o => <option key={String(o)} value={String(o)}>{String(o)}</option>)}
+              </select>
+            : <input type="radio" name={id + (expanded ? '-zoom' : '')} value={option}
+                aria-label={q.prompt + ' ' + option} disabled={locked} checked={selected}
+                {...indicator(mark(q.answer,option,live,selected))} onChange={()=>change(id,option)}/>}
+        </span>
+      })}
+    </div></div>
+  }
+  return <section className="exercise-fields interactive-diagram">
+    {draw(false)}
+    <button className="button secondary" type="button" onClick={()=>setZoom(true)}><Maximize2 size={16}/>Powiększ · {label}</button>
+    {zoom && <Modal title={label} close={()=>setZoom(false)}>{draw(true)}</Modal>}
+  </section>
+}
+
+function ResponseTable({ block, parts, answers, change, live, locked, focusId }: Omit<SheetProps,'pack'> & {
+  block: Extract<LayoutBlock, { columns: string[] }>
+}) {
+  return <fieldset className="exercise-fields sheet-table" disabled={locked}>
+    <table className="answer-table">
+      <thead><tr>{block.columns.map((title,i) => <th scope="col" key={i}>{title}</th>)}</tr></thead>
+      <tbody>{block.body.map((row,i) => <tr key={i}>{row.map((cell,j) => {
+        if (!cell.startsWith('@')) return <td key={j} data-label={block.columns[j]}>{cell}</td>
+        const id = cell.slice(1)
+        return <td key={j} id={id} data-label={block.columns[j]} className={id === focusId ? 'focus-part' : undefined}>
+          <QuestionField q={parts.get(id)!} value={answers[id]} set={v=>change(id,v)} live={live} />
+        </td>
+      })}</tr>)}</tbody>
+    </table>
+  </fieldset>
+}
+
 function ExerciseLayout({ layout, pack, questions, answers, change, live, locked, focusId, scores }: {
   layout: LayoutBlock[]; pack: Pack; questions: Question[]; answers: Answers; change: (id: string, value: Value) => void; live: boolean; locked?: boolean; focusId?: string; scores?: Record<string, number>
 }) {
@@ -194,6 +286,9 @@ function ExerciseLayout({ layout, pack, questions, answers, change, live, locked
   const illustrations = new Map(questions.flatMap(q => q.illustrations.map(art => [art.path,art.description] as const)))
   const image = (path: string, label?: string) => <Gallery items={[{label: label ?? illustrations.get(path) ?? 'Materiał zadania', path:pack.review!.assets[path], pack}]} />
   return <div className="exercise-layout">{layout.map((block, index) => {
+    if ('diagram' in block) return <Diagram key={index} label={illustrations.get(block.diagram) ?? 'Diagram'}
+      {...{block,pack,parts,answers,change,live,locked,focusId}} />
+    if ('columns' in block) return <ResponseTable key={index} {...{block,parts,answers,change,live,locked,focusId}} />
     if ('art' in block) return <Fragment key={index}>{image(block.art)}</Fragment>
     if ('rows' in block) return <fieldset key={index} disabled={locked} className="exercise-fields">
       <table className="answer-table responsive-table matching-table">
