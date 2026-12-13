@@ -23,6 +23,8 @@ import { Simulation } from './Simulation'
 import { Settings } from './Settings'
 import { Empty } from './ui'
 import './styles.css'
+import { cloud, initializeCloud } from './cloud'
+import { syncEvents, validRoute } from './storage'
 
 const Atlas = lazy(() => import('./Atlas'))
 const nav = [
@@ -36,6 +38,8 @@ function readRoute() {
 const menuTitle = (page: string) => nav.find(n => n.path===page)?.label ?? (page === 'settings' ? 'Ustawienia' : 'Centrum nauki')
 
 function App() {
+  const [,refresh] = useState(0)
+  const [revision,setRevision] = useState(0)
   const [route,setRoute] = useState(readRoute)
   const [menu,setMenu] = useState(false)
   const [base,setBase] = useState<Pack>()
@@ -53,6 +57,23 @@ function App() {
   const data = useMemo(() => catalog(packs), [packs])
   const stats = useMemo(() => evidence(attempts.filter(a => data.questions.has(a.questionId)),now), [attempts,data,now])
 
+  useEffect(()=>{
+    const update = () => refresh(x=>x+1)
+    function remote(event: Event) {
+      const ids = (event as CustomEvent<Set<string>>).detail
+      const [page,id] = readRoute()
+      const current = page === 'tasks' ? 'drafts:' : page === 'simulation' ? 'exams:' : ''
+      if (current && id && ids.has(current+encodeURIComponent(id))) setRevision(x=>x+1)
+      if ([...ids].some(key=>key.startsWith('attempts:') || key.startsWith('exams:') || key==='settings:settings')) void reload()
+      update()
+    }
+    syncEvents.addEventListener('status',update)
+    syncEvents.addEventListener('remote',remote)
+    return ()=>{syncEvents.removeEventListener('status',update); syncEvents.removeEventListener('remote',remote)}
+  },[])
+  useEffect(()=>{
+    if (validRoute(location.hash)) void put('settings','resume',location.hash).catch(()=>setError('Nie zapisano miejsca nauki.'))
+  },[route])
   async function reload() {
     const [packs,attempts,exams,preferences] = await Promise.all([all<Pack>('packs'),all<Attempt>('attempts'),all<Exam>('exams'),get<Preferences>('settings','settings')])
     setImported(packs);setAttempts(attempts);setExams(exams);setSettings(preferences ?? defaults)
@@ -103,10 +124,10 @@ function App() {
         if (!id) return <TaskList packs={packs} stats={stats}/>
         const pack = packs.find(p => p.parents.some(parent => parent.id===id))
         const parent = pack?.parents.find(p => p.id===id)
-        return pack && parent ? <Practice key={id + ':' + sub} pack={pack} parent={parent} questionId={sub} data={data} onSave={savePractice}/> : <Empty title="Brak takiego zadania" />
+        return pack && parent ? <Practice key={id + ':' + sub + ':' + revision} pack={pack} parent={parent} questionId={sub} data={data} onSave={savePractice}/> : <Empty title="Brak takiego zadania" />
       }
       case 'reviews': return <Reviews data={data} stats={stats} topic={id}/>
-      case 'simulation': return <Simulation packs={packs} exams={exams} attempts={attempts} id={id} update={changeExam}/>
+      case 'simulation': return <Simulation key={revision} packs={packs} exams={exams} attempts={attempts} id={id} update={changeExam}/>
       case 'atlas': return <Suspense fallback={<Empty title="Ładowanie atlasu…" />}><Atlas key={id ?? 'atlas'} initial={id}/></Suspense>
       case 'analytics': return <Analytics data={data} packs={packs} stats={stats}/>
       case 'settings': return <Settings key={settings.minutes + settings.date} preferences={settings} change={changeSettings} packs={packs} add={addPack} reload={reload}/>
@@ -127,20 +148,22 @@ function App() {
       </nav>
       <div className="sidebar-bottom">
         {link('settings','Ustawienia',Gear)}
-        <div className="local-profile"><span className="profile-icon"><Compass size={19}/></span><div><strong>Moje przygotowania</strong><small>Profil lokalny</small></div></div>
+        <a href="#/settings" className="local-profile"><span className="profile-icon"><Compass size={19}/></span><div><strong>Moje konto</strong><small>{cloud.email ? cloud.status : 'Profil lokalny'}</small></div></a>
       </div>
     </aside>
     <div className="workspace">
       <header className="topbar">
         <div className="breadcrumbs"><button className="icon-button mobile-menu" onClick={()=>setMenu(true)} aria-expanded={menu} aria-controls="navigation" aria-label="Otwórz menu"><Menu size={23}/></button><span>Pracownia</span><ChevronRight size={14}/><strong>{menuTitle(page)}</strong></div>
-        <div className="header-actions"><span className="status-pill">{online?<CircleCheck size={15}/>:<WifiOff size={15}/>}<span>{online ? 'Zapis lokalny' : offlineReady ? 'Tryb offline' : 'Brak połączenia'}</span></span>
+        <div className="header-actions"><a href="#/settings" title="Konto i synchronizacja" className="status-pill">{online?<CircleCheck size={15}/>:<WifiOff size={15}/>}<span>{online ? cloud.status : offlineReady ? 'Tryb offline' : 'Brak połączenia'}</span></a>
           <button className="icon-button theme-toggle" aria-label="Przełącz motyw" onClick={()=>changeSettings({...settings,theme:document.documentElement.dataset.theme==='dark'?'light':'dark'}).catch(()=>setError('Nie zapisano motywu.'))}>{settings.theme==='dark'?<Sun size={19}/>:<Moon size={18}/>}</button></div>
       </header>
       <main id="main-content" className="main" tabIndex={-1}>{content()}</main>
     </div>
   </div>
 }
-createRoot(document.getElementById('root')!).render(<App/>)
+initializeCloud().catch(()=>{ cloud.configured=false }).finally(()=>{
+  createRoot(document.getElementById('root')!).render(<App/>)
+})
 if (import.meta.env.PROD && 'serviceWorker' in navigator) {
   navigator.serviceWorker.register(import.meta.env.BASE_URL + 'sw.js').catch(error => console.error('Rejestracja trybu offline',error))
 }

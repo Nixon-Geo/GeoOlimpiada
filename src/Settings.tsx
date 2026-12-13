@@ -1,3 +1,4 @@
+import { Account } from './Account'
 import { useState } from 'react'
 import { Archive, CalendarDays, Check, Download, FileUp, Monitor, Moon, Sun } from 'lucide-react'
 import type { Pack } from './data'
@@ -35,6 +36,7 @@ export function Settings({ preferences, change, packs, add, reload }: {
     })
   }
   return <><Heading title="Ustawienia">Dopasuj naukę i zarządzaj materiałami oraz postępami.</Heading>
+    <Account reload={reload}/>
     {message && <div className={'notice ' + (failed ? 'warning' : 'positive')} role={failed?'alert':'status'}>{message}</div>}
     <div className="dashboard-body">
       <section className="panel padded"><h2><CalendarDays size={18}/> Plan nauki</h2>
