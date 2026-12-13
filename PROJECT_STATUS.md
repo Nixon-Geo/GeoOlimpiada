@@ -1,12 +1,12 @@
 # Stan projektu
 
-## Prywatny podgląd LII OG, część 3
+## Wydanie LII OG, część 3
 
 Zasady kontynuowania projektu są w [AGENTS.md](AGENTS.md). W zadaniach 16–22 przywrócono pełne polecenia z PDF-u. W 17 widać wszystkie trzy zdania i pięć miejscowości. W zadaniach 17–20 i 21A odpowiedzi umieszczono w tabelach, które na telefonie układają się w pojedyncze wiersze z etykietami. W 21B warianty zachowują brzmienie z PDF-u oraz dotychczasowe wartości w szkicach. Zmiany dotyczą tylko części 3. Przy dodawaniu kolejnych arkuszy porównaj wszystkie polecenia i warianty z oryginałem.
 
 W zadaniu 16 wbudowanego arkusza wybór A–E jest w kwadracie przy każdej mapie. Na wąskim ekranie mapy są jedna pod drugą. Kliknięcie mapy powiększa ją i pozwala zmienić odpowiedź. W ćwiczeniach i symulacji zachowano pełne wartości odpowiedzi w szkicach oraz identyfikatory pól. Kadry w `NetworkMaps` w `src/Task.tsx` wykorzystują dotychczasową ilustrację 458 × 349 pkt.
 
-Wersja robocza na lokalnej gałęzi `preview/lii-p3`. Bez publikacji. Część 1 pozostaje w `public/materialy`. Drugi wbudowany pakiet w `public/materialy-p3` zawiera zadania 16–22 z pliku P3-odp_LII.pdf, 46 pól, 9 krótkich lekcji, 6 ilustracji ćwiczeniowych i klucz. Razem 14 zadań, 87 pól, 18 lekcji. Dotychczasowe identyfikatory i magazyny postępów pozostały bez zmian. Procent wykonania całej biblioteki ma większy mianownik. Dodatkowe pakiety ZIP pozostają lokalne.
+Wydanie `7574855` opublikowano 13 grudnia 2026 r. na [GitHub Pages](https://nixon-geo.github.io/GeoOlimpiada/). [Wdrożenie](https://github.com/Nixon-Geo/GeoOlimpiada/actions/runs/49143799967) zakończyło się pomyślnie. Zweryfikowano publiczną kompilację i pakiet części 3. Część 1 pozostaje w `public/materialy`. Drugi wbudowany pakiet w `public/materialy-p3` zawiera zadania 16–22 z pliku P3-odp_LII.pdf, 46 pól, 9 krótkich lekcji, 6 ilustracji ćwiczeniowych i klucz. Razem 14 zadań, 87 pól, 18 lekcji. Dotychczasowe identyfikatory i magazyny postępów pozostały bez zmian. Procent wykonania całej biblioteki ma większy mianownik. Dodatkowe pakiety ZIP pozostają lokalne.
 
 Procedura podglądu po testach: `npm run build -- --mode private-preview`, następnie serwuj tylko katalog dist na prywatnym porcie HTTP. Ten tryb wyłącza Firebase i rejestrację service workera. Używaj osobnego adresu. Wydanie produkcyjne korzysta z normalnej kompilacji, Google, Firebase Spark i PWA. Nie wysyłaj zmian na GitHub przed zgodą użytkownika.
 
@@ -67,4 +67,4 @@ Działa motyw jasny, ciemny i systemowy. Produkcja wspiera PWA i aktywny cache l
 
 ## Następny krok
 
-Zebrać uwagi do prywatnego podglądu części 3, sprawdzić układ na fizycznym telefonie i wprowadzić poprawki. Dopiero po akceptacji użytkownika wysłać zatwierdzone zmiany na GitHub, uruchomić ręczne wdrożenie Pages i zweryfikować działanie pod dotychczasowym adresem.
+Kolejne arkusze i poprawki przygotowywać według AGENTS.md, zaczynając od prywatnego podglądu.
