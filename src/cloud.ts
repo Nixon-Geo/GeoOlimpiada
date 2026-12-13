@@ -11,8 +11,14 @@ function update(status: string) {
 let auth: ReturnType<typeof getAuth>
 export async function initializeCloud() {
   const raw = import.meta.env.VITE_FIREBASE_CONFIG
-  if (!raw) return
-  const config = JSON.parse(raw)
+  if (!raw && !import.meta.env.PROD) return
+  // Firebase Web SDK identifiers are public. Firestore rules authorize each request.
+  const config = raw ? JSON.parse(raw) : {
+    apiKey: 'AIzaSyCSV1mf4QkXQwe4WnvC_KlY6h_9VQdpNyw',
+    authDomain: 'geoolimpiada-418d4.firebaseapp.com',
+    projectId: 'geoolimpiada-418d4',
+    appId: '1:471845453461:web:c08be396893fb1f5e3259c',
+  }
   if (!config.projectId || !config.authDomain || !config.apiKey || !config.appId) throw Error()
   const app = initializeApp(config)
   auth = getAuth(app)

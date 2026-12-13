@@ -26,7 +26,18 @@ export function Account({reload}: {reload:()=>Promise<void>}) {
     setBusy(true)
     setMessage('')
     try { await action() }
-    catch { setMessage('Nie udało się dokończyć operacji. Sprawdź połączenie i zezwól na otwieranie okna Google.') }
+    catch (error) {
+      const code = (error as {code?:string})?.code
+      if (code === 'auth/configuration-not-found' || code === 'auth/operation-not-allowed') {
+        setMessage('Logowanie Google wymaga włączenia w Firebase Authentication. Nadal możesz uczyć się lokalnie.')
+      } else if (code === 'auth/unauthorized-domain') {
+        setMessage('Właściciel musi dodać domenę ' + location.hostname + ' do autoryzowanych domen Firebase Authentication.')
+      } else if (code === 'auth/popup-blocked') {
+        setMessage('Zezwól na otwieranie okna Google dla tej strony i spróbuj ponownie.')
+      } else if (code !== 'auth/popup-closed-by-user') {
+        setMessage('Nie udało się dokończyć operacji. Sprawdź połączenie i spróbuj ponownie.')
+      }
+    }
     finally { setBusy(false) }
   }
   return <section className="panel padded stack" style={{marginBottom:16,overflowWrap:'anywhere'}}>
