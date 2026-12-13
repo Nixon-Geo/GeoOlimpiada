@@ -233,11 +233,55 @@ export function AnswerLegend() {
   </div>
 }
 
+// The reviewed sheet is 458 × 349 PDF points. Exclude its printed answer boxes.
+const networkOrigins = [[35,4],[262,4],[35,176],[262,176]]
+function NetworkMaps({ pack, questions, answers, change, hiddenResults, locked, focusId }: Parameters<typeof Exercise>[0]) {
+  const [zoom, setZoom] = useState<number>()
+  const options = record(questions[0].data).options as string[]
+  const path = questions[0].illustrations[0].path
+  const url = assetUrl(pack, pack.review!.assets[path])
+  function map(index: number) {
+    const [x,y] = networkOrigins[index]
+    return <span className="network-crop"><img alt={questions[index].prompt} src={url}
+      style={{width: 458/192*100+'%', left: -x/192*100+'%', top: -y/170*100+'%'}} /></span>
+  }
+  function box(q: Question) {
+    return <select aria-label={q.prompt} value={String(answers[q.id] ?? '')} disabled={locked}
+      {...indicator(mark(q.answer, answers[q.id], Boolean(locked && !hiddenResults)))}
+      onChange={event => change(q.id, event.target.value)}>
+      <option value="">–</option>
+      {options.map(option => <option key={option} value={option} aria-label={option}>{option[0]}</option>)}
+    </select>
+  }
+  const legend = <ul className="network-key">{options.map(option =>
+    <li key={option}><b>{option[0]}</b>{option.slice(4)}</li>)}</ul>
+  return <div className="exercise-layout">
+    <div className="layout-text"><p>Rozpoznaj sieci infrastruktury technicznej w Polsce w 2025 r. Wybierz literę w kwadracie przy każdej mapie. Jedna odpowiedź pozostanie niewykorzystana.</p></div>
+    {legend}
+    <div className="network-grid">{questions.map((q,i) =>
+      <div id={q.id} key={q.id} className={'network-tile exercise-fields layout-response' + (focusId === q.id ? ' focus-part' : '')}>
+        {box(q)}
+        <button type="button" aria-label={'Powiększ: '+q.prompt} onClick={()=>setZoom(i)}>
+          {map(i)}<Maximize2 size={16}/>
+        </button>
+      </div>
+    )}</div>
+    <small className="muted">Źródła map · Geoportal i Gaz-System</small>
+    {zoom !== undefined && <Modal title={questions[zoom].prompt} close={()=>setZoom(undefined)}>
+      <div className="network-tile exercise-fields">{box(questions[zoom])}{map(zoom)}</div>
+      {legend}
+    </Modal>}
+  </div>
+}
+
 export function Exercise({ pack, parent, questions, answers, change, hiddenResults, focusId, locked, scores }: { pack: Pack; parent: Parent; questions: Question[]; answers: Answers; change: (id: string, value: Value) => void; hiddenResults?: boolean; focusId?: string; locked?: boolean; scores?: Record<string, number> }) {
   if (!isReady(pack, parent)) return <Empty title="Zadanie wymaga przeglądu">Sprawdź polecenie bez klucza i dostępność wszystkich ilustracji w ustawieniach pakietu.</Empty>
   const layout = pack.review?.layouts?.[parent.id]
   const showResults = Boolean(locked && !hiddenResults)
   const source = !hiddenResults && <p className="source-note">Źródło: {pack.name}, II etap, cz. {pack.session}, str. {parent.pdf_pages.join(', ')}</p>
+  if (pack.base && parent.id === 'OG_052_II_P3_Q16') return <>
+    <NetworkMaps {...{pack,parent,questions,answers,change,hiddenResults,locked,focusId}} />{source}
+  </>
   if (layout) return <><ExerciseLayout layout={layout} pack={pack} questions={questions} answers={answers} change={change}
     live={showResults} locked={locked} focusId={focusId} scores={scores} />{source}</>
   const text = pack.review!.texts[parent.id].replace(/(?<!\n)\n(?!\n|[ \t]*(?:[•☐]|[A-Z]\.|Kolumna \d|[A-G] –))/g, ' ')

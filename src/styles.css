@@ -296,6 +296,7 @@ dialog::backdrop {background:#081b18b5}
 :root {--answer-wrong:#a12432;--answer-wrong-bg:#fff0f1;--answer-wrong-border:#ce4e5e;--answer-right-border:#398365}
 :root[data-theme=dark] {--answer-wrong:#ffb1b8;--answer-wrong-bg:#412329;--answer-wrong-border:#ef7583;--answer-right-border:#70bc9b}
 
+.exercise-layout:has(.network-grid) {container-type:inline-size}
 .exercise-layout {display:grid;min-width:0;gap:14px;margin:18px 0 25px}
 .exercise-layout .layout-text {min-width:0;overflow-wrap:anywhere;white-space:pre-line}
 .exercise-layout .layout-text p {font-size:clamp(15px,1.15vw,17px);line-height:1.75}
@@ -409,3 +410,18 @@ dialog::backdrop {background:#081b18b5}
 .exercise-fields .cloze-control:not(:has([data-verdict])) {background:var(--bg);color:var(--text)}
 .exercise-fields .cloze-control:not(:has([data-verdict])) .inline-choice {background:transparent;color:inherit}
 .task-main:not(.checked-sheet) .focus-part {outline-color:var(--blue-ink)}
+
+.network-key {display:grid;gap:6px;list-style:none;margin:0;padding:0;font-size:14px}
+.network-key li {display:flex;gap:9px;align-items:center}
+.network-key b {flex:none;width:24px;text-align:center;line-height:24px;border-radius:6px;background:var(--mint);color:var(--mint-ink)}
+.network-grid {display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.network-tile {position:relative;background:white;border:1px solid var(--line);border-radius:10px;padding:8px 6px 8px 54px;min-width:0}
+.network-tile select {position:absolute;top:8px;left:7px;width:44px;height:44px;border:2px solid var(--green);font-size:19px;font-weight:700;text-align:center;text-align-last:center;padding:0 6px 0 0;background-color:var(--mint);color:var(--mint-ink)}
+.network-tile button {display:block;width:100%;border:0;background:transparent;padding:0;cursor:zoom-in}
+.network-tile button svg {position:absolute;bottom:15px;left:20px;color:#526c64}
+.network-crop {display:block;position:relative;overflow:hidden;aspect-ratio:192/170}
+.network-crop img {position:absolute;max-width:none;height:auto}
+dialog .network-tile {margin:12px auto;max-width: min(100%,60vh)}
+@container (min-width: 470px) {
+  .network-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
