@@ -159,14 +159,16 @@ function OptionGroup({ q, value, change, live }: { q: Question; value?: Value; c
   const city = Object.hasOwn(record(q.answer), 'city')
   const current = city ? record(value).city : value
   const expected = city ? record(q.answer).city : q.answer
+  const labels = record(q.data).option_labels
   const alternatives = Array.isArray(options) ? options : city ? Object.keys(record(options)) : [...'ABCD']
-  return <div className="choice-group" role="radiogroup" aria-label={q.prompt}>{alternatives.map(option => {
+  return <div className="choice-group" role="radiogroup" aria-label={q.prompt}>{alternatives.map((option,i) => {
+    const label = Array.isArray(labels) && typeof labels[i] === 'string' ? labels[i] : String(option)
     const checked = matchesResponse(option,current)
     const verdict = mark(expected,option,live,checked)
     return <label key={String(option)} data-verdict={verdict}>
-      <input type="radio" name={q.id} value={String(option)} aria-label={String(option) + (city ? ' około ' + String(record(options)[String(option)]) + ' m n.p.m.' : '')} checked={checked} {...indicator(verdict)}
+      <input type="radio" name={q.id} value={String(option)} aria-label={label + (city ? ' około ' + String(record(options)[String(option)]) + ' m n.p.m.' : '')} checked={checked} {...indicator(verdict)}
         onChange={() => change(city ? { ...record(value), city: option } : option)} />
-      {String(option)}{city && <small> (~{String(record(options)[String(option)])} m n.p.m.)</small>}
+      {label}{city && <small> (~{String(record(options)[String(option)])} m n.p.m.)</small>}
     </label>
   })}</div>
 }
@@ -193,6 +195,20 @@ function ExerciseLayout({ layout, pack, questions, answers, change, live, locked
   const image = (path: string, label?: string) => <Gallery items={[{label: label ?? illustrations.get(path) ?? 'Materiał zadania', path:pack.review!.assets[path], pack}]} />
   return <div className="exercise-layout">{layout.map((block, index) => {
     if ('art' in block) return <Fragment key={index}>{image(block.art)}</Fragment>
+    if ('rows' in block) return <fieldset key={index} disabled={locked} className="exercise-fields">
+      <table className="answer-table responsive-table matching-table">
+        <thead><tr>{block.headers.map((title,i) => <th scope="col" key={i}>{title}</th>)}</tr></thead>
+        <tbody>{block.rows.map(id => {
+          const q = parts.get(id)!
+          const prompt = <th scope="row">{q.prompt}</th>
+          return <tr id={id} key={id} className={'layout-response' + (id === focusId ? ' focus-part' : '')}>
+            {!block.answerFirst && prompt}
+            <td><QuestionField q={q} value={answers[id]} set={v=>change(id,v)} live={live} reviewScore={scores?.[id]} /></td>
+            {block.answerFirst && prompt}
+          </tr>
+        })}</tbody>
+      </table>
+    </fieldset>
     if ('table' in block) return <fieldset className="exercise-fields" key={index} disabled={locked}><RockTable questions={questions} answers={answers} change={change} live={live} /></fieldset>
     if ('charts' in block) return <div className="chart-options" key={index}>{Object.entries(block.charts).map(([id,path],i) => {
       const q = parts.get(id)!
@@ -235,7 +251,7 @@ export function AnswerLegend() {
 
 // The reviewed sheet is 458 × 349 PDF points. Exclude its printed answer boxes.
 const networkOrigins = [[35,4],[262,4],[35,176],[262,176]]
-function NetworkMaps({ pack, questions, answers, change, hiddenResults, locked, focusId }: Parameters<typeof Exercise>[0]) {
+function NetworkMaps({ pack, parent, questions, answers, change, hiddenResults, locked, focusId }: Parameters<typeof Exercise>[0]) {
   const [zoom, setZoom] = useState<number>()
   const options = record(questions[0].data).options as string[]
   const path = questions[0].illustrations[0].path
@@ -256,7 +272,7 @@ function NetworkMaps({ pack, questions, answers, change, hiddenResults, locked, 
   const legend = <ul className="network-key">{options.map(option =>
     <li key={option}><b>{option[0]}</b>{option.slice(4)}</li>)}</ul>
   return <div className="exercise-layout">
-    <div className="layout-text"><p>Rozpoznaj sieci infrastruktury technicznej w Polsce w 2025 r. Wybierz literę w kwadracie przy każdej mapie. Jedna odpowiedź pozostanie niewykorzystana.</p></div>
+    <div className="layout-text"><p>{pack.review!.texts[parent.id]}</p></div>
     {legend}
     <div className="network-grid">{questions.map((q,i) =>
       <div id={q.id} key={q.id} className={'network-tile exercise-fields layout-response' + (focusId === q.id ? ' focus-part' : '')}>

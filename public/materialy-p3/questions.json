@@ -1405,6 +1405,12 @@
           "dziesiątki hektarów",
           "tysiące hektarów",
           "kilometry kwadratowe"
+        ],
+        "option_labels": [
+          "hektarach",
+          "dziesiątkach hektarów",
+          "tysiącach hektarów",
+          "kilometrach kwadratowych"
         ]
       },
       "answer": "tysiące hektarów",
@@ -1598,6 +1604,11 @@
           "jare",
           "ozime",
           "udziały odmian jarych i ozimych są wyrównane"
+        ],
+        "option_labels": [
+          "jare",
+          "ozime",
+          "stosunek odmian jarych i ozimych jest wyrównany"
         ]
       },
       "answer": "ozime",
@@ -1698,6 +1709,12 @@
           "kukurydza na ziarno",
           "soja",
           "rzepak i rzepik"
+        ],
+        "option_labels": [
+          "buraka cukrowego",
+          "kukurydzy na ziarno",
+          "soi",
+          "rzepaku i rzepiku"
         ]
       },
       "answer": "kukurydza na ziarno",
@@ -1748,6 +1765,12 @@
           "kukurydza na ziarno",
           "proso",
           "soja"
+        ],
+        "option_labels": [
+          "jęczmienia",
+          "kukurydzy na ziarno",
+          "prosa",
+          "soi"
         ]
       },
       "answer": "soja",
@@ -2234,7 +2257,7 @@
         1
       ],
       "original_source_text_with_key": "Na mapach przedstawiono przebieg wybranych sieci infrastruktury technicznej na terytorium Polski w 2025 r. W kwadrat w lewym górnym rogu każdej z map wpisz literę odpowiadającą rodzajowi infrastruktury. A – drogi ekspresowe i autostrady B – gazociągi przesyłowe i tranzytowe C – linie kolejowe D – przesyłowe linie elektroenergetyczne najwyższych napięć E – rurociągi paliw płynnych C D B A Źródło: geoportal.gov.pl (kolej, drogi, sieć energetyczna), Gaz-System (gazociągi) -3r/2-",
-      "exercise_text": "Rozpoznaj sieci infrastruktury technicznej w Polsce w 2025 r. Dopasuj literę do każdej mapy. Jedna odpowiedź pozostanie niewykorzystana.",
+      "exercise_text": "Na mapach przedstawiono przebieg wybranych sieci infrastruktury technicznej na terytorium Polski w 2025 r. W kwadrat w lewym górnym rogu każdej z map wpisz literę odpowiadającą rodzajowi infrastruktury.",
       "part_ids": [
         "OG_052_II_P3_Q16_1",
         "OG_052_II_P3_Q16_2",
@@ -2250,7 +2273,7 @@
         2
       ],
       "original_source_text_with_key": "Do podanych w tabeli produktów przetwórstwa przemysłowego przyporządkuj miejscowość w Polsce, w której są one wytwarzane. Do każdego wiersza tabeli wpisz nazwę jednej miejscowości. Odpowiedzi wybierz spośród poniższych. Bolechowo k. Poznania, Gliwice, Małogoszcz, Trzebnica, Zdzieszowice Produkty przetwórstwa przemysłowego Miejscowość autobusy miejskie Bolechowo k. Poznania cement Małogoszcz koks Zdzieszowice samochody osobowe Gliwice",
-      "exercise_text": "Dopasuj do każdego produktu przetwórstwa przemysłowego jedną miejscowość w Polsce zgodnie z arkuszem LII OG.",
+      "exercise_text": "Do podanych w tabeli produktów przetwórstwa przemysłowego przyporządkuj miejscowość w Polsce, w której są one wytwarzane. Do każdego wiersza tabeli wpisz nazwę jednej miejscowości. Odpowiedzi wybierz spośród poniższych.\n\nBolechowo k. Poznania, Gliwice, Małogoszcz, Trzebnica, Zdzieszowice",
       "part_ids": [
         "OG_052_II_P3_Q17_1",
         "OG_052_II_P3_Q17_2",
@@ -2266,7 +2289,7 @@
         2
       ],
       "original_source_text_with_key": "Na podstawie opisów industrialnych atrakcji turystycznych rozpoznaj państwa Europy i wpisz ich nazwy do pierwszej kolumny tabeli. Państwo Opis industrialnych atrakcji turystycznych Państwo to znane jest m.in. z produkcji samochodów sportowych i luksusowych. Swoje siedziby i fabryki ma tutaj wiele firm specjalizujących się w produkcji takich Włochy aut. W jednym z miast na północy – czwartym co do wielkości w tym państwie – ciekawym obiektem turystycznym jest stara fabryka znanej marki samochodów z testowym torem wyścigowym zlokalizowanym na jej dachu. W państwie tym wydobywa się najwięcej rudy żelaza w UE. Surowiec ten jest eksportowany głównie przez znajdujący się w sąsiednim państwie port morski. Szwecja Pomimo prowadzenia wydobycia istnieje możliwość zwiedzania części kopalni, która jest jedną z największych na świecie głębinowych kopalni rudy żelaza. W tym państwie można odwiedzić kolebkę przemysłu zegarmistrzowskiego. Swoje siedziby ma tutaj wielu znanych producentów, a dwa miasta w jego zachodniej Szwajcaria części zostały wpisane na Listę światowego dziedzictwa UNESCO jako przykłady udanej symbiozy urbanistyki i tego specyficznego przemysłu. W południowej części tego państwa można zwiedzać wpisane na Listę światowego dziedzictwa UNESCO kopalnie soli kamiennej, jedne z najstarszych na świecie. Polska Znajdziemy tam również kopalnie węgla kamiennego, z których wybrane – po zakończeniu eksploatacji surowca – przekształcono w atrakcje turystyczne. Położony w zachodniej części tego państwa okręg przemysłowy, przez który przepływają rzeki m.in. Emscher i Lippe, jest często przytaczany jako przykład udanej restrukturyzacji. W trakcie przemian poza rozwojem przemysłu high-tech Niemcy (RFN) zwiększono także znaczenie sektora usługowego, w tym turystyki. Odwiedzając dziś ten region można wykąpać się w basenie pośrodku dawnej koksowni Zollverein, czy podziwiać obrazy w budynkach dawnego portu śródlądowego. -3r/3-",
-      "exercise_text": "Rozpoznaj państwa Europy na podstawie opisów industrialnych atrakcji turystycznych. Wpisz ich polskie nazwy.",
+      "exercise_text": "Na podstawie opisów industrialnych atrakcji turystycznych rozpoznaj państwa Europy i wpisz ich nazwy do pierwszej kolumny tabeli.",
       "part_ids": [
         "OG_052_II_P3_Q18_1",
         "OG_052_II_P3_Q18_2",
@@ -2283,7 +2306,7 @@
         3
       ],
       "original_source_text_with_key": "Do podanych w tabeli nazw państw przyporządkuj właściwe oznaczenie literowe z diagramu Venna – w taki sposób, aby odpowiadało ono kombinacji cech danego państwa. Jeśli żadna z trzech charakterystyk przedstawionych na diagramie nie opisuje państwa, wpisz literę H. Uwaga! Każda z liter A-H powinna być wpisana do tabeli nie więcej niż jeden raz. Oznaczenie Państwo na diagramie Albania D Białoruś C Irlandia H Łotwa B Rumunia F Szwajcaria E Szwecja G",
-      "exercise_text": "Dopasuj oznaczenia z diagramu Venna do państw. H oznacza brak wszystkich trzech cech. Każdej litery A–H użyj najwyżej raz. Przyjmij stan z arkusza LII OG.",
+      "exercise_text": "Do podanych w tabeli nazw państw przyporządkuj właściwe oznaczenie literowe z diagramu Venna – w taki sposób, aby odpowiadało ono kombinacji cech danego państwa. Jeśli żadna z trzech charakterystyk przedstawionych na diagramie nie opisuje państwa, wpisz literę H.\n\nUwaga! Każda z liter A-H powinna być wpisana do tabeli nie więcej niż jeden raz.",
       "part_ids": [
         "OG_052_II_P3_Q19_1",
         "OG_052_II_P3_Q19_2",
@@ -2302,7 +2325,7 @@
         3
       ],
       "original_source_text_with_key": "Na wykresie przedstawiono pozyskanie drewna (przemysłowego i opałowego) z gatunków iglastych i liściastych w 2023 r. Pięć z sześciu punktów reprezentuje wybrane państwa europejskie. Do każdej nazwy państwa podanej w tabeli przyporządkuj literę, którą oznaczono to państwo na wykresie. Jedna z liter nie ma swojego przyporządkowania. 60 Oznaczenie Państwo A na wykresie 50 drewno liściaste (mln m3) Francja B 40 30 B Norwegia F 20 Polska C 10 C D E Szwecja D 0 F 0 20 40 60 80 drewno iglaste (mln m3) Węgry E Źródło: FAO -3r/4-",
-      "exercise_text": "Dopasuj państwa do punktów na wykresie pozyskania drewna przemysłowego i opałowego w 2023 r. Jedna litera pozostanie niewykorzystana.",
+      "exercise_text": "Na wykresie przedstawiono pozyskanie drewna (przemysłowego i opałowego) z gatunków iglastych i liściastych w 2023 r. Pięć z sześciu punktów reprezentuje wybrane państwa europejskie. Do każdej nazwy państwa podanej w tabeli przyporządkuj literę, którą oznaczono to państwo na wykresie. Jedna z liter nie ma swojego przyporządkowania.",
       "part_ids": [
         "OG_052_II_P3_Q20_1",
         "OG_052_II_P3_Q20_2",
@@ -2320,7 +2343,7 @@
         5
       ],
       "original_source_text_with_key": "Wykonaj polecenia odnoszące się do poniższego wykresu i fotografii. Źródło: dane GUS -3r/5- A. W tabeli podano opisy czterech roślin uprawianych w Polsce, które na wykresie (strona 4) oznaczono literami A-D. Rozpoznaj rośliny i wpisz ich nazwy do ostatniej kolumny tabeli. Odpowiedzi wybierz spośród poniższych. burak pastewny, lucerna, łubin, pszenżyto, ryż, słonecznik, sorgo, ziemniak, żyto Oznaczenie rośliny na Opis rośliny Nazwa rośliny wykresie Polska, Niemcy i Francja odpowiadają za ponad połowę światowej A produkcji tej rośliny. Najbardziej rozpowszechnioną w uprawie pszenżyto na świecie odmianę tej rośliny („Lasko”) wyhodowano w 1982 r. Roślina ta pochodzi z Bliskiego Wschodu, ale uprawiana jest głównie B w środkowej i wschodniej Europie. Cechuje się dużą odpornością żyto na mróz i małymi wymaganiami glebowymi i cieplnymi. Ta należąca do rodziny psiankowatych roślina pochodzi z Ameryki C ziemniak Południowej, a do Europy została przywieziona pod koniec XVI w. Roślina oleista, pastewna i ozdobna. Służy też jako zielony nawóz. D słonecznik W Polsce jest skupowana głównie przez zakłady olejarskie. B. Uzupełnij poniższe zdania, wpisując poprawną odpowiedź lub wstawiając znak „X” w kwadrat obok jednej, poprawnej odpowiedzi. • Na wykresie (strona 4) przedstawiono strukturę powierzchni zasiewów roślin w Polsce dla dwóch okresów. Skala osi pionowej została dobrana tak, że przedstawia zjawisko w: ☐ hektarach ☐ dziesiątkach hektarów ☒ tysiącach hektarów ☐ kilometrach kwadratowych • Największy udział w powierzchni upraw w Polsce (roślina X na wykresie) ma ........ pszenica ........ (wpisz nazwę zboża). Powierzchnia upraw tej rośliny stanowi ogółem w 2024 r. 22,1 % (uznawano odpowiedzi z przedziału 21,5-22,7) % (wpisz liczbę obliczoną na podstawie danych z wykresu z dokładnością do jednego miejsca po przecinku) wszystkich zasiewów w Polsce. Na ten odsetek składają się dwa podstawowe rodzaje tego zboża – ozime i jare. Okres zasiewu zboża ozimego przypada z reguły na: ☐ marzec i kwiecień ☐ lipiec i sierpień ☒ wrzesień i październik ☐ listopad i grudzień • Większość areału upraw rośliny X w Polsce stanowią odmiany: ☐ jare ☒ ozime ☐ stosunek odmian jarych i ozimych jest wyrównany • Wśród roślin niebędących zbożami największą powierzchnię w Polsce zajmuje: ☐ burak cukrowy ☐ gryka ☐ kukurydza na ziarno ☒ rzepak i rzepik • Między 2005 a 2024 r. w Polsce największy wzrost areału upraw wyrażony w hektarach odnotowano dla: ☐ buraka cukrowego ☒ kukurydzy na ziarno ☐ soi ☐ rzepaku i rzepiku • Wśród wymienionych roślin największą dynamikę wzrostu powierzchni upraw w Polsce między 2005 a 2024 r. odnotowano dla: ☐ jęczmienia ☐ kukurydzy na ziarno ☐ prosa ☒ soi C. W wykropkowane miejsca poniżej wpisz nazwy roślin odpowiadające fotografiom 1-4 (strona 4). Wykorzystaj nazwy roślin umieszczone na wykresie obok fotografii. 1 – .................. gryka .................. 2 – .................. jęczmień .................. 3 – .................. owies .................. 4 – ....................... proso ........................ -3r/6-",
-      "exercise_text": "Wykonaj polecenia na podstawie wykresu i fotografii. A. Rozpoznaj rośliny A–D na podstawie opisów.",
+      "exercise_text": "Wykonaj polecenia odnoszące się do poniższego wykresu i fotografii.\n\nA. W tabeli podano opisy czterech roślin uprawianych w Polsce, które na wykresie (strona 4) oznaczono literami A-D. Rozpoznaj rośliny i wpisz ich nazwy do ostatniej kolumny tabeli. Odpowiedzi wybierz spośród poniższych.\n\nburak pastewny, lucerna, łubin, pszenżyto, ryż, słonecznik, sorgo, ziemniak, żyto\nB. Uzupełnij poniższe zdania, wpisując poprawną odpowiedź lub wstawiając znak „X” w kwadrat obok jednej, poprawnej odpowiedzi.\n• Na wykresie (strona 4) przedstawiono strukturę powierzchni zasiewów roślin w Polsce dla dwóch okresów. Skala osi pionowej została dobrana tak, że przedstawia zjawisko w:\n• Największy udział w powierzchni upraw w Polsce (roślina X na wykresie) ma _____\n(wpisz nazwę zboża). Powierzchnia upraw tej rośliny stanowi ogółem w 2024 r. _____\n% (wpisz liczbę obliczoną na podstawie danych z wykresu z dokładnością do jednego miejsca po przecinku) wszystkich zasiewów w Polsce. Na ten odsetek składają się dwa podstawowe rodzaje tego zboża – ozime i jare. Okres zasiewu zboża ozimego przypada z reguły na:\n• Większość areału upraw rośliny X w Polsce stanowią odmiany:\n• Wśród roślin niebędących zbożami największą powierzchnię w Polsce zajmuje:\n• Między 2005 a 2024 r. w Polsce największy wzrost areału upraw wyrażony w hektarach odnotowano dla:\n• Wśród wymienionych roślin największą dynamikę wzrostu powierzchni upraw w Polsce między 2005 a 2024 r. odnotowano dla:\nC. W wykropkowane miejsca poniżej wpisz nazwy roślin odpowiadające fotografiom 1-4 (strona 4). Wykorzystaj nazwy roślin umieszczone na wykresie obok fotografii.\nC1. Fotografia 1\nC2. Fotografia 2\nC3. Fotografia 3\nC4. Fotografia 4",
       "part_ids": [
         "OG_052_II_P3_Q21_A1",
         "OG_052_II_P3_Q21_A2",
@@ -2348,7 +2371,7 @@
         6
       ],
       "original_source_text_with_key": "Dopasuj do każdej z legend kartogramu właściwą mapę (pięć spośród sześciu oznaczonych literami A-F). W kwadrat poniżej każdej legendy wpisz odpowiednią literę. Wszystkie przedstawione na mapach zjawiska opracowano na podstawie danych GUS i dotyczą 2023 r. F C A B D",
-      "exercise_text": "Dopasuj do każdej legendy właściwy kartogram Polski. Wykorzystaj pięć spośród sześciu map A–F. Dane GUS dotyczą 2023 r.",
+      "exercise_text": "Dopasuj do każdej z legend kartogramu właściwą mapę (pięć spośród sześciu oznaczonych literami A-F). W kwadrat poniżej każdej legendy wpisz odpowiednią literę. Wszystkie przedstawione na mapach zjawiska opracowano na podstawie danych GUS i dotyczą 2023 r.",
       "part_ids": [
         "OG_052_II_P3_Q22_1",
         "OG_052_II_P3_Q22_2",

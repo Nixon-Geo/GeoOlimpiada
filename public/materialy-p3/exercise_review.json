@@ -1,13 +1,13 @@
 {
   "version": 1,
   "texts": {
-    "OG_052_II_P3_Q16": "Rozpoznaj sieci infrastruktury technicznej w Polsce w 2025 r. Dopasuj literę do każdej mapy. Jedna odpowiedź pozostanie niewykorzystana.",
-    "OG_052_II_P3_Q17": "Dopasuj do każdego produktu przetwórstwa przemysłowego jedną miejscowość w Polsce zgodnie z arkuszem LII OG.",
-    "OG_052_II_P3_Q18": "Rozpoznaj państwa Europy na podstawie opisów industrialnych atrakcji turystycznych. Wpisz ich polskie nazwy.",
-    "OG_052_II_P3_Q19": "Dopasuj oznaczenia z diagramu Venna do państw. H oznacza brak wszystkich trzech cech. Każdej litery A–H użyj najwyżej raz. Przyjmij stan z arkusza LII OG.",
-    "OG_052_II_P3_Q20": "Dopasuj państwa do punktów na wykresie pozyskania drewna przemysłowego i opałowego w 2023 r. Jedna litera pozostanie niewykorzystana.",
-    "OG_052_II_P3_Q21": "Wykonaj polecenia na podstawie wykresu i fotografii. A. Rozpoznaj rośliny A–D na podstawie opisów.",
-    "OG_052_II_P3_Q22": "Dopasuj do każdej legendy właściwy kartogram Polski. Wykorzystaj pięć spośród sześciu map A–F. Dane GUS dotyczą 2023 r."
+    "OG_052_II_P3_Q16": "Na mapach przedstawiono przebieg wybranych sieci infrastruktury technicznej na terytorium Polski w 2025 r. W kwadrat w lewym górnym rogu każdej z map wpisz literę odpowiadającą rodzajowi infrastruktury.",
+    "OG_052_II_P3_Q17": "Do podanych w tabeli produktów przetwórstwa przemysłowego przyporządkuj miejscowość w Polsce, w której są one wytwarzane. Do każdego wiersza tabeli wpisz nazwę jednej miejscowości. Odpowiedzi wybierz spośród poniższych.\n\nBolechowo k. Poznania, Gliwice, Małogoszcz, Trzebnica, Zdzieszowice",
+    "OG_052_II_P3_Q18": "Na podstawie opisów industrialnych atrakcji turystycznych rozpoznaj państwa Europy i wpisz ich nazwy do pierwszej kolumny tabeli.",
+    "OG_052_II_P3_Q19": "Do podanych w tabeli nazw państw przyporządkuj właściwe oznaczenie literowe z diagramu Venna – w taki sposób, aby odpowiadało ono kombinacji cech danego państwa. Jeśli żadna z trzech charakterystyk przedstawionych na diagramie nie opisuje państwa, wpisz literę H.\n\nUwaga! Każda z liter A-H powinna być wpisana do tabeli nie więcej niż jeden raz.",
+    "OG_052_II_P3_Q20": "Na wykresie przedstawiono pozyskanie drewna (przemysłowego i opałowego) z gatunków iglastych i liściastych w 2023 r. Pięć z sześciu punktów reprezentuje wybrane państwa europejskie. Do każdej nazwy państwa podanej w tabeli przyporządkuj literę, którą oznaczono to państwo na wykresie. Jedna z liter nie ma swojego przyporządkowania.",
+    "OG_052_II_P3_Q21": "Wykonaj polecenia odnoszące się do poniższego wykresu i fotografii.\n\nA. W tabeli podano opisy czterech roślin uprawianych w Polsce, które na wykresie (strona 4) oznaczono literami A-D. Rozpoznaj rośliny i wpisz ich nazwy do ostatniej kolumny tabeli. Odpowiedzi wybierz spośród poniższych.\n\nburak pastewny, lucerna, łubin, pszenżyto, ryż, słonecznik, sorgo, ziemniak, żyto\nB. Uzupełnij poniższe zdania, wpisując poprawną odpowiedź lub wstawiając znak „X” w kwadrat obok jednej, poprawnej odpowiedzi.\n• Na wykresie (strona 4) przedstawiono strukturę powierzchni zasiewów roślin w Polsce dla dwóch okresów. Skala osi pionowej została dobrana tak, że przedstawia zjawisko w:\n• Największy udział w powierzchni upraw w Polsce (roślina X na wykresie) ma _____\n(wpisz nazwę zboża). Powierzchnia upraw tej rośliny stanowi ogółem w 2024 r. _____\n% (wpisz liczbę obliczoną na podstawie danych z wykresu z dokładnością do jednego miejsca po przecinku) wszystkich zasiewów w Polsce. Na ten odsetek składają się dwa podstawowe rodzaje tego zboża – ozime i jare. Okres zasiewu zboża ozimego przypada z reguły na:\n• Większość areału upraw rośliny X w Polsce stanowią odmiany:\n• Wśród roślin niebędących zbożami największą powierzchnię w Polsce zajmuje:\n• Między 2005 a 2024 r. w Polsce największy wzrost areału upraw wyrażony w hektarach odnotowano dla:\n• Wśród wymienionych roślin największą dynamikę wzrostu powierzchni upraw w Polsce między 2005 a 2024 r. odnotowano dla:\nC. W wykropkowane miejsca poniżej wpisz nazwy roślin odpowiadające fotografiom 1-4 (strona 4). Wykorzystaj nazwy roślin umieszczone na wykresie obok fotografii.\nC1. Fotografia 1\nC2. Fotografia 2\nC3. Fotografia 3\nC4. Fotografia 4",
+    "OG_052_II_P3_Q22": "Dopasuj do każdej z legend kartogramu właściwą mapę (pięć spośród sześciu oznaczonych literami A-F). W kwadrat poniżej każdej legendy wpisz odpowiednią literę. Wszystkie przedstawione na mapach zjawiska opracowano na podstawie danych GUS i dotyczą 2023 r."
   },
   "assets": {
     "illustrations/q16-1-68.png": "illustrations/q16-1-68.png",
@@ -20,7 +20,7 @@
   "layouts": {
     "OG_052_II_P3_Q16": [
       {
-        "text": "Rozpoznaj sieci infrastruktury technicznej w Polsce w 2025 r. Dopasuj literę do każdej mapy. Jedna odpowiedź pozostanie niewykorzystana."
+        "text": "Na mapach przedstawiono przebieg wybranych sieci infrastruktury technicznej na terytorium Polski w 2025 r. W kwadrat w lewym górnym rogu każdej z map wpisz literę odpowiadającą rodzajowi infrastruktury."
       },
       {
         "art": "illustrations/q16-1-68.png"
@@ -56,273 +56,171 @@
     ],
     "OG_052_II_P3_Q17": [
       {
-        "text": "Dopasuj do każdego produktu przetwórstwa przemysłowego jedną miejscowość w Polsce zgodnie z arkuszem LII OG."
+        "text": "Do podanych w tabeli produktów przetwórstwa przemysłowego przyporządkuj miejscowość w Polsce, w której są one wytwarzane. Do każdego wiersza tabeli wpisz nazwę jednej miejscowości. Odpowiedzi wybierz spośród poniższych.\n\nBolechowo k. Poznania, Gliwice, Małogoszcz, Trzebnica, Zdzieszowice"
       },
       {
-        "text": "1. Autobusy miejskie"
-      },
-      {
-        "part": "OG_052_II_P3_Q17_1",
-        "kind": "field"
-      },
-      {
-        "text": "2. Cement"
-      },
-      {
-        "part": "OG_052_II_P3_Q17_2",
-        "kind": "field"
-      },
-      {
-        "text": "3. Koks"
-      },
-      {
-        "part": "OG_052_II_P3_Q17_3",
-        "kind": "field"
-      },
-      {
-        "text": "4. Samochody osobowe"
-      },
-      {
-        "part": "OG_052_II_P3_Q17_4",
-        "kind": "field"
+        "rows": [
+          "OG_052_II_P3_Q17_1",
+          "OG_052_II_P3_Q17_2",
+          "OG_052_II_P3_Q17_3",
+          "OG_052_II_P3_Q17_4"
+        ],
+        "headers": [
+          "Produkty przetwórstwa przemysłowego",
+          "Miejscowość"
+        ],
+        "answerFirst": false
       }
     ],
     "OG_052_II_P3_Q18": [
       {
-        "text": "Rozpoznaj państwa Europy na podstawie opisów industrialnych atrakcji turystycznych. Wpisz ich polskie nazwy."
+        "text": "Na podstawie opisów industrialnych atrakcji turystycznych rozpoznaj państwa Europy i wpisz ich nazwy do pierwszej kolumny tabeli."
       },
       {
-        "text": "1. Państwo to znane jest m.in. z produkcji samochodów sportowych i luksusowych. Swoje siedziby i fabryki ma tutaj wiele firm specjalizujących się w produkcji takich aut. W jednym z miast na północy – czwartym co do wielkości w tym państwie – ciekawym obiektem turystycznym jest stara fabryka znanej marki samochodów z testowym torem wyścigowym zlokalizowanym na jej dachu."
-      },
-      {
-        "part": "OG_052_II_P3_Q18_1",
-        "kind": "field"
-      },
-      {
-        "text": "2. W państwie tym wydobywa się najwięcej rudy żelaza w UE. Surowiec ten jest eksportowany głównie przez znajdujący się w sąsiednim państwie port morski. Pomimo prowadzenia wydobycia istnieje możliwość zwiedzania części kopalni, która jest jedną z największych na świecie głębinowych kopalni rudy żelaza."
-      },
-      {
-        "part": "OG_052_II_P3_Q18_2",
-        "kind": "field"
-      },
-      {
-        "text": "3. W tym państwie można odwiedzić kolebkę przemysłu zegarmistrzowskiego. Swoje siedziby ma tutaj wielu znanych producentów, a dwa miasta w jego zachodniej części zostały wpisane na Listę światowego dziedzictwa UNESCO jako przykłady udanej symbiozy urbanistyki i tego specyficznego przemysłu."
-      },
-      {
-        "part": "OG_052_II_P3_Q18_3",
-        "kind": "field"
-      },
-      {
-        "text": "4. W południowej części tego państwa można zwiedzać wpisane na Listę światowego dziedzictwa UNESCO kopalnie soli kamiennej, jedne z najstarszych na świecie. Znajdziemy tam również kopalnie węgla kamiennego, z których wybrane – po zakończeniu eksploatacji surowca – przekształcono w atrakcje turystyczne."
-      },
-      {
-        "part": "OG_052_II_P3_Q18_4",
-        "kind": "field"
-      },
-      {
-        "text": "5. Położony w zachodniej części tego państwa okręg przemysłowy, przez który przepływają rzeki m.in. Emscher i Lippe, jest często przytaczany jako przykład udanej restrukturyzacji. W trakcie przemian poza rozwojem przemysłu high-tech zwiększono także znaczenie sektora usługowego, w tym turystyki. Odwiedzając dziś ten region można wykąpać się w basenie pośrodku dawnej koksowni Zollverein, czy podziwiać obrazy w budynkach dawnego portu śródlądowego."
-      },
-      {
-        "part": "OG_052_II_P3_Q18_5",
-        "kind": "field"
+        "rows": [
+          "OG_052_II_P3_Q18_1",
+          "OG_052_II_P3_Q18_2",
+          "OG_052_II_P3_Q18_3",
+          "OG_052_II_P3_Q18_4",
+          "OG_052_II_P3_Q18_5"
+        ],
+        "headers": [
+          "Państwo",
+          "Opis industrialnych atrakcji turystycznych"
+        ],
+        "answerFirst": true
       }
     ],
     "OG_052_II_P3_Q19": [
       {
-        "text": "Dopasuj oznaczenia z diagramu Venna do państw. H oznacza brak wszystkich trzech cech. Każdej litery A–H użyj najwyżej raz. Przyjmij stan z arkusza LII OG."
+        "text": "Do podanych w tabeli nazw państw przyporządkuj właściwe oznaczenie literowe z diagramu Venna – w taki sposób, aby odpowiadało ono kombinacji cech danego państwa. Jeśli żadna z trzech charakterystyk przedstawionych na diagramie nie opisuje państwa, wpisz literę H.\n\nUwaga! Każda z liter A-H powinna być wpisana do tabeli nie więcej niż jeden raz."
       },
       {
         "art": "illustrations/q19-3-245.png"
       },
       {
-        "text": "1. Albania"
-      },
-      {
-        "part": "OG_052_II_P3_Q19_1",
-        "kind": "field"
-      },
-      {
-        "text": "2. Białoruś"
-      },
-      {
-        "part": "OG_052_II_P3_Q19_2",
-        "kind": "field"
-      },
-      {
-        "text": "3. Irlandia"
-      },
-      {
-        "part": "OG_052_II_P3_Q19_3",
-        "kind": "field"
-      },
-      {
-        "text": "4. Łotwa"
-      },
-      {
-        "part": "OG_052_II_P3_Q19_4",
-        "kind": "field"
-      },
-      {
-        "text": "5. Rumunia"
-      },
-      {
-        "part": "OG_052_II_P3_Q19_5",
-        "kind": "field"
-      },
-      {
-        "text": "6. Szwajcaria"
-      },
-      {
-        "part": "OG_052_II_P3_Q19_6",
-        "kind": "field"
-      },
-      {
-        "text": "7. Szwecja"
-      },
-      {
-        "part": "OG_052_II_P3_Q19_7",
-        "kind": "field"
+        "rows": [
+          "OG_052_II_P3_Q19_1",
+          "OG_052_II_P3_Q19_2",
+          "OG_052_II_P3_Q19_3",
+          "OG_052_II_P3_Q19_4",
+          "OG_052_II_P3_Q19_5",
+          "OG_052_II_P3_Q19_6",
+          "OG_052_II_P3_Q19_7"
+        ],
+        "headers": [
+          "Państwo",
+          "Oznaczenie na diagramie"
+        ],
+        "answerFirst": false
       }
     ],
     "OG_052_II_P3_Q20": [
       {
-        "text": "Dopasuj państwa do punktów na wykresie pozyskania drewna przemysłowego i opałowego w 2023 r. Jedna litera pozostanie niewykorzystana."
+        "text": "Na wykresie przedstawiono pozyskanie drewna (przemysłowego i opałowego) z gatunków iglastych i liściastych w 2023 r. Pięć z sześciu punktów reprezentuje wybrane państwa europejskie. Do każdej nazwy państwa podanej w tabeli przyporządkuj literę, którą oznaczono to państwo na wykresie. Jedna z liter nie ma swojego przyporządkowania."
       },
       {
         "art": "illustrations/q20-3-68.png"
       },
       {
-        "text": "1. Francja"
-      },
-      {
-        "part": "OG_052_II_P3_Q20_1",
-        "kind": "field"
-      },
-      {
-        "text": "2. Norwegia"
-      },
-      {
-        "part": "OG_052_II_P3_Q20_2",
-        "kind": "field"
-      },
-      {
-        "text": "3. Polska"
-      },
-      {
-        "part": "OG_052_II_P3_Q20_3",
-        "kind": "field"
-      },
-      {
-        "text": "4. Szwecja"
-      },
-      {
-        "part": "OG_052_II_P3_Q20_4",
-        "kind": "field"
-      },
-      {
-        "text": "5. Węgry"
-      },
-      {
-        "part": "OG_052_II_P3_Q20_5",
-        "kind": "field"
+        "rows": [
+          "OG_052_II_P3_Q20_1",
+          "OG_052_II_P3_Q20_2",
+          "OG_052_II_P3_Q20_3",
+          "OG_052_II_P3_Q20_4",
+          "OG_052_II_P3_Q20_5"
+        ],
+        "headers": [
+          "Państwo",
+          "Oznaczenie na wykresie"
+        ],
+        "answerFirst": false
       }
     ],
     "OG_052_II_P3_Q21": [
       {
-        "text": "Wykonaj polecenia na podstawie wykresu i fotografii. A. Rozpoznaj rośliny A–D na podstawie opisów."
+        "text": "Wykonaj polecenia odnoszące się do poniższego wykresu i fotografii."
       },
       {
         "art": "illustrations/q21-4-68.png"
       },
       {
-        "text": "A1. Roślina A — Polska, Niemcy i Francja odpowiadają za ponad połowę światowej produkcji tej rośliny. Najbardziej rozpowszechnioną w uprawie na świecie odmianę tej rośliny („Lasko”) wyhodowano w 1982 r."
+        "text": "A. W tabeli podano opisy czterech roślin uprawianych w Polsce, które na wykresie (strona 4) oznaczono literami A-D. Rozpoznaj rośliny i wpisz ich nazwy do ostatniej kolumny tabeli. Odpowiedzi wybierz spośród poniższych.\n\nburak pastewny, lucerna, łubin, pszenżyto, ryż, słonecznik, sorgo, ziemniak, żyto"
       },
       {
-        "part": "OG_052_II_P3_Q21_A1",
-        "kind": "field"
+        "rows": [
+          "OG_052_II_P3_Q21_A1",
+          "OG_052_II_P3_Q21_A2",
+          "OG_052_II_P3_Q21_A3",
+          "OG_052_II_P3_Q21_A4"
+        ],
+        "headers": [
+          "Opis rośliny",
+          "Nazwa rośliny"
+        ],
+        "answerFirst": false
       },
       {
-        "text": "A2. Roślina B — Roślina ta pochodzi z Bliskiego Wschodu, ale uprawiana jest głównie w środkowej i wschodniej Europie. Cechuje się dużą odpornością na mróz i małymi wymaganiami glebowymi i cieplnymi."
+        "text": "B. Uzupełnij poniższe zdania, wpisując poprawną odpowiedź lub wstawiając znak „X” w kwadrat obok jednej, poprawnej odpowiedzi."
       },
       {
-        "part": "OG_052_II_P3_Q21_A2",
-        "kind": "field"
-      },
-      {
-        "text": "A3. Roślina C — Ta należąca do rodziny psiankowatych roślina pochodzi z Ameryki Południowej, a do Europy została przywieziona pod koniec XVI w."
-      },
-      {
-        "part": "OG_052_II_P3_Q21_A3",
-        "kind": "field"
-      },
-      {
-        "text": "A4. Roślina D — Roślina oleista, pastewna i ozdobna. Służy też jako zielony nawóz. W Polsce jest skupowana głównie przez zakłady olejarskie."
-      },
-      {
-        "part": "OG_052_II_P3_Q21_A4",
-        "kind": "field"
-      },
-      {
-        "text": "B. Odczytaj dane z wykresu, wykonaj obliczenie i uzupełnij odpowiedzi."
-      },
-      {
-        "text": "B1. W jakich jednostkach podano wartości na osi pionowej?"
+        "text": "• Na wykresie (strona 4) przedstawiono strukturę powierzchni zasiewów roślin w Polsce dla dwóch okresów. Skala osi pionowej została dobrana tak, że przedstawia zjawisko w:"
       },
       {
         "part": "OG_052_II_P3_Q21_B1",
-        "kind": "field"
+        "kind": "options"
       },
       {
-        "text": "B2. Które zboże oznaczono literą X? Wpisz nazwę."
+        "text": "• Największy udział w powierzchni upraw w Polsce (roślina X na wykresie) ma _____"
       },
       {
         "part": "OG_052_II_P3_Q21_B2",
         "kind": "field"
       },
       {
-        "text": "B3. Jaki procent wszystkich zasiewów w 2024 r. stanowiła roślina X? Wpisz liczbę z dokładnością do jednego miejsca po przecinku."
+        "text": "(wpisz nazwę zboża). Powierzchnia upraw tej rośliny stanowi ogółem w 2024 r. _____"
       },
       {
         "part": "OG_052_II_P3_Q21_B3",
         "kind": "field"
       },
       {
-        "text": "B4. Kiedy zwykle wysiewa się ozimą formę tego zboża?"
+        "text": "% (wpisz liczbę obliczoną na podstawie danych z wykresu z dokładnością do jednego miejsca po przecinku) wszystkich zasiewów w Polsce. Na ten odsetek składają się dwa podstawowe rodzaje tego zboża – ozime i jare. Okres zasiewu zboża ozimego przypada z reguły na:"
       },
       {
         "part": "OG_052_II_P3_Q21_B4",
-        "kind": "field"
+        "kind": "options"
       },
       {
-        "text": "B5. Jakie odmiany rośliny X przeważają w Polsce?"
+        "text": "• Większość areału upraw rośliny X w Polsce stanowią odmiany:"
       },
       {
         "part": "OG_052_II_P3_Q21_B5",
-        "kind": "field"
+        "kind": "options"
       },
       {
-        "text": "B6. Która z wymienionych upraw niebędących zbożami zajmuje największy areał w Polsce?"
+        "text": "• Wśród roślin niebędących zbożami największą powierzchnię w Polsce zajmuje:"
       },
       {
         "part": "OG_052_II_P3_Q21_B6",
-        "kind": "field"
+        "kind": "options"
       },
       {
-        "text": "B7. Dla której uprawy odnotowano największy wzrost powierzchni w hektarach między 2005 a 2024 r.?"
+        "text": "• Między 2005 a 2024 r. w Polsce największy wzrost areału upraw wyrażony w hektarach odnotowano dla:"
       },
       {
         "part": "OG_052_II_P3_Q21_B7",
-        "kind": "field"
+        "kind": "options"
       },
       {
-        "text": "B8. Która z wymienionych upraw miała największą dynamikę wzrostu powierzchni między 2005 a 2024 r.?"
+        "text": "• Wśród wymienionych roślin największą dynamikę wzrostu powierzchni upraw w Polsce między 2005 a 2024 r. odnotowano dla:"
       },
       {
         "part": "OG_052_II_P3_Q21_B8",
-        "kind": "field"
+        "kind": "options"
       },
       {
-        "text": "C. Wpisz nazwy roślin z fotografii 1–4. Wykorzystaj nazwy z wykresu."
+        "text": "C. W wykropkowane miejsca poniżej wpisz nazwy roślin odpowiadające fotografiom 1-4 (strona 4). Wykorzystaj nazwy roślin umieszczone na wykresie obok fotografii."
       },
       {
         "art": "illustrations/q21-4-403.png"
@@ -358,7 +256,7 @@
     ],
     "OG_052_II_P3_Q22": [
       {
-        "text": "Dopasuj do każdej legendy właściwy kartogram Polski. Wykorzystaj pięć spośród sześciu map A–F. Dane GUS dotyczą 2023 r."
+        "text": "Dopasuj do każdej z legend kartogramu właściwą mapę (pięć spośród sześciu oznaczonych literami A-F). W kwadrat poniżej każdej legendy wpisz odpowiednią literę. Wszystkie przedstawione na mapach zjawiska opracowano na podstawie danych GUS i dotyczą 2023 r."
       },
       {
         "art": "illustrations/q22-6-68.png"

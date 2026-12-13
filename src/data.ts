@@ -30,6 +30,7 @@ export type LayoutBlock =
   | { text: string }
   | { art: string }
   | { table: true }
+  | { rows: string[]; headers: [string, string]; answerFirst: boolean }
   | { charts: Record<string, string> }
   | { part: string; kind: 'field' | 'stages' | 'options' }
 
@@ -110,7 +111,14 @@ function readReview(raw: unknown, parents: Map<string, Parent>, questions: Map<s
           if (field && !(Array.isArray(answer) ? /^\d+$/.test(field) && Number(field) < answer.length : Object.hasOwn(record(answer), field))) throw Error('Nieznane pole odpowiedzi ' + part)
         }
       } else if (typeof block.art === 'string') checkArt(block.art)
-      else if (block.table === true) {
+      else if (Array.isArray(block.rows)) {
+        if (!block.rows.length || !Array.isArray(block.headers) || block.headers.length !== 2 ||
+          block.headers.some(h => typeof h !== 'string') || typeof block.answerFirst !== 'boolean') throw Error('Błędna tabela ' + id)
+        for (const part of block.rows) {
+          if (typeof part !== 'string') throw Error('Błędny wiersz ' + id)
+          add(part)
+        }
+      } else if (block.table === true) {
         if (!parent.part_ids.every(part => questions.get(part)?.type === 'tabela dopasowań')) throw Error('Błędna tabela w zadaniu ' + id)
         parent.part_ids.forEach(add)
       } else if (typeof block.part === 'string' && ['field','stages','options'].includes(String(block.kind))) add(block.part)

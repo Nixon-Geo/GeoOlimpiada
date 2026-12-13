@@ -28,12 +28,13 @@ test('LII part 3 on mobile shows reviewed illustrations and grades all 46 fields
     for (const q of questions) {
       const field = sheet.locator('#'+q.id)
       if (await field.locator('select').count()) await field.locator('select').selectOption(String(q.answer))
+      else if (await field.getByRole('radio').count()) await field.locator('input[value="' + q.answer + '"]').check()
       else await field.locator('input').fill(q.id.endsWith('Q21_B3') ? '21,5' : String(q.answer))
     }
     await expect(sheet.locator('[data-verdict]')).toHaveCount(0)
     await page.getByRole('button',{name:'Sprawdź odpowiedzi'}).click()
     await expect(page.getByText(/100% skuteczności/)).toBeVisible()
-    await expect(sheet.locator('.layout-response [data-verdict="correct"]')).toHaveCount(questions.length)
+    await expect(sheet.locator('.layout-response :is(select,input)[data-verdict="correct"]')).toHaveCount(questions.length)
   }
 })
 
@@ -69,4 +70,11 @@ test('task 16 lets the learner change a map letter while zoomed', async ({page})
   await page.getByRole('button',{name:'Sprawdź odpowiedzi'}).click()
   await expect(field).toBeDisabled()
   await expect(field).toHaveAttribute('data-verdict','incorrect')
+})
+
+test('17 shows the full instruction, all towns and one field per row', async ({page}) => {
+  await page.goto('#/tasks/OG_052_II_P3_Q17')
+  const sheet = page.locator('.task-main')
+  await expect(sheet.locator('.layout-text')).toHaveText('Do podanych w tabeli produktów przetwórstwa przemysłowego przyporządkuj miejscowość w Polsce, w której są one wytwarzane. Do każdego wiersza tabeli wpisz nazwę jednej miejscowości. Odpowiedzi wybierz spośród poniższych. Bolechowo k. Poznania, Gliwice, Małogoszcz, Trzebnica, Zdzieszowice')
+  await expect(sheet.locator('tbody tr select')).toHaveCount(4)
 })

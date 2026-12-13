@@ -59,3 +59,9 @@ Arkusz z brakami trafia do biblioteki i statystyk źródłowych. Zadanie bez prz
 Opcjonalne `coaching` w `exercise_review.json` mapuje identyfikator podpunktu na `hint` (naprowadzenie bez klucza), `reasoning` (tok rozumowania) oraz `trap` (typowy błąd). Omówienie pojawia się po sprawdzeniu lub na najwyższym poziomie podpowiedzi. Lekcja może zawierać `worked_example` z polami `title` i `text`, pokazujący zastosowanie materiału.
 
 Opcjonalne `layouts` w `exercise_review.json` mapuje identyfikator zadania na bloki w kolejności czytania. Blok `text` może zawierać pole tekstowe lub wybór w miejscu `{{ID_podpunktu}}` albo `{{ID_podpunktu:kod_pola}}`. Pozostałe bloki to `art` ze ścieżką z `assets`, `charts` z mapą podpunktów na ścieżki wykresów, `table: true` dla tabeli dopasowań oraz `part` z identyfikatorem podpunktu i `kind: "field" | "options" | "stages"`. Układ musi obejmować wszystkie podpunkty zadania. `data.answer_format: "exact_text"` oznacza krótką odpowiedź z jednym konkretnym kluczem, sprawdzaną po opuszczeniu pola.
+
+## Polecenia i tabele w układzie ćwiczeniowym
+
+Zachowaj pełne brzmienie poleceń, uwag i wariantów zgodnie z `AGENTS.md`. W `exercise_review.json` blok układu `{"rows":["OG_052_II_P3_Q17_1","OG_052_II_P3_Q17_2"],"headers":["Produkty przetwórstwa przemysłowego","Miejscowość"],"answerFirst":false}` wyświetla wiersze w kolejności identyfikatorów. Każdy wiersz łączy treść `prompt` z polem odpowiedzi. Ustaw `answerFirst` na `true`, jeśli odpowiedź jest w pierwszej kolumnie, i podaj nagłówki w kolejności z arkusza. Wszystkie podpunkty zadania muszą wystąpić w jego układzie.
+
+Dla bloku `kind: "options"` można podać `data.option_labels` w tej samej kolejności co `data.options`. Pozwala to odtworzyć formy gramatyczne z PDF-u i zachować wartości używane przez wcześniejsze szkice oraz klucz.

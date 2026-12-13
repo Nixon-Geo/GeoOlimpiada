@@ -1,6 +1,9 @@
 # Stan projektu
 
 ## Prywatny podgląd LII OG, część 3
+
+Zasady kontynuowania projektu są w [AGENTS.md](AGENTS.md). W zadaniach 16–22 przywrócono pełne polecenia z PDF-u. W 17 widać wszystkie trzy zdania i pięć miejscowości. W zadaniach 17–20 i 21A odpowiedzi umieszczono w tabelach, które na telefonie układają się w pojedyncze wiersze z etykietami. W 21B warianty zachowują brzmienie z PDF-u oraz dotychczasowe wartości w szkicach. Zmiany dotyczą tylko części 3. Przy dodawaniu kolejnych arkuszy porównaj wszystkie polecenia i warianty z oryginałem.
+
 W zadaniu 16 wbudowanego arkusza wybór A–E jest w kwadracie przy każdej mapie. Na wąskim ekranie mapy są jedna pod drugą. Kliknięcie mapy powiększa ją i pozwala zmienić odpowiedź. W ćwiczeniach i symulacji zachowano pełne wartości odpowiedzi w szkicach oraz identyfikatory pól. Kadry w `NetworkMaps` w `src/Task.tsx` wykorzystują dotychczasową ilustrację 458 × 349 pkt.
 
 Wersja robocza na lokalnej gałęzi `preview/lii-p3`. Bez publikacji. Część 1 pozostaje w `public/materialy`. Drugi wbudowany pakiet w `public/materialy-p3` zawiera zadania 16–22 z pliku P3-odp_LII.pdf, 46 pól, 9 krótkich lekcji, 6 ilustracji ćwiczeniowych i klucz. Razem 14 zadań, 87 pól, 18 lekcji. Dotychczasowe identyfikatory i magazyny postępów pozostały bez zmian. Procent wykonania całej biblioteki ma większy mianownik. Dodatkowe pakiety ZIP pozostają lokalne.
@@ -8,7 +11,7 @@ Wersja robocza na lokalnej gałęzi `preview/lii-p3`. Bez publikacji. Część 1
 Procedura podglądu po testach: `npm run build -- --mode private-preview`, następnie serwuj tylko katalog dist na prywatnym porcie HTTP. Ten tryb wyłącza Firebase i rejestrację service workera. Używaj osobnego adresu. Wydanie produkcyjne korzysta z normalnej kompilacji, Google, Firebase Spark i PWA. Nie wysyłaj zmian na GitHub przed zgodą użytkownika.
 
 W 16 usunięto litery z map, w 22 odpowiedzi są poza kadrem. W 17 zachowano Gliwice zgodnie z kluczem i wyjaśniono zmianę produkcji. W 18 akceptowane są warianty nazwy Niemiec, a w 21 B3 przedział 21,5–22,7%. Brak oficjalnej punktacji i czasu. Opracowania autorskie bez niezależnej recenzji. Testy części 3 są w `tests/part3.spec.ts`.
-Weryfikacja 13.12.2026 — kompilacja produkcyjna i prywatna poprawne, 21/21 testów Chromium, w tym 46 odpowiedzi na ekranie 375 px i zapis symulacji offline. Podgląd lokalny wyświetlił 14 zadań, bez żądań zewnętrznych przy otwarciu zadania 16.
+Weryfikacja 13.12.2026 — kompilacja produkcyjna i prywatna poprawne, 22/22 testów Chromium uruchomionych kolejno, w tym 46 odpowiedzi na ekranie 375 px i zapis symulacji offline. W równoległym przebiegu raz nie odtworzono szkicu zadania 1 po natychmiastowym przeładowaniu. Obserwować przy kolejnych zmianach. Podgląd lokalny wyświetlił 14 zadań, bez żądań zewnętrznych przy otwarciu zadania 16.
 
 ## Wdrożenie
 

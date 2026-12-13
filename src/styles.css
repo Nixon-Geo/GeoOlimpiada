@@ -425,3 +425,12 @@ dialog .network-tile {margin:12px auto;max-width: min(100%,60vh)}
 @container (min-width: 470px) {
   .network-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+.matching-table {font-size:15px;line-height:1.55}
+.matching-table tbody th {font-weight:400}
+.matching-table td {width:35%;min-width:200px}
+.matching-table :is(input,select) {width:100%;font-size:16px;min-height:44px}
+@media (max-width:730px) {
+  .matching-table tbody tr {display:flex;flex-direction:column}
+  .matching-table td {order:1;width:100%;min-width:0}
+}
