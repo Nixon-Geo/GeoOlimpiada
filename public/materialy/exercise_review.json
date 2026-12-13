@@ -1,0 +1,428 @@
+{
+  "version": 1,
+  "texts": {
+    "OG_052_II_P1_Q01": "Na mapie A linią przerywaną obwiedziono Grzbiet Cesarski i Grzbiet Hawajski. Te długie na około 6 tys. km\nformy dna oceanicznego powstały w wyniku ruchu płyty litosferycznej ponad pióropuszem płaszcza.\nUzupełnij poniższe zdania, podkreślając jedną spośród czterech propozycji podanych w nawiasach.\n\n• Grzbiet zbudowany jest głównie z (andezytów / bazaltów / granitów / wapieni). Najstarsze skały grzbietu mają\n   około 80 mln lat, czyli pochodzą z (permu / triasu / kredy / neogenu) i występują (w każdej części grzbietu /\n   w NW części grzbietu / w SE części grzbietu / w środkowej części grzbietu). Najmłodsze skały grzbietu\n   (mają około 1,5 tys. lat / mają około 1,5 mln lat / mają około 15 mln lat / są współczesne).\n• Strzałka na mapie wskazuje (kierunek migracji pióropusza płaszcza / kierunek naprężeń w strefie subdukcji /\n   kierunek ruchu płyty pacyficznej / przebieg prądu oceanicznego).\n• Obraz satelitarny B przedstawia atol, czyli wyspę będącą (dajką pierścieniową / krawędzią kaldery wulkanu /\n   rafą koralową rosnącą wokół góry wulkanicznej / wystąpieniem skał odpornych na erozję).\n• Na ilustracji C przedstawiono gujot, czyli formę dna oceanicznego będącą (antykliną / kopalną rafą koralową /\n   zatopioną górą wulkaniczną / zrębem tektonicznym).\n• Współcześnie najbardziej aktywnym wulkanem (z regularnymi erupcjami w ciągu ostatnich 40 lat) w obrębie\n   grzbietu jest (Kilauea / Mauna Kea / Moloka’i / O’ahu). Podobnie jak Mauna Loa jest to wulkan (kopułowy /\n   stożkowy / szczelinowy / tarczowy).\n• Sekwencja form w obrębie grzbietu z SE ku NW (wyspy wulkaniczne → atol → gujot) odzwierciedla\n   (obniżanie się podłoża / podnoszenie się poziomu wody w oceanie / wielkość kompakcji osadów morskich /\n   zróżnicowanie tempa erozji).",
+    "OG_052_II_P1_Q02": "Uzupełnij tabelę zawierającą opis budowy geologicznej wybranych wzniesień (gór, szczytów) w Polsce.\nW kolumnach 3-5 wpisz określenia wybrane spośród podanych poniżej (w kolumnach 4 i 5 wystarczy\nwpisać odpowiednie litery). W każdą komórkę tabeli należy wpisać jedną, za każdym razem inną, odpowiedź\n(nie dotyczy kolumny 4, dodatkowo w kolumnie 3 wpisano już jedną odpowiedź).\nKolumna 3: bazalty, gipsy, granity, hornfelsy, piaski i gliny, piaskowce i łupki, piaskowce kwarcytowe\nKolumna 4: P – paleozoiczne, M – mezozoiczne, K – kenozoiczne\nKolumna 5: A – komin wulkaniczny przebijający wapienie\n           B – metamorfizm łupków łyszczykowych w kontakcie z magmą\n           C – organogeniczne skały morskie\n           D – osad glacjalny\n           E – skrasowiałe skały tworzące zrąb tektoniczny\n           F – zdiagenezowany osad litoralny (płytkomorski)\n           G – zdiagenezowany osad prądów zawiesinowych (głębokomorski)",
+    "OG_052_II_P1_Q03": "Uzupełnij tekst, podkreślając jedną spośród czterech propozycji podanych w nawiasach.\n\nTatry to wyjątkowe góry. Wysokość ich najwyższych szczytów mieści się w przedziale (2200-2300 / 2400-2500 /\n2600-2700 / 2800-2900) m n.p.m. Te najwyższe – Tatry Wysokie – zbudowane są głównie z (dolomitów /\ngnejsów / granitoidów / kwarcytów), które powstały w (karbonie / triasie / jurze / neogenie). Tatry Wysokie swoją\ndominację w krajobrazie zawdzięczają temu, że budujące je skały są (najbardziej odporne na wietrzenie /\nnajstarsze / nasunięte na sąsiednie kompleksy skalne / niesfałdowane). W tym samym czasie, gdy wypiętrzały się\nTatry, na obszarze masywu Karkonoszy (nadal istniało głębokie morze / nastąpiła intruzja granitu karkonoskiego /\nrozpoczęły się fałdowania / również zachodziły procesy wypiętrzające).\nLodowce są istotnym czynnikiem wpływającym na morfologię terenu. W przypadku Tatr (w pełni ukształtowały\nich współczesną rzeźbę / w istotny sposób przemodelowały wcześniejszą rzeźbę / miały decydujący wpływ, ale\nwyłącznie na krasowienie / nie miały jednak większego znaczenia).\nCharakterystyczne dla Tatr jest występowanie wiatrów o dużej prędkości. Współcześnie ich wpływ na procesy\nkształtujące rzeźbę terenu sprawia, że są one (główną i bezpośrednią przyczyną erozji / główną i bezpośrednią\nprzyczyną erozji i akumulacji / przyczyną pośrednią poprzez oddziaływanie na formacje roślinne i przemieszczanie\nśniegu / całkowicie bez znaczenia). Jednym z nich jest wiatr fenowy („halny”), który na Podhalu wieje\n(z południa i jest ciepły / z południa i jest zimny / z północy i jest ciepły / z północy i jest zimny).",
+    "OG_052_II_P1_Q04": "Obecność w przeszłości zlodowaceń na obszarze Polski jest powodem występowania specyficznych skał,\nczego przykładem jest przedstawiony poniżej schematyczny profil osadów czwartorzędowych.\n\nA. Warstwy przedstawione na profilu mają różną genezę. Przeanalizuj profil i wpisz znak „X” we właściwe\n   komórki tabeli, tak by przypisać odpowiednią, typową genezę do warstw oznaczonych liczbami 1-9\n   (ale tylko tych, których podana geneza dotyczy).\n   Uwaga! Oznaczenia liczbowe warstw na profilu nie są zgodne z kolejnością ich powstawania.\n   W niektórych wierszach tabeli należy wstawić więcej niż jeden znak „X”.\n\nB. W tabeli wymienione są wybrane formy rzeźby terenu. Jeśli są obecne na profilu, zaznacz,\n   które osady są ich głównym budulcem, przyporządkowując do formy właściwą warstwę lub warstwy\n   spośród oznaczonych liczbami 1-9. Wpisz znak „X” w odpowiednie komórki tabeli.\n   Uwaga! W niektórych wierszach tabeli należy wstawić więcej niż jeden znak „X”.\n\nC. W których warstwach widocznych na profilu jest największe prawdopodobieństwo występowania\n   obiektów oznaczonych literą „X” na zamieszczonym poniżej zdjęciu? W wykropkowane miejsca\n   poniżej wpisz dwie liczby wybrane spośród 1-9.\n   warstwa ________ warstwa ________ \nD. Na poniższej mapie zaznaczono cztery (A-D) domniemane lokalizacje profilu. Na podstawie rodzaju\n   i następstwa warstw czwartorzędowych wybierz i wskaż tę lokalizację, która jest prawidłowa. Wstaw\n   znak „X” w odpowiedni kwadrat.\n   Uwaga! Przyjmujemy podział na cztery główne zlodowacenia i obecność pełnej sekwencji osadów\n   czwartorzędowych w profilu.\n   ☐A         ☐B          ☐C          ☐D",
+    "OG_052_II_P1_Q05": "Do każdego opisu przyporządkuj odpowiednią nazwę gleby, stosowaną aktualnie w Polsce. Odpowiedzi\nwybierz spośród poniższych.\nbielica, czarnoziem, mada, płowa, rdzawa, rędzina, szaroziem\nA. Nazwa gleby: ______\n   Najczęściej to gleba gliniasta o dużej retencji wodnej, zasobna w wapń. Jej wartość bonitacyjna jest bardzo\n   zróżnicowana (klasy od I do V), co zależy m.in. od głębokości profilu glebowego oraz od ilości odłamków skał\n   utrudniających uprawę mechaniczną. W Polsce występuje głównie w południowej części kraju, w tym w górach\n   (m.in. w Tatrach Zachodnich). Na północy (Pomorze Zachodnie, Warmia) występuje jedynie specyficzny rodzaj\n   tej gleby, wytworzony z osuszonych osadów jeziornych.\nB. Nazwa gleby: ______\n   Gleba ta tworzy się zazwyczaj z luźnych i dość zasobnych w minerały glinokrzemianowe utworów piaszczystych\n   różnego pochodzenia. Typowa gleba obszarów polodowcowych umiarkowanej strefy klimatycznej. Jej cechą\n   charakterystyczną jest obecność poziomu wzbogacania w związki żelaza i glinu, zalegającego bezpośrednio pod\n   poziomem próchnicznym. Dla celów rolniczych wykazują niską przydatność ze względu na słabe zdolności\n   retencjonowania wody, względnie ubogi skład chemiczny, kwaśny odczyn i małe zasoby próchnicy.\nC. Nazwa gleby: ______\n   Gleba o dużym znaczeniu rolniczym już od neolitu. Ma pyłowe lub pyłowo-gliniaste uziarnienie, obojętny lub\n   lekko zasadowy odczyn oraz duże zdolności sorpcyjne. Poziom próchniczny może mieć grubość kilkadziesiąt\n   centymetrów. Charakterystyczna dla tej gleby struktura gruzełkowata zapewnia dobrą przewiewność. W Polsce\n   występuje na niewielkich, izolowanych obszarach (m.in. w okolicy Głubczyc), jest glebą reliktową.\nD. Nazwa gleby: ______\n   Najbardziej rozpowszechniona gleba w Polsce. Na obszarach polodowcowych zajmuje rozległe tereny wysoczyzn\n   morenowych, dominuje również na płaskowyżach lessowych oraz pogórzach. Cechuje się występowaniem\n   w środkowej części profilu poziomu wmywania, wzbogaconego we frakcje iłowe przetransportowane z górnej\n   części profilu. Naturalną roślinnością na obszarach z tą glebą są wielogatunkowe lasy grądowe, jednak obecnie\n   w Polsce w większości są one zajęte przez pola uprawne.",
+    "OG_052_II_P1_Q06": "A. Na wykresach przedstawiono udział zlewisk poszczególnych mórz w powierzchni czterech państw.\n   Poniżej wykresów wpisz nazwy odpowiednich państw. Odpowiedzi wybierz spośród poniższych.\n   Austria, Białoruś, Czechy, Litwa, Polska, Słowacja, Słowenia, Węgry\n\nB. Uzupełnij poniższy tekst, wpisując poprawną odpowiedź i podkreślając jedną spośród czterech propozycji\n   podanych w nawiasie.\n   W południowo-zachodniej części Masywu Śnieżnika znajduje się wyjątkowy szczyt. Stanowi on trójstyk\n   na Europejskim Dziale Wodnym, gdzie zbiegają się zlewiska mórz: Bałtyckiego, Czarnego i Północnego.\n   Po zachodniej stronie szczytu swoje źródła ma lewobrzeżny dopływ Odry – ......... ________ .........\n   (wpisz nazwę rzeki). Południowe stoki odwadniane są natomiast przez Liptowski Potok, który następnie\n   wpada do Cichej Orlicy (zlewisko Morza Północnego). Po wschodniej stronie szczytu wody spływają\n   z kolei do (Drawy / Morawy / Orawy / Sawy), która znajduje się w zlewisku Morza Czarnego.\n\nC. Szczyt, którego opis zamieszczono powyżej to (wstaw znak „X” w odpowiedni kwadrat):\n   ☐ Szrenica       ☐ Trójmorski Wierch        ☐ Wielki Szyszak        ☐ Wysoki Dział",
+    "OG_052_II_P1_Q07": "Młody Geograf na jedną ze swoich wycieczek zabrał barometr. Uzyskane w ten sposób dane o ciśnieniu\natmosferycznym panującym w miejscu pobytu Młodego Geografa przedstawiono na wykresie. Wykonaj\nniżej zamieszczone polecenia. Przyjmij, że:\n• w dniu wycieczki ciśnienie atmosferyczne zredukowane do poziomu morza w całej Polsce było takie\n   samo (1000 hPa) i nie ulegało żadnym zmianom;\n• przedstawione na wykresie zmiany ciśnienia atmosferycznego były spowodowane wyłącznie zmianami\n   położenia barometru nad poziomem morza;\n• zmiana wysokości odpowiadająca zmianie ciśnienia atmosferycznego o 1 hPa (tzw. stopień baryczny)\n   w dniu wycieczki była stała i wynosiła 8 m/hPa.\n\nA. W poniższej tabeli podano opis trzech wybranych etapów wycieczki. Przeanalizuj wykres i wskaż\n   litery (a-h), którymi na wykresie oznaczono te etapy. Do każdego wiersza tabeli wstaw jeden znak „X”.\n\nB. Oblicz różnicę wysokości między najwyżej i najniżej położonym punktem na trasie wycieczki.\n   Odpowiedź: Różnica wysokości wyniosła ________ metrów.\n\nC. Oszacuj, na jakiej wysokości n.p.m. przebywał tego dnia Młody Geograf. Na podstawie szacunku wskaż,\n   w którym spośród podanych niżej miast wybrał się na wycieczkę. Wstaw znak „X” w odpowiedni kwadrat.\n   ☐ Grudziądz (~20 m n.p.m.) ☐ Oświęcim (~240 m n.p.m.) ☐ Płock (~100 m n.p.m.) ☐ Puławy (~130 m n.p.m.)"
+  },
+  "assets": {
+    "illustrations/OG_052_II_P1_1ABC.png": "illustrations/OG_052_II_P1_1ABC_cwiczenie.png",
+    "illustrations/OG_052_II_P1_4profil.png": "illustrations/OG_052_II_P1_4profil.png",
+    "illustrations/OG_052_II_P1_4foto.png": "illustrations/OG_052_II_P1_4foto.png",
+    "illustrations/OG_052_II_P1_4mapa.png": "illustrations/OG_052_II_P1_4mapa.png",
+    "illustrations/OG_052_II_P1_6wykresy.png": "illustrations/OG_052_II_P1_6wykresy_cwiczenie.png",
+    "illustrations/OG_052_II_P1_7wykres.png": "illustrations/OG_052_II_P1_7wykres.png",
+    "illustrations/OG_052_II_P1_6_wykres_1.png": "illustrations/OG_052_II_P1_6_wykres_1.png",
+    "illustrations/OG_052_II_P1_6_wykres_2.png": "illustrations/OG_052_II_P1_6_wykres_2.png",
+    "illustrations/OG_052_II_P1_6_wykres_3.png": "illustrations/OG_052_II_P1_6_wykres_3.png",
+    "illustrations/OG_052_II_P1_6_wykres_4.png": "illustrations/OG_052_II_P1_6_wykres_4.png"
+  },
+  "fields": {
+    "OG_052_II_P1_Q04_A": {
+      "wytopione z lodu": "Wytopione bezpośrednio z topniejącego lodu",
+      "wody przed czołem": "Złożone bezpośrednio przed czołem lądolodu przez wypływające z niego wody",
+      "wiatr": "Złożone przy udziale wiatru",
+      "tunele i szczeliny": "Złożone w tunelach i szczelinach w lądolodzie"
+    },
+    "OG_052_II_P1_Q04_B": {
+      "gołoborza": "Gołoborza",
+      "ozy": "Ozy",
+      "stożki sandrowe": "Stożki sandrowe",
+      "tarasy rzeczne": "Tarasy (terasy) rzeczne",
+      "wydmy": "Wydmy"
+    },
+    "OG_052_II_P1_Q07_A": {
+      "wejście na szczyt": "Wejście na szczyt lokalnego wzniesienia",
+      "kino": "Oglądanie filmu przyrodniczego w lokalnym kinie",
+      "wjazd windą": "Wjazd windą na piąte piętro w budynku mieszkalnym"
+    }
+  },
+  "coaching": {
+    "OG_052_II_P1_Q01_1": {
+      "hint": "Pomyśl, jaką lawę najczęściej wytwarza plama gorąca pod płytą oceaniczną.",
+      "reasoning": "Materiał płaszcza unosi się i częściowo topi przy spadku ciśnienia. Powstała magma wypływa na dnie oceanu. Szybkie stygnięcie lawy na powierzchni daje bazalt, z którego budują się kolejne wulkany łańcucha.",
+      "trap": "Granit krystalizuje w głębi, a wapień jest skałą osadową. Wiek i kształt łańcucha wyjaśnia tu wulkanizm."
+    },
+    "OG_052_II_P1_Q01_2": {
+      "hint": "Porównaj 80 mln lat z granicą kreda–paleogen, około 66 mln lat temu.",
+      "reasoning": "Kreda trwała od około 145 do 66 mln lat temu. Na osi czasu 80 mln lat mieści się między tymi datami, więc najstarszy odcinek wskazany w poleceniu powstał w późnej kredzie.",
+      "trap": "Większa liczba milionów lat oznacza dawniejszy moment. Neogen jest dużo młodszy od kredy."
+    },
+    "OG_052_II_P1_Q01_3": {
+      "hint": "Znajdź aktywny koniec łańcucha i prześledź kierunek, w którym skały oddalały się od plamy gorąca.",
+      "reasoning": "Aktywne Hawaje leżą na końcu południowo-wschodnim. Gdy płyta przesuwa się nad plamą gorąca, zbudowane wcześniej wulkany odjeżdżają razem z nią poza źródło magmy. W przyjętym modelu ku północnemu zachodowi rośnie wiek skał.",
+      "trap": "Kierunek wzrostu wieku prowadzi od aktywnego wulkanu ku wygasłym ogniwom, czyli przeciwnie do kierunku szukania coraz młodszych skał."
+    },
+    "OG_052_II_P1_Q01_4": {
+      "hint": "Sprawdź, co dzieje się w miejscu aktywnego wulkanizmu.",
+      "reasoning": "Na końcu południowo-wschodnim nadal powstaje lawa. Gdy zastyga, do łańcucha dołączają współczesne skały. To wystarcza do odrzucenia przedziałów tysięcy i milionów lat dla najmłodszego materiału.",
+      "trap": "Oceniasz wiek najmłodszej skały, a nie moment powstania całej wyspy."
+    },
+    "OG_052_II_P1_Q01_5": {
+      "hint": "Zastanów się, co w uproszczonym modelu przemieszcza starsze wulkany.",
+      "reasoning": "Łańcuch tworzą kolejne wulkany, gdy powierzchnia płyty przechodzi nad względnie stałym źródłem magmy. Starsze skały zostały wyniesione z obszaru aktywnego wulkanizmu wraz z płytą. Strzałka przedstawia to przemieszczenie płyty pacyficznej.",
+      "trap": "Sam łuk łańcucha nie jest przebiegiem prądu oceanicznego ani oznaczeniem naprężeń w strefie subdukcji."
+    },
+    "OG_052_II_P1_Q01_6": {
+      "hint": "Na zdjęciu wypatruj pierścienia i obszaru wody w jego wnętrzu.",
+      "reasoning": "Koralowce budują rafę na obrzeżu płytkich wód wokół wyspy wulkanicznej. W miarę osiadania wyspy rafa może narastać ku powierzchni, a po zanurzeniu wyspy pozostaje pierścień z laguną w środku.",
+      "trap": "Pierścieniowy zarys sam w sobie nie dowodzi istnienia kaldery. Tutaj wskazówką jest rafa otaczająca lagunę."
+    },
+    "OG_052_II_P1_Q01_7": {
+      "hint": "Porównaj kształt szczytu na ilustracji C z podanym położeniem pod powierzchnią oceanu.",
+      "reasoning": "Gujot to podmorska góra wulkaniczna o spłaszczonym szczycie. Erozja fal mogła wyrównać jej wierzchołek, gdy znajdował się przy powierzchni morza. Dalsze obniżenie podłoża pozostawiło płaski wierzchołek pod wodą.",
+      "trap": "Rozpoznawaj całą formę góry. Obecność koralowców na niektórych dawnych wyspach nie stanowi definicji gujotu."
+    },
+    "OG_052_II_P1_Q01_8": {
+      "hint": "Rozdziel nazwy wysp od nazw wulkanów i przyjrzyj się kryterium regularnych erupcji.",
+      "reasoning": "Oʻahu i Molokaʻi są wyspami. Mauna Kea jest wulkanem na wyspie Hawaiʻi, ale kryterium częstych współczesnych erupcji spośród podanych opcji spełnia Kīlauea.",
+      "trap": "Mauna Loa pojawia się dalej jako porównanie typu wulkanu. Nie jest jedną z opcji w tej luce."
+    },
+    "OG_052_II_P1_Q01_9": {
+      "hint": "Powiąż lepkość lawy z nachyleniem stoku budowanego przez wiele wylewów.",
+      "reasoning": "Mało lepka lawa bazaltowa spływa daleko od otworu. Kolejne rozległe potoki tworzą szeroką, spłaszczoną bryłę o łagodnych stokach. To cecha wulkanu tarczowego.",
+      "trap": "Słowo „szczelinowy” opisuje sposób wypływu lawy. Zadanie pyta o kształt formy."
+    },
+    "OG_052_II_P1_Q01_10": {
+      "hint": "Poszukaj procesu, który wraz z wiekiem zmienia wysokość podłoża względem morza na kolejnych ogniwach łańcucha.",
+      "reasoning": "W miarę oddalania się od plamy gorąca wyspa przestaje rosnąć dzięki erupcjom. Osiadanie podłoża stwarza warunki do zanurzania wyspy, a rafa może jeszcze przez pewien czas rosnąć w płytkiej wodzie. Dalej ku północnemu zachodowi starsza forma może już znajdować się pod wodą.",
+      "trap": "Zmiana poziomu całego oceanu nie wyjaśnia sama, dlaczego formy układają się wzdłuż gradientu wieku grzbietu."
+    },
+    "OG_052_II_P1_Q02_1": {
+      "hint": "Szukaj pary skał o różnym uziarnieniu i procesu transportu materiału w głębszym morzu.",
+      "reasoning": "Flisz Beskidów tworzą naprzemienne warstwy z piasku i drobniejszego mułu. W głębokim basenie morskim materiał dostarczały prądy zawiesinowe. To uzasadnia piaskowce i łupki oraz genezę G. Wiek skał wskazanych w kluczu to kenozoik, K.",
+      "trap": "Wiek skały zapisany w tej tabeli nie musi być wiekiem wypiętrzenia góry."
+    },
+    "OG_052_II_P1_Q02_2": {
+      "hint": "Wykorzystaj podany nefelinit jako wskazówkę dotyczącą pochodzenia skały.",
+      "reasoning": "Nefelinit świadczy o wulkanizmie. Magma wykorzystała komin wulkaniczny, który przeciął wcześniej istniejące wapienie. Klucz wskazuje genezę A i kenozoiczny wiek K skały wulkanicznej.",
+      "trap": "Podany wiek dotyczy wypełnienia komina. Starsze wapienie są skałą, przez którą komin się przebił."
+    },
+    "OG_052_II_P1_Q02_3": {
+      "hint": "Zwróć uwagę na skałę piaskową bogatą w odporny minerał i pochodzenie morskiego osadu.",
+      "reasoning": "Budujące Łysicę piaskowce kwarcytowe powstały z osadu piaszczystego złożonego w płytkim morzu. Zwięzła skała uformowała się podczas diagenezy, stąd F. Wiek jest paleozoiczny, P.",
+      "trap": "Odporny piaskowiec kwarcytowy nie oznacza automatycznie kwarcytu metamorficznego. W zadaniu istotne jest osadowe pochodzenie."
+    },
+    "OG_052_II_P1_Q02_4": {
+      "hint": "Ustal, która skała powstaje, gdy gorąca intruzja ogrzewa otaczające ją łupki.",
+      "reasoning": "Magma ogrzała łupki łyszczykowe sąsiadujące z intruzją granitu. Przeobrażenie w wysokiej temperaturze na kontakcie intruzji wytworzyło hornfelsy. W tabeli odpowiadają im B i paleozoiczny wiek P.",
+      "trap": "Granit dostarczył ciepło. Skałą podaną dla szczytu Śnieżki są przeobrażone skały otoczenia."
+    },
+    "OG_052_II_P1_Q02_5": {
+      "hint": "Połącz położenie na pojezierzu z typem osadu, który może budować wzniesienie morenowe.",
+      "reasoning": "Wieżyca jest wzniesieniem polodowcowym. Piaski i gliny są związane z działalnością lądolodu, dlatego pasuje osad glacjalny D. Osady czwartorzędowe należą do kenozoiku K.",
+      "trap": "Sam duży relief nie oznacza wypiętrzenia tektonicznego. Tutaj ważny jest materiał, z którego zbudowane jest wzniesienie."
+    },
+    "OG_052_II_P1_Q03_1": {
+      "hint": "Zwróć uwagę, czy polecenie dotyczy całego pasma, czy jego polskiej części.",
+      "reasoning": "Najwyższy szczyt całych Tatr to Gerlach na Słowacji, wysokość około 2655 m n.p.m. Stąd przedział 2600–2700 m. W zadaniu nie zawężono obszaru do Polski.",
+      "trap": "Wysokość polskich Rysów prowadziłaby do niższego przedziału. Najpierw ustal zasięg porównania."
+    },
+    "OG_052_II_P1_Q03_2": {
+      "hint": "Odróżnij skały krystalicznego trzonu Tatr Wysokich od skał węglanowych innych części Tatr.",
+      "reasoning": "W Tatrach Wysokich odsłania się plutoniczny trzon z granitoidów. Wytworzyły się w głębi skorupy podczas powolnego stygnięcia magmy. Dolomity wiążą się ze skałami osadowymi, a gnejsy ze skałami metamorficznymi.",
+      "trap": "Krajobraz Tatr obejmuje różne jednostki geologiczne. Skały typowe dla jednego fragmentu pasma nie muszą dominować w innym."
+    },
+    "OG_052_II_P1_Q03_3": {
+      "hint": "Rozdziel wiek krystalizacji magmy od wieku późniejszego wypiętrzania pasma.",
+      "reasoning": "Magmy granitoidowe tatrzańskiego trzonu krystalizowały głównie w karbonie, w czasie paleozoicznych procesów waryscyjskich. Późniejsze wypiętrzanie i odsłanianie istniejących skał było odrębnym etapem.",
+      "trap": "Neogen może kojarzyć się z rozwojem współczesnej rzeźby. Tutaj luka dotyczy powstania skały."
+    },
+    "OG_052_II_P1_Q03_4": {
+      "hint": "Pomyśl, co dzieje się z sąsiadującymi skałami o różnej odporności na wietrzenie.",
+      "reasoning": "Przy długotrwałym niszczeniu odporniejsze skały mogą tworzyć i zachowywać wyższe partie względem szybciej niszczonego otoczenia. W tym zestawie odpowiedzi chodzi o odporność granitoidów na wietrzenie.",
+      "trap": "Najstarsza skała nie musi tworzyć najwyższego szczytu. Wysokość zależy też od historii wypiętrzania i erozji."
+    },
+    "OG_052_II_P1_Q03_5": {
+      "hint": "Zestaw wiek intruzji granitu karkonoskiego z późniejszymi ruchami tektonicznymi.",
+      "reasoning": "Intruzja granitu w Karkonoszach jest starsza niż kenozoiczne wypiętrzanie Tatr. W kenozoiku także w Sudetach następowało wypiętrzanie, związane z odmładzaniem rzeźby i ruchami na uskokach. To rozróżnia wiek skał od wieku ruchów podnoszących masyw.",
+      "trap": "Zbliżony czas wypiętrzania nie oznacza wspólnego wieku skał."
+    },
+    "OG_052_II_P1_Q03_6": {
+      "hint": "Poszukaj odpowiedzi, która uwzględnia rzeźbę istniejącą przed zlodowaceniem.",
+      "reasoning": "Lodowiec zajmował istniejące doliny i niecki, a następnie pogłębiał je i poszerzał. Kotły i doliny o profilu zbliżonym do litery U są skutkiem tej pracy. Lodowce istotnie przemodelowały wcześniejszą rzeźbę.",
+      "trap": "Zlodowacenia nie wytworzyły całego pasma. Rozróżnij powstanie gór od późniejszego przekształcenia ich powierzchni."
+    },
+    "OG_052_II_P1_Q03_7": {
+      "hint": "Oddziel bezpośrednią erozję wiatrową od wpływu wiatru na inne procesy stokowe.",
+      "reasoning": "Wiatr przemieszcza śnieg. Tam, gdzie go odkłada, zmienia warunki powstawania lawin i czas zalegania pokrywy. Wpływa też na roślinność, a przez śnieg i roślinność na warunki działania procesów stokowych. W tej luce chodzi o przyczynę pośrednią.",
+      "trap": "Obecność silnych wiatrów nie wystarcza, by uznać je za głównego bezpośredniego sprawcę erozji i akumulacji w Tatrach."
+    },
+    "OG_052_II_P1_Q03_8": {
+      "hint": "Ustal, po której stronie Tatr leży Podhale, i co dzieje się z opadającym powietrzem.",
+      "reasoning": "Podhale leży na północ od grzbietu. Przy halnym powietrze napływa z południa i opada po północnej stronie gór. W miarę opadania trafia pod wyższe ciśnienie, spręża się i ogrzewa adiabatycznie.",
+      "trap": "Kierunek wiatru nazywamy od strony, z której wieje. Halny na Podhalu wieje z południa, choć powietrze porusza się ku północy."
+    },
+    "OG_052_II_P1_Q04_A": {
+      "hint": "Dla każdej warstwy zestaw symbol materiału w legendzie, położenie i kształt osadu.",
+      "reasoning": "Gliny 2 i 4 wskazują materiał pozostawiony bezpośrednio przez lód. Piaski i żwiry 3 i 5 wiążą się z przepływem wód przed czołem lądolodu. Nagromadzenie drobnego piasku w warstwie 6 wskazuje wiatr. Warstwa 7 buduje formę odpowiadającą ozowi, czyli osadowi w tunelu lub szczelinie lodu.",
+      "trap": "Zaznacz wszystkie pasujące warstwy. Numery na profilu są oznaczeniami, więc nie odczytuj z nich kolejności powstawania."
+    },
+    "OG_052_II_P1_Q04_B": {
+      "hint": "Rozpoznaj formy po położeniu w przekroju i po materiale z legendy.",
+      "reasoning": "Ozowi odpowiada 7, a stożkom sandrowym przed czołem lodu 3 i 5. Tarasy to poziomy doliny rzecznej reprezentowane przez 8 i 9. Piaszczysta wydma to 6. Gołoborze wymagałoby widocznego rumowiska skalnego, którego profil nie pokazuje.",
+      "trap": "Oz i sandr mogą zawierać podobny materiał. Rozstrzyga kształt formy i miejsce, w którym płynęła woda."
+    },
+    "OG_052_II_P1_Q04_C": {
+      "hint": "Zidentyfikuj obiekty na zdjęciu i zapytaj, który czynnik może przenosić materiał tej wielkości.",
+      "reasoning": "Obiekty X to głazy narzutowe. Lądolód mógł nieść je wraz z gliną i pozostawić podczas wytapiania. Na profilu gliny zwałowe występują w warstwach 2 i 4, więc to w nich najbardziej prawdopodobne są głazy.",
+      "trap": "Szukanie wyłącznie warstwy piasku oznacza pominięcie związku dużych głazów z bezpośrednim transportem lodowcowym."
+    },
+    "OG_052_II_P1_Q04_D": {
+      "hint": "Policz poziomy gliny związanej bezpośrednio z lądolodem, potem odnieś wynik do lokalizacji na mapie.",
+      "reasoning": "Dwa poziomy gliny zwałowej, 2 i 4, są rozdzielone osadami innej genezy. W przyjętej w zadaniu pełnej sekwencji wskazuje to na dwa epizody zlodowacenia tego miejsca. Klucz wskazuje C. Pakiet nie zawiera mapy zasięgów potrzebnej do niezależnego przypisania konkretnych zlodowaceń do punktów.",
+      "trap": "Dwa poziomy gliny nie wystarczają do przypisania nazw zlodowaceń poza założeniami zadania."
+    },
+    "OG_052_II_P1_Q05_A": {
+      "hint": "Wybierz cechę wskazującą na skałę macierzystą, a nie na samą klasę bonitacji.",
+      "reasoning": "Zasobność w wapń i odłamki skał węglanowych wskazują rozwój gleby na podłożu bogatym w węglany. To wskazówka dla rędziny. Wzmianka o osuszonych osadach jeziornych opisuje również możliwy wariant węglanowego podłoża.",
+      "trap": "Ani gliniastość, ani duża retencja same w sobie nie wystarczają do rozpoznania rędziny."
+    },
+    "OG_052_II_P1_Q05_B": {
+      "hint": "Sprawdź, który poziom leży bezpośrednio pod próchnicą i co się w nim gromadzi.",
+      "reasoning": "Na luźnym piasku pod próchnicą znajduje się poziom wzbogacony w związki żelaza i glinu. To układ typowy dla gleby rdzawej. W bielicy zwróciłby uwagę jasny, wybielony poziom wymywania nad poziomem wzbogacenia.",
+      "trap": "Kwaśny odczyn i piaszczyste podłoże mogą wystąpić w obu glebach. Decyduje układ poziomów."
+    },
+    "OG_052_II_P1_Q05_C": {
+      "hint": "Ustal, która cecha podana w opisie może świadczyć o dużych zasobach materii organicznej.",
+      "reasoning": "Gruby poziom próchniczny wskazuje na duże nagromadzenie materii organicznej. Wraz z pyłowym uziarnieniem, strukturą gruzełkowatą i dużą pojemnością sorpcyjną jest typową kombinacją dla czarnoziemu.",
+      "trap": "Duża przydatność rolnicza jest skutkiem właściwości gleby. Sama nie odróżnia czarnoziemu od innych żyznych gleb."
+    },
+    "OG_052_II_P1_Q05_D": {
+      "hint": "Zwróć uwagę, co wędruje w profilu i w którym miejscu się gromadzi.",
+      "reasoning": "Drobne cząstki iłu przemieszczają się z górnej części profilu w dół. Środkowa część profilu staje się bogatsza w ił. Ten poziom wmywania jest diagnostyczny dla gleby płowej.",
+      "trap": "W opisie chodzi o przemieszczenie frakcji iłowej, które odróżnia ten proces od wzbogacenia w związki żelaza i glinu."
+    },
+    "OG_052_II_P1_Q06_A1": {
+      "hint": "Najpierw odczytaj dominujące morze, a przy remisie sprawdź drugi wycinek wykresu.",
+      "reasoning": "Prawie cała powierzchnia należy do zlewiska Morza Czarnego, przede wszystkim przez Dunaj. Niewielki udział Morza Północnego odpowiada obszarom odwadnianym w kierunku Renu i Łaby. Zestaw obu mórz pasuje do Austrii.",
+      "trap": "Podobna dominacja Morza Czarnego występuje na wykresie 4. Rozróżnij państwa po drugim morzu."
+    },
+    "OG_052_II_P1_Q06_A2": {
+      "hint": "Szukaj kraju, którego duża część jest odwadniana przez Łabę i który ma jeszcze dwa kierunki odpływu.",
+      "reasoning": "Łaba prowadzi do Morza Północnego i odwadnia większość Czech. Morawa odpływa przez Dunaj do Morza Czarnego, a Odra do Bałtyku. To odpowiada wykresowi z trzema udziałami i przewagą zlewiska Morza Północnego.",
+      "trap": "Państwo śródlądowe może należeć do kilku zlewisk. Tutaj liczą się ujścia rzek, a nie dostęp do wybrzeża."
+    },
+    "OG_052_II_P1_Q06_A3": {
+      "hint": "Szukaj obszaru, w którym ważne są zarówno dorzecze Dniepru, jak i rzeki odpływające ku Bałtykowi.",
+      "reasoning": "Znaczna część Białorusi należy do dorzecza Dniepru, więc odpływa ku Morzu Czarnemu. Niemen i Dźwina odwadniają inne części kraju ku Bałtykowi. Wykres pokazuje znaczący udział obu zlewisk.",
+      "trap": "Czarne i Bałtyckie występują też na wykresie Słowacji. Porównaj skale obu części na wykresach, a nie tylko nazwy mórz."
+    },
+    "OG_052_II_P1_Q06_A4": {
+      "hint": "Przy dużym udziale Morza Czarnego sprawdź, czy mały wycinek to Morze Północne czy Bałtyckie.",
+      "reasoning": "Większość Słowacji odwadniają rzeki dorzecza Dunaju, który uchodzi do Morza Czarnego. Poprad odpływa przez Dunajec i Wisłę do Bałtyku. To odpowiada małemu bałtyckiemu wycinkowi.",
+      "trap": "Wykres z równie dużym udziałem Morza Czarnego może oznaczać Austrię. Drugie morze rozstrzyga."
+    },
+    "OG_052_II_P1_Q06_B1": {
+      "hint": "Szukaj dopływu Odry wypływającego w Masywie Śnieżnika. Sprawdź jego powiązanie ze zlewiskiem.",
+      "reasoning": "Rzeką jest Nysa Kłodzka. Jej źródła leżą w Masywie Śnieżnika, a odpływ przez Odrę wiedzie do Morza Bałtyckiego. Zgadza się więc zarówno położenie źródeł, jak i informacja o dopływie Odry.",
+      "trap": "Rozpoznanie zlewiska Bałtyku nie wystarcza. Trzeba podać konkretną rzekę z opisanej części masywu."
+    },
+    "OG_052_II_P1_Q06_B2": {
+      "hint": "Sprawdź położenie źródeł rzek i ich dalszą drogę do morza.",
+      "reasoning": "Morawa bierze początek w Masywie Śnieżnika i uchodzi do Dunaju. Woda z opisanej strony szczytu dociera więc do Morza Czarnego. Sama przynależność do dorzecza Dunaju jest za słabą wskazówką, bo dotyczy także innych opcji.",
+      "trap": "Po dopasowaniu morza sprawdź jeszcze, czy rzeka rzeczywiście ma źródła w opisanym masywie."
+    },
+    "OG_052_II_P1_Q06_C": {
+      "hint": "Połącz nazwę masywu z trzema rzekami odpływającymi do różnych mórz.",
+      "reasoning": "Na Trójmorskim Wierchu zbiegają się działy wodne trzech zlewisk. Z jego okolicy wody odpływają przez system Odry do Bałtyku, przez system Łaby do Morza Północnego i przez Dunaj do Morza Czarnego. W ten sposób wszystkie trzy wskazówki wskazują to samo miejsce.",
+      "trap": "Kojarzenie dowolnego szczytu z Sudetami to za mało. Wyróżnikiem jest węzeł trzech zlewisk w Masywie Śnieżnika."
+    },
+    "OG_052_II_P1_Q07_A": {
+      "hint": "Przelicz w myślach spadek ciśnienia na wzrost wysokości. Porównaj nachylenie i długość odcinków.",
+      "reasoning": "Odcinek g pokazuje dłuższy spadek ciśnienia, pasujący do wejścia na wzniesienie. Prawie płaski b pasuje do pobytu w kinie na stałej wysokości. Gwałtowny spadek na c pasuje do szybkiego wjazdu windą.",
+      "trap": "Kierunek zmiany i tempo znaczą co innego. Zarówno winda, jak i marsz pod górę obniżają wskazanie barometru, lecz w różnym tempie."
+    },
+    "OG_052_II_P1_Q07_B": {
+      "hint": "Wybierz najwyższą i najniższą wartość ciśnienia na wykresie, a nie początek i koniec trasy.",
+      "reasoning": "Przy założeniach zadania najwyższej wysokości odpowiada minimum ciśnienia około 967 hPa, a najniższej maksimum około 972 hPa. Różnica wynosi 5 hPa. Po przemnożeniu przez stopień baryczny 8 m/hPa otrzymujemy 40 m.",
+      "trap": "Pytanie dotyczy różnicy wysokości między dwoma punktami na trasie, więc nie odejmuj od 1000 hPa."
+    },
+    "OG_052_II_P1_Q07_C": {
+      "hint": "Wybierz ciśnienie reprezentatywne dla przebiegu wycieczki, a potem porównaj je z wartością na poziomie morza.",
+      "reasoning": "Typowa wartość na wykresie jest bliska 970 hPa. W modelu zadania deficyt względem poziomu morza wynosi 1000 − 970 = 30 hPa. Daje to 30 × 8 = 240 m n.p.m. Z podanych przybliżonych wysokości pasuje Oświęcim.",
+      "trap": "40 m z podpunktu B to różnica wysokości na trasie. Tutaj szacujesz wysokość nad poziomem morza."
+    }
+  },
+  "layouts": {
+    "OG_052_II_P1_Q01": [
+      {
+        "text": "Na mapie A linią przerywaną obwiedziono Grzbiet Cesarski i Grzbiet Hawajski. Te długie na około 6 tys. km formy dna oceanicznego powstały w wyniku ruchu płyty litosferycznej ponad pióropuszem płaszcza. Uzupełnij poniższe zdania, podkreślając jedną spośród czterech propozycji podanych w nawiasach."
+      },
+      {
+        "art": "illustrations/OG_052_II_P1_1ABC.png"
+      },
+      {
+        "text": "• Grzbiet zbudowany jest głównie z {{OG_052_II_P1_Q01_1}}. Najstarsze skały grzbietu mają około 80 mln lat, czyli pochodzą z {{OG_052_II_P1_Q01_2}} i występują {{OG_052_II_P1_Q01_3}}. Najmłodsze skały grzbietu {{OG_052_II_P1_Q01_4}}."
+      },
+      {
+        "text": "• Strzałka na mapie wskazuje {{OG_052_II_P1_Q01_5}}."
+      },
+      {
+        "text": "• Obraz satelitarny B przedstawia atol, czyli wyspę będącą {{OG_052_II_P1_Q01_6}}."
+      },
+      {
+        "text": "• Na ilustracji C przedstawiono gujot, czyli formę dna oceanicznego będącą {{OG_052_II_P1_Q01_7}}."
+      },
+      {
+        "text": "• Współcześnie najbardziej aktywnym wulkanem (z regularnymi erupcjami w ciągu ostatnich 40 lat) w obrębie grzbietu jest {{OG_052_II_P1_Q01_8}}. Podobnie jak Mauna Loa jest to wulkan {{OG_052_II_P1_Q01_9}}."
+      },
+      {
+        "text": "• Sekwencja form w obrębie grzbietu z SE ku NW (wyspy wulkaniczne → atol → gujot) odzwierciedla {{OG_052_II_P1_Q01_10}}."
+      }
+    ],
+    "OG_052_II_P1_Q02": [
+      {
+        "text": "Uzupełnij tabelę zawierającą opis budowy geologicznej wybranych wzniesień (gór, szczytów) w Polsce. W kolumnach 3-5 wpisz określenia wybrane spośród podanych poniżej (w kolumnach 4 i 5 wystarczy wpisać odpowiednie litery). W każdą komórkę tabeli należy wpisać jedną, za każdym razem inną, odpowiedź (nie dotyczy kolumny 4, dodatkowo w kolumnie 3 wpisano już jedną odpowiedź)."
+      },
+      {
+        "text": "Kolumna 3: bazalty, gipsy, granity, hornfelsy, piaski i gliny, piaskowce i łupki, piaskowce kwarcytowe\nKolumna 4: P – paleozoiczne, M – mezozoiczne, K – kenozoiczne\nKolumna 5: A – komin wulkaniczny przebijający wapienie\n           B – metamorfizm łupków łyszczykowych w kontakcie z magmą\n           C – organogeniczne skały morskie\n           D – osad glacjalny\n           E – skrasowiałe skały tworzące zrąb tektoniczny\n           F – zdiagenezowany osad litoralny (płytkomorski)\n           G – zdiagenezowany osad prądów zawiesinowych (głębokomorski)"
+      },
+      {
+        "table": true
+      }
+    ],
+    "OG_052_II_P1_Q03": [
+      {
+        "text": "Uzupełnij tekst, podkreślając jedną spośród czterech propozycji podanych w nawiasach."
+      },
+      {
+        "text": "Tatry to wyjątkowe góry. Wysokość ich najwyższych szczytów mieści się w przedziale {{OG_052_II_P1_Q03_1}} m n.p.m. Te najwyższe – Tatry Wysokie – zbudowane są głównie z {{OG_052_II_P1_Q03_2}}, które powstały w {{OG_052_II_P1_Q03_3}}. Tatry Wysokie swoją dominację w krajobrazie zawdzięczają temu, że budujące je skały są {{OG_052_II_P1_Q03_4}}. W tym samym czasie, gdy wypiętrzały się Tatry, na obszarze masywu Karkonoszy {{OG_052_II_P1_Q03_5}}."
+      },
+      {
+        "text": "Lodowce są istotnym czynnikiem wpływającym na morfologię terenu. W przypadku Tatr {{OG_052_II_P1_Q03_6}}."
+      },
+      {
+        "text": "Charakterystyczne dla Tatr jest występowanie wiatrów o dużej prędkości. Współcześnie ich wpływ na procesy kształtujące rzeźbę terenu sprawia, że są one {{OG_052_II_P1_Q03_7}}. Jednym z nich jest wiatr fenowy („halny”), który na Podhalu wieje {{OG_052_II_P1_Q03_8}}."
+      }
+    ],
+    "OG_052_II_P1_Q04": [
+      {
+        "text": "Obecność w przeszłości zlodowaceń na obszarze Polski jest powodem występowania specyficznych skał, czego przykładem jest przedstawiony poniżej schematyczny profil osadów czwartorzędowych."
+      },
+      {
+        "art": "illustrations/OG_052_II_P1_4profil.png"
+      },
+      {
+        "text": "A. Warstwy przedstawione na profilu mają różną genezę. Przeanalizuj profil i wpisz znak „X” we właściwe komórki tabeli, tak by przypisać odpowiednią, typową genezę do warstw oznaczonych liczbami 1-9 (ale tylko tych, których podana geneza dotyczy). Uwaga! Oznaczenia liczbowe warstw na profilu nie są zgodne z kolejnością ich powstawania. W niektórych wierszach tabeli należy wstawić więcej niż jeden znak „X”."
+      },
+      {
+        "part": "OG_052_II_P1_Q04_A",
+        "kind": "field"
+      },
+      {
+        "text": "B. W tabeli wymienione są wybrane formy rzeźby terenu. Jeśli są obecne na profilu, zaznacz, które osady są ich głównym budulcem, przyporządkowując do formy właściwą warstwę lub warstwy spośród oznaczonych liczbami 1-9. Wpisz znak „X” w odpowiednie komórki tabeli. Uwaga! W niektórych wierszach tabeli należy wstawić więcej niż jeden znak „X”."
+      },
+      {
+        "part": "OG_052_II_P1_Q04_B",
+        "kind": "field"
+      },
+      {
+        "text": "C. W których warstwach widocznych na profilu jest największe prawdopodobieństwo występowania obiektów oznaczonych literą „X” na zamieszczonym poniżej zdjęciu? W wykropkowane miejsca poniżej wpisz dwie liczby wybrane spośród 1-9."
+      },
+      {
+        "art": "illustrations/OG_052_II_P1_4foto.png"
+      },
+      {
+        "text": "warstwa {{OG_052_II_P1_Q04_C:0}} warstwa {{OG_052_II_P1_Q04_C:1}}"
+      },
+      {
+        "text": "D. Na poniższej mapie zaznaczono cztery (A-D) domniemane lokalizacje profilu. Na podstawie rodzaju i następstwa warstw czwartorzędowych wybierz i wskaż tę lokalizację, która jest prawidłowa. Wstaw znak „X” w odpowiedni kwadrat. Uwaga! Przyjmujemy podział na cztery główne zlodowacenia i obecność pełnej sekwencji osadów czwartorzędowych w profilu."
+      },
+      {
+        "art": "illustrations/OG_052_II_P1_4mapa.png"
+      },
+      {
+        "part": "OG_052_II_P1_Q04_D",
+        "kind": "options"
+      }
+    ],
+    "OG_052_II_P1_Q05": [
+      {
+        "text": "Do każdego opisu przyporządkuj odpowiednią nazwę gleby, stosowaną aktualnie w Polsce. Odpowiedzi wybierz spośród poniższych. bielica, czarnoziem, mada, płowa, rdzawa, rędzina, szaroziem"
+      },
+      {
+        "text": "A. Nazwa gleby: {{OG_052_II_P1_Q05_A}}\nNajczęściej to gleba gliniasta o dużej retencji wodnej, zasobna w wapń. Jej wartość bonitacyjna jest bardzo zróżnicowana (klasy od I do V), co zależy m.in. od głębokości profilu glebowego oraz od ilości odłamków skał utrudniających uprawę mechaniczną. W Polsce występuje głównie w południowej części kraju, w tym w górach (m.in. w Tatrach Zachodnich). Na północy (Pomorze Zachodnie, Warmia) występuje jedynie specyficzny rodzaj tej gleby, wytworzony z osuszonych osadów jeziornych."
+      },
+      {
+        "text": "B. Nazwa gleby: {{OG_052_II_P1_Q05_B}}\nGleba ta tworzy się zazwyczaj z luźnych i dość zasobnych w minerały glinokrzemianowe utworów piaszczystych różnego pochodzenia. Typowa gleba obszarów polodowcowych umiarkowanej strefy klimatycznej. Jej cechą charakterystyczną jest obecność poziomu wzbogacania w związki żelaza i glinu, zalegającego bezpośrednio pod poziomem próchnicznym. Dla celów rolniczych wykazują niską przydatność ze względu na słabe zdolności retencjonowania wody, względnie ubogi skład chemiczny, kwaśny odczyn i małe zasoby próchnicy."
+      },
+      {
+        "text": "C. Nazwa gleby: {{OG_052_II_P1_Q05_C}}\nGleba o dużym znaczeniu rolniczym już od neolitu. Ma pyłowe lub pyłowo-gliniaste uziarnienie, obojętny lub lekko zasadowy odczyn oraz duże zdolności sorpcyjne. Poziom próchniczny może mieć grubość kilkadziesiąt centymetrów. Charakterystyczna dla tej gleby struktura gruzełkowata zapewnia dobrą przewiewność. W Polsce występuje na niewielkich, izolowanych obszarach (m.in. w okolicy Głubczyc), jest glebą reliktową."
+      },
+      {
+        "text": "D. Nazwa gleby: {{OG_052_II_P1_Q05_D}}\nNajbardziej rozpowszechniona gleba w Polsce. Na obszarach polodowcowych zajmuje rozległe tereny wysoczyzn morenowych, dominuje również na płaskowyżach lessowych oraz pogórzach. Cechuje się występowaniem w środkowej części profilu poziomu wmywania, wzbogaconego we frakcje iłowe przetransportowane z górnej części profilu. Naturalną roślinnością na obszarach z tą glebą są wielogatunkowe lasy grądowe, jednak obecnie w Polsce w większości są one zajęte przez pola uprawne."
+      }
+    ],
+    "OG_052_II_P1_Q06": [
+      {
+        "text": "A. Na wykresach przedstawiono udział zlewisk poszczególnych mórz w powierzchni czterech państw. Poniżej wykresów wpisz nazwy odpowiednich państw. Odpowiedzi wybierz spośród poniższych. Austria, Białoruś, Czechy, Litwa, Polska, Słowacja, Słowenia, Węgry"
+      },
+      {
+        "charts": {
+          "OG_052_II_P1_Q06_A1": "illustrations/OG_052_II_P1_6_wykres_1.png",
+          "OG_052_II_P1_Q06_A2": "illustrations/OG_052_II_P1_6_wykres_2.png",
+          "OG_052_II_P1_Q06_A3": "illustrations/OG_052_II_P1_6_wykres_3.png",
+          "OG_052_II_P1_Q06_A4": "illustrations/OG_052_II_P1_6_wykres_4.png"
+        }
+      },
+      {
+        "text": "B. Uzupełnij poniższy tekst, wpisując poprawną odpowiedź i podkreślając jedną spośród czterech propozycji podanych w nawiasie."
+      },
+      {
+        "text": "W południowo-zachodniej części Masywu Śnieżnika znajduje się wyjątkowy szczyt. Stanowi on trójstyk na Europejskim Dziale Wodnym, gdzie zbiegają się zlewiska mórz: Bałtyckiego, Czarnego i Północnego. Po zachodniej stronie szczytu swoje źródła ma lewobrzeżny dopływ Odry – {{OG_052_II_P1_Q06_B1}} (wpisz nazwę rzeki). Południowe stoki odwadniane są natomiast przez Liptowski Potok, który następnie wpada do Cichej Orlicy (zlewisko Morza Północnego). Po wschodniej stronie szczytu wody spływają z kolei do {{OG_052_II_P1_Q06_B2}}, która znajduje się w zlewisku Morza Czarnego."
+      },
+      {
+        "text": "C. Szczyt, którego opis zamieszczono powyżej to (wstaw znak „X” w odpowiedni kwadrat):"
+      },
+      {
+        "part": "OG_052_II_P1_Q06_C",
+        "kind": "options"
+      }
+    ],
+    "OG_052_II_P1_Q07": [
+      {
+        "text": "Młody Geograf na jedną ze swoich wycieczek zabrał barometr. Uzyskane w ten sposób dane o ciśnieniu atmosferycznym panującym w miejscu pobytu Młodego Geografa przedstawiono na wykresie. Wykonaj niżej zamieszczone polecenia. Przyjmij, że:"
+      },
+      {
+        "text": "• w dniu wycieczki ciśnienie atmosferyczne zredukowane do poziomu morza w całej Polsce było takie samo (1000 hPa) i nie ulegało żadnym zmianom;"
+      },
+      {
+        "text": "• przedstawione na wykresie zmiany ciśnienia atmosferycznego były spowodowane wyłącznie zmianami położenia barometru nad poziomem morza;"
+      },
+      {
+        "text": "• zmiana wysokości odpowiadająca zmianie ciśnienia atmosferycznego o 1 hPa (tzw. stopień baryczny) w dniu wycieczki była stała i wynosiła 8 m/hPa."
+      },
+      {
+        "art": "illustrations/OG_052_II_P1_7wykres.png"
+      },
+      {
+        "text": "A. W poniższej tabeli podano opis trzech wybranych etapów wycieczki. Przeanalizuj wykres i wskaż litery (a-h), którymi na wykresie oznaczono te etapy. Do każdego wiersza tabeli wstaw jeden znak „X”."
+      },
+      {
+        "part": "OG_052_II_P1_Q07_A",
+        "kind": "stages"
+      },
+      {
+        "text": "B. Oblicz różnicę wysokości między najwyżej i najniżej położonym punktem na trasie wycieczki."
+      },
+      {
+        "text": "Odpowiedź: Różnica wysokości wyniosła {{OG_052_II_P1_Q07_B:value}} metrów."
+      },
+      {
+        "text": "C. Oszacuj, na jakiej wysokości n.p.m. przebywał tego dnia Młody Geograf. Na podstawie szacunku wskaż, w którym spośród podanych niżej miast wybrał się na wycieczkę. Wstaw znak „X” w odpowiedni kwadrat."
+      },
+      {
+        "text": "Oszacowana wysokość: {{OG_052_II_P1_Q07_C:height_m}} m n.p.m."
+      },
+      {
+        "part": "OG_052_II_P1_Q07_C",
+        "kind": "options"
+      }
+    ]
+  }
+}

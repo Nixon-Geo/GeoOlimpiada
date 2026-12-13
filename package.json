@@ -1,0 +1,32 @@
+{
+  "name": "geography-olympiad",
+  "version": "1.0.0",
+  "description": "Polska platforma nauki do II etapu Olimpiady Geograficznej",
+  "scripts": {
+    "test": "playwright test",
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "type": "module",
+  "dependencies": {
+    "@fontsource/dm-sans": "^5.3.1",
+    "@fontsource/plus-jakarta-sans": "^5.3.1",
+    "ajv": "^8.20.0",
+    "fflate": "^0.8.4",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^1.90.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/leaflet": "^1.9.23",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  },
+  "private": true
+}

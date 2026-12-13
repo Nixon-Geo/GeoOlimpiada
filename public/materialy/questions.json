@@ -1,0 +1,2073 @@
+{
+  "schema_version": "1.0.0",
+  "edition_id": "OG_052",
+  "parents": [
+    {
+      "id": "OG_052_II_P1_Q01",
+      "edition_id": "OG_052",
+      "question_number": 1,
+      "pdf_pages": [
+        1
+      ],
+      "original_source_text_with_key": "Na mapie A linią przerywaną obwiedziono Grzbiet Cesarski i Grzbiet Hawajski. Te długie na około 6 tys. km\nformy dna oceanicznego powstały w wyniku ruchu płyty litosferycznej ponad pióropuszem płaszcza.\nUzupełnij poniższe zdania, podkreślając jedną spośród czterech propozycji podanych w nawiasach.\n\n           A                                                       B\n\n\n\n\n                                                                                                 3 km\n\n\n\n                                                                   C\n                                                                                                   30 km\n                                                                                                           2 km\n\n\n                                                                                                   30 km\n\n\n                                                                                        Źródło: Wikimedia Commons\n\n\n• Grzbiet zbudowany jest głównie z (andezytów / bazaltów / granitów / wapieni). Najstarsze skały grzbietu mają\n   około 80 mln lat, czyli pochodzą z (permu / triasu / kredy / neogenu) i występują (w każdej części grzbietu /\n   w NW części grzbietu / w SE części grzbietu / w środkowej części grzbietu). Najmłodsze skały grzbietu\n   (mają około 1,5 tys. lat / mają około 1,5 mln lat / mają około 15 mln lat / są współczesne).\n• Strzałka na mapie wskazuje (kierunek migracji pióropusza płaszcza / kierunek naprężeń w strefie subdukcji /\n   kierunek ruchu płyty pacyficznej / przebieg prądu oceanicznego).\n• Obraz satelitarny B przedstawia atol, czyli wyspę będącą (dajką pierścieniową / krawędzią kaldery wulkanu /\n   rafą koralową rosnącą wokół góry wulkanicznej / wystąpieniem skał odpornych na erozję).\n• Na ilustracji C przedstawiono gujot, czyli formę dna oceanicznego będącą (antykliną / kopalną rafą koralową /\n   zatopioną górą wulkaniczną / zrębem tektonicznym).\n• Współcześnie najbardziej aktywnym wulkanem (z regularnymi erupcjami w ciągu ostatnich 40 lat) w obrębie\n   grzbietu jest (Kilauea / Mauna Kea / Moloka’i / O’ahu). Podobnie jak Mauna Loa jest to wulkan (kopułowy /\n   stożkowy / szczelinowy / tarczowy).\n• Sekwencja form w obrębie grzbietu z SE ku NW (wyspy wulkaniczne → atol → gujot) odzwierciedla\n   (obniżanie się podłoża / podnoszenie się poziomu wody w oceanie / wielkość kompakcji osadów morskich /\n   zróżnicowanie tempa erozji).",
+      "exercise_text": "Na mapie A linią przerywaną obwiedziono Grzbiet Cesarski i Grzbiet Hawajski. Te długie na około 6 tys. km\nformy dna oceanicznego powstały w wyniku ruchu płyty litosferycznej ponad pióropuszem płaszcza.\nUzupełnij poniższe zdania, podkreślając jedną spośród czterech propozycji podanych w nawiasach.\n\n           A                                                       B\n\n\n\n\n                                                                                                 3 km\n\n\n\n                                                                   C\n                                                                                                   30 km\n                                                                                                           2 km\n\n\n                                                                                                   30 km\n\n\n                                                                                        Źródło: Wikimedia Commons\n\n\n• Grzbiet zbudowany jest głównie z (andezytów / bazaltów / granitów / wapieni). Najstarsze skały grzbietu mają\n   około 80 mln lat, czyli pochodzą z (permu / triasu / kredy / neogenu) i występują (w każdej części grzbietu /\n   w NW części grzbietu / w SE części grzbietu / w środkowej części grzbietu). Najmłodsze skały grzbietu\n   (mają około 1,5 tys. lat / mają około 1,5 mln lat / mają około 15 mln lat / są współczesne).\n• Strzałka na mapie wskazuje (kierunek migracji pióropusza płaszcza / kierunek naprężeń w strefie subdukcji /\n   kierunek ruchu płyty pacyficznej / przebieg prądu oceanicznego).\n• Obraz satelitarny B przedstawia atol, czyli wyspę będącą (dajką pierścieniową / krawędzią kaldery wulkanu /\n   rafą koralową rosnącą wokół góry wulkanicznej / wystąpieniem skał odpornych na erozję).\n• Na ilustracji C przedstawiono gujot, czyli formę dna oceanicznego będącą (antykliną / kopalną rafą koralową /\n   zatopioną górą wulkaniczną / zrębem tektonicznym).\n• Współcześnie najbardziej aktywnym wulkanem (z regularnymi erupcjami w ciągu ostatnich 40 lat) w obrębie\n   grzbietu jest (Kilauea / Mauna Kea / Moloka’i / O’ahu). Podobnie jak Mauna Loa jest to wulkan (kopułowy /\n   stożkowy / szczelinowy / tarczowy).\n• Sekwencja form w obrębie grzbietu z SE ku NW (wyspy wulkaniczne → atol → gujot) odzwierciedla\n   (obniżanie się podłoża / podnoszenie się poziomu wody w oceanie / wielkość kompakcji osadów morskich /\n   zróżnicowanie tempa erozji).",
+      "part_ids": [
+        "OG_052_II_P1_Q01_1",
+        "OG_052_II_P1_Q01_2",
+        "OG_052_II_P1_Q01_3",
+        "OG_052_II_P1_Q01_4",
+        "OG_052_II_P1_Q01_5",
+        "OG_052_II_P1_Q01_6",
+        "OG_052_II_P1_Q01_7",
+        "OG_052_II_P1_Q01_8",
+        "OG_052_II_P1_Q01_9",
+        "OG_052_II_P1_Q01_10"
+      ]
+    },
+    {
+      "id": "OG_052_II_P1_Q02",
+      "edition_id": "OG_052",
+      "question_number": 2,
+      "pdf_pages": [
+        2
+      ],
+      "original_source_text_with_key": "Uzupełnij tabelę zawierającą opis budowy geologicznej wybranych wzniesień (gór, szczytów) w Polsce.\nW kolumnach 3-5 wpisz określenia wybrane spośród podanych poniżej (w kolumnach 4 i 5 wystarczy\nwpisać odpowiednie litery). W każdą komórkę tabeli należy wpisać jedną, za każdym razem inną, odpowiedź\n(nie dotyczy kolumny 4, dodatkowo w kolumnie 3 wpisano już jedną odpowiedź).\nKolumna 3: bazalty, gipsy, granity, hornfelsy, piaski i gliny, piaskowce i łupki, piaskowce kwarcytowe\nKolumna 4: P – paleozoiczne, M – mezozoiczne, K – kenozoiczne\nKolumna 5: A – komin wulkaniczny przebijający wapienie\n           B – metamorfizm łupków łyszczykowych w kontakcie z magmą\n           C – organogeniczne skały morskie\n           D – osad glacjalny\n           E – skrasowiałe skały tworzące zrąb tektoniczny\n           F – zdiagenezowany osad litoralny (płytkomorski)\n           G – zdiagenezowany osad prądów zawiesinowych (głębokomorski)\n\n           1                       2                              3                    4                   5\n                              Jednostka             Główne skały budujące wzniesienie         Geneza lub pozycja\n Nazwa wzniesienia\n                             geograficzna                    nazwa                wiek         geologiczna skał\n\n Babia Góra             Beskidy                         piaskowce i łupki              K               G\n\n Góra Świętej Anny      Wyżyna Śląska                        nefelinity                K               A\n\n Łysica                 Góry Świętokrzyskie         piaskowce kwarcytowe               P                F\n\n Śnieżka                Sudety                              hornfelsy                  P               B\n\n Wieżyca                Pojezierze Kaszubskie             piaski i gliny               K               D",
+      "exercise_text": "Uzupełnij tabelę zawierającą opis budowy geologicznej wybranych wzniesień (gór, szczytów) w Polsce.\nW kolumnach 3-5 wpisz określenia wybrane spośród podanych poniżej (w kolumnach 4 i 5 wystarczy\nwpisać odpowiednie litery). W każdą komórkę tabeli należy wpisać jedną, za każdym razem inną, odpowiedź\n(nie dotyczy kolumny 4, dodatkowo w kolumnie 3 wpisano już jedną odpowiedź).\nKolumna 3: bazalty, gipsy, granity, hornfelsy, piaski i gliny, piaskowce i łupki, piaskowce kwarcytowe\nKolumna 4: P – paleozoiczne, M – mezozoiczne, K – kenozoiczne\nKolumna 5: A – komin wulkaniczny przebijający wapienie\n           B – metamorfizm łupków łyszczykowych w kontakcie z magmą\n           C – organogeniczne skały morskie\n           D – osad glacjalny\n           E – skrasowiałe skały tworzące zrąb tektoniczny\n           F – zdiagenezowany osad litoralny (płytkomorski)\n           G – zdiagenezowany osad prądów zawiesinowych (głębokomorski)\nTabela: Nazwa wzniesienia | Jednostka geograficzna | nazwa skały | wiek | geneza.\nBabia Góra | Beskidy | ___ | ___ | ___\nGóra Świętej Anny | Wyżyna Śląska | nefelinity | ___ | ___\nŁysica | Góry Świętokrzyskie | ___ | ___ | ___\nŚnieżka | Sudety | ___ | ___ | ___\nWieżyca | Pojezierze Kaszubskie | ___ | ___ | ___",
+      "part_ids": [
+        "OG_052_II_P1_Q02_1",
+        "OG_052_II_P1_Q02_2",
+        "OG_052_II_P1_Q02_3",
+        "OG_052_II_P1_Q02_4",
+        "OG_052_II_P1_Q02_5"
+      ]
+    },
+    {
+      "id": "OG_052_II_P1_Q03",
+      "edition_id": "OG_052",
+      "question_number": 3,
+      "pdf_pages": [
+        2
+      ],
+      "original_source_text_with_key": "Uzupełnij tekst, podkreślając jedną spośród czterech propozycji podanych w nawiasach.\n\nTatry to wyjątkowe góry. Wysokość ich najwyższych szczytów mieści się w przedziale (2200-2300 / 2400-2500 /\n2600-2700 / 2800-2900) m n.p.m. Te najwyższe – Tatry Wysokie – zbudowane są głównie z (dolomitów /\ngnejsów / granitoidów / kwarcytów), które powstały w (karbonie / triasie / jurze / neogenie). Tatry Wysokie swoją\ndominację w krajobrazie zawdzięczają temu, że budujące je skały są (najbardziej odporne na wietrzenie /\nnajstarsze / nasunięte na sąsiednie kompleksy skalne / niesfałdowane). W tym samym czasie, gdy wypiętrzały się\nTatry, na obszarze masywu Karkonoszy (nadal istniało głębokie morze / nastąpiła intruzja granitu karkonoskiego /\nrozpoczęły się fałdowania / również zachodziły procesy wypiętrzające).\nLodowce są istotnym czynnikiem wpływającym na morfologię terenu. W przypadku Tatr (w pełni ukształtowały\nich współczesną rzeźbę / w istotny sposób przemodelowały wcześniejszą rzeźbę / miały decydujący wpływ, ale\nwyłącznie na krasowienie / nie miały jednak większego znaczenia).\nCharakterystyczne dla Tatr jest występowanie wiatrów o dużej prędkości. Współcześnie ich wpływ na procesy\nkształtujące rzeźbę terenu sprawia, że są one (główną i bezpośrednią przyczyną erozji / główną i bezpośrednią\nprzyczyną erozji i akumulacji / przyczyną pośrednią poprzez oddziaływanie na formacje roślinne i przemieszczanie\nśniegu / całkowicie bez znaczenia). Jednym z nich jest wiatr fenowy („halny”), który na Podhalu wieje\n(z południa i jest ciepły / z południa i jest zimny / z północy i jest ciepły / z północy i jest zimny).",
+      "exercise_text": "Uzupełnij tekst, podkreślając jedną spośród czterech propozycji podanych w nawiasach.\n\nTatry to wyjątkowe góry. Wysokość ich najwyższych szczytów mieści się w przedziale (2200-2300 / 2400-2500 /\n2600-2700 / 2800-2900) m n.p.m. Te najwyższe – Tatry Wysokie – zbudowane są głównie z (dolomitów /\ngnejsów / granitoidów / kwarcytów), które powstały w (karbonie / triasie / jurze / neogenie). Tatry Wysokie swoją\ndominację w krajobrazie zawdzięczają temu, że budujące je skały są (najbardziej odporne na wietrzenie /\nnajstarsze / nasunięte na sąsiednie kompleksy skalne / niesfałdowane). W tym samym czasie, gdy wypiętrzały się\nTatry, na obszarze masywu Karkonoszy (nadal istniało głębokie morze / nastąpiła intruzja granitu karkonoskiego /\nrozpoczęły się fałdowania / również zachodziły procesy wypiętrzające).\nLodowce są istotnym czynnikiem wpływającym na morfologię terenu. W przypadku Tatr (w pełni ukształtowały\nich współczesną rzeźbę / w istotny sposób przemodelowały wcześniejszą rzeźbę / miały decydujący wpływ, ale\nwyłącznie na krasowienie / nie miały jednak większego znaczenia).\nCharakterystyczne dla Tatr jest występowanie wiatrów o dużej prędkości. Współcześnie ich wpływ na procesy\nkształtujące rzeźbę terenu sprawia, że są one (główną i bezpośrednią przyczyną erozji / główną i bezpośrednią\nprzyczyną erozji i akumulacji / przyczyną pośrednią poprzez oddziaływanie na formacje roślinne i przemieszczanie\nśniegu / całkowicie bez znaczenia). Jednym z nich jest wiatr fenowy („halny”), który na Podhalu wieje\n(z południa i jest ciepły / z południa i jest zimny / z północy i jest ciepły / z północy i jest zimny).",
+      "part_ids": [
+        "OG_052_II_P1_Q03_1",
+        "OG_052_II_P1_Q03_2",
+        "OG_052_II_P1_Q03_3",
+        "OG_052_II_P1_Q03_4",
+        "OG_052_II_P1_Q03_5",
+        "OG_052_II_P1_Q03_6",
+        "OG_052_II_P1_Q03_7",
+        "OG_052_II_P1_Q03_8"
+      ]
+    },
+    {
+      "id": "OG_052_II_P1_Q04",
+      "edition_id": "OG_052",
+      "question_number": 4,
+      "pdf_pages": [
+        3,
+        4
+      ],
+      "original_source_text_with_key": "Obecność w przeszłości zlodowaceń na obszarze Polski jest powodem występowania specyficznych skał,\nczego przykładem jest przedstawiony poniżej schematyczny profil osadów czwartorzędowych.\n\n\n\n\nA. Warstwy przedstawione na profilu mają różną genezę. Przeanalizuj profil i wpisz znak „X” we właściwe\n   komórki tabeli, tak by przypisać odpowiednią, typową genezę do warstw oznaczonych liczbami 1-9\n   (ale tylko tych, których podana geneza dotyczy).\n   Uwaga! Oznaczenia liczbowe warstw na profilu nie są zgodne z kolejnością ich powstawania.\n   W niektórych wierszach tabeli należy wstawić więcej niż jeden znak „X”.\n\n                                                                      Oznaczenie warstw na profilu\n                       Geneza\n                                                     1        2        3       4       5       6   7    8       9\n    Wytopione bezpośrednio z topniejącego lodu                X                X\n    Złożone bezpośrednio przed czołem lądolodu\n                                                                       X               X\n    przez wypływające z niego wody\n    Złożone przy udziale wiatru                                                            X\n    Złożone w tunelach i szczelinach w lądolodzie                                                  X\n\nB. W tabeli poniżej wymienione są wybrane formy rzeźby terenu. Jeśli są obecne na profilu, zaznacz,\n   które osady są ich głównym budulcem, przyporządkowując do formy właściwą warstwę lub warstwy\n   spośród oznaczonych liczbami 1-9. Wpisz znak „X” w odpowiednie komórki tabeli.\n   Uwaga! W niektórych wierszach tabeli należy wstawić więcej niż jeden znak „X”.\n\n                                               Oznaczenie warstw na profilu                             Nie ma\n       Formy rzeźby terenu\n                                  1      2       3        4       5        6       7       8       9   na profilu\n\n    Gołoborza                                                                                               X\n    Ozy                                                                            X\n    Stożki sandrowe                            X                  X\n    Tarasy (terasy) rzeczne                                                                X       X\n    Wydmy                                                                  X\n\n                                                    -1r/4-\n\nC. W których warstwach widocznych na profilu jest największe prawdopodobieństwo występowania\n   obiektów oznaczonych literą „X” na zamieszczonym poniżej zdjęciu? W wykropkowane miejsca\n   poniżej wpisz dwie liczby wybrane spośród 1-9.\n   warstwa .......... 2 .......... warstwa .......... 4 .......... (kolejność odpowiedzi dowolna)\nD. Na poniższej mapie zaznaczono cztery (A-D) domniemane lokalizacje profilu. Na podstawie rodzaju\n   i następstwa warstw czwartorzędowych wybierz i wskaż tę lokalizację, która jest prawidłowa. Wstaw\n   znak „X” w odpowiedni kwadrat.\n   Uwaga! Przyjmujemy podział na cztery główne zlodowacenia i obecność pełnej sekwencji osadów\n   czwartorzędowych w profilu.\n   ☐A         ☐B          ☒C          ☐D",
+      "exercise_text": "Obecność w przeszłości zlodowaceń na obszarze Polski jest powodem występowania specyficznych skał,\nczego przykładem jest przedstawiony poniżej schematyczny profil osadów czwartorzędowych.\n\n\n\n\nA. Warstwy przedstawione na profilu mają różną genezę. Przeanalizuj profil i wpisz znak „X” we właściwe\n   komórki tabeli, tak by przypisać odpowiednią, typową genezę do warstw oznaczonych liczbami 1-9\n   (ale tylko tych, których podana geneza dotyczy).\n   Uwaga! Oznaczenia liczbowe warstw na profilu nie są zgodne z kolejnością ich powstawania.\n   W niektórych wierszach tabeli należy wstawić więcej niż jeden znak „X”.\n\n                                                                       X               X\n\nB. W tabeli poniżej wymienione są wybrane formy rzeźby terenu. Jeśli są obecne na profilu, zaznacz,\n   które osady są ich głównym budulcem, przyporządkowując do formy właściwą warstwę lub warstwy\n   spośród oznaczonych liczbami 1-9. Wpisz znak „X” w odpowiednie komórki tabeli.\n   Uwaga! W niektórych wierszach tabeli należy wstawić więcej niż jeden znak „X”.\n\n\n\n                                                    -1r/4-\n\nC. W których warstwach widocznych na profilu jest największe prawdopodobieństwo występowania\n   obiektów oznaczonych literą „X” na zamieszczonym poniżej zdjęciu? W wykropkowane miejsca\n   poniżej wpisz dwie liczby wybrane spośród 1-9.\n   warstwa ________ warstwa ________ \nD. Na poniższej mapie zaznaczono cztery (A-D) domniemane lokalizacje profilu. Na podstawie rodzaju\n   i następstwa warstw czwartorzędowych wybierz i wskaż tę lokalizację, która jest prawidłowa. Wstaw\n   znak „X” w odpowiedni kwadrat.\n   Uwaga! Przyjmujemy podział na cztery główne zlodowacenia i obecność pełnej sekwencji osadów\n   czwartorzędowych w profilu.\n   ☐A         ☐B          ☐C          ☐D",
+      "part_ids": [
+        "OG_052_II_P1_Q04_A",
+        "OG_052_II_P1_Q04_B",
+        "OG_052_II_P1_Q04_C",
+        "OG_052_II_P1_Q04_D"
+      ]
+    },
+    {
+      "id": "OG_052_II_P1_Q05",
+      "edition_id": "OG_052",
+      "question_number": 5,
+      "pdf_pages": [
+        4
+      ],
+      "original_source_text_with_key": "Do każdego opisu przyporządkuj odpowiednią nazwę gleby, stosowaną aktualnie w Polsce. Odpowiedzi\nwybierz spośród poniższych.\nbielica, czarnoziem, mada, płowa, rdzawa, rędzina, szaroziem\nA. Nazwa gleby: rędzina\n   Najczęściej to gleba gliniasta o dużej retencji wodnej, zasobna w wapń. Jej wartość bonitacyjna jest bardzo\n   zróżnicowana (klasy od I do V), co zależy m.in. od głębokości profilu glebowego oraz od ilości odłamków skał\n   utrudniających uprawę mechaniczną. W Polsce występuje głównie w południowej części kraju, w tym w górach\n   (m.in. w Tatrach Zachodnich). Na północy (Pomorze Zachodnie, Warmia) występuje jedynie specyficzny rodzaj\n   tej gleby, wytworzony z osuszonych osadów jeziornych.\nB. Nazwa gleby: rdzawa\n   Gleba ta tworzy się zazwyczaj z luźnych i dość zasobnych w minerały glinokrzemianowe utworów piaszczystych\n   różnego pochodzenia. Typowa gleba obszarów polodowcowych umiarkowanej strefy klimatycznej. Jej cechą\n   charakterystyczną jest obecność poziomu wzbogacania w związki żelaza i glinu, zalegającego bezpośrednio pod\n   poziomem próchnicznym. Dla celów rolniczych wykazują niską przydatność ze względu na słabe zdolności\n   retencjonowania wody, względnie ubogi skład chemiczny, kwaśny odczyn i małe zasoby próchnicy.\nC. Nazwa gleby: czarnoziem\n   Gleba o dużym znaczeniu rolniczym już od neolitu. Ma pyłowe lub pyłowo-gliniaste uziarnienie, obojętny lub\n   lekko zasadowy odczyn oraz duże zdolności sorpcyjne. Poziom próchniczny może mieć grubość kilkadziesiąt\n   centymetrów. Charakterystyczna dla tej gleby struktura gruzełkowata zapewnia dobrą przewiewność. W Polsce\n   występuje na niewielkich, izolowanych obszarach (m.in. w okolicy Głubczyc), jest glebą reliktową.\nD. Nazwa gleby: płowa\n   Najbardziej rozpowszechniona gleba w Polsce. Na obszarach polodowcowych zajmuje rozległe tereny wysoczyzn\n   morenowych, dominuje również na płaskowyżach lessowych oraz pogórzach. Cechuje się występowaniem\n   w środkowej części profilu poziomu wmywania, wzbogaconego we frakcje iłowe przetransportowane z górnej\n   części profilu. Naturalną roślinnością na obszarach z tą glebą są wielogatunkowe lasy grądowe, jednak obecnie\n   w Polsce w większości są one zajęte przez pola uprawne.",
+      "exercise_text": "Do każdego opisu przyporządkuj odpowiednią nazwę gleby, stosowaną aktualnie w Polsce. Odpowiedzi\nwybierz spośród poniższych.\nbielica, czarnoziem, mada, płowa, rdzawa, rędzina, szaroziem\nA. Nazwa gleby: ______\n   Najczęściej to gleba gliniasta o dużej retencji wodnej, zasobna w wapń. Jej wartość bonitacyjna jest bardzo\n   zróżnicowana (klasy od I do V), co zależy m.in. od głębokości profilu glebowego oraz od ilości odłamków skał\n   utrudniających uprawę mechaniczną. W Polsce występuje głównie w południowej części kraju, w tym w górach\n   (m.in. w Tatrach Zachodnich). Na północy (Pomorze Zachodnie, Warmia) występuje jedynie specyficzny rodzaj\n   tej gleby, wytworzony z osuszonych osadów jeziornych.\nB. Nazwa gleby: ______\n   Gleba ta tworzy się zazwyczaj z luźnych i dość zasobnych w minerały glinokrzemianowe utworów piaszczystych\n   różnego pochodzenia. Typowa gleba obszarów polodowcowych umiarkowanej strefy klimatycznej. Jej cechą\n   charakterystyczną jest obecność poziomu wzbogacania w związki żelaza i glinu, zalegającego bezpośrednio pod\n   poziomem próchnicznym. Dla celów rolniczych wykazują niską przydatność ze względu na słabe zdolności\n   retencjonowania wody, względnie ubogi skład chemiczny, kwaśny odczyn i małe zasoby próchnicy.\nC. Nazwa gleby: ______\n   Gleba o dużym znaczeniu rolniczym już od neolitu. Ma pyłowe lub pyłowo-gliniaste uziarnienie, obojętny lub\n   lekko zasadowy odczyn oraz duże zdolności sorpcyjne. Poziom próchniczny może mieć grubość kilkadziesiąt\n   centymetrów. Charakterystyczna dla tej gleby struktura gruzełkowata zapewnia dobrą przewiewność. W Polsce\n   występuje na niewielkich, izolowanych obszarach (m.in. w okolicy Głubczyc), jest glebą reliktową.\nD. Nazwa gleby: ______\n   Najbardziej rozpowszechniona gleba w Polsce. Na obszarach polodowcowych zajmuje rozległe tereny wysoczyzn\n   morenowych, dominuje również na płaskowyżach lessowych oraz pogórzach. Cechuje się występowaniem\n   w środkowej części profilu poziomu wmywania, wzbogaconego we frakcje iłowe przetransportowane z górnej\n   części profilu. Naturalną roślinnością na obszarach z tą glebą są wielogatunkowe lasy grądowe, jednak obecnie\n   w Polsce w większości są one zajęte przez pola uprawne.",
+      "part_ids": [
+        "OG_052_II_P1_Q05_A",
+        "OG_052_II_P1_Q05_B",
+        "OG_052_II_P1_Q05_C",
+        "OG_052_II_P1_Q05_D"
+      ]
+    },
+    {
+      "id": "OG_052_II_P1_Q06",
+      "edition_id": "OG_052",
+      "question_number": 6,
+      "pdf_pages": [
+        5
+      ],
+      "original_source_text_with_key": "A. Na wykresach przedstawiono udział zlewisk poszczególnych mórz w powierzchni czterech państw.\n   Poniżej wykresów wpisz nazwy odpowiednich państw. Odpowiedzi wybierz spośród poniższych.\n   Austria, Białoruś, Czechy, Litwa, Polska, Słowacja, Słowenia, Węgry\n\n\n\n\n                        Austria                                             Czechy\n\n\n\n\n                        Białoruś                                            Słowacja\n\n\nB. Uzupełnij poniższy tekst, wpisując poprawną odpowiedź i podkreślając jedną spośród czterech propozycji\n   podanych w nawiasie.\n   W południowo-zachodniej części Masywu Śnieżnika znajduje się wyjątkowy szczyt. Stanowi on trójstyk\n   na Europejskim Dziale Wodnym, gdzie zbiegają się zlewiska mórz: Bałtyckiego, Czarnego i Północnego.\n   Po zachodniej stronie szczytu swoje źródła ma lewobrzeżny dopływ Odry – ......... Nysa Kłodzka .........\n   (wpisz nazwę rzeki). Południowe stoki odwadniane są natomiast przez Liptowski Potok, który następnie\n   wpada do Cichej Orlicy (zlewisko Morza Północnego). Po wschodniej stronie szczytu wody spływają\n   z kolei do (Drawy / Morawy / Orawy / Sawy), która znajduje się w zlewisku Morza Czarnego.\n\nC. Szczyt, którego opis zamieszczono powyżej to (wstaw znak „X” w odpowiedni kwadrat):\n   ☐ Szrenica       ☒ Trójmorski Wierch        ☐ Wielki Szyszak        ☐ Wysoki Dział",
+      "exercise_text": "A. Na wykresach przedstawiono udział zlewisk poszczególnych mórz w powierzchni czterech państw.\n   Poniżej wykresów wpisz nazwy odpowiednich państw. Odpowiedzi wybierz spośród poniższych.\n   Austria, Białoruś, Czechy, Litwa, Polska, Słowacja, Słowenia, Węgry\n\nB. Uzupełnij poniższy tekst, wpisując poprawną odpowiedź i podkreślając jedną spośród czterech propozycji\n   podanych w nawiasie.\n   W południowo-zachodniej części Masywu Śnieżnika znajduje się wyjątkowy szczyt. Stanowi on trójstyk\n   na Europejskim Dziale Wodnym, gdzie zbiegają się zlewiska mórz: Bałtyckiego, Czarnego i Północnego.\n   Po zachodniej stronie szczytu swoje źródła ma lewobrzeżny dopływ Odry – ......... ________ .........\n   (wpisz nazwę rzeki). Południowe stoki odwadniane są natomiast przez Liptowski Potok, który następnie\n   wpada do Cichej Orlicy (zlewisko Morza Północnego). Po wschodniej stronie szczytu wody spływają\n   z kolei do (Drawy / Morawy / Orawy / Sawy), która znajduje się w zlewisku Morza Czarnego.\n\nC. Szczyt, którego opis zamieszczono powyżej to (wstaw znak „X” w odpowiedni kwadrat):\n   ☐ Szrenica       ☐ Trójmorski Wierch        ☐ Wielki Szyszak        ☐ Wysoki Dział",
+      "part_ids": [
+        "OG_052_II_P1_Q06_A1",
+        "OG_052_II_P1_Q06_A2",
+        "OG_052_II_P1_Q06_A3",
+        "OG_052_II_P1_Q06_A4",
+        "OG_052_II_P1_Q06_B1",
+        "OG_052_II_P1_Q06_B2",
+        "OG_052_II_P1_Q06_C"
+      ]
+    },
+    {
+      "id": "OG_052_II_P1_Q07",
+      "edition_id": "OG_052",
+      "question_number": 7,
+      "pdf_pages": [
+        6
+      ],
+      "original_source_text_with_key": "Młody Geograf na jedną ze swoich wycieczek zabrał barometr. Uzyskane w ten sposób dane o ciśnieniu\natmosferycznym panującym w miejscu pobytu Młodego Geografa przedstawiono na wykresie. Wykonaj\nniżej zamieszczone polecenia. Przyjmij, że:\n• w dniu wycieczki ciśnienie atmosferyczne zredukowane do poziomu morza w całej Polsce było takie\n   samo (1000 hPa) i nie ulegało żadnym zmianom;\n• przedstawione na wykresie zmiany ciśnienia atmosferycznego były spowodowane wyłącznie zmianami\n   położenia barometru nad poziomem morza;\n• zmiana wysokości odpowiadająca zmianie ciśnienia atmosferycznego o 1 hPa (tzw. stopień baryczny)\n   w dniu wycieczki była stała i wynosiła 8 m/hPa.\n\n\n\n                                                  e              f\n                     a\n                                 b\n\n\n\n                                      c            d                     g               h\n\n\n\n\nA. W poniższej tabeli podano opis trzech wybranych etapów wycieczki. Przeanalizuj wykres i wskaż\n   litery (a-h), którymi na wykresie oznaczono te etapy. Do każdego wiersza tabeli wstaw jeden znak „X”.\n\n    Etap wycieczki                                           a       b       c   d   e    f    g     h\n    Wejście na szczyt lokalnego wzniesienia                                                    X\n    Oglądanie filmu przyrodniczego w lokalnym kinie                  X\n    Wjazd windą na piąte piętro w budynku mieszkalnym                        X\n\n\n\nB. Oblicz różnicę wysokości między najwyżej i najniżej położonym punktem na trasie wycieczki.\n   Odpowiedź: Różnica wysokości wyniosła ...... 40 ...... metrów.\n   972 – 967 = 5 hPa\n   1 hPa to 8 metrów, więc 5 hPa to 40 metrów.\n\n\nC. Oszacuj, na jakiej wysokości n.p.m. przebywał tego dnia Młody Geograf. Na podstawie szacunku wskaż,\n   w którym spośród podanych niżej miast wybrał się na wycieczkę. Wstaw znak „X” w odpowiedni kwadrat.\n   ☐ Grudziądz (~20 m n.p.m.) ☒ Oświęcim (~240 m n.p.m.) ☐ Płock (~100 m n.p.m.) ☐ Puławy (~130 m n.p.m.)\n   1000 – 970 = 30 hPa\n   1 hPa to 8 metrów, więc 30 hPa to 240 metrów.",
+      "exercise_text": "Młody Geograf na jedną ze swoich wycieczek zabrał barometr. Uzyskane w ten sposób dane o ciśnieniu\natmosferycznym panującym w miejscu pobytu Młodego Geografa przedstawiono na wykresie. Wykonaj\nniżej zamieszczone polecenia. Przyjmij, że:\n• w dniu wycieczki ciśnienie atmosferyczne zredukowane do poziomu morza w całej Polsce było takie\n   samo (1000 hPa) i nie ulegało żadnym zmianom;\n• przedstawione na wykresie zmiany ciśnienia atmosferycznego były spowodowane wyłącznie zmianami\n   położenia barometru nad poziomem morza;\n• zmiana wysokości odpowiadająca zmianie ciśnienia atmosferycznego o 1 hPa (tzw. stopień baryczny)\n   w dniu wycieczki była stała i wynosiła 8 m/hPa.\n\n\n\n                                                  e              f\n                     a\n                                 b\n\n\n\n                                      c            d                     g               h\n\n\n\n\nA. W poniższej tabeli podano opis trzech wybranych etapów wycieczki. Przeanalizuj wykres i wskaż\n   litery (a-h), którymi na wykresie oznaczono te etapy. Do każdego wiersza tabeli wstaw jeden znak „X”.\n\n    Etap wycieczki                                           a       b       c   d   e    f    g     h\n    Wejście na szczyt lokalnego wzniesienia\n    Oglądanie filmu przyrodniczego w lokalnym kinie\n    Wjazd windą na piąte piętro w budynku mieszkalnym\n\n\n\nB. Oblicz różnicę wysokości między najwyżej i najniżej położonym punktem na trasie wycieczki.\n   Odpowiedź: Różnica wysokości wyniosła ________ metrów.\n\n\n\n\nC. Oszacuj, na jakiej wysokości n.p.m. przebywał tego dnia Młody Geograf. Na podstawie szacunku wskaż,\n   w którym spośród podanych niżej miast wybrał się na wycieczkę. Wstaw znak „X” w odpowiedni kwadrat.\n   ☐ Grudziądz (~20 m n.p.m.) ☐ Oświęcim (~240 m n.p.m.) ☐ Płock (~100 m n.p.m.) ☐ Puławy (~130 m n.p.m.)\n\n",
+      "part_ids": [
+        "OG_052_II_P1_Q07_A",
+        "OG_052_II_P1_Q07_B",
+        "OG_052_II_P1_Q07_C"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "OG_052_II_P1_Q01_1",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 1,
+      "subpart_id": "1",
+      "pdf_page": 1,
+      "prompt": "Uzupełnij lukę nr 1 w oryginalnym poleceniu zadania 1.",
+      "data": {
+        "options": [
+          "andezytów",
+          "bazaltów",
+          "granitów",
+          "wapieni"
+        ]
+      },
+      "answer": "bazaltów",
+      "solution_steps": [
+        "Topienie płaszcza daje magmę bazaltową; odrzuć skały osadowe i głębinowe."
+      ],
+      "geographic_explanation": "Topienie płaszcza daje magmę bazaltową; odrzuć skały osadowe i głębinowe.",
+      "topic_ids": [
+        "geo.tectonics.hotspots"
+      ],
+      "required_skills": [
+        "Interpretacja kierunku ruchu płyty",
+        "Datowanie względne łańcucha"
+      ],
+      "type": "wybór z czterech",
+      "difficulty": 2,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/OG_052_II_P1_1ABC.png",
+          "pdf_page": 1,
+          "description": "Mapa grzbietów, atol i gujot wraz ze skalami",
+          "bbox_pt": [
+            105,
+            273,
+            500,
+            482
+          ]
+        }
+      ],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q01"
+    },
+    {
+      "id": "OG_052_II_P1_Q01_2",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 1,
+      "subpart_id": "2",
+      "pdf_page": 1,
+      "prompt": "Uzupełnij lukę nr 2 w oryginalnym poleceniu zadania 1.",
+      "data": {
+        "options": [
+          "permu",
+          "triasu",
+          "kredy",
+          "neogenu"
+        ]
+      },
+      "answer": "kredy",
+      "solution_steps": [
+        "80 mln lat mieści się w kredzie (ok. 145–66 mln lat)."
+      ],
+      "geographic_explanation": "80 mln lat mieści się w kredzie (ok. 145–66 mln lat).",
+      "topic_ids": [
+        "geo.tectonics.hotspots"
+      ],
+      "required_skills": [
+        "Interpretacja kierunku ruchu płyty",
+        "Datowanie względne łańcucha"
+      ],
+      "type": "wybór z czterech",
+      "difficulty": 2,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/OG_052_II_P1_1ABC.png",
+          "pdf_page": 1,
+          "description": "Mapa grzbietów, atol i gujot wraz ze skalami",
+          "bbox_pt": [
+            105,
+            273,
+            500,
+            482
+          ]
+        }
+      ],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q01"
+    },
+    {
+      "id": "OG_052_II_P1_Q01_3",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 1,
+      "subpart_id": "3",
+      "pdf_page": 1,
+      "prompt": "Uzupełnij lukę nr 3 w oryginalnym poleceniu zadania 1.",
+      "data": {
+        "options": [
+          "w każdej części grzbietu",
+          "w NW części grzbietu",
+          "w SE części grzbietu",
+          "w środkowej części grzbietu"
+        ]
+      },
+      "answer": "w NW części grzbietu",
+      "solution_steps": [
+        "Płyta przenosi starsze wulkany na NW, z dala od aktywnej plamy."
+      ],
+      "geographic_explanation": "Płyta przenosi starsze wulkany na NW, z dala od aktywnej plamy.",
+      "topic_ids": [
+        "geo.tectonics.hotspots"
+      ],
+      "required_skills": [
+        "Interpretacja kierunku ruchu płyty",
+        "Datowanie względne łańcucha"
+      ],
+      "type": "wybór z czterech",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/OG_052_II_P1_1ABC.png",
+          "pdf_page": 1,
+          "description": "Mapa grzbietów, atol i gujot wraz ze skalami",
+          "bbox_pt": [
+            105,
+            273,
+            500,
+            482
+          ]
+        }
+      ],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q01"
+    },
+    {
+      "id": "OG_052_II_P1_Q01_4",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 1,
+      "subpart_id": "4",
+      "pdf_page": 1,
+      "prompt": "Uzupełnij lukę nr 4 w oryginalnym poleceniu zadania 1.",
+      "data": {
+        "options": [
+          "mają około 1,5 tys. lat",
+          "mają około 1,5 mln lat",
+          "mają około 15 mln lat",
+          "są współczesne"
+        ]
+      },
+      "answer": "są współczesne",
+      "solution_steps": [
+        "Na SE nadal zachodzi wulkanizm, więc powstają nowe skały."
+      ],
+      "geographic_explanation": "Na SE nadal zachodzi wulkanizm, więc powstają nowe skały.",
+      "topic_ids": [
+        "geo.tectonics.hotspots"
+      ],
+      "required_skills": [
+        "Interpretacja kierunku ruchu płyty",
+        "Datowanie względne łańcucha"
+      ],
+      "type": "wybór z czterech",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/OG_052_II_P1_1ABC.png",
+          "pdf_page": 1,
+          "description": "Mapa grzbietów, atol i gujot wraz ze skalami",
+          "bbox_pt": [
+            105,
+            273,
+            500,
+            482
+          ]
+        }
+      ],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q01"
+    },
+    {
+      "id": "OG_052_II_P1_Q01_5",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 1,
+      "subpart_id": "5",
+      "pdf_page": 1,
+      "prompt": "Uzupełnij lukę nr 5 w oryginalnym poleceniu zadania 1.",
+      "data": {
+        "options": [
+          "kierunek migracji pióropusza płaszcza",
+          "kierunek naprężeń w strefie subdukcji",
+          "kierunek ruchu płyty pacyficznej",
+          "przebieg prądu oceanicznego"
+        ]
+      },
+      "answer": "kierunek ruchu płyty pacyficznej",
+      "solution_steps": [
+        "Łańcuch i gradient wieku wskazują ruch płyty nad plamą."
+      ],
+      "geographic_explanation": "Łańcuch i gradient wieku wskazują ruch płyty nad plamą.",
+      "topic_ids": [
+        "geo.tectonics.hotspots"
+      ],
+      "required_skills": [
+        "Interpretacja kierunku ruchu płyty",
+        "Datowanie względne łańcucha"
+      ],
+      "type": "wybór z czterech",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/OG_052_II_P1_1ABC.png",
+          "pdf_page": 1,
+          "description": "Mapa grzbietów, atol i gujot wraz ze skalami",
+          "bbox_pt": [
+            105,
+            273,
+            500,
+            482
+          ]
+        }
+      ],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q01"
+    },
+    {
+      "id": "OG_052_II_P1_Q01_6",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 1,
+      "subpart_id": "6",
+      "pdf_page": 1,
+      "prompt": "Uzupełnij lukę nr 6 w oryginalnym poleceniu zadania 1.",
+      "data": {
+        "options": [
+          "dajką pierścieniową",
+          "krawędzią kaldery wulkanu",
+          "rafą koralową rosnącą wokół góry wulkanicznej",
+          "wystąpieniem skał odpornych na erozję"
+        ]
+      },
+      "answer": "rafą koralową rosnącą wokół góry wulkanicznej",
+      "solution_steps": [
+        "Pierścień rafy otacza lagunę po osiadaniu wyspy wulkanicznej."
+      ],
+      "geographic_explanation": "Pierścień rafy otacza lagunę po osiadaniu wyspy wulkanicznej.",
+      "topic_ids": [
+        "geo.geomorph.ocean"
+      ],
+      "required_skills": [
+        "Rozpoznawanie form na obrazie i modelu"
+      ],
+      "type": "wybór z czterech",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/OG_052_II_P1_1ABC.png",
+          "pdf_page": 1,
+          "description": "Mapa grzbietów, atol i gujot wraz ze skalami",
+          "bbox_pt": [
+            105,
+            273,
+            500,
+            482
+          ]
+        }
+      ],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q01"
+    },
+    {
+      "id": "OG_052_II_P1_Q01_7",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 1,
+      "subpart_id": "7",
+      "pdf_page": 1,
+      "prompt": "Uzupełnij lukę nr 7 w oryginalnym poleceniu zadania 1.",
+      "data": {
+        "options": [
+          "antykliną",
+          "kopalną rafą koralową",
+          "zatopioną górą wulkaniczną",
+          "zrębem tektonicznym"
+        ]
+      },
+      "answer": "zatopioną górą wulkaniczną",
+      "solution_steps": [
+        "Spłaszczony wierzchołek zatopionej góry wskazuje gujot."
+      ],
+      "geographic_explanation": "Spłaszczony wierzchołek zatopionej góry wskazuje gujot.",
+      "topic_ids": [
+        "geo.geomorph.ocean"
+      ],
+      "required_skills": [
+        "Rozpoznawanie form na obrazie i modelu"
+      ],
+      "type": "wybór z czterech",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/OG_052_II_P1_1ABC.png",
+          "pdf_page": 1,
+          "description": "Mapa grzbietów, atol i gujot wraz ze skalami",
+          "bbox_pt": [
+            105,
+            273,
+            500,
+            482
+          ]
+        }
+      ],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q01"
+    },
+    {
+      "id": "OG_052_II_P1_Q01_8",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 1,
+      "subpart_id": "8",
+      "pdf_page": 1,
+      "prompt": "Uzupełnij lukę nr 8 w oryginalnym poleceniu zadania 1.",
+      "data": {
+        "options": [
+          "Kilauea",
+          "Mauna Kea",
+          "Moloka’i",
+          "O’ahu"
+        ]
+      },
+      "answer": "Kilauea",
+      "solution_steps": [
+        "Kilauea jest aktywnym wulkanem na wyspie Hawaiʻi; pozostałe nazwy nie odpowiadają kryterium klucza."
+      ],
+      "geographic_explanation": "Kilauea jest aktywnym wulkanem na wyspie Hawaiʻi; pozostałe nazwy nie odpowiadają kryterium klucza.",
+      "topic_ids": [
+        "geo.tectonics.hotspots"
+      ],
+      "required_skills": [
+        "Interpretacja kierunku ruchu płyty",
+        "Datowanie względne łańcucha"
+      ],
+      "type": "wybór z czterech",
+      "difficulty": 2,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/OG_052_II_P1_1ABC.png",
+          "pdf_page": 1,
+          "description": "Mapa grzbietów, atol i gujot wraz ze skalami",
+          "bbox_pt": [
+            105,
+            273,
+            500,
+            482
+          ]
+        }
+      ],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q01"
+    },
+    {
+      "id": "OG_052_II_P1_Q01_9",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 1,
+      "subpart_id": "9",
+      "pdf_page": 1,
+      "prompt": "Uzupełnij lukę nr 9 w oryginalnym poleceniu zadania 1.",
+      "data": {
+        "options": [
+          "kopułowy",
+          "stożkowy",
+          "szczelinowy",
+          "tarczowy"
+        ]
+      },
+      "answer": "tarczowy",
+      "solution_steps": [
+        "Płynna lawa bazaltowa rozlewa się na duże odległości, budując łagodne stoki."
+      ],
+      "geographic_explanation": "Płynna lawa bazaltowa rozlewa się na duże odległości, budując łagodne stoki.",
+      "topic_ids": [
+        "geo.tectonics.hotspots"
+      ],
+      "required_skills": [
+        "Interpretacja kierunku ruchu płyty",
+        "Datowanie względne łańcucha"
+      ],
+      "type": "wybór z czterech",
+      "difficulty": 2,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/OG_052_II_P1_1ABC.png",
+          "pdf_page": 1,
+          "description": "Mapa grzbietów, atol i gujot wraz ze skalami",
+          "bbox_pt": [
+            105,
+            273,
+            500,
+            482
+          ]
+        }
+      ],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q01"
+    },
+    {
+      "id": "OG_052_II_P1_Q01_10",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 1,
+      "subpart_id": "10",
+      "pdf_page": 1,
+      "prompt": "Uzupełnij lukę nr 10 w oryginalnym poleceniu zadania 1.",
+      "data": {
+        "options": [
+          "obniżanie się podłoża",
+          "podnoszenie się poziomu wody w oceanie",
+          "wielkość kompakcji osadów morskich",
+          "zróżnicowanie tempa erozji"
+        ]
+      },
+      "answer": "obniżanie się podłoża",
+      "solution_steps": [
+        "Starzenie i osiadanie podłoża sprzyjają zatapianiu wysp; rafa może okresowo nadążać za osiadaniem."
+      ],
+      "geographic_explanation": "Starzenie i osiadanie podłoża sprzyjają zatapianiu wysp; rafa może okresowo nadążać za osiadaniem.",
+      "topic_ids": [
+        "geo.geomorph.ocean"
+      ],
+      "required_skills": [
+        "Rozpoznawanie form na obrazie i modelu"
+      ],
+      "type": "wybór z czterech",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/OG_052_II_P1_1ABC.png",
+          "pdf_page": 1,
+          "description": "Mapa grzbietów, atol i gujot wraz ze skalami",
+          "bbox_pt": [
+            105,
+            273,
+            500,
+            482
+          ]
+        }
+      ],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q01"
+    },
+    {
+      "id": "OG_052_II_P1_Q02_1",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 2,
+      "subpart_id": "1",
+      "pdf_page": 2,
+      "prompt": "Uzupełnij kolumny 3–5 dla Babia Góra",
+      "data": {
+        "name": "Babia Góra",
+        "region": "Beskidy",
+        "prefilled_rock": null
+      },
+      "answer": {
+        "rock": "piaskowce i łupki",
+        "age": "K",
+        "genesis": "G"
+      },
+      "solution_steps": [
+        "Flisz: prądy zawiesinowe osadzały piasek i muł w basenie morskim; klucz przypisuje skały kenozoikowi."
+      ],
+      "geographic_explanation": "Flisz: prądy zawiesinowe osadzały piasek i muł w basenie morskim; klucz przypisuje skały kenozoikowi.",
+      "topic_ids": [
+        "geo.petrology.rocks",
+        "geo.regional.poland_mountains"
+      ],
+      "required_skills": [
+        "Łączenie skały z procesem i erą",
+        "Powiązanie regionu z litologią i historią"
+      ],
+      "type": "tabela dopasowań",
+      "difficulty": 4,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q02"
+    },
+    {
+      "id": "OG_052_II_P1_Q02_2",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 2,
+      "subpart_id": "2",
+      "pdf_page": 2,
+      "prompt": "Uzupełnij kolumny 3–5 dla Góra Świętej Anny",
+      "data": {
+        "name": "Góra Świętej Anny",
+        "region": "Wyżyna Śląska",
+        "prefilled_rock": "nefelinity"
+      },
+      "answer": {
+        "rock": "nefelinity",
+        "age": "K",
+        "genesis": "A"
+      },
+      "solution_steps": [
+        "Nefelinit podano w tabeli; kenozoiczny wulkanizm utworzył komin przebijający starsze wapienie."
+      ],
+      "geographic_explanation": "Nefelinit podano w tabeli; kenozoiczny wulkanizm utworzył komin przebijający starsze wapienie.",
+      "topic_ids": [
+        "geo.petrology.rocks",
+        "geo.regional.poland_mountains"
+      ],
+      "required_skills": [
+        "Łączenie skały z procesem i erą",
+        "Powiązanie regionu z litologią i historią"
+      ],
+      "type": "tabela dopasowań",
+      "difficulty": 4,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q02"
+    },
+    {
+      "id": "OG_052_II_P1_Q02_3",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 2,
+      "subpart_id": "3",
+      "pdf_page": 2,
+      "prompt": "Uzupełnij kolumny 3–5 dla Łysica",
+      "data": {
+        "name": "Łysica",
+        "region": "Góry Świętokrzyskie",
+        "prefilled_rock": null
+      },
+      "answer": {
+        "rock": "piaskowce kwarcytowe",
+        "age": "P",
+        "genesis": "F"
+      },
+      "solution_steps": [
+        "Paleozoiczne osady piaszczyste płytkiego morza uległy diagenezie; odporne skały budują grzbiet."
+      ],
+      "geographic_explanation": "Paleozoiczne osady piaszczyste płytkiego morza uległy diagenezie; odporne skały budują grzbiet.",
+      "topic_ids": [
+        "geo.petrology.rocks",
+        "geo.regional.poland_mountains"
+      ],
+      "required_skills": [
+        "Łączenie skały z procesem i erą",
+        "Powiązanie regionu z litologią i historią"
+      ],
+      "type": "tabela dopasowań",
+      "difficulty": 4,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q02"
+    },
+    {
+      "id": "OG_052_II_P1_Q02_4",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 2,
+      "subpart_id": "4",
+      "pdf_page": 2,
+      "prompt": "Uzupełnij kolumny 3–5 dla Śnieżka",
+      "data": {
+        "name": "Śnieżka",
+        "region": "Sudety",
+        "prefilled_rock": null
+      },
+      "answer": {
+        "rock": "hornfelsy",
+        "age": "P",
+        "genesis": "B"
+      },
+      "solution_steps": [
+        "Intruzja granitu ogrzała łupki łyszczykowe, powodując metamorfizm kontaktowy w paleozoiku."
+      ],
+      "geographic_explanation": "Intruzja granitu ogrzała łupki łyszczykowe, powodując metamorfizm kontaktowy w paleozoiku.",
+      "topic_ids": [
+        "geo.petrology.rocks",
+        "geo.regional.poland_mountains"
+      ],
+      "required_skills": [
+        "Łączenie skały z procesem i erą",
+        "Powiązanie regionu z litologią i historią"
+      ],
+      "type": "tabela dopasowań",
+      "difficulty": 4,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q02"
+    },
+    {
+      "id": "OG_052_II_P1_Q02_5",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 2,
+      "subpart_id": "5",
+      "pdf_page": 2,
+      "prompt": "Uzupełnij kolumny 3–5 dla Wieżyca",
+      "data": {
+        "name": "Wieżyca",
+        "region": "Pojezierze Kaszubskie",
+        "prefilled_rock": null
+      },
+      "answer": {
+        "rock": "piaski i gliny",
+        "age": "K",
+        "genesis": "D"
+      },
+      "solution_steps": [
+        "Czwartorzędowe osady lądolodu budują wzniesienie morenowe; czwartorzęd należy do kenozoiku."
+      ],
+      "geographic_explanation": "Czwartorzędowe osady lądolodu budują wzniesienie morenowe; czwartorzęd należy do kenozoiku.",
+      "topic_ids": [
+        "geo.petrology.rocks",
+        "geo.regional.poland_mountains",
+        "geo.geomorph.glacial"
+      ],
+      "required_skills": [
+        "Łączenie skały z procesem i erą",
+        "Powiązanie regionu z litologią i historią",
+        "Czytanie profilu i legendy",
+        "Rozpoznawanie genezy osadu",
+        "Wnioskowanie o zasięgu lądolodu"
+      ],
+      "type": "tabela dopasowań",
+      "difficulty": 4,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q02"
+    },
+    {
+      "id": "OG_052_II_P1_Q03_1",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 3,
+      "subpart_id": "1",
+      "pdf_page": 2,
+      "prompt": "Uzupełnij lukę nr 1 w zadaniu 3.",
+      "data": {
+        "options": [
+          "2200-2300",
+          "2400-2500",
+          "2600-2700",
+          "2800-2900"
+        ]
+      },
+      "answer": "2600-2700",
+      "solution_steps": [
+        "Gerlach osiąga 2655 m n.p.m.; chodzi o całe Tatry, nie tylko polską część."
+      ],
+      "geographic_explanation": "Gerlach osiąga 2655 m n.p.m.; chodzi o całe Tatry, nie tylko polską część.",
+      "topic_ids": [
+        "geo.regional.poland_mountains"
+      ],
+      "required_skills": [
+        "Powiązanie regionu z litologią i historią"
+      ],
+      "type": "wybór z czterech",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q03"
+    },
+    {
+      "id": "OG_052_II_P1_Q03_2",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 3,
+      "subpart_id": "2",
+      "pdf_page": 2,
+      "prompt": "Uzupełnij lukę nr 2 w zadaniu 3.",
+      "data": {
+        "options": [
+          "dolomitów",
+          "gnejsów",
+          "granitoidów",
+          "kwarcytów"
+        ]
+      },
+      "answer": "granitoidów",
+      "solution_steps": [
+        "Trzon Tatr Wysokich tworzą granitoidy krystalizujące w głębi skorupy."
+      ],
+      "geographic_explanation": "Trzon Tatr Wysokich tworzą granitoidy krystalizujące w głębi skorupy.",
+      "topic_ids": [
+        "geo.regional.poland_mountains"
+      ],
+      "required_skills": [
+        "Powiązanie regionu z litologią i historią"
+      ],
+      "type": "wybór z czterech",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q03"
+    },
+    {
+      "id": "OG_052_II_P1_Q03_3",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 3,
+      "subpart_id": "3",
+      "pdf_page": 2,
+      "prompt": "Uzupełnij lukę nr 3 w zadaniu 3.",
+      "data": {
+        "options": [
+          "karbonie",
+          "triasie",
+          "jurze",
+          "neogenie"
+        ]
+      },
+      "answer": "karbonie",
+      "solution_steps": [
+        "Intruzje granitoidowe wiążą się z paleozoiczną historią waryscyjską, głównie karbonem."
+      ],
+      "geographic_explanation": "Intruzje granitoidowe wiążą się z paleozoiczną historią waryscyjską, głównie karbonem.",
+      "topic_ids": [
+        "geo.regional.poland_mountains"
+      ],
+      "required_skills": [
+        "Powiązanie regionu z litologią i historią"
+      ],
+      "type": "wybór z czterech",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q03"
+    },
+    {
+      "id": "OG_052_II_P1_Q03_4",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 3,
+      "subpart_id": "4",
+      "pdf_page": 2,
+      "prompt": "Uzupełnij lukę nr 4 w zadaniu 3.",
+      "data": {
+        "options": [
+          "najbardziej odporne na wietrzenie",
+          "najstarsze",
+          "nasunięte na sąsiednie kompleksy skalne",
+          "niesfałdowane"
+        ]
+      },
+      "answer": "najbardziej odporne na wietrzenie",
+      "solution_steps": [
+        "Odporność skał na niszczenie sprzyja zachowaniu wysokich partii; nie jest jedynym czynnikiem wysokości."
+      ],
+      "geographic_explanation": "Odporność skał na niszczenie sprzyja zachowaniu wysokich partii; nie jest jedynym czynnikiem wysokości.",
+      "topic_ids": [
+        "geo.regional.poland_mountains"
+      ],
+      "required_skills": [
+        "Powiązanie regionu z litologią i historią"
+      ],
+      "type": "wybór z czterech",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q03"
+    },
+    {
+      "id": "OG_052_II_P1_Q03_5",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 3,
+      "subpart_id": "5",
+      "pdf_page": 2,
+      "prompt": "Uzupełnij lukę nr 5 w zadaniu 3.",
+      "data": {
+        "options": [
+          "nadal istniało głębokie morze",
+          "nastąpiła intruzja granitu karkonoskiego",
+          "rozpoczęły się fałdowania",
+          "również zachodziły procesy wypiętrzające"
+        ]
+      },
+      "answer": "również zachodziły procesy wypiętrzające",
+      "solution_steps": [
+        "Kenozoiczne ruchy tektoniczne odmładzały również Sudety; intruzja granitu karkonoskiego jest starsza."
+      ],
+      "geographic_explanation": "Kenozoiczne ruchy tektoniczne odmładzały również Sudety; intruzja granitu karkonoskiego jest starsza.",
+      "topic_ids": [
+        "geo.regional.poland_mountains"
+      ],
+      "required_skills": [
+        "Powiązanie regionu z litologią i historią"
+      ],
+      "type": "wybór z czterech",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q03"
+    },
+    {
+      "id": "OG_052_II_P1_Q03_6",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 3,
+      "subpart_id": "6",
+      "pdf_page": 2,
+      "prompt": "Uzupełnij lukę nr 6 w zadaniu 3.",
+      "data": {
+        "options": [
+          "w pełni ukształtowały\nich współczesną rzeźbę",
+          "w istotny sposób przemodelowały wcześniejszą rzeźbę",
+          "miały decydujący wpływ, ale\nwyłącznie na krasowienie",
+          "nie miały jednak większego znaczenia"
+        ]
+      },
+      "answer": "w istotny sposób przemodelowały wcześniejszą rzeźbę",
+      "solution_steps": [
+        "Lodowce pogłębiły doliny i wykształciły kotły, modyfikując istniejące góry."
+      ],
+      "geographic_explanation": "Lodowce pogłębiły doliny i wykształciły kotły, modyfikując istniejące góry.",
+      "topic_ids": [
+        "geo.geomorph.glacial"
+      ],
+      "required_skills": [
+        "Czytanie profilu i legendy",
+        "Rozpoznawanie genezy osadu",
+        "Wnioskowanie o zasięgu lądolodu"
+      ],
+      "type": "wybór z czterech",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q03"
+    },
+    {
+      "id": "OG_052_II_P1_Q03_7",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 3,
+      "subpart_id": "7",
+      "pdf_page": 2,
+      "prompt": "Uzupełnij lukę nr 7 w zadaniu 3.",
+      "data": {
+        "options": [
+          "główną i bezpośrednią przyczyną erozji",
+          "główną i bezpośrednią\nprzyczyną erozji i akumulacji",
+          "przyczyną pośrednią poprzez oddziaływanie na formacje roślinne i przemieszczanie\nśniegu",
+          "całkowicie bez znaczenia"
+        ]
+      },
+      "answer": "przyczyną pośrednią poprzez oddziaływanie na formacje roślinne i przemieszczanie śniegu",
+      "solution_steps": [
+        "Wiatr przenosi śnieg, zmienia pokrywę roślinną i warunki procesów stokowych."
+      ],
+      "geographic_explanation": "Wiatr przenosi śnieg, zmienia pokrywę roślinną i warunki procesów stokowych.",
+      "topic_ids": [
+        "geo.atmosphere.foehn"
+      ],
+      "required_skills": [
+        "Rozpoznanie kierunku i cech fenu"
+      ],
+      "type": "wybór z czterech",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q03"
+    },
+    {
+      "id": "OG_052_II_P1_Q03_8",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 3,
+      "subpart_id": "8",
+      "pdf_page": 2,
+      "prompt": "Uzupełnij lukę nr 8 w zadaniu 3.",
+      "data": {
+        "options": [
+          "z południa i jest ciepły",
+          "z południa i jest zimny",
+          "z północy i jest ciepły",
+          "z północy i jest zimny"
+        ]
+      },
+      "answer": "z południa i jest ciepły",
+      "solution_steps": [
+        "Powietrze spływa po północnych stokach Tatr i ogrzewa się adiabatycznie."
+      ],
+      "geographic_explanation": "Powietrze spływa po północnych stokach Tatr i ogrzewa się adiabatycznie.",
+      "topic_ids": [
+        "geo.atmosphere.foehn"
+      ],
+      "required_skills": [
+        "Rozpoznanie kierunku i cech fenu"
+      ],
+      "type": "wybór z czterech",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q03"
+    },
+    {
+      "id": "OG_052_II_P1_Q04_A",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 4,
+      "subpart_id": "A",
+      "pdf_page": 3,
+      "prompt": "Przypisz genezę do warstw 1–9.",
+      "data": null,
+      "answer": {
+        "wytopione z lodu": [
+          2,
+          4
+        ],
+        "wody przed czołem": [
+          3,
+          5
+        ],
+        "wiatr": [
+          6
+        ],
+        "tunele i szczeliny": [
+          7
+        ]
+      },
+      "solution_steps": [
+        "Z legendy odczytaj gliny 2 i 4 jako osad bezpośrednio glacjalny.",
+        "Piaski i żwiry 3 i 5 wiążą się z wodami roztopowymi.",
+        "Drobny piasek w formie wydmy 6 jest eoliczny; wydłużona forma 7 odpowiada ozowi."
+      ],
+      "geographic_explanation": "Z legendy odczytaj gliny 2 i 4 jako osad bezpośrednio glacjalny. Piaski i żwiry 3 i 5 wiążą się z wodami roztopowymi. Drobny piasek w formie wydmy 6 jest eoliczny; wydłużona forma 7 odpowiada ozowi.",
+      "topic_ids": [
+        "geo.geomorph.glacial"
+      ],
+      "required_skills": [
+        "Czytanie profilu i legendy",
+        "Rozpoznawanie genezy osadu",
+        "Wnioskowanie o zasięgu lądolodu"
+      ],
+      "type": "tabela wielokrotnego wyboru",
+      "difficulty": 4,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/OG_052_II_P1_4profil.png",
+          "pdf_page": 3,
+          "description": "Profil osadów i legenda",
+          "bbox_pt": [
+            65,
+            100,
+            525,
+            287
+          ]
+        }
+      ],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q04"
+    },
+    {
+      "id": "OG_052_II_P1_Q04_B",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 4,
+      "subpart_id": "B",
+      "pdf_page": 3,
+      "prompt": "Przyporządkuj warstwy do form rzeźby.",
+      "data": null,
+      "answer": {
+        "gołoborza": null,
+        "ozy": [
+          7
+        ],
+        "stożki sandrowe": [
+          3,
+          5
+        ],
+        "tarasy rzeczne": [
+          8,
+          9
+        ],
+        "wydmy": [
+          6
+        ]
+      },
+      "solution_steps": [
+        "Rozpoznaj oz po formie i osadach wodnolodowcowych.",
+        "Sandry to osady przed czołem lądolodu, tarasy leżą przy dolinie rzecznej.",
+        "Wydma ma budulec piaszczysty; rumowiska skalnego gołoborza brak."
+      ],
+      "geographic_explanation": "Rozpoznaj oz po formie i osadach wodnolodowcowych. Sandry to osady przed czołem lądolodu, tarasy leżą przy dolinie rzecznej. Wydma ma budulec piaszczysty; rumowiska skalnego gołoborza brak.",
+      "topic_ids": [
+        "geo.geomorph.glacial"
+      ],
+      "required_skills": [
+        "Czytanie profilu i legendy",
+        "Rozpoznawanie genezy osadu",
+        "Wnioskowanie o zasięgu lądolodu"
+      ],
+      "type": "tabela wielokrotnego wyboru",
+      "difficulty": 4,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/OG_052_II_P1_4profil.png",
+          "pdf_page": 3,
+          "description": "Profil osadów i legenda",
+          "bbox_pt": [
+            65,
+            100,
+            525,
+            287
+          ]
+        }
+      ],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q04"
+    },
+    {
+      "id": "OG_052_II_P1_Q04_C",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 4,
+      "subpart_id": "C",
+      "pdf_page": 4,
+      "prompt": "Wskaż dwie warstwy z największym prawdopodobieństwem występowania obiektów X.",
+      "data": null,
+      "answer": [
+        2,
+        4
+      ],
+      "solution_steps": [
+        "Zdjęcie przedstawia głazy narzutowe.",
+        "Lądolód transportuje duże okruchy i pozostawia je w glinie zwałowej 2 i 4."
+      ],
+      "geographic_explanation": "Zdjęcie przedstawia głazy narzutowe. Lądolód transportuje duże okruchy i pozostawia je w glinie zwałowej 2 i 4.",
+      "topic_ids": [
+        "geo.geomorph.glacial"
+      ],
+      "required_skills": [
+        "Czytanie profilu i legendy",
+        "Rozpoznawanie genezy osadu",
+        "Wnioskowanie o zasięgu lądolodu"
+      ],
+      "type": "otwarte",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/OG_052_II_P1_4profil.png",
+          "pdf_page": 3,
+          "description": "Profil osadów i legenda",
+          "bbox_pt": [
+            65,
+            100,
+            525,
+            287
+          ]
+        },
+        {
+          "path": "illustrations/OG_052_II_P1_4foto.png",
+          "pdf_page": 4,
+          "description": "Głazy oznaczone X",
+          "bbox_pt": [
+            130,
+            206,
+            308,
+            348
+          ]
+        }
+      ],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q04"
+    },
+    {
+      "id": "OG_052_II_P1_Q04_D",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 4,
+      "subpart_id": "D",
+      "pdf_page": 4,
+      "prompt": "Wybierz lokalizację profilu A–D przy założeniu pełnej sekwencji osadów i czterech głównych zlodowaceń.",
+      "data": null,
+      "answer": "C",
+      "solution_steps": [
+        "W profilu są dwa poziomy gliny zwałowej rozdzielone osadami wodnolodowcowymi.",
+        "Przy założeniu pełnej sekwencji wskazuje to na obszar objęty dwoma zlodowaceniami, a nie wszystkimi czterema.",
+        "C leży na południowym zachodzie Polski, zgodnie z kluczem; dokładne przypisanie do jednostek stratygraficznych wymaga mapy zasięgów."
+      ],
+      "geographic_explanation": "W profilu są dwa poziomy gliny zwałowej rozdzielone osadami wodnolodowcowymi. Przy założeniu pełnej sekwencji wskazuje to na obszar objęty dwoma zlodowaceniami, a nie wszystkimi czterema. C leży na południowym zachodzie Polski, zgodnie z kluczem; dokładne przypisanie do jednostek stratygraficznych wymaga mapy zasięgów.",
+      "topic_ids": [
+        "geo.geomorph.glacial"
+      ],
+      "required_skills": [
+        "Czytanie profilu i legendy",
+        "Rozpoznawanie genezy osadu",
+        "Wnioskowanie o zasięgu lądolodu"
+      ],
+      "type": "kartograficzne",
+      "difficulty": 5,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/OG_052_II_P1_4profil.png",
+          "pdf_page": 3,
+          "description": "Profil osadów i legenda",
+          "bbox_pt": [
+            65,
+            100,
+            525,
+            287
+          ]
+        },
+        {
+          "path": "illustrations/OG_052_II_P1_4mapa.png",
+          "pdf_page": 4,
+          "description": "Mapa Polski z lokalizacjami A–D",
+          "bbox_pt": [
+            321,
+            206,
+            479,
+            348
+          ]
+        }
+      ],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q04"
+    },
+    {
+      "id": "OG_052_II_P1_Q05_A",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 5,
+      "subpart_id": "A",
+      "pdf_page": 4,
+      "prompt": "Przyporządkuj nazwę gleby do opisu A",
+      "data": {
+        "options": [
+          "bielica",
+          "czarnoziem",
+          "mada",
+          "płowa",
+          "rdzawa",
+          "rędzina",
+          "szaroziem"
+        ]
+      },
+      "answer": "rędzina",
+      "solution_steps": [
+        "Wapń i odłamki skał węglanowych wskazują rędzinę; odmiana pojeziorna może powstać na osadach węglanowych."
+      ],
+      "geographic_explanation": "Wapń i odłamki skał węglanowych wskazują rędzinę; odmiana pojeziorna może powstać na osadach węglanowych.",
+      "topic_ids": [
+        "geo.soils.poland"
+      ],
+      "required_skills": [
+        "Diagnoza typu gleby z opisu"
+      ],
+      "type": "dopasowanie",
+      "difficulty": 4,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q05"
+    },
+    {
+      "id": "OG_052_II_P1_Q05_B",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 5,
+      "subpart_id": "B",
+      "pdf_page": 4,
+      "prompt": "Przyporządkuj nazwę gleby do opisu B",
+      "data": {
+        "options": [
+          "bielica",
+          "czarnoziem",
+          "mada",
+          "płowa",
+          "rdzawa",
+          "rędzina",
+          "szaroziem"
+        ]
+      },
+      "answer": "rdzawa",
+      "solution_steps": [
+        "Piaski i poziom wzbogacony w Fe i Al bezpośrednio pod próchnicą wskazują glebę rdzawą; odróżnij ją od bielicy z poziomem wybielonym."
+      ],
+      "geographic_explanation": "Piaski i poziom wzbogacony w Fe i Al bezpośrednio pod próchnicą wskazują glebę rdzawą; odróżnij ją od bielicy z poziomem wybielonym.",
+      "topic_ids": [
+        "geo.soils.poland"
+      ],
+      "required_skills": [
+        "Diagnoza typu gleby z opisu"
+      ],
+      "type": "dopasowanie",
+      "difficulty": 4,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q05"
+    },
+    {
+      "id": "OG_052_II_P1_Q05_C",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 5,
+      "subpart_id": "C",
+      "pdf_page": 4,
+      "prompt": "Przyporządkuj nazwę gleby do opisu C",
+      "data": {
+        "options": [
+          "bielica",
+          "czarnoziem",
+          "mada",
+          "płowa",
+          "rdzawa",
+          "rędzina",
+          "szaroziem"
+        ]
+      },
+      "answer": "czarnoziem",
+      "solution_steps": [
+        "Gruby poziom próchniczny, struktura gruzełkowata i pyłowe uziarnienie wskazują czarnoziem."
+      ],
+      "geographic_explanation": "Gruby poziom próchniczny, struktura gruzełkowata i pyłowe uziarnienie wskazują czarnoziem.",
+      "topic_ids": [
+        "geo.soils.poland"
+      ],
+      "required_skills": [
+        "Diagnoza typu gleby z opisu"
+      ],
+      "type": "dopasowanie",
+      "difficulty": 4,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q05"
+    },
+    {
+      "id": "OG_052_II_P1_Q05_D",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 5,
+      "subpart_id": "D",
+      "pdf_page": 4,
+      "prompt": "Przyporządkuj nazwę gleby do opisu D",
+      "data": {
+        "options": [
+          "bielica",
+          "czarnoziem",
+          "mada",
+          "płowa",
+          "rdzawa",
+          "rędzina",
+          "szaroziem"
+        ]
+      },
+      "answer": "płowa",
+      "solution_steps": [
+        "Przemieszczenie iłu z górnej części profilu do poziomu wmywania jest cechą gleby płowej."
+      ],
+      "geographic_explanation": "Przemieszczenie iłu z górnej części profilu do poziomu wmywania jest cechą gleby płowej.",
+      "topic_ids": [
+        "geo.soils.poland"
+      ],
+      "required_skills": [
+        "Diagnoza typu gleby z opisu"
+      ],
+      "type": "dopasowanie",
+      "difficulty": 4,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q05"
+    },
+    {
+      "id": "OG_052_II_P1_Q06_A1",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 6,
+      "subpart_id": "A1",
+      "pdf_page": 5,
+      "prompt": "Rozpoznaj państwo na wykresie nr 1 (kolejność wierszami).",
+      "data": {
+        "percentages": {
+          "Czarne": 96,
+          "Północne": 4
+        },
+        "options": [
+          "Austria",
+          "Białoruś",
+          "Czechy",
+          "Litwa",
+          "Polska",
+          "Słowacja",
+          "Słowenia",
+          "Węgry"
+        ]
+      },
+      "answer": "Austria",
+      "solution_steps": [
+        "Dominuje dorzecze Dunaju; niewielka część należy do dorzeczy Renu i Łaby."
+      ],
+      "geographic_explanation": "Dominuje dorzecze Dunaju; niewielka część należy do dorzeczy Renu i Łaby.",
+      "topic_ids": [
+        "geo.hydro.europe"
+      ],
+      "required_skills": [
+        "Łączenie rzek z morzami",
+        "Interpretacja wykresów udziałów"
+      ],
+      "type": "analiza wykresu",
+      "difficulty": 4,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/OG_052_II_P1_6wykresy.png",
+          "pdf_page": 5,
+          "description": "Cztery wykresy kołowe; podpisy klucza mogą być widoczne",
+          "bbox_pt": [
+            85,
+            118,
+            535,
+            390
+          ]
+        }
+      ],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q06"
+    },
+    {
+      "id": "OG_052_II_P1_Q06_A2",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 6,
+      "subpart_id": "A2",
+      "pdf_page": 5,
+      "prompt": "Rozpoznaj państwo na wykresie nr 2 (kolejność wierszami).",
+      "data": {
+        "percentages": {
+          "Bałtyckie": 9,
+          "Czarne": 28,
+          "Północne": 63
+        },
+        "options": [
+          "Austria",
+          "Białoruś",
+          "Czechy",
+          "Litwa",
+          "Polska",
+          "Słowacja",
+          "Słowenia",
+          "Węgry"
+        ]
+      },
+      "answer": "Czechy",
+      "solution_steps": [
+        "Łaba odwadnia większość kraju; Morawa prowadzi do Dunaju, a Odra do Bałtyku."
+      ],
+      "geographic_explanation": "Łaba odwadnia większość kraju; Morawa prowadzi do Dunaju, a Odra do Bałtyku.",
+      "topic_ids": [
+        "geo.hydro.europe"
+      ],
+      "required_skills": [
+        "Łączenie rzek z morzami",
+        "Interpretacja wykresów udziałów"
+      ],
+      "type": "analiza wykresu",
+      "difficulty": 4,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/OG_052_II_P1_6wykresy.png",
+          "pdf_page": 5,
+          "description": "Cztery wykresy kołowe; podpisy klucza mogą być widoczne",
+          "bbox_pt": [
+            85,
+            118,
+            535,
+            390
+          ]
+        }
+      ],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q06"
+    },
+    {
+      "id": "OG_052_II_P1_Q06_A3",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 6,
+      "subpart_id": "A3",
+      "pdf_page": 5,
+      "prompt": "Rozpoznaj państwo na wykresie nr 3 (kolejność wierszami).",
+      "data": {
+        "percentages": {
+          "Bałtyckie": 42,
+          "Czarne": 58
+        },
+        "options": [
+          "Austria",
+          "Białoruś",
+          "Czechy",
+          "Litwa",
+          "Polska",
+          "Słowacja",
+          "Słowenia",
+          "Węgry"
+        ]
+      },
+      "answer": "Białoruś",
+      "solution_steps": [
+        "Dniepr odwadnia znaczną część kraju do Morza Czarnego; Niemen i Dźwina do Bałtyku."
+      ],
+      "geographic_explanation": "Dniepr odwadnia znaczną część kraju do Morza Czarnego; Niemen i Dźwina do Bałtyku.",
+      "topic_ids": [
+        "geo.hydro.europe"
+      ],
+      "required_skills": [
+        "Łączenie rzek z morzami",
+        "Interpretacja wykresów udziałów"
+      ],
+      "type": "analiza wykresu",
+      "difficulty": 4,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/OG_052_II_P1_6wykresy.png",
+          "pdf_page": 5,
+          "description": "Cztery wykresy kołowe; podpisy klucza mogą być widoczne",
+          "bbox_pt": [
+            85,
+            118,
+            535,
+            390
+          ]
+        }
+      ],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q06"
+    },
+    {
+      "id": "OG_052_II_P1_Q06_A4",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 6,
+      "subpart_id": "A4",
+      "pdf_page": 5,
+      "prompt": "Rozpoznaj państwo na wykresie nr 4 (kolejność wierszami).",
+      "data": {
+        "percentages": {
+          "Bałtyckie": 4,
+          "Czarne": 96
+        },
+        "options": [
+          "Austria",
+          "Białoruś",
+          "Czechy",
+          "Litwa",
+          "Polska",
+          "Słowacja",
+          "Słowenia",
+          "Węgry"
+        ]
+      },
+      "answer": "Słowacja",
+      "solution_steps": [
+        "Większość kraju należy do dorzecza Dunaju; Poprad i Dunajec prowadzą do Wisły."
+      ],
+      "geographic_explanation": "Większość kraju należy do dorzecza Dunaju; Poprad i Dunajec prowadzą do Wisły.",
+      "topic_ids": [
+        "geo.hydro.europe"
+      ],
+      "required_skills": [
+        "Łączenie rzek z morzami",
+        "Interpretacja wykresów udziałów"
+      ],
+      "type": "analiza wykresu",
+      "difficulty": 4,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/OG_052_II_P1_6wykresy.png",
+          "pdf_page": 5,
+          "description": "Cztery wykresy kołowe; podpisy klucza mogą być widoczne",
+          "bbox_pt": [
+            85,
+            118,
+            535,
+            390
+          ]
+        }
+      ],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q06"
+    },
+    {
+      "id": "OG_052_II_P1_Q06_B1",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 6,
+      "subpart_id": "B1",
+      "pdf_page": 5,
+      "prompt": "Podaj lewobrzeżny dopływ Odry opisany w tekście.",
+      "data": {"answer_format": "exact_text"},
+      "answer": "Nysa Kłodzka",
+      "solution_steps": [
+        "Zachodni stok Trójmorskiego Wierchu odwadnia Nysa Kłodzka, następnie Odra i Bałtyk."
+      ],
+      "geographic_explanation": "Zachodni stok Trójmorskiego Wierchu odwadnia Nysa Kłodzka, następnie Odra i Bałtyk.",
+      "topic_ids": [
+        "geo.hydro.europe"
+      ],
+      "required_skills": [
+        "Łączenie rzek z morzami",
+        "Interpretacja wykresów udziałów"
+      ],
+      "type": "otwarte",
+      "difficulty": 4,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q06"
+    },
+    {
+      "id": "OG_052_II_P1_Q06_B2",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 6,
+      "subpart_id": "B2",
+      "pdf_page": 5,
+      "prompt": "Wskaż rzekę odwadniającą wschodnią stronę szczytu.",
+      "data": {
+        "options": [
+          "Drawy",
+          "Morawy",
+          "Orawy",
+          "Sawy"
+        ]
+      },
+      "answer": "Morawy",
+      "solution_steps": [
+        "Morawa uchodzi do Dunaju, który prowadzi do Morza Czarnego.",
+        "Sama przynależność do zlewiska nie wystarcza: potrzebna jest lokalizacja źródeł."
+      ],
+      "geographic_explanation": "Morawa uchodzi do Dunaju, który prowadzi do Morza Czarnego. Sama przynależność do zlewiska nie wystarcza: potrzebna jest lokalizacja źródeł.",
+      "topic_ids": [
+        "geo.hydro.europe"
+      ],
+      "required_skills": [
+        "Łączenie rzek z morzami",
+        "Interpretacja wykresów udziałów"
+      ],
+      "type": "wybór z czterech",
+      "difficulty": 4,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q06"
+    },
+    {
+      "id": "OG_052_II_P1_Q06_C",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 6,
+      "subpart_id": "C",
+      "pdf_page": 5,
+      "prompt": "Rozpoznaj opisany szczyt.",
+      "data": {
+        "options": [
+          "Szrenica",
+          "Trójmorski Wierch",
+          "Wielki Szyszak",
+          "Wysoki Dział"
+        ]
+      },
+      "answer": "Trójmorski Wierch",
+      "solution_steps": [
+        "Trzy zlewiska spotykają się w Masywie Śnieżnika na Trójmorskim Wierchu."
+      ],
+      "geographic_explanation": "Trzy zlewiska spotykają się w Masywie Śnieżnika na Trójmorskim Wierchu.",
+      "topic_ids": [
+        "geo.hydro.europe"
+      ],
+      "required_skills": [
+        "Łączenie rzek z morzami",
+        "Interpretacja wykresów udziałów"
+      ],
+      "type": "wybór z czterech",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q06"
+    },
+    {
+      "id": "OG_052_II_P1_Q07_A",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 7,
+      "subpart_id": "A",
+      "pdf_page": 6,
+      "prompt": "Dopasuj etapy wycieczki do liter a–h.",
+      "data": null,
+      "answer": {
+        "wejście na szczyt": "g",
+        "kino": "b",
+        "wjazd windą": "c"
+      },
+      "solution_steps": [
+        "Wzrost wysokości oznacza spadek ciśnienia.",
+        "Etap g to stopniowy duży spadek, b to prawie stałe ciśnienie, c to gwałtowny spadek odpowiadający windzie."
+      ],
+      "geographic_explanation": "Wzrost wysokości oznacza spadek ciśnienia. Etap g to stopniowy duży spadek, b to prawie stałe ciśnienie, c to gwałtowny spadek odpowiadający windzie.",
+      "topic_ids": [
+        "geo.atmosphere.pressure"
+      ],
+      "required_skills": [
+        "Odczyt wykresu",
+        "Obliczanie wysokości i różnicy wysokości"
+      ],
+      "type": "analiza wykresu",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/OG_052_II_P1_7wykres.png",
+          "pdf_page": 6,
+          "description": "Przebieg ciśnienia i etapy a–h",
+          "bbox_pt": [
+            100,
+            195,
+            495,
+            435
+          ]
+        }
+      ],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q07"
+    },
+    {
+      "id": "OG_052_II_P1_Q07_B",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 7,
+      "subpart_id": "B",
+      "pdf_page": 6,
+      "prompt": "Oblicz różnicę wysokości między najwyższym i najniższym punktem.",
+      "data": {
+        "pmax_hPa": 972,
+        "pmin_hPa": 967,
+        "b_m_per_hPa": 8
+      },
+      "answer": {
+        "value": 40,
+        "unit": "m"
+      },
+      "solution_steps": [
+        "Odczytaj pmax=972 hPa i pmin=967 hPa.",
+        "Δp=972−967=5 hPa.",
+        "Δh=5 hPa × 8 m/hPa=40 m."
+      ],
+      "geographic_explanation": "Odczytaj pmax=972 hPa i pmin=967 hPa. Δp=972−967=5 hPa. Δh=5 hPa × 8 m/hPa=40 m.",
+      "topic_ids": [
+        "geo.atmosphere.pressure"
+      ],
+      "required_skills": [
+        "Odczyt wykresu",
+        "Obliczanie wysokości i różnicy wysokości"
+      ],
+      "type": "obliczeniowe",
+      "difficulty": 2,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/OG_052_II_P1_7wykres.png",
+          "pdf_page": 6,
+          "description": "Przebieg ciśnienia i etapy a–h",
+          "bbox_pt": [
+            100,
+            195,
+            495,
+            435
+          ]
+        }
+      ],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q07"
+    },
+    {
+      "id": "OG_052_II_P1_Q07_C",
+      "edition_id": "OG_052",
+      "stage": 2,
+      "session": 1,
+      "question_number": 7,
+      "subpart_id": "C",
+      "pdf_page": 6,
+      "prompt": "Oszacuj wysokość n.p.m. i wskaż miasto.",
+      "data": {
+        "p0_hPa": 1000,
+        "p_hPa": 970,
+        "b_m_per_hPa": 8,
+        "options": {
+          "Grudziądz": 20,
+          "Oświęcim": 240,
+          "Płock": 100,
+          "Puławy": 130
+        }
+      },
+      "answer": {
+        "height_m": 240,
+        "city": "Oświęcim"
+      },
+      "solution_steps": [
+        "Przyjmij reprezentatywne ciśnienie około 970 hPa.",
+        "1000−970=30 hPa.",
+        "30×8=240 m n.p.m.; wybierz Oświęcim."
+      ],
+      "geographic_explanation": "Przyjmij reprezentatywne ciśnienie około 970 hPa. 1000−970=30 hPa. 30×8=240 m n.p.m.; wybierz Oświęcim.",
+      "topic_ids": [
+        "geo.atmosphere.pressure"
+      ],
+      "required_skills": [
+        "Odczyt wykresu",
+        "Obliczanie wysokości i różnicy wysokości"
+      ],
+      "type": "obliczeniowe i zamknięte",
+      "difficulty": 3,
+      "points": null,
+      "grading_criteria": null,
+      "verification_status": "verified_pdf",
+      "source": "source.pdf",
+      "illustrations": [
+        {
+          "path": "illustrations/OG_052_II_P1_7wykres.png",
+          "pdf_page": 6,
+          "description": "Przebieg ciśnienia i etapy a–h",
+          "bbox_pt": [
+            100,
+            195,
+            495,
+            435
+          ]
+        }
+      ],
+      "explanation_provenance": "autorskie wyjaśnienie na podstawie klucza i wiedzy geograficznej; bez niezależnej weryfikacji zewnętrznej",
+      "parent_id": "OG_052_II_P1_Q07"
+    }
+  ],
+  "dataset_type": "questions"
+}

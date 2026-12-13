@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Kīlauea",
+    "lat": 19.42109747,
+    "lon": -155.28676243,
+    "source": "https://en.wikipedia.org/wiki/K%C4%ABlauea",
+    "label": "Kīlauea"
+  },
+  {
+    "name": "Mauna Loa",
+    "lat": 19.47944444,
+    "lon": -155.60277778,
+    "source": "https://en.wikipedia.org/wiki/Mauna_Loa",
+    "label": "Mauna Loa"
+  },
+  {
+    "name": "Mauna Kea",
+    "lat": 19.82055556,
+    "lon": -155.46805556,
+    "source": "https://en.wikipedia.org/wiki/Mauna_Kea",
+    "label": "Mauna Kea"
+  },
+  {
+    "name": "Hawaje",
+    "lat": 21.5,
+    "lon": -158,
+    "source": "https://en.wikipedia.org/wiki/Hawaii",
+    "label": "Hawaii"
+  },
+  {
+    "name": "Babia Góra",
+    "lat": 49.58333333,
+    "lon": 19.53333333,
+    "source": "https://en.wikipedia.org/wiki/Babia_G%C3%B3ra",
+    "label": "Babia Góra"
+  },
+  {
+    "name": "Góra Świętej Anny",
+    "lat": 50.45,
+    "lon": 18.166667,
+    "source": "https://en.wikipedia.org/wiki/G%C3%B3ra_%C5%9Awi%C4%99tej_Anny_%28hill%29",
+    "label": "Góra Świętej Anny (hill)"
+  },
+  {
+    "name": "Śnieżka",
+    "lat": 50.73611111,
+    "lon": 15.74027778,
+    "source": "https://en.wikipedia.org/wiki/Sn%C4%9B%C5%BEka",
+    "label": "Sněžka"
+  },
+  {
+    "name": "Wieżyca",
+    "lat": 54.23333333,
+    "lon": 18.13333333,
+    "source": "https://en.wikipedia.org/wiki/Wie%C5%BCyca_%28hill%29",
+    "label": "Wieżyca (hill)"
+  },
+  {
+    "name": "Grudziądz",
+    "lat": 53.4875,
+    "lon": 18.755,
+    "source": "https://en.wikipedia.org/wiki/Grudzi%C4%85dz",
+    "label": "Grudziądz"
+  },
+  {
+    "name": "Oświęcim",
+    "lat": 50.03805556,
+    "lon": 19.22138889,
+    "source": "https://en.wikipedia.org/wiki/O%C5%9Bwi%C4%99cim",
+    "label": "Oświęcim"
+  }
+]

@@ -1,0 +1,420 @@
+import { Fragment, useEffect, useRef, useState } from 'react'
+import { ArrowLeft, ArrowRight, BookOpen, Check, ChevronRight, CircleHelp, FileText, Lightbulb, MapPinned, Maximize2, X } from 'lucide-react'
+import { assetUrl, atlasTopics, isReady, layoutField, record, type Catalog, type LayoutBlock, type Pack, type Parent, type Question, type Value } from './data'
+import { answered, dateLabel, matchesResponse, mean, percent, scoreResponse, type Evidence } from './learning'
+import { practiceDraft, put, type Attempt, type Draft } from './storage'
+import { Empty, Heading, Modal } from './ui'
+
+export type Answers = Record<string, Value>
+type Art = { label: string; path: string; pack: Pack }
+export function Gallery({ items }: { items: Art[] }) {
+  const [images, setImages] = useState<{ label: string; url: string; local: boolean }[]>([])
+  const [selected, setSelected] = useState<number>()
+  const key = items.map(a => a.pack.id + ':' + a.path).join(',')
+  useEffect(() => {
+    const images = items.map(a => ({ label: a.label, url: assetUrl(a.pack, a.path), local: !a.pack.base })).filter(a => a.url)
+    setImages(images)
+    return () => images.filter(a => a.local).forEach(a => URL.revokeObjectURL(a.url))
+  }, [key])
+  if (!images.length) return null
+  return <>
+    <div className={'gallery ' + (images.length > 1 ? 'many' : '')}>
+      {images.map((image, i) => <button key={image.url} className="figure" type="button" onClick={() => setSelected(i)} aria-label={'Powiększ: ' + image.label}>
+        <img src={image.url} alt={image.label} loading="lazy" /><span><span>{image.label}</span><Maximize2 size={16} /></span>
+      </button>)}
+    </div>
+    {selected !== undefined && images[selected] && <Modal title={images[selected].label} close={() => setSelected(undefined)}><img className="zoom-image" src={images[selected].url} alt={images[selected].label} /></Modal>}
+  </>
+}
+type Verdict = 'correct' | 'incorrect' | undefined
+function mark(expected: Value | undefined, value: Value | undefined, live: boolean, selected = answered(value)): Verdict {
+  if (live && selected) return matchesResponse(expected, value) ? 'correct' : 'incorrect'
+}
+function indicator(verdict: Verdict) {
+  return { 'data-verdict': verdict, 'aria-invalid': verdict === 'incorrect' || undefined,
+    title: verdict === 'incorrect' ? 'Niepoprawna odpowiedź' : verdict === 'correct' ? 'Poprawna odpowiedź' : undefined }
+}
+function select(label: string, value: Value | undefined, options: Value[], change: (v: Value) => void, verdict?: Verdict, inline = false) {
+  return <select className={inline ? 'inline-choice' : undefined} aria-label={label} {...indicator(verdict)} value={value == null ? '' : String(value)} onChange={event => change(options.find(o => String(o) === event.target.value) ?? '')}>
+    <option value="">Wybierz odpowiedź</option>
+    {options.map(o => <option value={String(o)} key={String(o)}>{String(o).replace(/\s+/g,' ')}</option>)}
+  </select>
+}
+function AnswerInput({ label, expected, value, change, live }: {
+  label: string; expected?: Value; value?: Value; change: (value: string) => void; live: boolean
+}) {
+  return <input aria-label={label} type={typeof expected === 'number' ? 'number' : 'text'} {...indicator(mark(expected, value, live))}
+    value={String(value ?? '')} onChange={event => change(event.target.value)} />
+}
+const range = Array.from({ length: 9 }, (_, i) => i + 1)
+const labels: Record<string, string> = { rock: 'Nazwa skały', age: 'Wiek', genesis: 'Geneza', height_m: 'Wysokość n.p.m. [m]', value: 'Różnica wysokości [m]', city: 'Miasto' }
+
+function QuestionField({ q, fields, value, set, live, reviewScore }: { q: Question; fields?: Record<string, string>; value: Value | undefined; set: (v: Value) => void; live: boolean; reviewScore?: number }) {
+  const data = record(q.data)
+  const answer = record(q.answer)
+  const current = record(value)
+  const setField = (key: string, v: Value) => set({ ...current, [key]: v })
+  if (q.type === 'tabela wielokrotnego wyboru' && fields) {
+    const absence = Object.values(answer).some(v => v === null)
+    return <div className="table-scroll"><table className="answer-table check-table responsive-table"><thead><tr><th scope="col">{absence ? 'Forma rzeźby terenu' : 'Geneza'}</th>{range.map(n => <th scope="col" key={n}>{n}</th>)}{absence && <th scope="col">Nie ma na profilu</th>}</tr></thead>
+      <tbody>{Object.entries(fields).map(([field, label]) => {
+        const picked = Array.isArray(current[field]) ? current[field] as Value[] : []
+        return <tr key={field}><th scope="row">{label}</th>{range.map(n => <td key={n} data-label={n}><input type="checkbox" aria-label={label + ' — warstwa ' + n} {...indicator(mark(true, (answer[field] as Value[] | null)?.includes(n) ?? false, live, picked.includes(n)))} checked={picked.includes(n)} onChange={e => setField(field, e.target.checked ? [...picked, n] : picked.filter(v => v !== n))} /></td>)}
+          {absence && <td data-label="Nie ma na profilu"><input type="checkbox" aria-label={label + ' — nie ma na profilu'} {...indicator(mark(null, answer[field], live, current[field] === null))} checked={Object.hasOwn(current, field) && current[field] === null} onChange={e => setField(field, e.target.checked ? null : [])} /></td>}</tr>
+      })}</tbody></table></div>
+  }
+  if (Array.isArray(data.options)) {
+    if (q.type === 'ustalanie kolejności') {
+      return <div className="field-grid">{data.options.map((_, index) => <label key={index}>Pozycja {index + 1}{select('Pozycja ' + (index + 1), Array.isArray(value) ? value[index] : undefined, data.options as Value[], v => {
+        const result = Array.isArray(value) ? [...value] : []; result[index] = v; set(result)
+      }, mark(Array.isArray(q.answer) ? q.answer[index] : undefined,Array.isArray(value) ? value[index] : undefined,live))}</label>)}</div>
+    }
+    if (Array.isArray(q.answer)) return <div className="options">{data.options.map(option => {
+      const current = Array.isArray(value) ? value : []
+      const checked = current.includes(option)
+      const valid = Array.isArray(q.answer) && q.answer.some(answer => matchesResponse(answer,option))
+      const verdict = mark(true,valid,live,checked)
+      return <label key={String(option)} data-verdict={verdict}><input type="checkbox" aria-label={String(option)} checked={checked} {...indicator(verdict)}
+        onChange={e => set(e.target.checked ? [...current, option] : current.filter(v => v !== option))} />{String(option)}</label>
+    })}</div>
+    return select(q.prompt, value, data.options, set, mark(q.answer,value,live))
+  }
+  if (q.type === 'kartograficzne' && fields === undefined && q.parent_id === 'OG_052_II_P1_Q04') return select(q.prompt, value, ['A','B','C','D'], set, mark(q.answer,value,live))
+  if (q.id === 'OG_052_II_P1_Q04_C') return <div className="field-grid">{[0, 1].map(i => <label key={i}>Warstwa {i + 1}{select('Warstwa ' + (i + 1), Array.isArray(value) ? value[i] : undefined, range, v => {
+    const next = Array.isArray(value) ? [...value] : ['', '']; next[i] = v; set(next)
+  })}</label>)}</div>
+  if (Object.keys(answer).length) return <div className="field-grid">{Object.keys(answer).filter(key => key !== 'unit').map(key => {
+    const label = fields?.[key] ?? labels[key] ?? key
+    const alternatives = key === 'city' ? Object.keys(record(data.options)) : q.id === 'OG_052_II_P1_Q07_A' ? [...'abcdefgh'] : undefined
+    return <label key={key}>{label}{alternatives?.length ? select(label, current[key], alternatives, v => setField(key,v), mark(answer[key],current[key],live)) : <AnswerInput label={label} expected={answer[key]} value={current[key]} change={v => setField(key,v)} live={live} />}</label>
+  })}</div>
+  const verdict = reviewScore === undefined || !answered(value) ? undefined : mark(1, reviewScore, true)
+  return <textarea {...indicator(verdict)} value={typeof value === 'string' ? value : ''} onChange={e => set(e.target.value)} rows={3} aria-label={q.prompt} placeholder="Wpisz odpowiedź…" />
+}
+
+function RockTable({ questions, answers, change, live }: { questions: Question[]; answers: Answers; change: (id: string, value: Value) => void; live: boolean }) {
+  return <div className="table-scroll"><table className="answer-table rock-table responsive-table"><thead><tr><th>Nazwa wzniesienia</th><th>Jednostka geograficzna</th><th>Nazwa skały</th><th>Wiek</th><th>Geneza</th></tr></thead><tbody>
+    {questions.map(q => {
+      const data = record(q.data)
+      const row = record(answers[q.id])
+      return <tr key={q.id} id={q.id}><th scope="row">{String(data.name)}</th><td className="rock-region">{String(data.region)}</td>{['rock','age','genesis'].map(field => <td key={field} data-label={labels[field]}>{field === 'rock' && data.prefilled_rock ? <span className="muted">{String(data.prefilled_rock)}</span> : select(String(data.name) + ' — ' + labels[field], row[field], field === 'rock' ? ['bazalty','gipsy','granity','hornfelsy','piaski i gliny','piaskowce i łupki','piaskowce kwarcytowe'] : field === 'age' ? ['P','M','K'] : [...'ABCDEFG'], value => change(q.id, {...row,[field]:value}), mark(record(q.answer)[field],row[field],live))}</td>)}</tr>
+    })}
+  </tbody></table></div>
+}
+function formatOriginal(text: string, questions: Question[]) {
+  const options = questions.filter(q => q.type === 'wybór z czterech' && Array.isArray(record(q.data).options))
+  const parts = text.split(/(\([^()]*\/[^()]*\))/g)
+  const matches = new Map<number, Question>()
+  const used = new Set<string>()
+  parts.forEach((part, i) => {
+    if (i % 2 !== 1) return
+    const source = part.slice(1,-1).split('/').map(x => x.trim().replace(/\s+/g,' '))
+    const q = options.find(q => !used.has(q.id) && JSON.stringify((record(q.data).options as Value[]).map(x => String(x).trim().replace(/\s+/g,' '))) === JSON.stringify(source))
+    if (q) { matches.set(i, q); used.add(q.id) }
+  })
+  return { parts, matches, used }
+}
+export function questionGroup(pack: Pack, parent: Parent) {
+  const items = new Map(pack.questions.filter(q => q.parent_id === parent.id).map(q => [q.id, q]))
+  return parent.part_ids.flatMap(id => items.get(id) ?? [])
+}
+function InlineField({ question: q, field, value, change, live, focusId }: {
+  question: Question; field?: string; value?: Value; change: (value: Value) => void; live: boolean; focusId?: string
+}) {
+  const options = record(q.data).options
+  const expected = field === undefined ? q.answer : record(q.answer)[field]
+  const current = field === undefined ? value : record(value)[field]
+  const write = (next: Value) => change(field === undefined ? next : { ...record(value), [field]: next })
+  const className = 'cloze-control' + (q.id === focusId ? ' focus-part' : '')
+  if (field !== undefined && Array.isArray(q.answer)) {
+    const index = Number(field)
+    const previous = Array.isArray(value) ? value : []
+    const selected = previous[index]
+    const valid = q.answer.some(answer => matchesResponse(answer, selected)) && (index === 0 || !matchesResponse(previous[0], selected))
+    return <span id={index === 0 ? q.id : undefined} className={className}>
+      {select('Warstwa ' + (index + 1), selected, range, next => {
+        const updated = [...previous]; updated[index] = next; change(updated)
+      }, mark(true,valid,live,answered(selected)), true)}
+    </span>
+  }
+  if (Array.isArray(options) && field === undefined) return <span id={q.id} className={className}>
+    <span className="cloze-number" aria-hidden="true">{q.subpart_id}</span>
+    {select(q.prompt, value, options, change, mark(expected,value,live), true)}
+    {String(value ?? '').length > 32 && <span className="cloze-value" aria-hidden="true">{String(value).replace(/\s+/g,' ')}</span>}
+  </span>
+  return <span id={field === 'height_m' ? undefined : q.id} className={className + ' inline-input'}>
+    <AnswerInput label={field ? labels[field] ?? field : q.prompt} expected={expected} value={current} change={write}
+      live={live && (field !== undefined || record(q.data).answer_format === 'exact_text')} />
+  </span>
+}
+
+function OptionGroup({ q, value, change, live }: { q: Question; value?: Value; change: (value: Value) => void; live: boolean }) {
+  const options = record(q.data).options
+  const city = Object.hasOwn(record(q.answer), 'city')
+  const current = city ? record(value).city : value
+  const expected = city ? record(q.answer).city : q.answer
+  const alternatives = Array.isArray(options) ? options : city ? Object.keys(record(options)) : [...'ABCD']
+  return <div className="choice-group" role="radiogroup" aria-label={q.prompt}>{alternatives.map(option => {
+    const checked = matchesResponse(option,current)
+    const verdict = mark(expected,option,live,checked)
+    return <label key={String(option)} data-verdict={verdict}>
+      <input type="radio" name={q.id} value={String(option)} aria-label={String(option) + (city ? ' około ' + String(record(options)[String(option)]) + ' m n.p.m.' : '')} checked={checked} {...indicator(verdict)}
+        onChange={() => change(city ? { ...record(value), city: option } : option)} />
+      {String(option)}{city && <small> (~{String(record(options)[String(option)])} m n.p.m.)</small>}
+    </label>
+  })}</div>
+}
+
+function Stages({ q, fields, value, change, live }: {
+  q: Question; fields: Record<string, string>; value?: Value; change: (value: Value) => void; live: boolean
+}) {
+  return <div className="stage-options">{Object.entries(fields).map(([field,label]) => <div key={field} className="stage-row">
+    <strong>{label}</strong>
+    <div role="radiogroup" aria-label={label}>{[...'abcdefgh'].map(letter => {
+      const checked = record(value)[field] === letter
+      const verdict = mark(record(q.answer)[field],letter,live,checked)
+      return <label key={letter} data-verdict={verdict}><input type="radio" name={q.id + '-' + field} value={letter} aria-label={label + ' — ' + letter}
+        checked={checked} {...indicator(verdict)} onChange={() => change({ ...record(value), [field]:letter })} /><span>{letter}</span></label>
+    })}</div>
+  </div>)}</div>
+}
+
+function ExerciseLayout({ layout, pack, questions, answers, change, live, locked, focusId, scores }: {
+  layout: LayoutBlock[]; pack: Pack; questions: Question[]; answers: Answers; change: (id: string, value: Value) => void; live: boolean; locked?: boolean; focusId?: string; scores?: Record<string, number>
+}) {
+  const parts = new Map(questions.map(q => [q.id,q]))
+  const illustrations = new Map(questions.flatMap(q => q.illustrations.map(art => [art.path,art.description] as const)))
+  const image = (path: string, label?: string) => <Gallery items={[{label: label ?? illustrations.get(path) ?? 'Materiał zadania', path:pack.review!.assets[path], pack}]} />
+  return <div className="exercise-layout">{layout.map((block, index) => {
+    if ('art' in block) return <Fragment key={index}>{image(block.art)}</Fragment>
+    if ('table' in block) return <fieldset className="exercise-fields" key={index} disabled={locked}><RockTable questions={questions} answers={answers} change={change} live={live} /></fieldset>
+    if ('charts' in block) return <div className="chart-options" key={index}>{Object.entries(block.charts).map(([id,path],i) => {
+      const q = parts.get(id)!
+      return <section className={'chart-option' + (id === focusId ? ' focus-part' : '')} id={id} key={id}>
+        <h3>Wykres {i+1}</h3>{image(path, 'Wykres ' + (i+1) + ' — udział zlewisk')}
+        <fieldset className="exercise-fields" disabled={locked}><QuestionField q={q} value={answers[id]} set={v=>change(id,v)} live={live} /></fieldset>
+      </section>
+    })}</div>
+    if ('part' in block) {
+      const q = parts.get(block.part)!
+      const fields = pack.review?.fields[q.id] ?? {}
+      const props = {q, value:answers[q.id], live, change:(value: Value) => change(q.id,value)}
+      return <fieldset key={index} className={'exercise-fields layout-response' + (q.id === focusId ? ' focus-part' : '')} id={q.id} disabled={locked}>
+        {block.kind === 'options' ? <OptionGroup {...props} /> : block.kind === 'stages' ? <Stages {...props} fields={fields} /> :
+          <QuestionField q={q} fields={fields} value={props.value} set={props.change} live={live} reviewScore={scores?.[q.id]} />}
+      </fieldset>
+    }
+    const chunks = block.text.split(layoutField)
+    return <fieldset key={index} className="exercise-fields layout-text" disabled={locked}><p>{chunks.map((chunk,i) => {
+      if (i % 3 === 0) {
+        const previous = parts.get(chunks[i-2])
+        const followsChoice = previous && !chunks[i-1] && Array.isArray(record(previous.data).options)
+        return <Fragment key={i}>{followsChoice && /^[.,;:]/.test(chunk)
+          ? <><span className="cloze-punctuation">{chunk[0]}</span>{chunk.slice(1)}</> : chunk}</Fragment>
+      }
+      if (i % 3 === 2) return null
+      const field = chunks[i+1]
+      return <InlineField key={i} question={parts.get(chunk)!} field={field} value={answers[chunk]} change={v=>change(chunk,v)}
+        live={live} focusId={focusId} />
+    })}</p></fieldset>
+  })}</div>
+}
+
+export function AnswerLegend() {
+  return <div className="answer-legend">
+    <span data-verdict="correct"><Check size={15} aria-hidden="true" /> Poprawna</span>
+    <span data-verdict="incorrect"><X size={15} aria-hidden="true" /> Błędna lub częściowo poprawna</span>
+  </div>
+}
+
+export function Exercise({ pack, parent, questions, answers, change, hiddenResults, focusId, locked, scores }: { pack: Pack; parent: Parent; questions: Question[]; answers: Answers; change: (id: string, value: Value) => void; hiddenResults?: boolean; focusId?: string; locked?: boolean; scores?: Record<string, number> }) {
+  if (!isReady(pack, parent)) return <Empty title="Zadanie wymaga przeglądu">Sprawdź polecenie bez klucza i dostępność wszystkich ilustracji w ustawieniach pakietu.</Empty>
+  const layout = pack.review?.layouts?.[parent.id]
+  const showResults = Boolean(locked && !hiddenResults)
+  const source = !hiddenResults && <p className="source-note">Źródło: {pack.name}, II etap, cz. {pack.session}, str. {parent.pdf_pages.join(', ')}</p>
+  if (layout) return <><ExerciseLayout layout={layout} pack={pack} questions={questions} answers={answers} change={change}
+    live={showResults} locked={locked} focusId={focusId} scores={scores} />{source}</>
+  const text = pack.review!.texts[parent.id].replace(/(?<!\n)\n(?!\n|[ \t]*(?:[•☐]|[A-Z]\.|Kolumna \d|[A-G] –))/g, ' ')
+  const { parts, matches, used } = formatOriginal(text, questions)
+  const groupArts = [...new Map(questionGroup(pack, parent).flatMap(q => q.illustrations.map(art => [art.path, art] as const))).values()]
+  const table = questions.every(q => q.type === 'tabela dopasowań' && Boolean(record(q.data).name))
+  const other = questions.filter(q => !used.has(q.id))
+  return <>
+    {matches.size > 0 && <p className="muted exercise-instruction">Dotknij numerowanej luki w tekście, aby wybrać odpowiedź.</p>}
+    <fieldset className="source-text exercise-fields" disabled={locked}>{parts.map((part, i) => {
+      const q = matches.get(i)
+      return q ? <span id={q.id} className={'cloze-control' + (q.id === focusId ? ' focus-part' : '')} key={i}>
+        <span className="cloze-number" aria-hidden="true">{q.subpart_id}</span>
+        {select(q.prompt, answers[q.id], record(q.data).options as Value[], v => change(q.id,v), mark(q.answer,answers[q.id],showResults), true)}
+        {String(answers[q.id] ?? '').length > 32 && <span className="cloze-value" aria-hidden="true">{String(answers[q.id]).replace(/\s+/g,' ')}</span>}
+      </span> : <Fragment key={i}>{matches.has(i - 1) && /^[.,;:]/.test(part)
+        ? <><span className="cloze-punctuation">{part[0]}</span>{part.slice(1)}</> : part}</Fragment>
+    })}</fieldset>
+    <Gallery items={groupArts.map(art => ({ label: art.description, path: pack.review!.assets[art.path], pack }))} />
+    {other.length > 0 && <h3 className="response-heading">Pola odpowiedzi</h3>}
+    <fieldset className="exercise-fields" disabled={locked}>{table ? <RockTable questions={questions} answers={answers} change={change} live={showResults} /> : other.map(q => <section id={q.id} className={'question-part' + (q.id === focusId ? ' focus-part' : '')} key={q.id}>
+      <div className="question-label"><span>{q.subpart_id}</span><h3>{q.prompt}</h3></div>
+      <QuestionField q={q} fields={pack.review?.fields[q.id]} value={answers[q.id]} set={v => change(q.id,v)} live={showResults} reviewScore={scores?.[q.id]} />
+    </section>)}</fieldset>
+    {source}
+  </>
+}
+function answerText(value: Value): string {
+  if (value === null) return 'brak'
+  if (Array.isArray(value)) return value.map(answerText).join(', ')
+  if (typeof value === 'object') return Object.entries(value).map(([key,v]) => (labels[key] ?? key) + ': ' + answerText(v)).join(' · ')
+  return String(value)
+}
+export function Feedback({ pack, questions, answers, scores, setScore }: { pack: Pack; questions: Question[]; answers: Answers; scores: Record<string, number>; setScore: (id: string, value: number) => void }) {
+  return <div className="feedback-list">{questions.map(q => {
+    const automatic = scoreResponse(q, answers[q.id])
+    const score = scores[q.id] ?? automatic
+    const coaching = pack.review?.coaching?.[q.id]
+    return <section className="feedback" key={q.id}>
+      <div className="question-label"><span>{q.subpart_id}</span><h3>{q.prompt}</h3>{score !== undefined && <span className={'score ' + (score === 1 ? 'correct' : '')}>{score === 1 ? <Check size={15} /> : score === 0 ? <X size={15} /> : null}{percent(score)}</span>}</div>
+      <p className="muted">Twoja odpowiedź: {answered(answers[q.id]) ? answerText(answers[q.id]) : 'pominięta'}</p>
+      <p><strong>Klucz:</strong> {answerText(q.answer)}</p>
+      {coaching ? <><div className="reasoning"><h4>Jak dojść do odpowiedzi</h4><p>{coaching.reasoning}</p></div>
+        <p className="common-mistake"><strong>Typowa pułapka.</strong> {coaching.trap}</p></> :
+        q.geographic_explanation && <div className="reasoning"><h4>Jak dojść do odpowiedzi</h4><p>{q.geographic_explanation}</p></div>}
+      {q.grading_criteria !== null && <p><strong>Kryteria:</strong> {answerText(q.grading_criteria)}</p>}
+      {q.verification_status !== 'verified_pdf' && <p className="warning">Klucz wymaga weryfikacji.</p>}
+      {automatic === undefined && <label className="self-grade">Samoocena <select aria-label={'Samoocena ' + q.subpart_id} value={scores[q.id] ?? ''} onChange={e => setScore(q.id, Number(e.target.value))}><option value="" disabled>Oceń odpowiedź według klucza</option>{[0,0.25,0.5,0.75,1].map(score => <option value={score} key={score}>{percent(score)}</option>)}</select></label>}
+      <div className="tags">{q.topic_ids.map(id => <a key={id} href={'#/learn/' + id}><BookOpen size={13} /> Wróć do lekcji</a>)}</div>
+    </section>
+  })}</div>
+}
+export function attemptsFor(questions: Question[], answers: Answers, scores: Record<string, number>, options: { mode: Attempt['mode']; at: number; examId?: string; hints?: number; partHints?: Record<string, number> }) {
+  return questions.map(q => {
+    const score = scores[q.id] ?? scoreResponse(q, answers[q.id]) ?? 0
+    return { id: options.examId ? options.examId + ':' + q.id : crypto.randomUUID(), questionId: q.id, parentId: q.parent_id, response: answers[q.id] ?? null, at: options.at, mode: options.mode, score, hints: Math.max(options.partHints?.[q.id] ?? 0, options.hints ?? 0),
+      ...(q.points === null ? {} : { points: q.points * score, maxPoints: q.points }) }
+  })
+}
+export function missingGrades(questions: Question[], answers: Answers, scores: Record<string, number>) {
+  return questions.some(q => scoreResponse(q, answers[q.id]) === undefined && scores[q.id] === undefined)
+}
+function Hint({ q, data, pack, level }: { q: Question; data: Catalog; pack: Pack; level: number }) {
+  const topics = data.topics.filter(t => q.topic_ids.includes(t.id))
+  const coaching = pack.review?.coaching?.[q.id]
+  if (level === 1) return <p>{topics.map(t => t.topic).join(' · ') || 'Sprawdź, jakie pojęcia lub procesy pojawiają się w poleceniu.'}</p>
+  if (level === 2) return <p>Przypomnij sobie pojęcia: {topics.flatMap(t => t.concepts).join(' · ') || 'odczytaj dane oraz jednostki z materiału źródłowego.'}</p>
+  if (level === 3) return <p>{q.required_skills.join(' · ') || 'Porównaj dostępne dane i uzasadnij, które pasują do polecenia.'}</p>
+  return <p>{coaching?.hint || 'Porównaj każdą odpowiedź z informacjami w poleceniu. Pełne omówienie zobaczysz po sprawdzeniu zadania.'}</p>
+}
+export function Practice({ pack, parent, questionId, data, onSave }: { pack: Pack; parent: Parent; questionId?: string; data: Catalog; onSave: (items: Attempt[], draft: string) => Promise<void> }) {
+  const questions = questionGroup(pack, parent)
+  const focus = questions.find(q => q.id === questionId)
+  const draftId = parent.id
+  const [answers, setAnswers] = useState<Answers>({})
+  const [legacyHints, setLegacyHints] = useState(0)
+  const [partHints, setPartHints] = useState<Record<string, number>>({})
+  const [hintPart, setHintPart] = useState(focus?.id ?? questions[0]?.id ?? '')
+  const [phase, setPhase] = useState<'solve' | 'grade' | 'saved'>('solve')
+  const [loaded, setLoaded] = useState(false)
+  const [scores, setScores] = useState<Record<string, number>>({})
+  const [pending, setPending] = useState(false)
+  const [error, setError] = useState('')
+  const resultRef = useRef<HTMLElement>(null)
+  const exerciseRef = useRef<HTMLElement>(null)
+  useEffect(() => {
+    let active = true
+    practiceDraft(draftId, parent.part_ids).then(value => {
+      if (!active) return
+      if (value) { setAnswers(value.answers); setLegacyHints(value.hints); setPartHints(value.partHints ?? {}) }
+      setLoaded(true)
+    }).catch(() => { if (active) setError('Nie można odczytać szkicu.') })
+    return () => { active = false }
+  }, [draftId, parent.part_ids])
+  useEffect(() => { if (phase === 'grade') resultRef.current?.scrollIntoView({ behavior:'smooth', block:'start' }) }, [phase])
+  function update(draft: Draft) {
+    setAnswers(draft.answers); setPartHints(draft.partHints ?? {})
+    put('drafts', draftId, draft).catch(() => setError('Nie zapisano szkicu odpowiedzi.'))
+  }
+  const done = questions.filter(q => answered(answers[q.id])).length
+  const next = pack.parents[pack.parents.findIndex(p => p.id === parent.id) + 1]
+  const graded = focus ? questions.filter(q => answered(answers[q.id])) : questions
+  const total = phase === 'solve' ? 0 : mean(graded.map(q => scores[q.id] ?? scoreResponse(q, answers[q.id]) ?? 0))
+  const hint = questions.find(q => q.id === hintPart)
+  const hintLevel = Math.min(4, Math.max(legacyHints, partHints[hintPart] ?? 0))
+  const hintsUsed = graded.some(q => legacyHints || partHints[q.id])
+  function jumpToResponse() {
+    const field = document.getElementById(focus?.id ?? questions[0]?.id)
+    field?.scrollIntoView({ block: 'center' })
+    field?.querySelector<HTMLElement>('select, input, textarea')?.focus({ preventScroll: true })
+  }
+  const atlas = questions.flatMap(q => q.topic_ids.map(id => atlasTopics[id])).find(Boolean)
+  async function save() {
+    setPending(true)
+    try { await onSave(attemptsFor(graded, answers, scores, {mode:'practice',at:Date.now(),partHints, hints:legacyHints}), draftId); setPhase('saved') }
+    catch { setError('Nie udało się zapisać wyniku. Spróbuj ponownie.') }
+    finally { setPending(false) }
+  }
+  return <>
+    <a className="back" href="#/tasks"><ArrowLeft size={17} /> Wszystkie zadania</a>
+    <Heading title={'Zadanie ' + parent.question_number}>{pack.name} · II etap · część {pack.session}</Heading>
+    {!questions.length || !isReady(pack, parent) ? <Empty title="Zadanie wymaga przeglądu" /> : <div className="detail-grid practice-grid">
+      <section ref={exerciseRef} className={'panel padded task-main' + (phase !== 'solve' ? ' checked-sheet' : '')}>
+        <h2>{phase === 'solve' ? 'Polecenie i materiały' : 'Twoje odpowiedzi w arkuszu'}</h2>
+        {phase !== 'solve' && <AnswerLegend />}
+        {focus && phase === 'solve' && <div className="exercise-focus"><p>Na początek podpunkt {focus.subpart_id}. Możesz też uzupełnić pozostałe pola. Sprawdzenie obejmie wpisane odpowiedzi.</p><button className="button secondary" onClick={jumpToResponse} disabled={!loaded}>Przejdź do podpunktu {focus.subpart_id}</button></div>}
+        {loaded ? <Exercise pack={pack} parent={parent} questions={questions} answers={answers} focusId={focus?.id} locked={phase !== 'solve'} scores={scores} change={(id,v) => update({id:draftId,answers:{...answers,[id]:v},hints:legacyHints,partHints})} /> : <p>Wczytywanie szkicu…</p>}
+        {phase === 'solve' && <div className="task-actions"><button className="button primary" disabled={!loaded || !done} onClick={() => setPhase('grade')}>Sprawdź odpowiedzi <ArrowRight size={17} /></button><span className="muted">{done} z {questions.length} uzupełnionych</span></div>}
+      </section>
+      {phase !== 'solve' && <section ref={resultRef} className="panel padded results">
+        <h2>{phase === 'saved' ? 'Wynik zapisany' : 'Sprawdzenie odpowiedzi'}</h2><p className="muted">{percent(total)} skuteczności · {hintsUsed ? 'próba z podpowiedzią' : 'próba samodzielna'}{graded.every(q => q.points !== null) ? ' · ' + attemptsFor(graded, answers, scores, { mode:'practice', at:0 }).reduce((sum, a) => sum + (a.points ?? 0), 0).toLocaleString('pl') + ' pkt' : ' · pakiet nie podaje pełnej punktacji'}</p>
+        <button className="button secondary" onClick={() => exerciseRef.current?.scrollIntoView({block:'start'})}>Zobacz zaznaczenia w arkuszu</button>
+        <Feedback pack={pack} questions={graded} answers={answers} scores={scores} setScore={(id, value) => { if (phase === 'grade') setScores({...scores,[id]:value}) }} />
+        <div className="task-actions">
+          {phase === 'grade' ? <button className="button primary" disabled={pending || missingGrades(graded,answers,scores)} onClick={save}><Check size={17} /> Zapisz wynik</button> : <>
+            <button className="button secondary" onClick={() => { setAnswers({}); setLegacyHints(0); setPartHints({}); setScores({}); setPhase('solve'); window.scrollTo(0,0) }}>Rozwiąż ponownie</button>
+            {next && <a className="button primary" href={'#/tasks/' + next.id}>Kolejne zadanie <ArrowRight size={17} /></a>}
+            {focus && <a className="button primary" href="#/reviews">Wróć do powtórek <ArrowRight size={17} /></a>}
+          </>}
+        </div>
+      </section>}
+      <aside className="stack practice-sidebar">
+        <section className="panel padded"><h2><CircleHelp size={18} /> Podpowiedzi</h2><p className="muted">Odkrywaj wskazówki po kolei. Próba z pomocą zostanie zapisana osobno.</p>
+          {questions.length > 1 && <select aria-label="Podpunkt podpowiedzi" value={hintPart} onChange={e => setHintPart(e.target.value)}>{questions.map(q => <option key={q.id} value={q.id}>Podpunkt {q.subpart_id}</option>)}</select>}
+          {hintLevel > 0 && hint && <div className="hint-box"><strong>Poziom {hintLevel} z 4</strong><Hint q={hint} data={data} pack={pack} level={hintLevel} /></div>}
+          {phase === 'solve' && hintLevel < 4 && <button className="button secondary" disabled={!loaded} onClick={() => update({id:draftId,answers,hints:legacyHints,partHints:{...partHints,[hintPart]:hintLevel+1}})}><Lightbulb size={17} /> {hintLevel ? 'Następna wskazówka' : 'Pokaż pierwszą wskazówkę'}</button>}
+        </section>
+        {atlas && <a className="panel padded atlas-link" href={'#/atlas/' + encodeURIComponent(atlas)}><MapPinned size={18} /> Zobacz w atlasie <ArrowRight size={16} /></a>}
+        <section className="panel padded"><h2>Arkusz</h2>{pack.parents.map(p => <a className={'study-row compact' + (p.id === parent.id ? ' active-row' : '')} href={'#/tasks/' + p.id} key={p.id}><div className="row-copy"><strong>Zadanie {p.question_number}</strong><small>{p.part_ids.length} jedn. odpowiedzi</small></div><ChevronRight size={16} /></a>)}</section>
+      </aside>
+    </div>}
+    {error && <p className="warning" role="alert">{error}</p>}
+  </>
+}
+
+export function TaskList({ packs, stats }: { packs: Pack[]; stats: Evidence }) {
+  return <><Heading title="Zadania olimpijskie">Oryginalne polecenia, podpunkty i materiały źródłowe.</Heading>
+    {packs.map(pack => <section className="panel padded archive" key={pack.id}><div className="panel-heading"><div><h2>{pack.name}</h2><p>Etap {pack.stage} · część {pack.session} · {pack.parents.length} zadań · {pack.questions.length} jedn. odpowiedzi</p></div><span className="icon-chip mint"><FileText size={21}/></span></div>
+      {pack.parents.map(parent => {
+        const list = questionGroup(pack,parent)
+        const tried = list.filter(q => stats.levels.has(q.id))
+        const topic = pack.topics.find(t => t.id === list[0]?.topic_ids[0])
+        return <a className="study-row" key={parent.id} href={'#/tasks/' + parent.id}><span className="number-chip">{parent.question_number}</span><div className="row-copy"><strong>Zadanie {parent.question_number} · {topic?.topic ?? 'Arkusz'}</strong><small>{list.length} jedn. · str. {parent.pdf_pages.join(', ')}{isReady(pack,parent) ? '' : ' · wymaga przeglądu'}</small></div><span className="row-time">{tried.length ? tried.length + '/' + list.length : 'Do zrobienia'}</span><ChevronRight size={17} /></a>
+      })}
+    </section>)}
+  </>
+}
+
+export function Reviews({ data, stats, topic }: { data: Catalog; stats: Evidence; topic?: string }) {
+  const allDue = stats.due.flatMap(x => {
+    const item = data.questions.get(x.last.questionId)
+    return item && (!topic || item.question.topic_ids.includes(topic)) ? [{ ...item, evidence: x }] : []
+  })
+  const due: typeof allDue = []
+  for (const item of allDue) {
+    const pos = due.findIndex((previous,i) => previous.question.topic_ids[0] === item.question.topic_ids[0] && due[i + 1]?.question.topic_ids[0] !== item.question.topic_ids[0])
+    if (pos >= 0 && pos + 2 < due.length) due.splice(pos + 2, 0, item)
+    else due.push(item)
+  }
+  const next = [...stats.levels.values()].filter(x => x.due > stats.now).sort((a,b) => a.due-b.due)[0]
+  return <><Heading title="Powtórki">{topic ? data.topics.find(t => t.id === topic)?.topic : 'Przypominaj sobie materiał w odstępach dostosowanych do wyników.'}</Heading>
+    {topic && <a className="back" href="#/reviews"><ArrowLeft size={17} /> Wszystkie powtórki</a>}
+    {!due.length ? <section className="panel padded"><Empty title="Nie masz teraz powtórek">{next ? 'Najbliższa powtórka: ' + dateLabel(next.due) : 'Po pierwszym zapisanym wyniku aplikacja zaplanuje powtórkę.'}</Empty><a className="button secondary" href="#/tasks">Otwórz zadania <ArrowRight size={17} /></a></section> :
+    <section className="panel padded"><h2>Do przećwiczenia · {due.length}</h2>{due.map(({question:q,pack,evidence:x}) => <a className="study-row" key={q.id} href={'#/tasks/' + q.parent_id + '/' + q.id}><span className="number-chip">{q.question_number}</span><div className="row-copy"><strong>Zadanie {q.question_number} · {q.subpart_id}</strong><small>{pack.name} · {x.last.hints ? 'Poprzednia próba z pomocą' : x.last.score < 1 ? 'Poprzednia próba: ' + percent(x.last.score) : 'Termin utrwalenia'}</small></div><ChevronRight size={17} /></a>)}</section>}
+  </>
+}

@@ -1,0 +1,297 @@
+{
+  "schema_version": "1.0.0",
+  "items": [
+    {
+      "id": "lesson.geo.tectonics.hotspots",
+      "topic_id": "geo.tectonics.hotspots",
+      "scope": "tested_and_prerequisite",
+      "content": "W uproszczonym modelu plama gorąca pozostaje względnie nieruchoma, a płyta przesuwa się nad nią. Dekompresja sprzyja topieniu płaszcza. Mało lepka lawa bazaltowa buduje rozległe wulkany tarczowe. Wiek wygasłych wulkanów wzrasta w kierunku ruchu płyty. 80 mln lat przypada na późną kredę.",
+      "concepts": [
+        "pióropusz płaszcza",
+        "bazalt",
+        "wulkan tarczowy",
+        "kreda"
+      ],
+      "skills": [
+        "Interpretacja kierunku ruchu płyty",
+        "Datowanie względne łańcucha"
+      ],
+      "question_ids": [
+        "OG_052_II_P1_Q01_1",
+        "OG_052_II_P1_Q01_2",
+        "OG_052_II_P1_Q01_3",
+        "OG_052_II_P1_Q01_4",
+        "OG_052_II_P1_Q01_5",
+        "OG_052_II_P1_Q01_8",
+        "OG_052_II_P1_Q01_9"
+      ],
+      "verification_status": "source_aligned_not_externally_verified",
+      "recommended_extensions": [
+        "Zmiany kierunku ruchu płyty i datowanie radiometryczne"
+      ],
+      "worked_example": {
+        "title": "Jak odczytać ruch płyty",
+        "text": "Na mapie znajdź aktywny wulkan. Porównaj wiek skał po obu stronach lub wzdłuż grzbietu. Jeśli na jednym końcu powstaje nowa lawa, a kolejne dawne wulkany są coraz starsze w jednym kierunku, płyta przemieszczała starsze formy właśnie w tym kierunku. Gdy łańcuch się załamuje, porównuj odcinki osobno."
+      }
+    },
+    {
+      "id": "lesson.geo.geomorph.ocean",
+      "topic_id": "geo.geomorph.ocean",
+      "scope": "tested_and_prerequisite",
+      "content": "Wulkan oddalający się od plamy gorąca wygasa, ulega erozji i osiadaniu. Rafa może nadążać za osiadaniem, tworząc pierścień wokół laguny. Gujot to zatopiona góra podmorska o spłaszczonym wierzchołku, często wskutek dawnej abrazji. Nie każdy atol musi przejść w gujot.",
+      "concepts": [
+        "rafa koralowa",
+        "laguna",
+        "subsydencja",
+        "gujot"
+      ],
+      "skills": [
+        "Rozpoznawanie form na obrazie i modelu"
+      ],
+      "question_ids": [
+        "OG_052_II_P1_Q01_6",
+        "OG_052_II_P1_Q01_7",
+        "OG_052_II_P1_Q01_10"
+      ],
+      "verification_status": "source_aligned_not_externally_verified",
+      "recommended_extensions": [
+        "Abrazja i warunki rozwoju raf"
+      ],
+      "worked_example": {
+        "title": "Jak rozróżnić atol i gujot",
+        "text": "Zacznij od położenia wobec powierzchni morza. Pierścień rafy otaczający płytką lagunę wskazuje atol. Góra całkowicie zanurzona z wyrównanym szczytem wskazuje gujot. Na przekroju sprawdź, czy płaski element leży na wierzchołku góry, czy w środku pierścienia."
+      }
+    },
+    {
+      "id": "lesson.geo.petrology.rocks",
+      "topic_id": "geo.petrology.rocks",
+      "scope": "tested_and_prerequisite",
+      "content": "Flisz powstaje m.in. z osadów prądów zawiesinowych; piaski i muły ulegają diagenezie. Hornfels tworzy się przez przeobrażenie skały pod wpływem ciepła intruzji. Nefelinit jest skałą magmową wylewną. Rozróżniaj wiek skały od wieku wypiętrzenia góry.",
+      "concepts": [
+        "flisz",
+        "turbidyt",
+        "hornfels",
+        "nefelinit",
+        "diageneza",
+        "metamorfizm kontaktowy"
+      ],
+      "skills": [
+        "Łączenie skały z procesem i erą"
+      ],
+      "question_ids": [
+        "OG_052_II_P1_Q02_1",
+        "OG_052_II_P1_Q02_2",
+        "OG_052_II_P1_Q02_3",
+        "OG_052_II_P1_Q02_4",
+        "OG_052_II_P1_Q02_5"
+      ],
+      "verification_status": "source_aligned_not_externally_verified",
+      "recommended_extensions": [
+        "Tabela stratygraficzna i cykl skalny"
+      ],
+      "worked_example": {
+        "title": "Jak zidentyfikować skałę kontaktową",
+        "text": "Jeśli w opisie występuje intruzja magmy i łupki w jej sąsiedztwie, określ, która skała ogrzała otoczenie. Granit powstaje z samej magmy, a hornfels z ogrzanej wcześniejszej skały. Strzałka przyczynowa prowadzi od gorącej intruzji do metamorfizmu otoczenia."
+      }
+    },
+    {
+      "id": "lesson.geo.regional.poland_mountains",
+      "topic_id": "geo.regional.poland_mountains",
+      "scope": "tested_and_prerequisite",
+      "content": "Beskidy buduje flisz, Łysicę odporne piaskowce kwarcytowe, Śnieżkę hornfelsy, Wieżycę osady glacjalne. Tatry Wysokie mają trzon granitoidowy wieku karbońskiego. Kenozoiczne wypiętrzanie Tatr i odmładzanie Sudetów nie oznacza, że ich skały powstały w kenozoiku.",
+      "concepts": [
+        "Babia Góra",
+        "Łysica",
+        "Śnieżka",
+        "Wieżyca",
+        "Góra Świętej Anny",
+        "Tatry",
+        "Karkonosze"
+      ],
+      "skills": [
+        "Powiązanie regionu z litologią i historią"
+      ],
+      "question_ids": [
+        "OG_052_II_P1_Q02_1",
+        "OG_052_II_P1_Q02_2",
+        "OG_052_II_P1_Q02_3",
+        "OG_052_II_P1_Q02_4",
+        "OG_052_II_P1_Q02_5",
+        "OG_052_II_P1_Q03_1",
+        "OG_052_II_P1_Q03_2",
+        "OG_052_II_P1_Q03_3",
+        "OG_052_II_P1_Q03_4",
+        "OG_052_II_P1_Q03_5"
+      ],
+      "verification_status": "source_aligned_not_externally_verified",
+      "recommended_extensions": [
+        "Mapy jednostek tektonicznych Polski"
+      ],
+      "worked_example": {
+        "title": "Jak rozdzielić trzy rodzaje wieku",
+        "text": "Zapisz w oddzielnych wierszach powstanie skały, wypiętrzenie gór i przemodelowanie rzeźby przez lodowce. Wysokie Tatry mogą być zbudowane ze skał paleozoicznych i mieć znacznie młodszą rzeźbę. Przed wyborem odpowiedzi sprawdź, o który etap pyta polecenie i czy dotyczy całego pasma."
+      }
+    },
+    {
+      "id": "lesson.geo.geomorph.glacial",
+      "topic_id": "geo.geomorph.glacial",
+      "scope": "tested_and_prerequisite",
+      "content": "Glina zwałowa jest zwykle niesortowana; wody roztopowe sortują piaski i żwiry. Sandr powstaje przed czołem lądolodu, oz w kanałach lodowych. Wydma jest formą eoliczną, terasa rzeczną, a gołoborze rumowiskiem skalnym związanym m.in. z wietrzeniem mrozowym. Zasięgi kolejnych zlodowaceń nie są jednakowe; brak osadu może wynikać z erozji, chyba że zadanie zakłada pełną sekwencję.",
+      "concepts": [
+        "glina zwałowa",
+        "eratyk",
+        "sandr",
+        "oz",
+        "wydma",
+        "terasa",
+        "gołoborze"
+      ],
+      "skills": [
+        "Czytanie profilu i legendy",
+        "Rozpoznawanie genezy osadu",
+        "Wnioskowanie o zasięgu lądolodu"
+      ],
+      "question_ids": [
+        "OG_052_II_P1_Q02_5",
+        "OG_052_II_P1_Q03_6",
+        "OG_052_II_P1_Q04_A",
+        "OG_052_II_P1_Q04_B",
+        "OG_052_II_P1_Q04_C",
+        "OG_052_II_P1_Q04_D"
+      ],
+      "verification_status": "source_aligned_not_externally_verified",
+      "recommended_extensions": [
+        "Mapy zasięgów zlodowaceń i chronologia plejstocenu"
+      ],
+      "worked_example": {
+        "title": "Jak czytać profil osadów",
+        "text": "Najpierw odczytaj materiał z legendy, a potem kształt i położenie warstwy. Glina zwałowa wskazuje osad pozostawiony przez lądolód. Piasek i żwir mogły powstać w różnych środowiskach. Jeżeli budują wał ozu, szukaj związku z tunelem lodowym. Gdy tworzą rozległe nagromadzenie przed czołem lądolodu, rozważ sandr."
+      }
+    },
+    {
+      "id": "lesson.geo.atmosphere.foehn",
+      "topic_id": "geo.atmosphere.foehn",
+      "scope": "tested_and_prerequisite",
+      "content": "Powietrze opadające po zawietrznej ogrzewa się adiabatycznie. Halny na Podhalu wieje od strony Tatr, z południa, i jest ciepły. Wiatr zmienia rozmieszczenie śniegu i wpływa na roślinność, pośrednio modyfikując procesy stokowe.",
+      "concepts": [
+        "halny",
+        "adiabatyczne ogrzewanie",
+        "transport śniegu"
+      ],
+      "skills": [
+        "Rozpoznanie kierunku i cech fenu"
+      ],
+      "question_ids": [
+        "OG_052_II_P1_Q03_7",
+        "OG_052_II_P1_Q03_8"
+      ],
+      "verification_status": "source_aligned_not_externally_verified",
+      "recommended_extensions": [
+        "Gradienty adiabatyczne suche i wilgotne"
+      ],
+      "worked_example": {
+        "title": "Jak prześledzić halny przez Tatry",
+        "text": "Wyobraź sobie przekrój południe–północ. Przy halnym powietrze napływa od południa i wznosi się ku grzbietowi. Po przekroczeniu grzbietu opada w kierunku Podhala, trafia pod wyższe ciśnienie i ogrzewa się podczas sprężania. Ruch powietrza ku północy oznacza wiatr z południa."
+      }
+    },
+    {
+      "id": "lesson.geo.soils.poland",
+      "topic_id": "geo.soils.poland",
+      "scope": "tested_and_prerequisite",
+      "content": "Rędziny rozwijają się na podłożu bogatym w węglany, gleby rdzawe na piaskach z poziomem rdzawienia, czarnoziemy mają gruby poziom próchniczny, a płowe poziom wzbogacony w przemieszczony ił. Uziarnienie wpływa na retencję, a próchnica i minerały ilaste na sorpcję.",
+      "concepts": [
+        "rędzina",
+        "rdzawa",
+        "czarnoziem",
+        "płowa",
+        "retencja",
+        "sorpcja",
+        "bonitacja",
+        "lessiważ"
+      ],
+      "skills": [
+        "Diagnoza typu gleby z opisu"
+      ],
+      "question_ids": [
+        "OG_052_II_P1_Q05_A",
+        "OG_052_II_P1_Q05_B",
+        "OG_052_II_P1_Q05_C",
+        "OG_052_II_P1_Q05_D"
+      ],
+      "verification_status": "source_aligned_not_externally_verified",
+      "recommended_extensions": [
+        "Profile bielic, mad i szaroziemów"
+      ],
+      "worked_example": {
+        "title": "Jak odczytać układ poziomów glebowych",
+        "text": "Przy podobnej barwie lub uziarnieniu sprawdź, który poziom leży pod próchnicą i co się w nim gromadzi. Jasna strefa wymywania wskazuje na bielicę. Wzbogacenie w żelazo i glin bezpośrednio pod próchnicą może wskazywać glebę rdzawą. Nagromadzenie iłu głębiej w profilu wskazuje na glebę płową."
+      }
+    },
+    {
+      "id": "lesson.geo.hydro.europe",
+      "topic_id": "geo.hydro.europe",
+      "scope": "tested_and_prerequisite",
+      "content": "Dorzecze obejmuje obszar odwadniany przez rzekę i jej dopływy, zlewisko obejmuje dorzecza uchodzące do danego morza. Dunaj i Dniepr prowadzą do Morza Czarnego, Łaba do Północnego, Odra do Bałtyku. Trójmorski Wierch rozdziela trzy zlewiska.",
+      "concepts": [
+        "zlewisko",
+        "dorzecze",
+        "dział wodny",
+        "Dunaj",
+        "Łaba",
+        "Odra",
+        "Dniepr"
+      ],
+      "skills": [
+        "Łączenie rzek z morzami",
+        "Interpretacja wykresów udziałów"
+      ],
+      "question_ids": [
+        "OG_052_II_P1_Q06_A1",
+        "OG_052_II_P1_Q06_A2",
+        "OG_052_II_P1_Q06_A3",
+        "OG_052_II_P1_Q06_A4",
+        "OG_052_II_P1_Q06_B1",
+        "OG_052_II_P1_Q06_B2",
+        "OG_052_II_P1_Q06_C"
+      ],
+      "verification_status": "source_aligned_not_externally_verified",
+      "recommended_extensions": [
+        "Mapa dorzeczy Europy"
+      ],
+      "worked_example": {
+        "title": "Jak rozpoznać zlewisko z wykresu",
+        "text": "Najpierw prześledź rzekę do jej ujścia. Dla Morawy zapisz łańcuch Morawa → Dunaj → Morze Czarne. Potem na wykresie porównaj małe udziały, bo kraje z dużym udziałem Morza Czarnego mogą różnić się odpływem do drugiego morza."
+      }
+    },
+    {
+      "id": "lesson.geo.atmosphere.pressure",
+      "topic_id": "geo.atmosphere.pressure",
+      "scope": "tested_and_prerequisite",
+      "content": "Ciśnienie maleje wraz z wysokością. Przy stałym stopniu barycznym b wysokość h=(p0−p)·b, a różnica wysokości Δh=(pmax−pmin)·b. Model liniowy jest założeniem zadania, nie uniwersalnym prawem atmosfery.",
+      "concepts": [
+        "barometr",
+        "hPa",
+        "stopień baryczny",
+        "wysokość n.p.m."
+      ],
+      "skills": [
+        "Odczyt wykresu",
+        "Obliczanie wysokości i różnicy wysokości"
+      ],
+      "question_ids": [
+        "OG_052_II_P1_Q07_A",
+        "OG_052_II_P1_Q07_B",
+        "OG_052_II_P1_Q07_C"
+      ],
+      "verification_status": "source_aligned_not_externally_verified",
+      "recommended_extensions": [
+        "Równanie hipsometryczne i ograniczenia modelu liniowego"
+      ],
+      "worked_example": {
+        "title": "Kiedy użyć ciśnienia na poziomie morza",
+        "text": "Jeżeli pytanie dotyczy różnicy wysokości między dwoma punktami trasy, odejmij od siebie ich ciśnienia. Jeżeli szukasz wysokości n.p.m., odejmij ciśnienie miejsca od wartości odniesienia na poziomie morza. Dopiero potem pomnóż różnicę w hPa przez stopień baryczny w m/hPa, jeśli zadanie podaje jego stałą wartość."
+      }
+    }
+  ],
+  "dataset_type": "learning_materials"
+}

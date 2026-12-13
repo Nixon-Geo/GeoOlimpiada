@@ -1,0 +1,467 @@
+{
+  "geo.petrology.rocks": {
+    "sections": [
+      {
+        "title": "Trzy historie zapisane w tym samym wzniesieniu",
+        "paragraphs": [
+          "Gdy patrzysz na szczyt, rozdziel trzy pytania. Co i gdzie powstało najpierw? Kiedy materiał stał się skałą albo został przeobrażony? Kiedy skała znalazła się wysoko i została odsłonięta? Osad może powstać na dnie morza, a stać się częścią szczytu znacznie później. Odpowiedź „morze” dotyczy środowiska powstania materiału. Odpowiedź „wypiętrzenie” dotyczy późniejszych ruchów skorupy. Obie mogą opisywać tę samą skałę.",
+          "Skała osadowa może zachować uławicenie, czyli kolejne warstwy dawnego osadu. Skała magmowa powstaje w wyniku krzepnięcia stopu. Skała metamorficzna powstaje, gdy wcześniejsza skała zmienia skład mineralny lub strukturę w stanie stałym. Uławicenie, wielkość kryształów i kontakt między skałami są wskazówkami. Pełne rozpoznanie wymaga ich zestawienia z położeniem i historią geologiczną."
+        ],
+        "visual": {
+          "path": "schematy/rock-history.png",
+          "title": "Trzy etapy historii skały",
+          "caption": "Od odkładania lub powstawania materiału po wyniesienie, erozję i odsłonięcie. Strzałki pokazują kolejność zdarzeń."
+        }
+      },
+      {
+        "title": "Jak prąd zawiesinowy buduje warstwę fliszu",
+        "paragraphs": [
+          "Na stoku podmorskim może ruszyć mieszanina wody, piasku i mułu. Zawiesina jest gęstsza od otaczającej wody, dlatego spływa w dół stoku. Gdy prąd zwalnia, w typowym przypadku większe ziarna opadają wcześniej, a drobniejsze osiadają później. Powstaje turbidyt, czyli osad pozostawiony przez konkretny prąd. Nowy prąd powtarza cykl; w przekroju mogą pozostać kolejne zestawy od grubszego materiału u spodu po drobniejszy u góry.",
+          "Po pogrzebaniu osad ulega diagenezie. Nacisk usuwa część wody z porów, a minerały wytrącające się między ziarnami mogą je scementować. W ten sposób z piasku powstaje piaskowiec, a z drobniejszego osadu skały ilaste, które mogą wykazywać łupliwość. Flisz to seria naprzemiennych warstw, często piaskowców i łupków, związana z powtarzającą się dostawą osadów do basenu. Pojedyncza warstwa piaskowca nie wystarcza do rozpoznania fliszu."
+        ],
+        "visual": {
+          "path": "schematy/turbidite.png",
+          "title": "Prąd zawiesinowy na stoku basenu",
+          "caption": "Strzałka pokazuje spływ w głąb basenu. W przykładowej warstwie grubszy materiał jest u spodu, a muł u góry."
+        }
+      },
+      {
+        "title": "Hornfels, nefelinit i piaskowiec kwarcytowy",
+        "paragraphs": [
+          "Przy kontakcie intruzji i skał otoczenia powstają dwa różne produkty. Magma krzepnąca w głębi może zbudować granit. Łupek, który ta magma ogrzała, może przeobrazić się w hornfels. Przeobrażenie jest zwykle najsilniejsze blisko kontaktu i słabnie wraz z odległością. Na Śnieżce właśnie hornfels jest wskazówką dotyczącą przeobrażenia łupków przy intruzji granitu karkonoskiego.",
+          "Nefelinit jest skałą magmową związaną z magmą ubogą w krzemionkę, w której może krystalizować nefelin. Na Górze Świętej Anny nefelinit i opis komina przecinającego wapienie wskazują na wulkanizm młodszy od skał, które przecina. Z kolei piaskowiec kwarcytowy Łysicy to zwięzła, bogata w kwarc skała wywodząca się z osadu piaszczystego. Sama nazwa ani duża twardość nie wystarczą, by uznać ją za kwarcyt metamorficzny."
+        ],
+        "visual": {
+          "path": "schematy/three-rocks.png",
+          "title": "Trzy drogi powstawania skał",
+          "caption": "Porównaj skałę przeobrażoną przy intruzji, zestaloną z magmy i zbudowaną z ziaren piasku."
+        }
+      },
+      {
+        "title": "Jak uzasadnić odpowiedź za pomocą dowodów",
+        "paragraphs": [
+          "Zacznij od obserwacji, potem nazwij proces, a na końcu dopiero skałę i wiek, jeśli masz do niego przesłankę. „Wychodnia granitu przylega do przeobrażonych łupków” wskazuje kontakt i źródło ciepła. „Aureola jest najbardziej wyraźna przy granicy intruzji” odróżnia ten model od przeobrażenia całego regionu. „Komin przecina wapienie” ustala kolejność względną. Aby przypisać zdarzenie do konkretnej ery, szukaj dodatkowych informacji, takich jak opis jednostki na mapie, skamieniałości lub datowanie."
+        ],
+        "visual": {
+          "path": "schematy/rock-evidence.png",
+          "title": "Od obserwacji do wieku skały",
+          "caption": "Obserwacja warstw lub kontaktu prowadzi do rozpoznania procesu. Do ustalenia wieku potrzebna jest osobna przesłanka."
+        }
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Na dnie basenu widzisz sześć zestawów warstw. Każdy ma grubsze ziarna u podstawy i drobniejsze u góry. Jak je wyjaśnisz i jakiej informacji potrzebujesz, by podać ich wiek?",
+        "answer": "Każdy zestaw może być osadem osobnego prądu zawiesinowego. Podczas słabnięcia przepływu opada kolejno coraz drobniejszy materiał. Samo uziarnienie wskazuje mechanizm, a nie wiek. Do datowania możesz użyć np. skamieniałości charakterystycznych lub powiązania z datowaną warstwą."
+      },
+      {
+        "prompt": "Intruzja przecina łupki. Jakie skały mogą powstać po obu stronach kontaktu i co jest starsze?",
+        "answer": "Jeśli magma ma odpowiedni skład, w intruzji może powstać granit. Po drugiej stronie z ogrzanych łupków może powstać hornfels. Pierwotne łupki istniały przed intruzją. Granit i przeobrażenie otoczenia należą do późniejszego zdarzenia magmowego."
+      }
+    ]
+  },
+  "geo.tectonics.hotspots": {
+    "sections": [
+      {
+        "title": "Dlaczego nad plamą gorącą może powstać magma",
+        "paragraphs": [
+          "Płaszcz ziemski jest zasadniczo stały, ale w długiej skali czasu płynie. Gdy gorętszy materiał unosi się pod płytą, ciśnienie spada szybciej, niż materiał stygnie. Zmieniają się wtedy warunki topnienia. Część materiału może się stopić, a powstała magma wędruje ku powierzchni. Na oceanicznej płycie często daje lawy bazaltowe. Mała lepkość sprzyja rozlewaniu lawy na dużą odległość i budowaniu szerokich wulkanów tarczowych.",
+          "Plama gorąca to obszar długotrwałego wulkanizmu. Pióropusz płaszcza to model gorącego, wznoszącego się strumienia materiału, który może go zasilać. Założenie, że źródło stoi niemal w miejscu, pomaga w pierwszej interpretacji łańcucha, choć rzeczywisty ruch jest względny i również położenie źródła może się zmieniać."
+        ],
+        "visual": {
+          "path": "schematy/magma.png",
+          "title": "Topnienie dekompresyjne pod płytą oceaniczną",
+          "caption": "Strzałka prowadzi od unoszącego się płaszcza ku powierzchni. Ciśnienie maleje, część materiału się topi, a magma zasila wulkan."
+        }
+      },
+      {
+        "title": "Od aktywnego wulkanu do wygasłego łańcucha",
+        "paragraphs": [
+          "Pomyśl o przesuwającej się płycie z aktywnym źródłem magmy pod spodem. Wulkan rośnie, dopóki znajduje się w pobliżu źródła. Płyta przenosi go dalej, podczas gdy bliżej źródła zaczyna rosnąć następny. Obok siebie mogą więc istnieć młoda aktywna wyspa, starsze wygasłe wyspy i podmorskie góry. Na Hawajach aktywny koniec leży na południowym wschodzie. Wzdłuż odcinka hawajskiego skały na ogół starzeją się ku północnemu zachodowi. Szereg punktów różnego wieku daje dowód kierunku ruchu względnego."
+        ],
+        "visual": {
+          "path": "illustrations/OG_052_II_P1_1ABC_cwiczenie.png",
+          "title": "Łańcuch Hawajsko-Cesarski na mapie arkusza",
+          "caption": "Na ilustracji A prześledź łańcuch od młodego, południowo-wschodniego końca ku starszym ogniwom. Zwróć uwagę na załamanie grzbietu."
+        }
+      },
+      {
+        "title": "Jak obliczyć tempo i czego nie dowodzi załamanie",
+        "paragraphs": [
+          "Jeżeli dwa porównywalne wulkany dzieli 300 km, a różnica ich wieku to 4 mln lat, średnia prędkość wynosi 75 km na milion lat, czyli 7,5 cm na rok. To przykład rachunkowy. Odczytuj odległość wzdłuż analizowanego odcinka, a wiek porównuj dla podobnego etapu aktywności wulkanów. Zwróć uwagę, czy mierzysz prostą między punktami, czy wzdłuż wygiętego łańcucha.",
+          "Załamanie łańcucha Hawajsko-Cesarskiego oznacza zmianę kierunku ruchu względnego płyty wobec źródła. Sam kształt nie rozstrzyga, jaka część zmiany wynika z ruchu płyty, a jaka z ruchu źródła. Do mocniejszego wniosku potrzebujesz datowania wielu punktów i niezależnej rekonstrukcji ruchu płyt."
+        ],
+        "visual": {
+          "path": "schematy/speed.png",
+          "title": "Odcinek używany do obliczenia tempa ruchu",
+          "caption": "Przykład rachunkowy. Odcinek 300 km pomiędzy wulkanami o różnicy wieku 4 mln lat odpowiada średnio 7,5 cm na rok."
+        }
+      },
+      {
+        "title": "Jak korzystać z osi czasu geologicznego",
+        "paragraphs": [
+          "Najpierw ustal, czy liczby oznaczają wiek skały, czy czas trwania procesu. Wiek 80 mln lat to moment w późnej kredzie, między około 145 a 66 mln lat temu. Wiek rośnie w stronę dawniejszych zdarzeń. Różnica między wiekiem 80 i 6 mln lat to 74 mln lat. To różnica wieku, której można użyć w obliczeniu tempa, gdy odcinek jest właściwie dobrany."
+        ],
+        "visual": {
+          "path": "schematy/periods.png",
+          "title": "Kreda na osi czasu geologicznego",
+          "caption": "Strzałka prowadzi ku współczesności. Punkt 80 mln lat mieści się między dwiema granicami kredy. Oś schematyczna."
+        }
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "W trzech kolejnych wulkanach wiek wynosi 1, 4 i 7 mln lat. Strzałka biegnie od najstarszego ku najmłodszemu. Czy tak wskażesz ruch płyty względem plamy przy założeniu nieruchomego źródła?",
+        "answer": "Nie. Płyta odsuwa stare wulkany od aktywnego źródła. W tym modelu kierunek to od 1 przez 4 do 7 mln lat. Podana strzałka pokazuje przeciwny kierunek, ku obszarowi młodszego wulkanizmu."
+      }
+    ]
+  },
+  "geo.geomorph.ocean": {
+    "sections": [
+      {
+        "title": "Dlaczego rafa zaczyna się przy brzegu wyspy",
+        "paragraphs": [
+          "Koralowce rafotwórcze potrzebują zwykle ciepłej, płytkiej, dobrze oświetlonej wody. U wielu z nich żyją symbiotyczne glony, które korzystają ze światła. Szkielety wapienne pozostają po obumarciu kolonii i stają się budulcem rafy. Dlatego wokół wynurzonej wulkanicznej wyspy rafa może narastać tam, gdzie brzeg daje podłoże i odpowiednie warunki.",
+          "Kiedy wyspa się obniża, może powstać laguna oddzielająca ląd od rafy barierowej. Jeśli rafa narasta wystarczająco szybko względem zmian poziomu wody i podłoża, pozostaje blisko powierzchni także po zanurzeniu dawnej wyspy. W uproszczonym modelu tak powstaje atol, pierścień rafy z laguną w środku. W rzeczywistości zmiany poziomu morza mogą ten przebieg przerwać lub odwrócić. Nie każda wyspa przechodzi ten cykl."
+        ],
+        "visual": {
+          "path": "schematy/atoll.png",
+          "title": "Od wyspy wulkanicznej do atolu",
+          "caption": "Porównaj przekroje. W miarę obniżania się wyspy rafa może pozostać płytko, a po zanurzeniu lądu tworzyć pierścień wokół laguny."
+        }
+      },
+      {
+        "title": "Skąd płaski szczyt gujotu",
+        "paragraphs": [
+          "Gujot to góra podmorska o spłaszczonym szczycie. Dla dawnej wyspy mechanizm może być następujący. Fale ścinają wierzchołek w strefie brzegowej, gdy wyspa jest jeszcze wynurzona. Późniejsze obniżanie podłoża przenosi dawną powierzchnię erozyjną głęboko pod wodę. W części przypadków w historii takiej góry brała udział również akumulacja węglanowa. Sam płaski szczyt pozwala rozpoznać formę, ale pełną historię ustalasz z dodatkowych danych.",
+          "Obniżanie podłoża nazywamy subsydencją. W łańcuchu oceanicznym mogą do niej przyczyniać się chłodzenie i kurczenie litosfery oraz ugięcie płyty pod ciężarem wulkanu. Dla rafy liczy się tempo względnego pogłębiania wody. Gdy budowa rafy nie nadąża, jej górna powierzchnia schodzi poniżej strefy optymalnego wzrostu."
+        ],
+        "visual": {
+          "path": "schematy/gujot-z-arkusza.png",
+          "title": "Gujot z arkusza LII Olimpiady",
+          "caption": "Spłaszczony wierzchołek góry pozostaje pod wodą. Osobne skale pionowa i pozioma pokazują, dlaczego na podstawie rysunku nie można wprost odczytać nachylenia stoków."
+        }
+      },
+      {
+        "title": "Jak odróżnić formy na obrazie i przekroju",
+        "paragraphs": [
+          "Na zdjęciu satelitarnym sprawdź, czy jasny pas tworzy pierścień wokół wody o innym odcieniu. To wskazówka laguny i rafy, choć ostateczna interpretacja wymaga kontekstu. Na przekroju batymetrycznym poszukaj podmorskiej góry z łagodnie spłaszczonym wierzchołkiem. Najpierw odczytaj skalę pionową i poziomą: na przekroju wysokość często jest wyolbrzymiona, żeby subtelne formy stały się widoczne.",
+          "Przy uzasadnieniu z arkusza nazwij obserwację i przyczynę osobno. „Obrzeże zamyka lagunę” to obserwacja prowadząca do rozpoznania atolu. „Rafa rosła wokół obniżającej się wyspy” to model wyjaśniający. „Spłaszczony wierzchołek znajduje się pod wodą” to z kolei argument za gujotem."
+        ],
+        "visual": {
+          "path": "illustrations/OG_052_II_P1_1ABC_cwiczenie.png",
+          "title": "Atol i gujot w materiale arkusza",
+          "caption": "Porównaj B, satelitarne zdjęcie rafy z laguną, i C, model podmorskiej góry. Obie ilustracje przedstawiają inne formy i inne sposoby obserwacji."
+        }
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Rafa rośnie ku górze o 4 mm rocznie, a woda nad podłożem bez wzrostu rafy pogłębiałaby się o 7 mm rocznie. Co stanie się ze szczytem rafy, jeśli tempo się utrzyma?",
+        "answer": "Szczyt będzie co roku około 3 mm głębiej względem powierzchni wody. W dłuższym czasie może to ograniczyć dopływ światła i jeszcze bardziej utrudnić wzrost. To bilans dwóch temp, a nie samo stwierdzenie, że podłoże osiada."
+      }
+    ]
+  },
+  "geo.regional.poland_mountains": {
+    "sections": [
+      {
+        "title": "Wysokość szczytu, typ skały i wiek to różne informacje",
+        "paragraphs": [
+          "Wysokość nad poziomem morza mówi, gdzie szczyt znajduje się dziś. Sama wysokość nie określa, kiedy powstały skały ani jaki proces ukształtował górę. Skały mogą powstać w morzu lub pod powierzchnią, później zostać wydźwignięte, następnie odsłonić się wskutek erozji i wreszcie zostać przemodelowane przez lodowce. W zadaniu o całych Tatrach uwzględnij Gerlach na Słowacji, około 2655 m n.p.m. W zadaniu o polskiej części zakres porównania jest inny."
+        ],
+        "visual": {
+          "path": "schematy/rock-history.png",
+          "title": "Wiek skały i wiek rzeźby",
+          "caption": "Osad lub magma mogą stać się skałą znacznie wcześniej, niż wypiętrzenie i erozja odsłonią ją na szczycie."
+        }
+      },
+      {
+        "title": "Od osadu i magmy do pięciu wzniesień",
+        "paragraphs": [
+          "Babia Góra leży w Beskidach, gdzie istotne są serie fliszowe. Gdy w opisie występują piaskowce i łupki odkładane przez prądy zawiesinowe, rozpoznajesz pochodzenie morskie materiału. Na Łysicy odporny piaskowiec kwarcytowy powstał z osadu piaszczystego związanego z płytkim morzem. Śnieżka jest przykładem skały otoczenia przeobrażonej przez gorącą intruzję. Nefelinit Góry Świętej Anny wiąże się z kominem wulkanicznym, który przeciął wcześniejsze skały. Wieżyca jest przykładem wzniesienia związanego z osadami pozostawionymi przez lądolód.",
+          "Aby uzasadnić przyporządkowanie, podaj cechę diagnostyczną. Samo słowo „piasek” nie rozróżnia osadu morskiego od polodowcowego. Prądy zawiesinowe, środowisko litoralne i osad pozostawiony przez lądolód wskazują trzy różne drogi transportu i odkładania materiału."
+        ],
+        "visual": {
+          "path": "schematy/mountain-origins.png",
+          "title": "Trzy źródła materiału budującego wzniesienia",
+          "caption": "Połącz osady morskie z Beskidami i Łysicą, wulkanizm z Górą Świętej Anny, a osady lądolodu z Wieżycą. Śnieżka jest przykładem metamorfizmu kontaktowego."
+        }
+      },
+      {
+        "title": "Jak czytać Tatry i Karkonosze w czasie",
+        "paragraphs": [
+          "Trzon Tatr Wysokich budują granitoidy związane z historią paleozoiczną. W karbonie magma mogła krystalizować głęboko pod powierzchnią. Górski krajobraz rozwinął się dużo później, podczas wypiętrzania i usuwania pokrywy. Odporność skał wpływała na to, które fragmenty wolniej ulegały niszczeniu. W Karkonoszach również trzeba odróżnić powstanie starszego granitu od późniejszych ruchów podnoszących blok sudecki. Podobieństwo mechanizmu późniejszych ruchów nie oznacza identycznej historii obu masywów."
+        ],
+        "visual": {
+          "path": "schematy/mountain-history.png",
+          "title": "Od krystalizacji do obecnego krajobrazu",
+          "caption": "Krystalizacja w głębi, ruchy skorupy i późniejsza erozja odpowiadają różnym zdarzeniom w historii masywu."
+        }
+      },
+      {
+        "title": "Jak odczytać pracę lodowca w istniejących górach",
+        "paragraphs": [
+          "Lodowiec zwykle wykorzystuje wcześniejsze obniżenia. Podczas ruchu ściera i wyrywa fragmenty podłoża, pogłębia dolinę i może pozostawić szerokie dno oraz strome zbocza. Kocioł lodowcowy to zagłębienie w górnej części dawnego lodowca. Materiał wyniesiony może zostać złożony w postaci moreny. Gdy widzisz kocioł, dolinę U-kształtną i morenę w układzie przestrzennym, uzasadnienie jest silniejsze niż na podstawie jednej formy."
+        ],
+        "visual": {
+          "path": "zpe/lodowiec-bialki.png",
+          "title": "Dawny lodowiec Białki i doliny Tatr",
+          "caption": "Na rekonstrukcji niebieskie jęzory lodu zbiegają się w dolinach. Wykorzystaj ich przebieg, żeby powiązać kierunek ruchu lodu z rzeźbą gór."
+        }
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "W dwóch masywach stwierdzono granity o podobnym wieku. Jeden ma liczne kotły lodowcowe, a drugi znacznie słabiej wykształcone. Dlaczego podobny wiek skały nie wystarcza do przewidzenia rzeźby?",
+        "answer": "Wiek granitu określa czas jego krystalizacji. Rzeźba zależy od późniejszych warunków, takich jak wysokość, położenie i czas działania lodowców, układ dolin oraz odporność i spękanie skał. Te historie mogą różnić się mimo podobnego wieku skały."
+      }
+    ]
+  },
+  "geo.geomorph.glacial": {
+    "sections": [
+      {
+        "title": "Lądolód, woda roztopowa, rzeka i wiatr",
+        "paragraphs": [
+          "Lód przenosi materiał o różnym uziarnieniu, również duże głazy. Osad pozostawiony bezpośrednio przez lądolód jest często słabo wysortowany: obok drobnej frakcji występują żwiry i głazy. Glina zwałowa jest typowym przykładem takiego osadu. Głaz narzutowy można rozpoznać szczególnie dobrze, gdy jego skała różni się od miejscowego podłoża i pasuje do kierunku dawnego transportu lodowcowego. Wielki rozmiar głazu jest wskazówką, która wymaga potwierdzenia pochodzenia.",
+          "Woda roztopowa może sortować materiał w zależności od prędkości i energii przepływu. Piaski i żwiry w warstwach oraz położenie przed dawnym czołem lądolodu przemawiają za osadami wodnolodowcowymi. Wiatr chętnie przenosi suchy piasek i tworzy wydmy, natomiast rzeki tworzą osady wzdłuż koryt i na równinach zalewowych. Materiał sypki może być podobny w kilku środowiskach. Dlatego porównuj również kształt formy i sąsiednie warstwy."
+        ],
+        "visual": {
+          "path": "schematy/glacial-transport.png",
+          "title": "Lód, woda i wiatr przemieszczają inny materiał",
+          "caption": "Lód przenosi również głazy. Woda roztopowa sortuje piaski i żwiry, a wiatr przemieszcza odsłonięty piasek i może usypywać wydmy."
+        }
+      },
+      {
+        "title": "Jak odróżnić oz, sandr, terasę i wydmę",
+        "paragraphs": [
+          "Oz to długi, często kręty wał z materiału osadzonego przez wodę płynącą w tunelu lub szczelinie lodu. Po zaniku lodu osad zostaje jako wał. Sandr to rozległy stożek lub równina z piasków i żwirów przed czołem lądolodu. Prądy rozlewające się na przedpolu osadzają materiał na dużej powierzchni. Terasa to stopień w dolinie rzeki: dawny poziom dna doliny zachowuje się po wcięciu koryta. Wydma powstaje przez akumulację piasku niesionego przez wiatr. Gołoborze jest rumowiskiem bloków skalnych, a jego położenie na stoku i kanciastość bloków pomagają odróżnić je od wydmy i warstwy gliny."
+        ],
+        "visual": {
+          "path": "schematy/landforms.png",
+          "title": "Przekroje ozu, terasy i wydmy",
+          "caption": "Porównaj wał, stopień w dolinie i asymetryczny profil wydmy. Dla sandru szukaj rozległej powierzchni przed dawnym czołem lądolodu."
+        }
+      },
+      {
+        "title": "Jak wnioskować z przekroju",
+        "paragraphs": [
+          "Najpierw odczytaj symbole w legendzie, potem rozpoznaj, co leży nad czym i jakie granice są ciągłe. Nie przypisuj warstwom kolejności na podstawie ich numerów. Wyżej położony osad jest zwykle młodszy od niższego, jeśli układ nie został zaburzony. Powierzchnia rozmycia może oznaczać brak części wcześniejszych osadów. Dwie gliny zwałowe rozdzielone innymi osadami wskazują dwa epizody osadzania gliny w danym miejscu. Żeby przypisać je do konkretnych zlodowaceń, trzeba zestawić profil z datowaniem, korelacją innych profili lub mapą zasięgów."
+        ],
+        "visual": {
+          "path": "illustrations/OG_052_II_P1_4profil.png",
+          "title": "Przekrój osadów czwartorzędowych z arkusza",
+          "caption": "Sprawdź legendę i zestaw ją z geometrią warstw. Prześledź położenie warstw podobnie oznaczonych, zamiast porządkować je według numerów."
+        }
+      },
+      {
+        "title": "Jak uniknąć pułapki mapy zasięgów",
+        "paragraphs": [
+          "Linia na mapie oznacza interpretowaną granicę zasięgu według przyjętej klasyfikacji. Punkt po wewnętrznej stronie kilku linii mógł znajdować się pod lądolodem wielokrotnie, ale starsze osady mogły zostać usunięte. Jeżeli w poleceniu podano, że przekrój jest kompletny i wyróżniono cztery główne zlodowacenia, to założenie obowiązuje dla danego zadania. W rzeczywistym terenie kompletność profilu jest hipotezą do sprawdzenia."
+        ],
+        "visual": {
+          "path": "zpe/zlodowacenia-polski.png",
+          "title": "Zasięgi zlodowaceń w Polsce",
+          "caption": "Porównaj przebieg linii z legendą. Mapa wyróżnia więcej epizodów niż model z arkusza. Zwróć uwagę, które opisane granice są bardziej wysunięte na południe."
+        }
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Dwie formy są z piasków i żwirów. Jedna to wąski wijący się wał, druga rozległa powierzchnia opadająca od dawnych moren. Co rozpoznasz i dlaczego?",
+        "answer": "Wał odpowiada ozowi, osadzanemu w ograniczonym przekroju tunelu lub szczeliny. Rozległa powierzchnia odpowiada sandrowi budowanemu przez wodę rozlewającą się przed czołem. Podobny materiał jest zgodny z działalnością wód roztopowych, ale o rozróżnieniu decyduje geometria."
+      }
+    ]
+  },
+  "geo.atmosphere.foehn": {
+    "sections": [
+      {
+        "title": "Co się dzieje, gdy powietrze napotyka góry",
+        "paragraphs": [
+          "Gdy przepływ jest skierowany w poprzek pasma, część powietrza wznosi się po stronie nawietrznej. Przy spadku ciśnienia rozpręża się i ochładza adiabatycznie, czyli przede wszystkim wskutek zmiany ciśnienia, bez istotnego dopływu ciepła z zewnątrz. Jeżeli osiągnie nasycenie, część pary wodnej skrapla się. Uwalniane przy kondensacji ciepło spowalnia dalsze ochładzanie. Mogą powstać chmury i opad po stronie nawietrznej.",
+          "Po przejściu przez grzbiet powietrze opada. Trafia do obszaru wyższego ciśnienia, spręża się i ogrzewa. Gdy staje się nienasycone, ociepla się zgodnie z gradientem suchoadiabatycznym, około 1°C na 100 m. Przy wzroście temperatury rośnie ilość pary, jaką może pomieścić powietrze przed nasyceniem, dlatego wilgotność względna zwykle spada. Klasyczny model z kondensacją dobrze wyjaśnia część przypadków fenu. W rzeczywistej atmosferze istotne mogą być także przepływ nad chłodnym powietrzem w dolinie i mieszanie po zawietrznej."
+        ],
+        "visual": {
+          "path": "schematy/foehn.png",
+          "title": "Przepływ powietrza przez grzbiet",
+          "caption": "Po stronie nawietrznej strzałka prowadzi w górę, gdzie mogą tworzyć się chmury. Po zawietrznej opadające powietrze spręża się i ogrzewa."
+        }
+      },
+      {
+        "title": "Liczbowy przykład przekroju przez grzbiet",
+        "paragraphs": [
+          "Załóżmy, że po stronie nawietrznej temperatura wynosi 12°C. W pierwszych 500 m wznoszenia nienasycone powietrze traci 5°C. Po rozpoczęciu kondensacji na następnych 1000 m ochładza się o 6°C, przy dydaktycznym gradiencie 0,6°C na 100 m. Na grzbiecie ma około 1°C. Po zawietrznej, przy suchym spadku o 1500 m do tej samej wysokości, ogrzewa się o 15°C i dociera z temperaturą około 16°C. Efekt netto w tym uproszczeniu to wzrost o 4°C. Gradient wilgotnoadiabatyczny zmienia się w rzeczywistości wraz z temperaturą i zawartością wilgoci."
+        ],
+        "visual": {
+          "path": "schematy/foehn-plot.png",
+          "title": "Zmiana temperatury w przykładzie liczbowym",
+          "caption": "Na trasie temperatura spada kolejno z 12°C do 7°C i 1°C, a po zawietrznej rośnie do 16°C. Oś pozioma pokazuje kolejność etapów, bez skali odległości."
+        }
+      },
+      {
+        "title": "Co mówi kierunek halnego, a co mówi jego wpływ na rzeźbę",
+        "paragraphs": [
+          "Podhale leży po północnej stronie Tatr. Przy halnym rozważanym w zadaniu powietrze napływa od południa i opada na północnych stokach. Nazwa kierunku wiatru wskazuje stronę, z której powietrze napływa. Ciepło po tej stronie jest skutkiem sprężania podczas opadania. Duża prędkość wiatru i lokalne porywy zależą także od ukształtowania terenu oraz różnicy ciśnienia.",
+          "Wiatr może przenosić śnieg i gromadzić go w miejscach osłoniętych. To zmienia warunki powstawania lawin i czas zalegania pokrywy. Długotrwałe oddziaływanie wiatru może też zmieniać rozmieszczenie roślinności, a przez nią ochronę podłoża. W pytaniu o rzeźbę te działania pośrednie odróżniaj od bezpośredniego ścierania skał przez niesione ziarna lub wywiewania osadu."
+        ],
+        "visual": {
+          "path": "schematy/wind-effects.png",
+          "title": "Wiatr i pośrednie zmiany na stoku",
+          "caption": "Kolejne etapy łączą przemieszczanie śniegu ze zmianą pokrywy i warunków działania procesów stokowych."
+        }
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Gdyby powietrze pozostało nienasycone na całej trasie i zeszło dokładnie do wysokości początkowej, jaki wynik da prosty rachunek temperatury?",
+        "answer": "Przy jednakowym gradiencie suchoadiabatycznym ochłodzenie przy wznoszeniu zrównoważy się z ogrzaniem przy opadaniu. W idealnym modelu zmiana netto będzie bliska zeru. Model z kondensacją daje różne gradienty na obu odcinkach."
+      }
+    ]
+  },
+  "geo.soils.poland": {
+    "sections": [
+      {
+        "title": "Czytaj profil od skały macierzystej do powierzchni",
+        "paragraphs": [
+          "Skała macierzysta dostarcza materiału mineralnego i wpływa na odczyn. Klimat i woda warunkują tempo wietrzenia i przemieszczania substancji, a organizmy tworzą i przetwarzają próchnicę. Na stoku część materiału może zostać zerodowana. W obniżeniu może się gromadzić. Profil gleby jest więc wynikiem kilku procesów naraz. Kiedy opis podaje barwę, pH, uziarnienie i roślinność, największą wartość diagnostyczną często ma układ poziomów."
+        ],
+        "visual": {
+          "path": "schematy/soil-factors.png",
+          "title": "Materiał, obieg wody i rozwój profilu",
+          "caption": "Prześledź, jak podłoże dostarcza składników mineralnych, woda je przemieszcza, a próchnica tworzy się bliżej powierzchni."
+        }
+      },
+      {
+        "title": "Rędzina i czarnoziem",
+        "paragraphs": [
+          "Rędzina rozwija się na skałach bogatych w węglany, takich jak wapień, lub na innych skałach odpowiednich do jej powstania, m.in. gipsie. Przy opisie wapiennego podłoża pomagają obecność odłamków i zasobność w wapń. Płytki profil z dużym udziałem kamieni może ograniczać uprawę, nawet gdy odczyn i zasobność chemiczna są korzystne. Przykład osadów pojeziornych pokazuje, że tropem jest właściwość podłoża, a nie samo położenie w górach.",
+          "Czarnoziem wyróżnia się głębokim, ciemnym poziomem próchnicznym. Pyłowe uziarnienie i struktura gruzełkowata sprzyjają zatrzymaniu części wody przy równoczesnej obecności porów powietrznych. Sama ciemna barwa wierzchu nie wystarcza: glebę trzeba rozpoznać w profilu, biorąc pod uwagę miąższość poziomu oraz inne cechy."
+        ],
+        "visual": {
+          "path": "schematy/soil-two.png",
+          "title": "Przekroje rędziny i czarnoziemu",
+          "caption": "W schemacie rędziny zwróć uwagę na kamieniste podłoże. W czarnoziemie porównaj większą miąższość ciemnych poziomów."
+        }
+      },
+      {
+        "title": "Gleba rdzawa, bielica i gleba płowa",
+        "paragraphs": [
+          "Na materiałach piaszczystych pod poziomem próchnicznym gleby rdzawej widoczny jest rdzawy poziom wzbogacenia m.in. w związki żelaza. W klasycznym profilu bielicy wyraźnie zaznacza się jasny poziom wymywania, pod którym leży ciemniejsza lub rdzawa strefa wmywania. Sam piasek i kwaśny odczyn pasują do obu przypadków. Poszukaj informacji, czy pod próchnicą występuje także wybielony poziom.",
+          "Glebę płową rozpoznawaj po lessiważu, czyli przepłukiwaniu drobnych cząstek iłu z wyższej części profilu i ich gromadzeniu niżej. W profilu poziom wmywania może być bardziej ilasty i zwięzły. Różnica względem rdzawego zabarwienia jest mechanistyczna: w glebie płowej tropem jest przemieszczanie się cząstek iłu, a nie tylko barwa i związki żelaza."
+        ],
+        "visual": {
+          "path": "schematy/soil-three.png",
+          "title": "Porównanie poziomów trzech gleb",
+          "caption": "Zestaw rdzawy poziom pod próchnicą, białawy poziom wymywania w bielicy oraz niżej leżący poziom wzbogacenia w ił w glebie płowej. Barwy schematyczne."
+        }
+      },
+      {
+        "title": "Jak uzasadniać wartość rolniczą",
+        "paragraphs": [
+          "Retencja to zdolność magazynowania wody. Sorpcja opisuje między innymi zatrzymywanie jonów składników pokarmowych przez powierzchnie minerałów ilastych i materii organicznej. Luźny piasek łatwo przepuszcza wodę, ale magazynuje jej zwykle mało. Więcej iłu może poprawić retencję, chociaż bardzo zwięzła gleba gorzej się napowietrza i trudniej ją uprawiać. Bonitacja to ocena przydatności gleby dla użytkowania rolniczego. Zawsze połącz nazwę właściwości z praktycznym skutkiem dla korzeni, wody lub uprawy."
+        ],
+        "visual": {
+          "path": "schematy/soil-water.png",
+          "title": "Pory i zatrzymywanie składników",
+          "caption": "Schemat zestawia luźne piaszczyste podłoże z glebą zawierającą więcej drobnych cząstek i materii organicznej. Wielkości ziaren i porów są umowne."
+        }
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Dwie kwaśne gleby mają piaszczyste podłoże. W pierwszej tuż pod próchnicą widać jasny, wybielony poziom, a głębiej warstwę wzbogaconą. W drugiej rdzawy poziom zaczyna się bezpośrednio pod próchnicą. Co rozróżnia te profile?",
+        "answer": "W pierwszej wybielony poziom wymywania nad poziomem wmywania przemawia za bielicą. W drugiej rdzawy poziom bez jasnego poziomu wymywania przemawia za glebą rdzawą. Piasek i kwaśny odczyn są słabszymi wskazówkami, bo występują w obu."
+      }
+    ]
+  },
+  "geo.hydro.europe": {
+    "sections": [
+      {
+        "title": "Od kropli wody do morza",
+        "paragraphs": [
+          "Dorzecze obejmuje obszar odwadniany przez rzekę i jej dopływy. Zlewisko obejmuje wszystkie dorzecza odprowadzające wodę do danego morza lub oceanu, zgodnie z podziałem przyjętym na mapie. Dział wodny jest granicą oddzielającą kierunki odpływu. W terenie najczęściej biegnie wzdłuż grzbietów i wyniesień, choć na płaskim obszarze może być trudny do rozpoznania.",
+          "Żeby ustalić zlewisko z mapy, zacznij od rzeki najbliżej punktu i idź w dół sieci rzecznej. Dla Morawy ślad prowadzi przez Dunaj do Morza Czarnego. Dla Nysy Kłodzkiej prowadzi przez Odrę do Bałtyku. Dla Cichej Orlicy przez system Orlicy i Łabę do Morza Północnego. Kierunek całego systemu jest ważniejszy od krótkiego fragmentu biegu. Rzeka może początkowo płynąć na zachód, a jej woda ostatecznie trafić na północ lub wschód."
+        ],
+        "visual": {
+          "path": "schematy/river.png",
+          "title": "Trzy drogi odpływu do mórz",
+          "caption": "Czytaj strzałki od rzeki z okolic masywu do jej większego systemu i morza. Uproszczone ścieżki pomijają pośrednie dopływy."
+        }
+      },
+      {
+        "title": "Jak znaleźć trójstyk zlewisk",
+        "paragraphs": [
+          "Na Trójmorskim Wierchu w Masywie Śnieżnika spotykają się działy wodne trzech zlewisk. Rozdziela je układ grzbietów. Stoki należą do odrębnych systemów: wody trafiają do Odry, Łaby lub Dunaju. Na mapie hipsometrycznej przeczytaj najpierw grzbiety, potem doliny i przebieg rzek. Na mapie zlewni idź wzdłuż linii rozdzielających obszary i poszukaj miejsca, w którym spotykają się trzy obszary odpływu."
+        ],
+        "visual": {
+          "path": "schematy/triple.png",
+          "title": "Trójstyk zlewisk w Masywie Śnieżnika",
+          "caption": "Schemat trzech kierunków odpływu od węzła działów wodnych. Układ strzałek pokazuje zależność między zlewiskiem a siecią rzeczną."
+        }
+      },
+      {
+        "title": "Jak rozpoznać państwo z wykresu",
+        "paragraphs": [
+          "Zacznij od tego, jakie morza w ogóle występują, następnie porównaj dominujące zlewisko i najmniejszy udział. W Czechach ważna jest Łaba, ale obecność Morawy i Odry tłumaczy dwa kolejne kierunki. Na Białorusi Dniepr prowadzi do Morza Czarnego, a systemy Niemna i Dźwiny do Bałtyku. W Austrii i na Słowacji dominuje odpływ do Morza Czarnego przez Dunaj. Przy bardzo podobnym udziale dominującego wycinka rozróżnia je obecność innego małego zlewiska na wykresie arkusza.",
+          "Wykres mówi o powierzchni obszaru, a nie o długości rzek i nie o objętości odpływu. Mały obszar w górach może oddawać proporcjonalnie więcej wody niż duży suchy region. Państwo bez dostępu do morza może mieć trzy zlewiska. Granice polityczne nie muszą odpowiadać działom wodnym."
+        ],
+        "visual": {
+          "path": "illustrations/OG_052_II_P1_6wykresy_cwiczenie.png",
+          "title": "Jak porównywać udział zlewisk na wykresach",
+          "caption": "Wskaż dwa wykresy z niemal takim samym dominującym wycinkiem. Rozróżnij je po nazwie morza przy małym wycinku."
+        }
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Dwa wykresy pokazują po 96% zlewiska Morza Czarnego. W pierwszym pozostała część odpływa do Morza Północnego, w drugim do Bałtyku. Jak je przyporządkujesz i co zweryfikujesz na mapie?",
+        "answer": "W arkuszu pierwszy odpowiada Austrii, a drugi Słowacji. Sprawdzisz, czy na mapie obok dominującego Dunaju w pierwszym kraju istnieją małe obszary odpływu do systemów Morza Północnego, a w drugim do Bałtyku, np. przez Poprad i Dunajec."
+      }
+    ]
+  },
+  "geo.atmosphere.pressure": {
+    "sections": [
+      {
+        "title": "Dlaczego barometr reaguje na wysokość",
+        "paragraphs": [
+          "Ciśnienie jest skutkiem ciężaru powietrza nad danym poziomem. Na większej wysokości nad punktem pozostaje mniejsza masa powietrza, więc ciśnienie zwykle spada. Stopień baryczny określa, ilu metrom zmiany wysokości odpowiada zmiana ciśnienia o 1 hPa w danych warunkach. Nie jest uniwersalną stałą. Zmienia się m.in. wraz z gęstością powietrza, a ta zależy od temperatury i ciśnienia.",
+          "Zmiany samej pogody również wpływają na barometr. Aby przejść od zmiany wskazania do zmiany wysokości, potrzebujesz założenia, że w badanym czasie pogoda nie zmienia ciśnienia w istotny sposób. Zadanie o wycieczce podaje właśnie takie założenie i przyjmuje stały stopień baryczny 8 m/hPa."
+        ],
+        "visual": {
+          "path": "schematy/pressure-reference.png",
+          "title": "Słup powietrza i wysokość",
+          "caption": "Nad wyżej położonym punktem pozostaje mniejsza masa powietrza. Schodząc niżej, porównujesz odczyt pod większym słupem powietrza."
+        }
+      },
+      {
+        "title": "Dwa obliczenia, dwa różne poziomy odniesienia",
+        "paragraphs": [
+          "Dla różnicy wysokości między dwoma punktami odejmij ich wskazania ciśnieniowe i weź wartość różnicy. Jeżeli jest to 972 i 967 hPa, różnica wynosi 5 hPa. Iloczyn 5 hPa i 8 m/hPa daje 40 m. Najwyższy punkt odpowiada niższej wartości ciśnienia. Ciśnienie na poziomie morza nie bierze udziału w tym rachunku.",
+          "Dla wysokości bezwzględnej porównujesz odczyt z ciśnieniem zredukowanym do poziomu morza. Jeśli wynosi ono 1000 hPa, a reprezentatywny odczyt to 970 hPa, różnica wynosi 30 hPa, czyli około 240 m n.p.m. Gdy dopasowujesz miasto do wyniku, porównuj wielkości z tą samą jednostką i pamiętaj, że wartości z zadania są przybliżone."
+        ],
+        "visual": {
+          "path": "schematy/barometer.png",
+          "title": "Odczyty barometru i poziom odniesienia",
+          "caption": "Porównaj punkt trasy z poziomem morza, a potem dwa punkty trasy ze sobą. Do każdego rachunku potrzebujesz innej pary odczytów."
+        }
+      },
+      {
+        "title": "Jak z wykresu odtworzyć przebieg wycieczki",
+        "paragraphs": [
+          "Najpierw odczytaj jednostki i kierunek osi pionowej. Opadająca krzywa ciśnienia oznacza wzrost wysokości, a wznosząca się krzywa obniżenie położenia. Niemal poziomy odcinek wskazuje małą zmianę wysokości przy założeniu stabilnej pogody. Winda i marsz pod górę mogą dać ten sam kierunek zmiany, ale winda zwykle daje szybszy skok, a marsz stopniowe nachylenie.",
+          "Porównuj długość odcinków dopiero po odczytaniu skali czasu. Jeżeli wykres grupuje kilka godzin, ostry skok może być jedynie przybliżeniem krótkiego przejazdu. Gdy nie podano warunków stabilnej pogody, niewielki dryf ciśnienia może wyjaśniać część zmiany, więc wnioskowanie o ruchu wymaga dodatkowego odniesienia."
+        ],
+        "visual": {
+          "path": "illustrations/OG_052_II_P1_7wykres.png",
+          "title": "Zapis ciśnienia podczas wycieczki",
+          "caption": "Prześledź a–h na wykresie arkusza. Porównaj odcinek prawie płaski, szybki skok i wolniejszy spadek ciśnienia."
+        }
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Barometr pokazuje 958 hPa na wzniesieniu i 963 hPa na parkingu. Na poziomie morza przyjmij 1000 hPa, a stopień baryczny to 8 m/hPa. Jaka jest różnica wysokości i szacowana wysokość parkingu?",
+        "answer": "Wzniesienie jest 40 m wyżej, ponieważ (963 − 958) × 8 = 40 m. Parking ma w tym modelu około 296 m n.p.m., ponieważ (1000 − 963) × 8 = 296 m. W pierwszym rachunku odniesieniem jest drugi punkt, a w drugim poziom morza."
+      }
+    ]
+  }
+}

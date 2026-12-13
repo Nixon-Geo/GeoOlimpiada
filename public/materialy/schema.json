@@ -1,0 +1,359 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:og:dataset:1.0.0",
+  "oneOf": [
+    {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "edition_id",
+        "parents",
+        "items",
+        "dataset_type"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "edition_id": {
+          "type": "string"
+        },
+        "parents": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "edition_id",
+              "question_number",
+              "pdf_pages",
+              "original_source_text_with_key",
+              "exercise_text",
+              "part_ids"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "edition_id": {
+                "type": "string"
+              },
+              "question_number": {
+                "type": "integer"
+              },
+              "pdf_pages": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                }
+              },
+              "original_source_text_with_key": {
+                "type": "string"
+              },
+              "exercise_text": {
+                "type": "string"
+              },
+              "part_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "edition_id",
+              "stage",
+              "session",
+              "question_number",
+              "subpart_id",
+              "pdf_page",
+              "prompt",
+              "data",
+              "answer",
+              "solution_steps",
+              "geographic_explanation",
+              "topic_ids",
+              "required_skills",
+              "type",
+              "difficulty",
+              "points",
+              "grading_criteria",
+              "verification_status",
+              "source",
+              "illustrations",
+              "explanation_provenance",
+              "parent_id"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "edition_id": {
+                "type": "string"
+              },
+              "stage": {
+                "type": "integer"
+              },
+              "session": {
+                "type": "integer"
+              },
+              "question_number": {
+                "type": "integer"
+              },
+              "subpart_id": {
+                "type": "string"
+              },
+              "pdf_page": {
+                "type": "integer"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "data": {},
+              "answer": {},
+              "solution_steps": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "geographic_explanation": {
+                "type": "string"
+              },
+              "topic_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "required_skills": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "type": {
+                "type": "string"
+              },
+              "difficulty": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              "points": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "grading_criteria": {},
+              "verification_status": {
+                "enum": [
+                  "verified_pdf",
+                  "requires_review",
+                  "unverified"
+                ]
+              },
+              "source": {
+                "type": "string"
+              },
+              "illustrations": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "path",
+                    "pdf_page",
+                    "description",
+                    "bbox_pt"
+                  ],
+                  "properties": {
+                    "path": {
+                      "type": "string"
+                    },
+                    "pdf_page": {
+                      "type": "integer"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "bbox_pt": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "minItems": 4,
+                      "maxItems": 4
+                    }
+                  }
+                }
+              },
+              "explanation_provenance": {
+                "type": "string"
+              },
+              "parent_id": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "dataset_type": {
+          "const": "questions"
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "items",
+        "dataset_type"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "department",
+              "theme",
+              "topic",
+              "skills",
+              "concepts",
+              "lesson",
+              "related_topic_ids",
+              "question_ids"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "department": {
+                "type": "string"
+              },
+              "theme": {
+                "type": "string"
+              },
+              "topic": {
+                "type": "string"
+              },
+              "skills": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "concepts": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "lesson": {
+                "type": "string"
+              },
+              "related_topic_ids": {
+                "type": "array",
+                "items": {}
+              },
+              "question_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "dataset_type": {
+          "const": "topics"
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "items",
+        "dataset_type"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "topic_id",
+              "scope",
+              "content",
+              "concepts",
+              "skills",
+              "question_ids",
+              "verification_status",
+              "recommended_extensions"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "topic_id": {
+                "type": "string"
+              },
+              "scope": {
+                "type": "string"
+              },
+              "content": {
+                "type": "string"
+              },
+              "concepts": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "skills": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "question_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "verification_status": {
+                "type": "string"
+              },
+              "recommended_extensions": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "dataset_type": {
+          "const": "learning_materials"
+        }
+      }
+    }
+  ]
+}
