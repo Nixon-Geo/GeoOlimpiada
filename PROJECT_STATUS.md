@@ -1,18 +1,18 @@
 # Stan projektu
 
-## Prywatny podgląd LI, część 1 oraz LII, część 2
+## Wydanie LI, część 1 oraz LII, część 2
 
 Od wersji `339b733` podgląd dla właściciela działa w Sites jako „GeoOlympiad – prywatny podgląd”. Aktualizuj ten sam projekt z dostępem wyłącznie dla właściciela, kompilując w trybie `private-preview`. Port 3000 służy wyłącznie do lokalnych testów. Dane testowe w IndexedDB są przypisane do adresu. Szczegóły w ignorowanym pliku `podglad-sites.local`.
 
 W zadaniu 5 LI OG diagram Venna w ćwiczeniach i symulacji jest rysowany wektorowo. Kwadratowe pola wyboru liter mają co najmniej 44 × 44 px. W omówieniu lewego koła poprawiono liczbę śródlądowych państw UE na pięć. Słowenia ma dostęp do Adriatyku.
 
-Gałąź lokalna `preview/li-p1-lii-p2` powstała z `90d2c0f`. Do publikacji potrzebna jest akceptacja właściciela dla tej wersji.
+Po akceptacji właściciela opublikowano `69145ff` na [GitHub Pages](https://github.com/Nixon-Geo/GeoOlimpiada/actions/runs/49399696157). W Chromium przy szerokości 375 px sprawdzono publiczną listę 30 zadań, po jednym zadaniu z każdego arkusza oraz obecność trzech pól na diagramie w zadaniu 5 LI OG.
 
 - `P1-odp.pdf` to LI OG, część 1, zadania 1–8. Pakiet `public/materialy-li-p1` ma 59 jednostek odpowiedzi. W zadaniu 3 PDF lokalizuje zbiornik powyżej Nowego Sącza. Zachowano oryginał, w omówieniu wyjaśniono rzeczywiste położenie Rożnowa poniżej miasta.
 - `P2_O_LII.pdf` to LII OG, część 2, zadania 8–15. Pakiet `public/materialy-p2` ma 53 jednostki odpowiedzi. W 13D nazwa Niagara oraz część państw były już wpisane w arkuszu. Uczestnik uzupełnia tylko puste pola.
 - Łącznie 4 arkusze, 30 zadań i 199 jednostek odpowiedzi. Doszło 20 krótkich lekcji i 16 ilustracji ćwiczeniowych. Klucze pochodzą z przekazanych rozwiązań. Oba arkusze nie podają punktacji ani limitu czasu.
 - `src/data.ts` waliduje wielokolumnowe tabele i pozycje pól na ilustracjach. `src/Task.tsx` wykorzystuje te same odpowiedzi w powiększeniu, ćwiczeniach i symulacji. `tests/editions.spec.ts` sprawdza poprawne odpowiedzi dla obu arkuszy, symulacje i niezależne szkice obu zadań nr 8 offline.
-- Kompilacje produkcyjna i prywatna oraz 26 testów Chromium zakończone powodzeniem. Sprawdzono szerokości 375 i 1280 px. Po akceptacji opublikować zgodnie z AGENTS.md.
+- Kompilacje produkcyjna i prywatna oraz 26 testów Chromium zakończone powodzeniem. Sprawdzono szerokości 375 i 1280 px.
 
 ## Wydanie LII OG, część 3
 
