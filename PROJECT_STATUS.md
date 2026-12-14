@@ -2,6 +2,8 @@
 
 ## Prywatny podgląd LI, część 1 oraz LII, część 2
 
+Od wersji `339b733` podgląd dla właściciela działa w Sites jako „GeoOlympiad – prywatny podgląd”. Aktualizuj ten sam projekt z dostępem wyłącznie dla właściciela, kompilując w trybie `private-preview`. Port 3000 służy wyłącznie do lokalnych testów. Dane testowe w IndexedDB są przypisane do adresu. Szczegóły w ignorowanym pliku `podglad-sites.local`.
+
 W zadaniu 5 LI OG diagram Venna w ćwiczeniach i symulacji jest rysowany wektorowo. Kwadratowe pola wyboru liter mają co najmniej 44 × 44 px. W omówieniu lewego koła poprawiono liczbę śródlądowych państw UE na pięć. Słowenia ma dostęp do Adriatyku.
 
 Gałąź lokalna `preview/li-p1-lii-p2` powstała z `90d2c0f`. Do publikacji potrzebna jest akceptacja właściciela dla tej wersji.
