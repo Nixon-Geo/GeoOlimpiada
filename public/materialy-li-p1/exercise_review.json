@@ -133,20 +133,20 @@
         "slots": [
           [
             "OG_051_II_P1_Q05_A1",
-            49.5,
-            9.2,
+            50,
+            8.71,
             16
           ],
           [
             "OG_051_II_P1_Q05_A2",
-            8.5,
-            66.5,
+            8.61,
+            66.13,
             16
           ],
           [
             "OG_051_II_P1_Q05_A3",
-            91,
-            66,
+            91.39,
+            66.13,
             16
           ]
         ]
@@ -425,7 +425,7 @@
     },
     "OG_051_II_P1_Q05_A2": {
       "hint": "Zsumuj cztery pola każdego koła, wliczając środek. Użyj stanu z arkusza LI OG.",
-      "reasoning": "Do sześciu śródlądowych państw UE należały Austria, Czechy, Luksemburg, Słowacja, Węgry i Słowenia.",
+      "reasoning": "W lewym kole 1 + 1 + 2 + 1 = 5. Pięć państw UE bez dostępu do morza to Austria, Czechy, Luksemburg, Słowacja i Węgry. Słowenia ma dostęp do Adriatyku.",
       "trap": "Zastosuj stan z okresu zawodów. Wtedy strefa euro obejmowała 20 państw UE."
     },
     "OG_051_II_P1_Q05_A3": {

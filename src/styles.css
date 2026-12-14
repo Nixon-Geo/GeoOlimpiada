@@ -468,3 +468,11 @@ dialog .network-tile {margin:12px auto;max-width: min(100%,60vh)}
 @media (max-width:730px) {
   .interactive-diagram .button {width:100%;font-size:13px}
 }
+
+.diagram-board.union-venn {max-width:480px;min-width:0;background:var(--surface);color:var(--text)}
+.union-venn svg {width:100%;display:block}
+.union-venn .diagram-slot select {
+  width:clamp(44px,14cqw,58px);min-width:44px;aspect-ratio:1;min-height:44px;
+  font-size:clamp(18px,5cqw,24px);text-align-last:center;border-radius:10px;
+}
+.union-venn .diagram-slot select:has(option[value=""]:checked) {background:var(--surface);color:var(--green)}

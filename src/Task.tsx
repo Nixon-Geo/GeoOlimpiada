@@ -218,6 +218,25 @@ type SheetProps = {
   parts: Map<string,Question>
 }
 
+function UnionVenn() {
+  return <svg viewBox="0 0 360 310" role="img" aria-label="Diagram Venna państw UE">
+    <g fill="none" stroke="currentColor" strokeWidth="2.2">
+      <circle cx="180" cy="119" r="92" />
+      <circle cx="123" cy="205" r="92" strokeDasharray="9 6" />
+      <circle cx="237" cy="205" r="92" strokeDasharray="1 5" strokeLinecap="round" />
+    </g>
+    <g fill="currentColor" textAnchor="middle" dominantBaseline="central" fontSize="18" fontWeight="700">
+      <text x="180" y="85">2</text>
+      <text x="129" y="155">1</text>
+      <text x="231" y="155">2</text>
+      <text x="180" y="175">2</text>
+      <text x="96" y="228">1</text>
+      <text x="180" y="235">1</text>
+      <text x="264" y="228">15</text>
+    </g>
+  </svg>
+}
+
 function Diagram({ block, label, pack, parts, answers, change, live, locked, focusId }: SheetProps & {
   block: Extract<LayoutBlock, { diagram: string }>
   label: string
@@ -229,9 +248,10 @@ function Diagram({ block, label, pack, parts, answers, change, live, locked, foc
     setUrl(src)
     return () => { if (!pack.base) URL.revokeObjectURL(src) }
   }, [pack,block.diagram])
+  const venn = pack.base && block.slots[0][0] === 'OG_051_II_P1_Q05_A1'
   function draw(expanded: boolean) {
-    return <div className="diagram-scroll"><div className="diagram-board">
-      {url && <img src={url} alt={label}/>}
+    return <div className="diagram-scroll"><div className={venn ? 'diagram-board union-venn' : 'diagram-board'}>
+      {venn ? <UnionVenn /> : url && <img src={url} alt={label}/>}
       {block.slots.map(([id,x,y,width,option],index) => {
         const q = parts.get(id)!
         const value = answers[id]
@@ -245,7 +265,7 @@ function Diagram({ block, label, pack, parts, answers, change, live, locked, foc
             ? <select aria-label={q.prompt} disabled={locked} value={String(value ?? '')}
                 {...indicator(mark(q.answer,value,live))}
                 onChange={event => change(id, options.find(v => String(v) === event.target.value) ?? '')}>
-                <option value="">–</option>
+                <option value="">{venn ? '?' : '–'}</option>
                 {options.map(o => <option key={String(o)} value={String(o)}>{String(o)}</option>)}
               </select>
             : <input type="radio" name={id + (expanded ? '-zoom' : '')} value={option}

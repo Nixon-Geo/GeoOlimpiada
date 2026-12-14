@@ -2,6 +2,8 @@
 
 ## Prywatny podgląd LI, część 1 oraz LII, część 2
 
+W zadaniu 5 LI OG diagram Venna w ćwiczeniach i symulacji jest rysowany wektorowo. Kwadratowe pola wyboru liter mają co najmniej 44 × 44 px. W omówieniu lewego koła poprawiono liczbę śródlądowych państw UE na pięć. Słowenia ma dostęp do Adriatyku.
+
 Gałąź lokalna `preview/li-p1-lii-p2` powstała z `90d2c0f`. Do publikacji potrzebna jest akceptacja właściciela dla tej wersji.
 
 - `P1-odp.pdf` to LI OG, część 1, zadania 1–8. Pakiet `public/materialy-li-p1` ma 59 jednostek odpowiedzi. W zadaniu 3 PDF lokalizuje zbiornik powyżej Nowego Sącza. Zachowano oryginał, w omówieniu wyjaśniono rzeczywiste położenie Rożnowa poniżej miasta.
