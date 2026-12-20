@@ -192,6 +192,7 @@ export function parsePack(files: Record<string, unknown>, paths: Set<string>, as
       if (!review?.assets[art.path]) warnings.add('Ilustracja czeka na przegląd ' + art.path)
       else if (!paths.has(review.assets[art.path])) warnings.add('Brak wersji ćwiczeniowej ilustracji ' + art.path)
     }
+    if (item.answer === null) warnings.add('Brak klucza odpowiedzi dla ' + item.id)
     if (!safePath(item.source)) throw Error('Nieprawidłowa ścieżka materiału źródłowego.')
     if (!paths.has(item.source)) warnings.add('Brak pliku źródłowego ' + item.source)
   }
@@ -280,7 +281,8 @@ export function catalog(packs: Pack[]) {
       } : topic)
     }
   }
-  return { topics: [...topics.values()], questions }
+  const available = new Set(packs.flatMap(pack => pack.parents.filter(parent => isReady(pack,parent)).map(parent => parent.id)))
+  return { topics: [...topics.values()], questions, available }
 }
 export type Catalog = ReturnType<typeof catalog>
 export function assetUrl(pack: Pack, path: string) {
@@ -307,6 +309,14 @@ export function isReady(pack: Pack, parent: Parent) {
 
 export const atlasTopics: Record<string, string> = {
   'geo.hydro.europe': 'Czechy',
+  'geo.petrology.rocks': 'Śnieżka',
+  'geo.geomorph.ocean': 'Hawaje',
+  'geo.europe.danube': 'Austria',
+  'geo.europe.constance': 'Szwajcaria',
+  'geo.poland.motorways': 'Grudziądz',
+  'geo.poland.reservoirs': 'Polska',
+  'geo.poland.choropleth': 'Polska',
+  'geo.poland.networks': 'Polska',
   'geo.regional.poland_mountains': 'Polska',
   'geo.soils.poland': 'Polska',
   'geo.geomorph.glacial': 'Polska',

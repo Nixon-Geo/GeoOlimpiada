@@ -128,7 +128,7 @@ function App() {
       }
       case 'reviews': return <Reviews data={data} stats={stats} topic={id}/>
       case 'simulation': return <Simulation key={revision} packs={packs} exams={exams} attempts={attempts} id={id} update={changeExam}/>
-      case 'atlas': return <Suspense fallback={<Empty title="Ładowanie atlasu…" />}><Atlas key={id ?? 'atlas'} initial={id}/></Suspense>
+      case 'atlas': return <Suspense fallback={<Empty title="Ładowanie atlasu…" />}><Atlas data={data} key={id ?? 'atlas'} initial={id}/></Suspense>
       case 'analytics': return <Analytics data={data} packs={packs} stats={stats}/>
       case 'settings': return <Settings key={settings.minutes + settings.date} preferences={settings} change={changeSettings} packs={packs} add={addPack} reload={reload}/>
       default: return <Dashboard data={data} packs={packs} stats={stats} settings={settings} exams={exams} updateMinutes={minutes=>changeSettings({...settings,minutes}).catch(()=>setError('Nie zapisano czasu nauki.'))}/>

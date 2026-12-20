@@ -26,6 +26,9 @@ test('dashboard renders real counts, lesson and illustration zoom', async ({page
   await head(page,'Centrum nauki')
   await expect(page.getByText('0 z 199 jedn. odpowiedzi')).toBeVisible()
   await page.getByRole('link',{name:'Rozpocznij naukę'}).click()
+  await expect(page).toHaveURL(/#\/tasks\/[^/]+\/[^/]+$/)
+  await head(page,'Polecenie i materiały')
+  await page.goto('#/learn/geo.poland.reservoirs')
   await head(page,'Zbiorniki zaporowe i ich rzeki')
   await page.goto('#/learn/geo.poland.sowing')
   await expect(page.getByText('Wykres skumulowany pokazuje sumę', {exact:false})).toBeVisible()
@@ -399,4 +402,52 @@ test('a complete second pack is usable and preserves results and drafts from the
   await expect(originalDraft).toHaveValue('bazaltów')
   await page.goto('#/')
   await expect(page.getByText('2 z 240 jedn. odpowiedzi')).toBeVisible()
+})
+
+test('plan and readiness distinguish delayed recall, hints and immediate repairs',async ({page}) => {
+  const parentId = 'OG_052_II_P1_Q01'
+  const now = Date.now()
+  const day = 86400000
+  const attempts = [[1,2,1,0],[1,0,1,0],[2,0.001,0,0],[2,0,1,0],[3,2,1,0],[3,0,1,1],[4,2,0,0]]
+    .map(([part,ago,score,hints],i) => ({
+      id:'attempt'+i,questionId:parentId+'_'+part,parentId,at:now-ago*day,score,hints,response:'test',mode:'practice'
+    }))
+  await page.goto('/#/settings')
+  const settings = {theme:'light',date:'',minutes:45}
+  await page.getByLabel('Przywróć kopię').setInputFiles({name:'history.json',mimeType:'application/json',
+    buffer:Buffer.from(JSON.stringify({version:1,settings,attempts,drafts:[],exams:[]}))})
+  await expect(page.getByRole('status')).toContainText('Przywrócono postępy')
+  await page.goto('/#/analytics')
+  await expect(page.getByText('1 z 199 podpunktów',{exact:true})).toBeVisible()
+  await expect(page.getByText('Poprawnie z pomocą · 1')).toBeVisible()
+  await page.goto('/#/')
+  const links = page.locator('.plan-panel').first().locator('.study-row')
+  await expect(links).toHaveCount(2)
+  const paths = await links.evaluateAll(links => links.map(a => a.getAttribute('href')!.split('/')[2]))
+  expect(new Set(paths).size).toBe(2)
+  expect(paths).not.toContain(parentId)
+  await page.getByLabel('Czas nauki na dziś').selectOption('15')
+  await head(page,'Plan na dziś wykonany')
+})
+
+test('mobile atlas point exercise, climate chart and lesson transfer', async ({page}) => {
+  await page.setViewportSize({width:375,height:812})
+  await page.goto('/#/atlas')
+  await page.getByLabel('Zakres ćwiczenia').selectOption('Polska')
+  await page.getByRole('button',{name:'Rozpocznij ćwiczenie'}).click()
+  await expect(page.locator('.map-prompt')).toContainText('Babia Góra')
+  const pins = page.locator('.leaflet-overlay-pane path[stroke="#fff"]')
+  await expect(pins).toHaveCount(4)
+  await pins.first().click()
+  await expect(page.locator('.map-prompt')).toContainText('Poprawnie')
+  await page.getByText('Kolejny obiekt').click()
+  await expect(page.locator('.map-prompt')).toContainText('Śnieżka')
+  await page.getByText('Zakończ ćwiczenie').click()
+  await page.getByText('Sprawdź wyjaśnienie').click()
+  await expect(page.getByText(/26 − 9 = 17°C/)).toBeVisible()
+  await page.goto('/#/atlas/'+encodeURIComponent('Śnieżka'))
+  await page.locator('.atlas-links a[href*="petrology"]').click()
+  await page.getByText('Porównaj tok rozumowania').click()
+  await expect(page.getByText(/Najpierw istniały łupki/)).toBeVisible()
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(375)
 })

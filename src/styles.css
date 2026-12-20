@@ -476,3 +476,14 @@ dialog .network-tile {margin:12px auto;max-width: min(100%,60vh)}
   font-size:clamp(18px,5cqw,24px);text-align-last:center;border-radius:10px;
 }
 .union-venn .diagram-slot select:has(option[value=""]:checked) {background:var(--surface);color:var(--green)}
+
+.diagnosis, .atlas-links {border-top:1px solid var(--line);padding:10px 0;font-size:14px}
+.diagnosis summary, .transfer summary {cursor:pointer;font-weight:700;color:var(--green);padding:5px 0}
+.atlas-links {display:grid;gap:6px}
+.map-prompt {padding:8px 14px;background:var(--bg);font-size:15px;font-weight:700}
+.map-prompt .button, .atlas-grid select {margin:8px 0}
+.atlas-grid select {width:100%;min-height:44px}
+@media (max-width:760px) {
+  .map-prompt + .atlas-map {height:48dvh}
+  .dashboard-body > .panel, .atlas-grid .stack {min-width:0}
+}

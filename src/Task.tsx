@@ -1,3 +1,4 @@
+import { Transfer } from './Transfer'
 import { Fragment, useEffect, useRef, useState } from 'react'
 import { ArrowLeft, ArrowRight, BookOpen, Check, ChevronRight, CircleHelp, FileText, Lightbulb, MapPinned, Maximize2, X } from 'lucide-react'
 import { assetUrl, atlasTopics, isReady, layoutField, record, type Catalog, type LayoutBlock, type Pack, type Parent, type Question, type Value } from './data'
@@ -545,9 +546,11 @@ export function Practice({ pack, parent, questionId, data, onSave }: { pack: Pac
       {phase !== 'solve' && <section ref={resultRef} className="panel padded results">
         <h2>{phase === 'saved' ? 'Wynik zapisany' : 'Sprawdzenie odpowiedzi'}</h2><p className="muted">{percent(total)} skuteczności · {hintsUsed ? 'próba z podpowiedzią' : 'próba samodzielna'}{graded.every(q => q.points !== null) ? ' · ' + attemptsFor(graded, answers, scores, { mode:'practice', at:0 }).reduce((sum, a) => sum + (a.points ?? 0), 0).toLocaleString('pl') + ' pkt' : ' · pakiet nie podaje pełnej punktacji'}</p>
         <button className="button secondary" onClick={() => exerciseRef.current?.scrollIntoView({block:'start'})}>Zobacz zaznaczenia w arkuszu</button>
+        {phase === 'saved' && <Transfer topics={[...(focus?.topic_ids ?? []), ...graded.flatMap(q => q.topic_ids)]}/>}
         <Feedback pack={pack} questions={graded} answers={answers} scores={scores} setScore={(id, value) => { if (phase === 'grade') setScores({...scores,[id]:value}) }} />
         <div className="task-actions">
           {phase === 'grade' ? <button className="button primary" disabled={pending || missingGrades(graded,answers,scores)} onClick={save}><Check size={17} /> Zapisz wynik</button> : <>
+            <a className="button secondary" href="#/">Wróć do planu</a>
             <button className="button secondary" onClick={() => { setAnswers({}); setLegacyHints(0); setPartHints({}); setScores({}); setPhase('solve'); window.scrollTo(0,0) }}>Rozwiąż ponownie</button>
             {next && <a className="button primary" href={'#/tasks/' + next.id}>Kolejne zadanie <ArrowRight size={17} /></a>}
             {focus && <a className="button primary" href="#/reviews">Wróć do powtórek <ArrowRight size={17} /></a>}
@@ -584,7 +587,7 @@ export function TaskList({ packs, stats }: { packs: Pack[]; stats: Evidence }) {
 export function Reviews({ data, stats, topic }: { data: Catalog; stats: Evidence; topic?: string }) {
   const allDue = stats.due.flatMap(x => {
     const item = data.questions.get(x.last.questionId)
-    return item && (!topic || item.question.topic_ids.includes(topic)) ? [{ ...item, evidence: x }] : []
+    return item && data.available.has(item.question.parent_id) && item.question.answer !== null && (!topic || item.question.topic_ids.includes(topic)) ? [{ ...item, evidence: x }] : []
   })
   const due: typeof allDue = []
   for (const item of allDue) {
@@ -592,7 +595,10 @@ export function Reviews({ data, stats, topic }: { data: Catalog; stats: Evidence
     if (pos >= 0 && pos + 2 < due.length) due.splice(pos + 2, 0, item)
     else due.push(item)
   }
-  const next = [...stats.levels.values()].filter(x => x.due > stats.now).sort((a,b) => a.due-b.due)[0]
+  const next = [...stats.levels.values()].filter(x => {
+    const q = data.questions.get(x.last.questionId)?.question
+    return q && x.due > stats.now && data.available.has(q.parent_id) && q.answer !== null && (!topic || q.topic_ids.includes(topic))
+  }).sort((a,b) => a.due-b.due)[0]
   return <><Heading title="Powtórki">{topic ? data.topics.find(t => t.id === topic)?.topic : 'Przypominaj sobie materiał w odstępach dostosowanych do wyników.'}</Heading>
     {topic && <a className="back" href="#/reviews"><ArrowLeft size={17} /> Wszystkie powtórki</a>}
     {!due.length ? <section className="panel padded"><Empty title="Nie masz teraz powtórek">{next ? 'Najbliższa powtórka: ' + dateLabel(next.due) : 'Po pierwszym zapisanym wyniku aplikacja zaplanuje powtórkę.'}</Empty><a className="button secondary" href="#/tasks">Otwórz zadania <ArrowRight size={17} /></a></section> :

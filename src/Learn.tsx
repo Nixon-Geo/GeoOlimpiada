@@ -1,3 +1,4 @@
+import { Transfer } from './Transfer'
 import { useState } from 'react'
 import { ArrowLeft, ArrowRight, BookOpen, MapPinned, Search } from 'lucide-react'
 import type { Catalog, Pack } from './data'
@@ -32,7 +33,8 @@ export function Learn({ data, packs, stats, id }: { data: Catalog; packs: Pack[]
   if (!topic) return <Empty title="Nie znaleziono tematu" />
   const lessons = packs.flatMap(pack => pack.lessons.filter(l => l.topic_id === id).map(lesson => ({ pack, lesson })))
   const exercises = topic.question_ids.flatMap(questionId => data.questions.get(questionId) ?? [])
-  const first = [...exercises].sort((a,b) => {
+  const ready = exercises.filter(({question}) => question.answer !== null && data.available.has(question.parent_id))
+  const first = ready.sort((a,b) => {
     const readiness = mastery(topic,stats)
     const priority = ({question}: typeof a) => {
       const known = stats.levels.get(question.id)
@@ -60,6 +62,7 @@ export function Learn({ data, packs, stats, id }: { data: Catalog; packs: Pack[]
           <small className="muted">Opracowanie dydaktyczne · {lesson.verification_status === 'source_aligned_not_externally_verified' ? 'zgodne z kluczem, bez niezależnej weryfikacji' : lesson.verification_status}</small>
         </article>
         }) : <article className="panel padded lesson"><h2>Jak to działa?</h2><p>{topic.lesson || 'Pakiet nie zawiera opracowania tego tematu.'}</p></article>}
+        <Transfer topics={[topic.id]}/>
         {illustrations.length > 0 && <section className="panel padded"><h2>Materiały z arkusza</h2><Gallery items={illustrations.flatMap(({art, pack}) => {
           const path = pack.review?.assets[art.path]
           return path ? [{ label: art.description, path, pack }] : []

@@ -1,5 +1,20 @@
 # Stan projektu
 
+## Plan i diagnostyka przed II etapem 2027 · prywatny podgląd
+
+Audyt objął cztery części z dwóch edycji, 30 zadań, 38 tematów i 199 podpunktów. Wszystkie zapisane klucze przechodzą przez funkcję oceniania. Brak oficjalnych punktów i limitów. Każdy identyfikator tematu występuje w jednej części. Format dopasowania obejmuje 123 podpunkty w czterech częściach. Liczność podpunktów zależy od podziału zadań.
+
+| Priorytet po audycie | Wpływ | Koszt | Ryzyko |
+| --- | --- | --- | --- |
+| Plan proponował też świeżo ćwiczone tematy i ponownie przydzielał cały budżet. Dodano bloki, przeplatanie i bezpośrednie przejście do zadania. | wysoki | średni | średnie |
+| Średnia wielokrotnych prób maskowała trudności. Dodano pomiar po przerwie, mapę tematów i diagnostykę ostatnich odpowiedzi. | wysoki | mały | małe |
+| Rozpoznawanie klucza mogło zastąpić rozumowanie. Dodano 38 autorskich ćwiczeń z rozwiązaniami, dwie serie punktów w atlasie i modelowy klimatogram. | wysoki | średni | małe |
+| Ujednolicenie tematów kolejnych roczników i prognoza punktowa po uzyskaniu kryteriów i walidacji. Odłożone. | wysoki | duży | wysokie |
+
+Plan liczy różne zadania z odpowiedzią zapisaną w bieżącym dniu lokalnym. Budżet to orientacyjne bloki po 15 min. W rankingu uwzględnia termin, błędy, pomoc, opanowanie, trudność i występowanie działu, formatu oraz tematu w arkuszach. Ostatnie 21 dni wzmacnia nacisk na powtórki i trudność. Wskaźnik gotowości liczy poprawną samodzielną próbę po minimum 20 h od poprzedniej, z aktywną serią i terminem w przyszłości. Próg jest heurystyczny. Klasyfikacja umiejętności w src/learning.ts oznacza dominującą czynność. Ćwiczenia w src/Transfer.tsx i atlasie służą samoocenie. Wyliczenia korzystają z zapisanych prób, bez migracji i dodatkowych zapisów Firebase.
+
+Ograniczenia architektoniczne obejmują rozbudowane renderowanie wyjątków w Task.tsx, ponowny odczyt lokalnej historii po zdalnej zmianie wyniku i zależność importowanych ZIP-ów od urządzenia. Pierwszą próbę dzienną z podpowiedzią wykluczamy z wykresu. Zadanie otwarte może obejmować samoocenę. Po sprawdzeniu trzeba użyć „Zapisz wynik”.
+
 ## Wydanie LI, część 1 oraz LII, część 2
 
 Od wersji `339b733` podgląd dla właściciela działa w Sites jako „GeoOlympiad – prywatny podgląd”. Aktualizuj ten sam projekt z dostępem wyłącznie dla właściciela, kompilując w trybie `private-preview`. Port 3000 służy wyłącznie do lokalnych testów. Dane testowe w IndexedDB są przypisane do adresu. Szczegóły w ignorowanym pliku `podglad-sites.local`.
@@ -69,7 +84,7 @@ Przyjęto przejrzysty algorytm odstępów oparty na jednostkach odpowiedzi. Kami
 
 Działa motyw jasny, ciemny i systemowy. Produkcja wspiera PWA i aktywny cache lokalnych zasobów. Sprawdzono programowo mobilny i komputerowy układ Chromium. Testy Playwright obejmują nawigację, ilustracje, ocenę i zapis prób, import, symulację, działanie offline i kopie zapasowe.
 
-## Braki i decyzje
+## Braki i decyzje z pierwszego wydania
 
 - Pakiet nie dostarcza oficjalnych punktów, szczegółowych kryteriów ani limitu czasu. Wynik opiera się na odsetku i części poprawnych odpowiedzi. Data II etapu jest ustawiana ręcznie, domyślnie licznik orientacyjny kończy się 1 lutego 2027.
 - Rozpoznano podpisy klucza na wykresie 6 i zasłonięto je w kopii ćwiczeniowej. W zadaniu 4 usunięto pozostały ślad klucza z transkrypcji i odtworzono czytelne nagłówki macierzy z PDF. W zadaniu 1 rozszerzono kadr z PDF, aby była widoczna pełna skala gujotu. Oryginały pozostają w źródłach.
@@ -79,6 +94,6 @@ Działa motyw jasny, ciemny i systemowy. Produkcja wspiera PWA i aktywny cache l
 - Pakiet zawiera autorskie opracowania zgodne z kluczem, bez niezależnej weryfikacji merytorycznej. W zadaniu 4D otwarte pozostaje uzasadnienie z mapą zasięgów zlodowaceń. Trudność pochodzi z oceny autora danych.
 - PWA sprawdzono w Chromium. Instalacja na fizycznym telefonie i obsługa w Safari pozostają do weryfikacji.
 
-## Następny krok
+## Historyczny plan po pierwszym wydaniu
 
 Kolejne arkusze i poprawki przygotowywać według AGENTS.md, zaczynając od prywatnego podglądu.
