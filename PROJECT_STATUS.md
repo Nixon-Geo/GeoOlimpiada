@@ -6,6 +6,8 @@ Oficjalny indeks XXXIII–LII obejmuje 60 pozycji. Pierwszy przebieg pominął 4
 
 Z części 2 i 3 LI OG zakwalifikowano zadania 9, 11, 12B/D, 14, 16 i 17. To 6 zadań i 41 podpunktów. Pozostałe wymagają weryfikacji. Pilotaż zachowuje oryginalne PDF-y, odnośniki do stron klucza, polecenia, tabelę modeli Ziemi, przekrój geologiczny i pola na schemacie jaskini. Punktacja pozostaje pusta. Baza ma teraz 6 arkuszy, 36 zadań i 240 podpunktów. Następna partia zaczyna się od pozostałych zadań z LI, następnie od L.
 
+Prywatny podgląd udostępnia kompilację `f5a0140`. Kompilacje produkcyjna i prywatna oraz wszystkie 32 testy Playwright przeszły. Na ekranie 375 px sprawdzono 41 nowych pól z oficjalnymi kluczami i zapis wyników. Import próbnej partii potwierdził przyjęcie poprawnego pakietu pomiędzy dwoma duplikatami.
+
 ## Biblioteka arkuszy i pierwsze przejście
 
 Zadania olimpijskie grupują edycje, etapy i zwinięte arkusze. Liczniki i paski pokazują ukończenie oraz opanowanie, także przy filtrowaniu. Status wylicza się z istniejących szkiców, aktywnych symulacji i prób. Nierozwiązane jednostki lub niepełne pola pozostają w toku. Po pierwszym przejściu kolejka zbiera kompletne zadania z błędami. Przy opanowaniu liczy się najnowsza ocena każdego podpunktu. Plan i ekran startowy kierują najpierw do zadań z niepełnym pokryciem.
