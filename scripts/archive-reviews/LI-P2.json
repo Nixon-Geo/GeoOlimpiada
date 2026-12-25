@@ -1,0 +1,10 @@
+{
+  "archive_id":"OG_051/P2",
+  "sha256":{"source":"225cb56db907f9f8064322a406483d76063792615bf56d4a1f175adce297de4a","key":"ecd538ebe99c2139695e55f8ab967a55f518bfc005b55828009a6371b6d26e67"},
+  "tasks":[
+    {"number":9,"key_page":1,"kind":"green-cloze","count":14,"before":"Miejsce na ewentualne obliczenia","topic":"Ortodroma, czas i górowanie Słońca","department":"Kartografia"},
+    {"number":11,"key_page":3,"kind":"table","topic":"Modele kształtu Ziemi","department":"Kartografia","max_per_row":2,"max_total":6,"table_marker":"Opis modelu Ziemi","columns":["Elipsoida obrotowa","Geoida","Kula"],
+      "rows":[["jest bryłą, która opisuje kształt Ziemi najmniej precyzyjnie",[3]],["jest bryłą, która uwzględnia spłaszczenie Ziemi",[1,2]],["jest bryłą, którą można najdokładniej opisać kształt Ziemi w całości za pomocą jednego równania matematycznego",[1]],["jest wyznaczona przez średni poziom wód oceanicznych przedłużony pod lądami",[2]],["wszystkie południki na niej zawsze mają długość równą połowie długości równika",[3]]]},
+    {"number":12,"key_page":3,"kind":"checkboxes","separator":".","chosen":[null,1,null,4],"topic":"Odwzorowanie mapy i izolinie","department":"Kartografia","excluded_subparts":{"A":"nieprzydatne · biografia","C":"nieprzydatne · biografia"}}
+  ]
+}

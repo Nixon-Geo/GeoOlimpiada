@@ -4,3 +4,7 @@ test-results/
 playwright-report/
 *.local
 *-debug.log
+
+archive-work/
+
+__pycache__/

@@ -1,0 +1,972 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "questions",
+  "items": [
+    {
+      "id": "OG_051_II_P2_Q09_1",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_051_II_P2_Q09",
+      "question_number": 9,
+      "subpart_id": "1",
+      "pdf_page": 1,
+      "prompt": "Uzupełnij lukę 1",
+      "answer": "Polinezja Francuska",
+      "data": {
+        "answer_format": "exact_text"
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p2.q9"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2-odp.pdf",
+        "worksheet_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P2_Q09_2",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_051_II_P2_Q09",
+      "question_number": 9,
+      "subpart_id": "2",
+      "pdf_page": 1,
+      "prompt": "Uzupełnij lukę 2",
+      "answer": "Papeete",
+      "data": {
+        "options": [
+          "Apia",
+          "Nukuʻalofa",
+          "Papeete",
+          "Suva"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p2.q9"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2-odp.pdf",
+        "worksheet_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P2_Q09_3",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_051_II_P2_Q09",
+      "question_number": 9,
+      "subpart_id": "3",
+      "pdf_page": 1,
+      "prompt": "Uzupełnij lukę 3",
+      "answer": "16",
+      "data": {
+        "options": [
+          "6",
+          "11",
+          "16",
+          "21"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p2.q9"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2-odp.pdf",
+        "worksheet_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P2_Q09_4",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_051_II_P2_Q09",
+      "question_number": 9,
+      "subpart_id": "4",
+      "pdf_page": 1,
+      "prompt": "Uzupełnij lukę 4",
+      "answer": "ortodroma",
+      "data": {
+        "answer_format": "exact_text"
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p2.q9"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2-odp.pdf",
+        "worksheet_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P2_Q09_5",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_051_II_P2_Q09",
+      "question_number": 9,
+      "subpart_id": "5",
+      "pdf_page": 1,
+      "prompt": "Uzupełnij lukę 5",
+      "answer": "Kanady i Irlandii",
+      "data": {
+        "options": [
+          "Brazylii i Algierii",
+          "Chin i Niemiec",
+          "Kanady i Irlandii",
+          "Meksyku i Hiszpanii"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p2.q9"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2-odp.pdf",
+        "worksheet_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P2_Q09_6",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_051_II_P2_Q09",
+      "question_number": 9,
+      "subpart_id": "6",
+      "pdf_page": 1,
+      "prompt": "Uzupełnij lukę 6",
+      "answer": "antypodach",
+      "data": {
+        "options": [
+          "antypodach",
+          "biegunie geograficznym",
+          "kontrapunkcie",
+          "paraleli"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p2.q9"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2-odp.pdf",
+        "worksheet_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P2_Q09_7",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_051_II_P2_Q09",
+      "question_number": 9,
+      "subpart_id": "7",
+      "pdf_page": 1,
+      "prompt": "Uzupełnij lukę 7",
+      "answer": "Sudanu",
+      "data": {
+        "options": [
+          "Brazylii",
+          "Norwegii",
+          "Republiki Zielonego Przylądka",
+          "Sudanu"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p2.q9"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2-odp.pdf",
+        "worksheet_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P2_Q09_8",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_051_II_P2_Q09",
+      "question_number": 9,
+      "subpart_id": "8",
+      "pdf_page": 1,
+      "prompt": "Uzupełnij lukę 8",
+      "answer": "-10",
+      "data": {
+        "options": [
+          "-8",
+          "-10",
+          "+10",
+          "+13"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p2.q9"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2-odp.pdf",
+        "worksheet_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P2_Q09_9",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_051_II_P2_Q09",
+      "question_number": 9,
+      "subpart_id": "9",
+      "pdf_page": 1,
+      "prompt": "Uzupełnij lukę 9",
+      "answer": "12:54",
+      "data": {
+        "answer_format": "exact_text"
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p2.q9"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2-odp.pdf",
+        "worksheet_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P2_Q09_10",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_051_II_P2_Q09",
+      "question_number": 9,
+      "subpart_id": "10",
+      "pdf_page": 1,
+      "prompt": "Uzupełnij lukę 10",
+      "answer": "poprzedniego",
+      "data": {
+        "options": [
+          "poprzedniego",
+          "tego samego",
+          "następnego"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p2.q9"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2-odp.pdf",
+        "worksheet_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P2_Q09_11",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_051_II_P2_Q09",
+      "question_number": 9,
+      "subpart_id": "11",
+      "pdf_page": 1,
+      "prompt": "Uzupełnij lukę 11",
+      "answer": "3 minuty",
+      "data": {
+        "options": [
+          "3 minuty",
+          "16 minut",
+          "44 minuty",
+          "54 minuty"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p2.q9"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2-odp.pdf",
+        "worksheet_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P2_Q09_12",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_051_II_P2_Q09",
+      "question_number": 9,
+      "subpart_id": "12",
+      "pdf_page": 1,
+      "prompt": "Uzupełnij lukę 12",
+      "answer": "55",
+      "data": {
+        "answer_format": "exact_text"
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p2.q9"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2-odp.pdf",
+        "worksheet_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P2_Q09_13",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_051_II_P2_Q09",
+      "question_number": 9,
+      "subpart_id": "13",
+      "pdf_page": 1,
+      "prompt": "Uzupełnij lukę 13",
+      "answer": "18",
+      "data": {
+        "answer_format": "exact_text"
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p2.q9"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2-odp.pdf",
+        "worksheet_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P2_Q09_14",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_051_II_P2_Q09",
+      "question_number": 9,
+      "subpart_id": "14",
+      "pdf_page": 1,
+      "prompt": "Uzupełnij lukę 14",
+      "answer": "Londynie",
+      "data": {
+        "options": [
+          "Buenos Aires",
+          "Dakarze",
+          "Londynie",
+          "Tokio"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p2.q9"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2-odp.pdf",
+        "worksheet_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P2_Q11_1",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_051_II_P2_Q11",
+      "question_number": 11,
+      "subpart_id": "1",
+      "pdf_page": 3,
+      "prompt": "jest bryłą, która opisuje kształt Ziemi najmniej precyzyjnie",
+      "answer": [
+        "Kula"
+      ],
+      "data": {
+        "options": [
+          "Elipsoida obrotowa",
+          "Geoida",
+          "Kula"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p2.q11"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2-odp.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P2_Q11_2",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_051_II_P2_Q11",
+      "question_number": 11,
+      "subpart_id": "2",
+      "pdf_page": 3,
+      "prompt": "jest bryłą, która uwzględnia spłaszczenie Ziemi",
+      "answer": [
+        "Elipsoida obrotowa",
+        "Geoida"
+      ],
+      "data": {
+        "options": [
+          "Elipsoida obrotowa",
+          "Geoida",
+          "Kula"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p2.q11"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2-odp.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P2_Q11_3",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_051_II_P2_Q11",
+      "question_number": 11,
+      "subpart_id": "3",
+      "pdf_page": 3,
+      "prompt": "jest bryłą, którą można najdokładniej opisać kształt Ziemi w całości za pomocą jednego równania matematycznego",
+      "answer": [
+        "Elipsoida obrotowa"
+      ],
+      "data": {
+        "options": [
+          "Elipsoida obrotowa",
+          "Geoida",
+          "Kula"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p2.q11"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2-odp.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P2_Q11_4",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_051_II_P2_Q11",
+      "question_number": 11,
+      "subpart_id": "4",
+      "pdf_page": 3,
+      "prompt": "jest wyznaczona przez średni poziom wód oceanicznych przedłużony pod lądami",
+      "answer": [
+        "Geoida"
+      ],
+      "data": {
+        "options": [
+          "Elipsoida obrotowa",
+          "Geoida",
+          "Kula"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p2.q11"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2-odp.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P2_Q11_5",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_051_II_P2_Q11",
+      "question_number": 11,
+      "subpart_id": "5",
+      "pdf_page": 3,
+      "prompt": "wszystkie południki na niej zawsze mają długość równą połowie długości równika",
+      "answer": [
+        "Kula"
+      ],
+      "data": {
+        "options": [
+          "Elipsoida obrotowa",
+          "Geoida",
+          "Kula"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p2.q11"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2-odp.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P2_Q12_B",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_051_II_P2_Q12",
+      "question_number": 12,
+      "subpart_id": "B",
+      "pdf_page": 3,
+      "prompt": "W odwzorowaniu równokątnym azymutalnym z głównym punktem przyłożenia układu o współrzędnych 52°10ꞌ N, 19°10ꞌ E, największe zniekształcenia odległości na mapie obszaru Polski będą:",
+      "answer": "na obszarach przygranicznych",
+      "data": {
+        "options": [
+          "na obszarach przygranicznych",
+          "w centrum kraju",
+          "wzdłuż południka 19°10ꞌ E",
+          "wzdłuż równoleżnika 52°10ꞌ N"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p2.q12"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2-odp.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P2_Q12_D",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_051_II_P2_Q12",
+      "question_number": 12,
+      "subpart_id": "D",
+      "pdf_page": 3,
+      "prompt": "Linia, która łączy na mapie punkty o jednakowej wartości zasolenia wód to:",
+      "answer": "izohalina",
+      "data": {
+        "options": [
+          "izohemina",
+          "izohelena",
+          "izohiena",
+          "izohalina"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p2.q12"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2-odp.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    }
+  ],
+  "edition_id": "OG_051",
+  "parents": [
+    {
+      "id": "OG_051_II_P2_Q09",
+      "edition_id": "OG_051",
+      "question_number": 9,
+      "pdf_pages": [
+        1
+      ],
+      "part_ids": [
+        "OG_051_II_P2_Q09_1",
+        "OG_051_II_P2_Q09_2",
+        "OG_051_II_P2_Q09_3",
+        "OG_051_II_P2_Q09_4",
+        "OG_051_II_P2_Q09_5",
+        "OG_051_II_P2_Q09_6",
+        "OG_051_II_P2_Q09_7",
+        "OG_051_II_P2_Q09_8",
+        "OG_051_II_P2_Q09_9",
+        "OG_051_II_P2_Q09_10",
+        "OG_051_II_P2_Q09_11",
+        "OG_051_II_P2_Q09_12",
+        "OG_051_II_P2_Q09_13",
+        "OG_051_II_P2_Q09_14"
+      ],
+      "original_source_text_with_key": "Uzupełnij poniższy tekst, wpisując poprawne odpowiedzi lub podkreślając jedną z propozycji podanych\nw nawiasach.\n\nPodczas Igrzysk Olimpijskich w Paryżu w 2024 r. rywalizacja w surfingu przebiegała w miejscowości\nTeahupoʻo (17°51' S, 149°16' W) na wyspie Tahiti. Jest ona częścią wspólnoty zamorskiej Francji, która\nnazywa się .......... Polinezja Francuska .......... Stolicą tego terytorium jest miasto (Apia / Nukuʻalofa /\nPapeete / Suva), oddalone od Paryża o około (6 / 11 / 16 / 21) tys. km. Najkrótsza linia łącząca te miasta\npoprowadzona po powierzchni Ziemi, określana jako ........ ortodroma ........, przebiega przez terytorium\n(Brazylii i Algierii / Chin i Niemiec / Kanady i Irlandii / Meksyku i Hiszpanii). Natomiast punkt położony na\nprzeciwległym krańcu Ziemi względem Teahupoʻo, czyli na jego (antypodach / biegunie geograficznym /\nkontrapunkcie / paraleli), znajduje się najbliżej (Brazylii / Norwegii / Republiki Zielonego Przylądka /\nSudanu).\n\nTahiti jest położone w strefie czasowej UTC (-8 / -10 / +10 / +13), która też wyznacza tam bezpośrednio\nczas urzędowy (na wyspie nie jest wprowadzany czas letni). Zatem jeżeli transmisja na żywo z finału\nzawodów surferów rozpoczęła się we wtorek 6 sierpnia 2024 r. o godzinie 00:54 CEST (Central European\nSummer Time), to na miejscu zegary wskazywały godzinę ...... 12:54 ..... (poprzedniego / tego samego /\nnastępnego) dnia. Różnica między czasem słonecznym a czasem strefowym dla tego miasta wynosi\nw przybliżeniu (3 minuty / 16 minut / 44 minuty / 54 minuty). Wiedząc, że tego dnia słońce górowało\nw zenicie nad równoleżnikiem 16°51ꞌ N, wysokość Słońca podczas górowania w dniu zawodów wyniosła\n.... 55 .... °.... 18 ....ꞌ. Na tej samej wysokości, lecz po przeciwnej stronie nieba można było zobaczyć słońce\nw (Buenos Aires / Dakarze / Londynie / Tokio).",
+      "exercise_text": "Uzupełnij poniższy tekst, wpisując poprawne odpowiedzi lub podkreślając jedną z propozycji podanych\nw nawiasach.\n\nPodczas Igrzysk Olimpijskich w Paryżu w 2024 r. rywalizacja w surfingu przebiegała w miejscowości\nTeahupoʻo (17°51' S, 149°16' W) na wyspie Tahiti. Jest ona częścią wspólnoty zamorskiej Francji, która\nnazywa się ......................................................... Stolicą tego terytorium jest miasto (Apia / Nukuʻalofa /\nPapeete / Suva), oddalone od Paryża o około (6 / 11 / 16 / 21) tys. km. Najkrótsza linia łącząca te miasta\npoprowadzona po powierzchni Ziemi, określana jako ........................................, przebiega przez terytorium\n(Brazylii i Algierii / Chin i Niemiec / Kanady i Irlandii / Meksyku i Hiszpanii). Natomiast punkt położony na\nprzeciwległym krańcu Ziemi względem Teahupoʻo, czyli na jego (antypodach / biegunie geograficznym /\nkontrapunkcie / paraleli), znajduje się najbliżej (Brazylii / Norwegii / Republiki Zielonego Przylądka /\nSudanu).\n\nTahiti jest położone w strefie czasowej UTC (-8 / -10 / +10 / +13), która też wyznacza tam bezpośrednio\nczas urzędowy (na wyspie nie jest wprowadzany czas letni). Zatem jeżeli transmisja na żywo z finału\nzawodów surferów rozpoczęła się we wtorek 6 sierpnia 2024 r. o godzinie 00:54 CEST (Central European\nSummer Time), to na miejscu zegary wskazywały godzinę ......................... (poprzedniego / tego samego /\nnastępnego) dnia. Różnica między czasem słonecznym a czasem strefowym dla tego miasta wynosi\nw przybliżeniu (3 minuty / 16 minut / 44 minuty / 54 minuty). Wiedząc, że tego dnia słońce górowało\nw zenicie nad równoleżnikiem 16°51ꞌ N, wysokość Słońca podczas górowania w dniu zawodów wyniosła\n............°.............ꞌ. Na tej samej wysokości, lecz po przeciwnej stronie nieba można było zobaczyć słońce\nw (Buenos Aires / Dakarze / Londynie / Tokio).\n\n"
+    },
+    {
+      "id": "OG_051_II_P2_Q11",
+      "edition_id": "OG_051",
+      "question_number": 11,
+      "pdf_pages": [
+        3
+      ],
+      "part_ids": [
+        "OG_051_II_P2_Q11_1",
+        "OG_051_II_P2_Q11_2",
+        "OG_051_II_P2_Q11_3",
+        "OG_051_II_P2_Q11_4",
+        "OG_051_II_P2_Q11_5"
+      ],
+      "original_source_text_with_key": "W tabeli scharakteryzowano modele Ziemi. Uzupełnij ją, wstawiając znak „X” w odpowiednie rubryki.\nUwaga! Każdy z opisów dotyczy co najwyżej dwóch modeli, zatem w każdym wierszu możesz wstawić jeden\n        lub dwa znaki „X”. Wstaw łącznie nie więcej niż sześć znaków „X”.\n\n                                                                Elipsoida\n                     Opis modelu Ziemi                                          Geoida         Kula\n                                                                obrotowa\n\n jest bryłą, która opisuje kształt Ziemi najmniej precyzyjnie                                   X\n\n jest bryłą, która uwzględnia spłaszczenie Ziemi                   X              X\n jest bryłą, którą można najdokładniej opisać kształt Ziemi\n w całości za pomocą jednego równania matematycznego               X\n jest wyznaczona przez średni poziom wód oceanicznych\n przedłużony pod lądami\n                                                                                  X\n wszystkie południki na niej zawsze mają długość równą\n połowie długości równika\n                                                                                                X",
+      "exercise_text": "W tabeli scharakteryzowano modele Ziemi. Uzupełnij ją, wstawiając znak „X” w odpowiednie rubryki.\nUwaga! Każdy z opisów dotyczy co najwyżej dwóch modeli, zatem w każdym wierszu możesz wstawić jeden\n        lub dwa znaki „X”. Wstaw łącznie nie więcej niż sześć znaków „X”.\n\n                                                                Elipsoida\n                     Opis modelu Ziemi                                          Geoida         Kula\n                                                                obrotowa\n\n jest bryłą, która opisuje kształt Ziemi najmniej precyzyjnie\n\n jest bryłą, która uwzględnia spłaszczenie Ziemi\n\n jest bryłą, którą można najdokładniej opisać kształt Ziemi\n w całości za pomocą jednego równania matematycznego\n jest wyznaczona przez średni poziom wód oceanicznych\n przedłużony pod lądami\n wszystkie południki na niej zawsze mają długość równą\n połowie długości równika"
+    },
+    {
+      "id": "OG_051_II_P2_Q12",
+      "edition_id": "OG_051",
+      "question_number": 12,
+      "pdf_pages": [
+        3
+      ],
+      "part_ids": [
+        "OG_051_II_P2_Q12_B",
+        "OG_051_II_P2_Q12_D"
+      ],
+      "original_source_text_with_key": "Uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie kwadraty (w każdym przypadku poprawna\njest jedna odpowiedź).\nA. Bronisław Piłsudski (brat Józefa) po skazaniu na zsyłkę, przebywał i prowadził badania meteorologiczne\n   i etnograficzne na obszarze:\n    Gór Czekanowskiego i delty Leny\n    Kurylów i Kamczatki\n    Półwyspu Gydańskiego\n    Sachalinu i Hokkaido\nB. W odwzorowaniu równokątnym azymutalnym z głównym punktem przyłożenia układu o współrzędnych\n   52°10ꞌ N, 19°10ꞌ E, największe zniekształcenia odległości na mapie obszaru Polski będą:\n    na obszarach przygranicznych\n    w centrum kraju\n    wzdłuż południka 19°10ꞌ E\n    wzdłuż równoleżnika 52°10ꞌ N\nC. Pierwszym zdobywcą obu biegunów geograficznych Ziemi samotnie i o własnych siłach był:\n    Aleksander Doba\n    Marek Kamiński\n    Roald Amundsen\n    Robert Peary\nD. Linia, która łączy na mapie punkty o jednakowej wartości zasolenia wód to:\n    izohemina\n    izohelena\n    izohiena\n    izohalina",
+      "exercise_text": "Uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie kwadraty (w każdym przypadku poprawna\njest jedna odpowiedź).\n\nB. W odwzorowaniu równokątnym azymutalnym z głównym punktem przyłożenia układu o współrzędnych 52°10ꞌ N, 19°10ꞌ E, największe zniekształcenia odległości na mapie obszaru Polski będą:\n□ na obszarach przygranicznych\n□ w centrum kraju\n□ wzdłuż południka 19°10ꞌ E\n□ wzdłuż równoleżnika 52°10ꞌ N\n\nD. Linia, która łączy na mapie punkty o jednakowej wartości zasolenia wód to:\n□ izohemina\n□ izohelena\n□ izohiena\n□ izohalina"
+    }
+  ],
+  "school_year": "2024/2025",
+  "archive_selection": true
+}

@@ -11,6 +11,7 @@ export interface Question {
   data: Value; answer: Value; points: number | null; grading_criteria: Value;
   geographic_explanation: string; solution_steps: string[]; illustrations: Illustration[];
   verification_status: string; explanation_provenance: string;
+  official_source?: {worksheet:string;key:string;worksheet_pages:number[];key_pages:number[]};
 }
 export interface Parent {
   id: string; edition_id: string; question_number: number; part_ids: string[];
@@ -32,6 +33,7 @@ export type LayoutBlock =
   | { diagram: string; slots: [string, number, number, number, number?][] }
   | { art: string }
   | { table: true }
+  | { matrix: string[]; heading: string; options: string[]; maxPerRow: number; maxTotal: number }
   | { rows: string[]; headers: [string, string]; answerFirst: boolean }
   | { charts: Record<string, string> }
   | { part: string; kind: 'field' | 'stages' | 'options' }
@@ -48,7 +50,7 @@ interface Review {
   duration_minutes?: number;
 }
 export interface Pack {
-  id: string; edition: string; stage: number; session: number; name: string;
+  id: string; edition: string; stage: number; session: number; name: string; schoolYear?: string; selection?: boolean;
   parents: Parent[]; questions: Question[]; topics: Topic[]; lessons: Lesson[];
   review?: Review; assets: Record<string, Blob>; base?: string; warnings: string[];
 }
@@ -135,6 +137,19 @@ function readReview(raw: unknown, parents: Map<string, Parent>, questions: Map<s
             throw Error('Błędne opcje diagramu ' + id)
         }
       } else if (typeof block.art === 'string') checkArt(block.art)
+      else if (Array.isArray(block.matrix)) {
+        const {matrix,options,heading,maxPerRow,maxTotal} = block
+        if (!matrix.length || typeof heading !== 'string' || !Array.isArray(options) || !options.length ||
+          options.some(option=>typeof option !== 'string') || typeof maxPerRow !== 'number' ||
+          !Number.isInteger(maxPerRow) || maxPerRow < 1 || typeof maxTotal !== 'number' ||
+          !Number.isInteger(maxTotal) || maxTotal < maxPerRow) throw Error('Błędna macierz ' + id)
+        for (const part of matrix) {
+          if (typeof part !== 'string') throw Error('Błędny wiersz macierzy ' + id)
+          add(part)
+          const answer = questions.get(part)?.answer
+          if (!Array.isArray(answer) || answer.length > maxPerRow || answer.some(value=>!options.includes(value))) throw Error('Błędny klucz macierzy ' + id)
+        }
+      }
       else if (Array.isArray(block.rows)) {
         if (!block.rows.length || !Array.isArray(block.headers) || block.headers.length !== 2 ||
           block.headers.some(h => typeof h !== 'string') || typeof block.answerFirst !== 'boolean') throw Error('Błędna tabela ' + id)
@@ -212,6 +227,8 @@ export function parsePack(files: Record<string, unknown>, paths: Set<string>, as
   return {
     id: [q.edition_id, first.stage, first.session].join(':'), edition: q.edition_id, stage: first.stage, session: first.session,
     name: q.edition_id === 'OG_051' ? 'LI Olimpiada Geograficzna' : q.edition_id === 'OG_052' ? 'LII Olimpiada Geograficzna' : q.edition_id,
+    schoolYear: /^\d{4}\/\d{4}$/.test(String(record(q).school_year)) ? String(record(q).school_year) : undefined,
+    selection: record(q).archive_selection === true,
     parents: q.parents, questions: q.items, topics: t, lessons: l, review, assets, base, warnings: [...warnings],
   }
 }
@@ -222,7 +239,7 @@ export function packTitle(packs: Pack[], id: string) {
 }
 
 export async function builtInPacks() {
-  return Promise.all(['materialy/', 'materialy-p2/', 'materialy-p3/', 'materialy-li-p1/'].map(loadBuiltIn))
+  return Promise.all(['materialy/', 'materialy-p2/', 'materialy-p3/', 'materialy-li-p1/', 'materialy-li-p2/', 'materialy-li-p3/'].map(loadBuiltIn))
 }
 
 async function loadBuiltIn(folder: string) {

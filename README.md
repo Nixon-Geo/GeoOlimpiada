@@ -1,6 +1,6 @@
 # GeoOlympiad
 
-Polska aplikacja PWA do przygotowań do II etapu Olimpiady Geograficznej. Biblioteka startowa zawiera część 1 LI Olimpiady oraz części 1–3 LII Olimpiady.
+Polska aplikacja PWA do przygotowań do II etapu Olimpiady Geograficznej. Biblioteka startowa zawiera części 1–3 LI i LII Olimpiady, w tym zweryfikowany wybór zadań z części 2 i 3 LI.
 
 ## Uruchamianie
 
@@ -62,3 +62,5 @@ Kod można trzymać w prywatnym repozytorium GitHub i połączyć je z Cloudflar
 Plik `wrangler.jsonc` wyłącza adresy produkcyjny `workers.dev` i podglądu w pierwszym wdrożeniu. Przed włączeniem adresu ustaw w Cloudflare Access regułę obejmującą adres produkcyjny i wybrane adresy e-mail. Jeśli konfigurujesz pierwsze wdrożenie przez dashboard, sprawdź regułę także dla wszystkich dodatkowych tras i pozostaw podglądy wyłączone. Po uruchomieniu sprawdź, czy przeglądarka bez sesji dostaje ekran logowania. Po włączeniu chronionego adresu ustaw `workers_dev: true` w konfiguracji, aby kolejne wdrożenia go nie wyłączały.
 
 Na nowy adres przenieś postępy z kopii JSON i ponownie dodaj swoje pakiety ZIP. Kolejne aktualizacje kodu na tym adresie zachowują lokalne dane z tej samej przeglądarki. Hosting i dostęp Codexa do repozytorium mają osobne uprawnienia.
+
+Gotowe ZIP-y można importować partiami. Instrukcja wyodrębnienia tekstu z PDF-u, weryfikacji i przygotowania kolejnego interaktywnego arkusza znajduje się w [kontrakcie danych](DATA_CONTRACT.md#przygotowanie-i-import-partii).

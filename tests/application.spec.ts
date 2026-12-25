@@ -24,9 +24,9 @@ const task = (n:number) => '#/tasks/OG_052_II_P1_Q0' + n
 test('dashboard renders real counts, lesson and illustration zoom', async ({page}) => {
   await page.goto('/')
   await head(page,'Centrum nauki')
-  await expect(page.getByText('0 z 199 jedn. odpowiedzi')).toBeVisible()
-  await page.getByRole('link',{name:'Rozpocznij naukę'}).click()
-  await expect(page).toHaveURL(/#\/tasks\/[^/]+\/[^/]+$/)
+  await expect(page.getByText('0 z 240 jedn. odpowiedzi')).toBeVisible()
+  await page.getByRole('link',{name:'Następne niezrobione zadanie'}).click()
+  await expect(page).toHaveURL(/#\/tasks\/[^/]+$/)
   await head(page,'Polecenie i materiały')
   await page.goto('#/learn/geo.poland.reservoirs')
   await head(page,'Zbiorniki zaporowe i ich rzeki')
@@ -57,7 +57,7 @@ test('practice persists draft, records result, prepares review, and rejects dupl
   await expect(page.getByRole('alert')).toContainText('jest już w bibliotece')
   await page.reload()
   await page.getByRole('link',{name:'Centrum nauki',exact:true}).click()
-  await expect(page.getByText('10 z 199 jedn. odpowiedzi')).toBeVisible()
+  await expect(page.getByText('10 z 240 jedn. odpowiedzi')).toBeVisible()
 })
 
 test('complex tasks grade tables, units, and open answers appropriately', async ({page}) => {
@@ -102,7 +102,7 @@ test('ZIP validates version, reports missing art, merges themes and keeps import
   await page.goto('#/tasks/OG_053_II_P1_Q01')
   await expect(page.getByText('Zadanie wymaga przeglądu',{exact:true})).toBeVisible()
   await page.goto('#/analytics')
-  await expect(page.getByText(/Próba: 5 ark. · 240/)).toBeVisible()
+  await expect(page.getByText(/Próba: 7 ark. · 281/)).toBeVisible()
 })
 
 test('simulation keeps flags after reload and shows results after ending',async ({page}) => {
@@ -171,7 +171,7 @@ test('backup restores answers and settings into another browser profile',async (
     await next.getByLabel('Przywróć kopię').setInputFiles(path!)
     await expect(next.getByRole('status')).toContainText('Przywrócono postępy')
     await next.getByRole('link',{name:'Centrum nauki',exact:true}).click()
-    await expect(next.getByText('1 z 199 jedn. odpowiedzi')).toBeVisible()
+    await expect(next.getByText('1 z 240 jedn. odpowiedzi')).toBeVisible()
     await expect(next.getByText('50%',{exact:true})).toBeVisible()
   } finally { await other.close() }
 })
@@ -401,7 +401,7 @@ test('a complete second pack is usable and preserves results and drafts from the
   await page.goto(task(1))
   await expect(originalDraft).toHaveValue('bazaltów')
   await page.goto('#/')
-  await expect(page.getByText('2 z 240 jedn. odpowiedzi')).toBeVisible()
+  await expect(page.getByText('2 z 281 jedn. odpowiedzi')).toBeVisible()
 })
 
 test('plan and readiness distinguish delayed recall, hints and immediate repairs',async ({page}) => {
@@ -418,7 +418,7 @@ test('plan and readiness distinguish delayed recall, hints and immediate repairs
     buffer:Buffer.from(JSON.stringify({version:1,settings,attempts,drafts:[],exams:[]}))})
   await expect(page.getByRole('status')).toContainText('Przywrócono postępy')
   await page.goto('/#/analytics')
-  await expect(page.getByText('1 z 199 podpunktów',{exact:true})).toBeVisible()
+  await expect(page.getByText('1 z 240 podpunktów',{exact:true})).toBeVisible()
   await expect(page.getByText('Poprawnie z pomocą · 1')).toBeVisible()
   await page.goto('/#/')
   const links = page.locator('.plan-panel').first().locator('.study-row')
@@ -427,7 +427,7 @@ test('plan and readiness distinguish delayed recall, hints and immediate repairs
   expect(new Set(paths).size).toBe(2)
   expect(paths).not.toContain(parentId)
   await page.getByLabel('Czas nauki na dziś').selectOption('15')
-  await head(page,'Plan na dziś wykonany')
+  await expect(page.getByText('Plan na dziś wykonany',{exact:true})).toBeVisible()
 })
 
 test('mobile atlas point exercise, climate chart and lesson transfer', async ({page}) => {
@@ -450,4 +450,40 @@ test('mobile atlas point exercise, climate chart and lesson transfer', async ({p
   await page.getByText('Porównaj tok rozumowania').click()
   await expect(page.getByText(/Najpierw istniały łupki/)).toBeVisible()
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(375)
+})
+
+test('collapsed worksheet library resumes a draft and filters completed attempts', async ({page}) => {
+  await page.setViewportSize({width:375,height:812})
+  await page.goto('/#/tasks')
+  await expect(page.locator('.library-sheet summary')).toHaveCount(6)
+  await expect(page.locator('.library-sheet .study-row')).toHaveCount(0)
+  await page.getByLabel('Rok szkolny').selectOption('2025/2026')
+  await expect(page.locator('.library-sheet summary')).toHaveCount(3)
+  await page.locator('.library-sheet summary').first().click()
+  await page.getByRole('link',{name:/Zadanie 2 Niezrobione/}).click()
+  const age = page.getByRole('combobox',{name:'Góra Świętej Anny — Wiek'})
+  await expect(age.getByRole('option',{name:'K – kenozoiczne'})).toHaveCount(1)
+  await age.selectOption('K')
+  await page.getByRole('link',{name:'Wszystkie zadania'}).click()
+  await expect(page.locator('.library-overview').getByText('W trakcie 1',{exact:true})).toBeVisible()
+  await page.locator('.library-overview').getByRole('link',{name:'Kontynuuj rozwiązywanie'}).click()
+  await expect(age).toHaveValue('K')
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(375)
+})
+
+test('library separates first-pass progress from repair and mastery', async ({page}) => {
+  const sources = JSON.parse(readFileSync(new URL('../public/materialy/questions.json',import.meta.url),'utf8'))
+  const attempts = sources.items.filter((q:{question_number:number})=>q.question_number<=2).map((q:{id:string;parent_id:string;question_number:number;answer:unknown})=>({
+    id:'result:'+q.id,questionId:q.id,parentId:q.parent_id,score:q.question_number===1?1:0.5,
+    response:q.answer,at:Date.now(),hints:0,mode:'practice'
+  }))
+  await page.goto('/#/settings')
+  await page.getByLabel('Przywróć kopię').setInputFiles({name:'history.json',mimeType:'application/json',
+    buffer:Buffer.from(JSON.stringify({version:1,settings:{theme:'light',date:'',minutes:45},attempts,drafts:[],exams:[]}))})
+  await expect(page.getByRole('status')).toContainText('Przywrócono postępy')
+  await page.goto('/#/tasks/poprawki')
+  await expect(page.locator('.library-overview').getByText('Rozwiązane 2/36 · Opanowane 1/36')).toBeVisible()
+  await page.locator('.library-sheet summary').click()
+  await expect(page.locator('.library-sheet .study-row')).toHaveCount(1)
+  await expect(page.locator('.library-sheet .study-row')).toContainText('Zadanie 2')
 })

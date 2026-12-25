@@ -1,5 +1,19 @@
 # Stan projektu
 
+## Archiwum II stopnia
+
+Oficjalny indeks XXXIII–LII obejmuje 60 pozycji. Pierwszy przebieg pominął 4 arkusze w bazie i 9 pozycji bez osobnej oficjalnej pary. Dla 47 par wyodrębniono 343 zadania z dopasowaniem numeru w kluczu. To kandydaci, nie zatwierdzone odpowiedzi. Wyniki w archive-work i migawka w scripts/archive-reviews/registry.json. Skrypty archive_worksheets.py i archive_release.py oraz instrukcja w DATA_CONTRACT.md.
+
+Z części 2 i 3 LI OG zakwalifikowano zadania 9, 11, 12B/D, 14, 16 i 17. To 6 zadań i 41 podpunktów. Pozostałe wymagają weryfikacji. Pilotaż zachowuje oryginalne PDF-y, odnośniki do stron klucza, polecenia, tabelę modeli Ziemi, przekrój geologiczny i pola na schemacie jaskini. Punktacja pozostaje pusta. Baza ma teraz 6 arkuszy, 36 zadań i 240 podpunktów. Następna partia zaczyna się od pozostałych zadań z LI, następnie od L.
+
+## Biblioteka arkuszy i pierwsze przejście
+
+Zadania olimpijskie grupują edycje, etapy i zwinięte arkusze. Liczniki i paski pokazują ukończenie oraz opanowanie, także przy filtrowaniu. Status wylicza się z istniejących szkiców, aktywnych symulacji i prób. Nierozwiązane jednostki lub niepełne pola pozostają w toku. Po pierwszym przejściu kolejka zbiera kompletne zadania z błędami. Przy opanowaniu liczy się najnowsza ocena każdego podpunktu. Plan i ekran startowy kierują najpierw do zadań z niepełnym pokryciem.
+
+Listy odpowiedzi korzystają ze wspólnych opisów z polecenia lub metadanych. Długie warianty i materiały można otworzyć w trakcie pracy. Oryginalne wartości odpowiedzi i format zapisu pozostały kompatybilne.
+
+Import obsługuje wybór partii ZIP-ów. Polecenia extract i pack w scripts/worksheet.mjs wspierają przygotowanie następnych pakietów z PDF-ów. Instrukcja jest w DATA_CONTRACT.md. Załączony ZIP odpowiada obecnej części 1 LII OG. Partie archiwalne opisano powyżej.
+
 ## Plan i diagnostyka przed II etapem 2027 · prywatny podgląd
 
 Audyt objął cztery części z dwóch edycji, 30 zadań, 38 tematów i 199 podpunktów. Wszystkie zapisane klucze przechodzą przez funkcję oceniania. Brak oficjalnych punktów i limitów. Każdy identyfikator tematu występuje w jednej części. Format dopasowania obejmuje 123 podpunkty w czterech częściach. Liczność podpunktów zależy od podziału zadań.

@@ -1,0 +1,1187 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "questions",
+  "items": [
+    {
+      "id": "OG_051_II_P3_Q14_1",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_051_II_P3_Q14",
+      "question_number": 14,
+      "subpart_id": "1",
+      "pdf_page": 1,
+      "prompt": "Widoczna na przekroju intruzja powstała:",
+      "answer": "po utworzeniu kompleksu D, ale przed powstaniem kompleksu E",
+      "data": {
+        "options": [
+          "przed fałdowaniem",
+          "w trakcie fałdowania",
+          "w trakcie tworzenia kompleksu D",
+          "po utworzeniu kompleksu D, ale przed powstaniem kompleksu E"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p3.q14"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p01-22.png",
+          "pdf_page": 1,
+          "bbox_pt": [
+            112.0,
+            226.9499969482422,
+            483.2300109863281,
+            390.1499938964844
+          ],
+          "description": "Przekrój geologiczny z arkusza"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
+        "worksheet_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P3_Q14_2",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_051_II_P3_Q14",
+      "question_number": 14,
+      "subpart_id": "2",
+      "pdf_page": 1,
+      "prompt": "Forma wskazana strzałką to:",
+      "answer": "lakolit",
+      "data": {
+        "options": [
+          "batolit",
+          "dajka",
+          "lakolit",
+          "sill"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p3.q14"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p01-22.png",
+          "pdf_page": 1,
+          "bbox_pt": [
+            112.0,
+            226.9499969482422,
+            483.2300109863281,
+            390.1499938964844
+          ],
+          "description": "Przekrój geologiczny z arkusza"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
+        "worksheet_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P3_Q14_3",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_051_II_P3_Q14",
+      "question_number": 14,
+      "subpart_id": "3",
+      "pdf_page": 1,
+      "prompt": "Uskok ma charakter:",
+      "answer": "normalny",
+      "data": {
+        "options": [
+          "normalny",
+          "odwrócony",
+          "przesuwczy",
+          "nie da się tego określić"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p3.q14"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p01-22.png",
+          "pdf_page": 1,
+          "bbox_pt": [
+            112.0,
+            226.9499969482422,
+            483.2300109863281,
+            390.1499938964844
+          ],
+          "description": "Przekrój geologiczny z arkusza"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
+        "worksheet_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P3_Q14_4",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_051_II_P3_Q14",
+      "question_number": 14,
+      "subpart_id": "4",
+      "pdf_page": 1,
+      "prompt": "Zrzut uskoku wynosi około:",
+      "answer": "20 m",
+      "data": {
+        "options": [
+          "10 m",
+          "20 m",
+          "40 m",
+          "80 m"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p3.q14"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p01-22.png",
+          "pdf_page": 1,
+          "bbox_pt": [
+            112.0,
+            226.9499969482422,
+            483.2300109863281,
+            390.1499938964844
+          ],
+          "description": "Przekrój geologiczny z arkusza"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
+        "worksheet_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P3_Q14_5",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_051_II_P3_Q14",
+      "question_number": 14,
+      "subpart_id": "5",
+      "pdf_page": 1,
+      "prompt": "Ile etapów erozji można zidentyfikować na podstawie przekroju?",
+      "answer": "5",
+      "data": {
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p3.q14"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p01-22.png",
+          "pdf_page": 1,
+          "bbox_pt": [
+            112.0,
+            226.9499969482422,
+            483.2300109863281,
+            390.1499938964844
+          ],
+          "description": "Przekrój geologiczny z arkusza"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
+        "worksheet_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P3_Q14_6",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_051_II_P3_Q14",
+      "question_number": 14,
+      "subpart_id": "6",
+      "pdf_page": 1,
+      "prompt": "Sekwencja skał widocznych na przekroju stanowi:",
+      "answer": "niekompletny zapis czasu, na co wskazują ślady erozji",
+      "data": {
+        "options": [
+          "kompletny zapis czasu",
+          "niekompletny zapis czasu, na co wskazują ślady erozji",
+          "niekompletny zapis czasu, na co wskazuje obecność fałdów",
+          "niekompletny zapis czasu, na co wskazuje obecność uskoku"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p3.q14"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p01-22.png",
+          "pdf_page": 1,
+          "bbox_pt": [
+            112.0,
+            226.9499969482422,
+            483.2300109863281,
+            390.1499938964844
+          ],
+          "description": "Przekrój geologiczny z arkusza"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
+        "worksheet_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P3_Q16_A1",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_051_II_P3_Q16",
+      "question_number": 16,
+      "subpart_id": "A1",
+      "pdf_page": 3,
+      "prompt": "Uzupełnij lukę A1",
+      "answer": "dwutlenek węgla",
+      "data": {
+        "options": [
+          "dwutlenek węgla",
+          "podtlenek węgla",
+          "tlenek węgla",
+          "wolny tlen"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p3.q16"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p03-30.png",
+          "pdf_page": 3,
+          "bbox_pt": [
+            231.5500030517578,
+            261.4399719238281,
+            472.45001220703125,
+            414.02996826171875
+          ],
+          "description": "Przekrój przez jaskinię"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P3_Q16_A2",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_051_II_P3_Q16",
+      "question_number": 16,
+      "subpart_id": "A2",
+      "pdf_page": 3,
+      "prompt": "Uzupełnij lukę A2",
+      "answer": "węglowy",
+      "data": {
+        "options": [
+          "chlorowęglowy",
+          "dwuwodorowęglanowy",
+          "octowy",
+          "węglowy"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p3.q16"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p03-30.png",
+          "pdf_page": 3,
+          "bbox_pt": [
+            231.5500030517578,
+            261.4399719238281,
+            472.45001220703125,
+            414.02996826171875
+          ],
+          "description": "Przekrój przez jaskinię"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P3_Q16_A3",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_051_II_P3_Q16",
+      "question_number": 16,
+      "subpart_id": "A3",
+      "pdf_page": 3,
+      "prompt": "Uzupełnij lukę A3",
+      "answer": "ilości wody i temperatury",
+      "data": {
+        "options": [
+          "cyrkulacji powietrza",
+          "ilości wody i temperatury",
+          "ukształtowania terenu",
+          "uławicenia skał"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p3.q16"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p03-30.png",
+          "pdf_page": 3,
+          "bbox_pt": [
+            231.5500030517578,
+            261.4399719238281,
+            472.45001220703125,
+            414.02996826171875
+          ],
+          "description": "Przekrój przez jaskinię"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P3_Q16_A4",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_051_II_P3_Q16",
+      "question_number": 16,
+      "subpart_id": "A4",
+      "pdf_page": 3,
+      "prompt": "Uzupełnij lukę A4",
+      "answer": "Wielka Śnieżna",
+      "data": {
+        "options": [
+          "Czarna",
+          "Miętusia",
+          "Niedźwiedzia",
+          "Wielka Śnieżna"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p3.q16"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p03-30.png",
+          "pdf_page": 3,
+          "bbox_pt": [
+            231.5500030517578,
+            261.4399719238281,
+            472.45001220703125,
+            414.02996826171875
+          ],
+          "description": "Przekrój przez jaskinię"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P3_Q16_B1",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_051_II_P3_Q16",
+      "question_number": 16,
+      "subpart_id": "B1",
+      "pdf_page": 3,
+      "prompt": "Prostokąt 1",
+      "answer": "4",
+      "data": {
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "option_texts": {
+          "1": "mogot",
+          "2": "perły jaskiniowe",
+          "3": "polewa naciekowa",
+          "4": "stalagmit",
+          "5": "stalagnat",
+          "6": "stalaktyt",
+          "7": "wywierzysko"
+        }
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p3.q16"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p03-30.png",
+          "pdf_page": 3,
+          "bbox_pt": [
+            231.5500030517578,
+            261.4399719238281,
+            472.45001220703125,
+            414.02996826171875
+          ],
+          "description": "Przekrój przez jaskinię"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P3_Q16_B2",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_051_II_P3_Q16",
+      "question_number": 16,
+      "subpart_id": "B2",
+      "pdf_page": 3,
+      "prompt": "Prostokąt 2",
+      "answer": "6",
+      "data": {
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "option_texts": {
+          "1": "mogot",
+          "2": "perły jaskiniowe",
+          "3": "polewa naciekowa",
+          "4": "stalagmit",
+          "5": "stalagnat",
+          "6": "stalaktyt",
+          "7": "wywierzysko"
+        }
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p3.q16"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p03-30.png",
+          "pdf_page": 3,
+          "bbox_pt": [
+            231.5500030517578,
+            261.4399719238281,
+            472.45001220703125,
+            414.02996826171875
+          ],
+          "description": "Przekrój przez jaskinię"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P3_Q16_B3",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_051_II_P3_Q16",
+      "question_number": 16,
+      "subpart_id": "B3",
+      "pdf_page": 3,
+      "prompt": "Prostokąt 3",
+      "answer": "2",
+      "data": {
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "option_texts": {
+          "1": "mogot",
+          "2": "perły jaskiniowe",
+          "3": "polewa naciekowa",
+          "4": "stalagmit",
+          "5": "stalagnat",
+          "6": "stalaktyt",
+          "7": "wywierzysko"
+        }
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p3.q16"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p03-30.png",
+          "pdf_page": 3,
+          "bbox_pt": [
+            231.5500030517578,
+            261.4399719238281,
+            472.45001220703125,
+            414.02996826171875
+          ],
+          "description": "Przekrój przez jaskinię"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P3_Q16_B4",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_051_II_P3_Q16",
+      "question_number": 16,
+      "subpart_id": "B4",
+      "pdf_page": 3,
+      "prompt": "Prostokąt 4",
+      "answer": "5",
+      "data": {
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "option_texts": {
+          "1": "mogot",
+          "2": "perły jaskiniowe",
+          "3": "polewa naciekowa",
+          "4": "stalagmit",
+          "5": "stalagnat",
+          "6": "stalaktyt",
+          "7": "wywierzysko"
+        }
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p3.q16"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p03-30.png",
+          "pdf_page": 3,
+          "bbox_pt": [
+            231.5500030517578,
+            261.4399719238281,
+            472.45001220703125,
+            414.02996826171875
+          ],
+          "description": "Przekrój przez jaskinię"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P3_Q16_B5",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_051_II_P3_Q16",
+      "question_number": 16,
+      "subpart_id": "B5",
+      "pdf_page": 3,
+      "prompt": "Prostokąt 5",
+      "answer": "3",
+      "data": {
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "option_texts": {
+          "1": "mogot",
+          "2": "perły jaskiniowe",
+          "3": "polewa naciekowa",
+          "4": "stalagmit",
+          "5": "stalagnat",
+          "6": "stalaktyt",
+          "7": "wywierzysko"
+        }
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p3.q16"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p03-30.png",
+          "pdf_page": 3,
+          "bbox_pt": [
+            231.5500030517578,
+            261.4399719238281,
+            472.45001220703125,
+            414.02996826171875
+          ],
+          "description": "Przekrój przez jaskinię"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P3_Q17_A",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_051_II_P3_Q17",
+      "question_number": 17,
+      "subpart_id": "A",
+      "pdf_page": 3,
+      "prompt": "Obszar, z którego rzeki spływają do danego oceanu to:",
+      "answer": "zlewisko",
+      "data": {
+        "options": [
+          "dorzecze",
+          "dział wód",
+          "zlewisko",
+          "zlewnia"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p3.q17"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P3_Q17_B",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_051_II_P3_Q17",
+      "question_number": 17,
+      "subpart_id": "B",
+      "pdf_page": 3,
+      "prompt": "Typowe wezbrania rzek na Niżu Polskim występują w okresie:",
+      "answer": "luty-kwiecień",
+      "data": {
+        "options": [
+          "luty-kwiecień",
+          "maj-sierpień",
+          "lipiec-wrzesień",
+          "listopad-grudzień"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p3.q17"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P3_Q17_C",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_051_II_P3_Q17",
+      "question_number": 17,
+      "subpart_id": "C",
+      "pdf_page": 3,
+      "prompt": "Informacja, że na danym obszarze spadło w ciągu doby 144 mm opadu atmosferycznego oznacza, że:",
+      "answer": "średnio na 1 m2 spadły 144 litry wody",
+      "data": {
+        "options": [
+          "nie wystąpił grad",
+          "nie wystąpił opad przelotny",
+          "średnio na 1 m2 spadły 144 litry wody",
+          "w ciągu każdej minuty spadło średnio 0,1 dm3 śniegu"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p3.q17"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P3_Q17_D",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_051_II_P3_Q17",
+      "question_number": 17,
+      "subpart_id": "D",
+      "pdf_page": 3,
+      "prompt": "Na stacji meteorologicznej pomiar temperatury powietrza wykonuje się standardowo na wysokości nad poziomem gruntu:",
+      "answer": "2m",
+      "data": {
+        "options": [
+          "1m",
+          "1,5 m",
+          "2m",
+          "3m"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p3.q17"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P3_Q17_E",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_051_II_P3_Q17",
+      "question_number": 17,
+      "subpart_id": "E",
+      "pdf_page": 3,
+      "prompt": "Czarnoziemy nie są glebami, które:",
+      "answer": "zajmują większość Wyżyny Lubelskiej",
+      "data": {
+        "options": [
+          "powstają na glinach",
+          "powstają na lessach",
+          "wykształciły się na skale macierzystej",
+          "zajmują większość Wyżyny Lubelskiej"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p3.q17"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    }
+  ],
+  "edition_id": "OG_051",
+  "parents": [
+    {
+      "id": "OG_051_II_P3_Q14",
+      "edition_id": "OG_051",
+      "question_number": 14,
+      "pdf_pages": [
+        1
+      ],
+      "part_ids": [
+        "OG_051_II_P3_Q14_1",
+        "OG_051_II_P3_Q14_2",
+        "OG_051_II_P3_Q14_3",
+        "OG_051_II_P3_Q14_4",
+        "OG_051_II_P3_Q14_5",
+        "OG_051_II_P3_Q14_6"
+      ],
+      "original_source_text_with_key": "Przeanalizuj przekrój geologiczny, na którym przedstawiono wzajemne położenie pięciu kompleksów\nskał (A-E). Uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie kwadraty (w każdym przypadku\npoprawna jest jedna odpowiedź).\n\n\n\n\n• Widoczna na przekroju intruzja powstała:\n   przed fałdowaniem\n   w trakcie fałdowania\n   w trakcie tworzenia kompleksu D\n   po utworzeniu kompleksu D, ale przed powstaniem kompleksu E\n\n• Forma wskazana strzałką to:\n   batolit     dajka         lakolit        sill\n\n• Uskok ma charakter:\n    normalny         odwrócony         przesuwczy         nie da się tego określić\n\n• Zrzut uskoku wynosi około:\n    10 m        20 m         40 m        80 m\n\n• Ile etapów erozji można zidentyfikować na podstawie przekroju?\n    2       3        4        5\n\n• Sekwencja skał widocznych na przekroju stanowi:\n    kompletny zapis czasu\n    niekompletny zapis czasu, na co wskazują ślady erozji\n    niekompletny zapis czasu, na co wskazuje obecność fałdów\n    niekompletny zapis czasu, na co wskazuje obecność uskoku",
+      "exercise_text": "Przeanalizuj przekrój geologiczny, na którym przedstawiono wzajemne położenie pięciu kompleksów\nskał (A-E). Uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie kwadraty (w każdym przypadku\npoprawna jest jedna odpowiedź).\n\n1. Widoczna na przekroju intruzja powstała:\n□ przed fałdowaniem\n□ w trakcie fałdowania\n□ w trakcie tworzenia kompleksu D\n□ po utworzeniu kompleksu D, ale przed powstaniem kompleksu E\n\n2. Forma wskazana strzałką to:\n□ batolit\n□ dajka\n□ lakolit\n□ sill\n\n3. Uskok ma charakter:\n□ normalny\n□ odwrócony\n□ przesuwczy\n□ nie da się tego określić\n\n4. Zrzut uskoku wynosi około:\n□ 10 m\n□ 20 m\n□ 40 m\n□ 80 m\n\n5. Ile etapów erozji można zidentyfikować na podstawie przekroju?\n□ 2\n□ 3\n□ 4\n□ 5\n\n6. Sekwencja skał widocznych na przekroju stanowi:\n□ kompletny zapis czasu\n□ niekompletny zapis czasu, na co wskazują ślady erozji\n□ niekompletny zapis czasu, na co wskazuje obecność fałdów\n□ niekompletny zapis czasu, na co wskazuje obecność uskoku"
+    },
+    {
+      "id": "OG_051_II_P3_Q16",
+      "edition_id": "OG_051",
+      "question_number": 16,
+      "pdf_pages": [
+        3
+      ],
+      "part_ids": [
+        "OG_051_II_P3_Q16_A1",
+        "OG_051_II_P3_Q16_A2",
+        "OG_051_II_P3_Q16_A3",
+        "OG_051_II_P3_Q16_A4",
+        "OG_051_II_P3_Q16_B1",
+        "OG_051_II_P3_Q16_B2",
+        "OG_051_II_P3_Q16_B3",
+        "OG_051_II_P3_Q16_B4",
+        "OG_051_II_P3_Q16_B5"
+      ],
+      "original_source_text_with_key": "A. Uzupełnij poniższy tekst, podkreślając jedną spośród czterech odpowiedzi podanych w nawiasach.\n   Kras to zjawiska związane z rozpuszczaniem skał m.in. węglanowych, przez wody powierzchniowe\n   i podziemne. Sprzyja temu przede wszystkim obecny w wodzie (dwutlenek węgla / podtlenek węgla /\n   tlenek węgla / wolny tlen), który tworzy z nią kwas (chlorowęglowy / dwuwodorowęglanowy / octowy /\n   węglowy). Intensywność krasowienia zależy głównie od (cyrkulacji powietrza / ilości wody i temperatury /\n   ukształtowania terenu / uławicenia skał). Najdłuższa jaskinia w Polsce to (Czarna / Miętusia /\n   Niedźwiedzia / Wielka Śnieżna).\n\nB. Na przekroju przez jaskinię zamaskowano różne formy krasowe. Każdy z narysowanych prostokątów\n   zasłania w całości jedną formę i jest dopasowany do jej rozmiarów. Wybierz pięć spośród siedmiu\n   poniższych propozycji odpowiedzi (liczb 1-7) i wpisz je w obrębie poszczególnych prostokątów na\n   przekroju.\n\n       1 – mogot\n       2 – perły jaskiniowe\n       3 – polewa naciekowa\n       4 – stalagmit\n                                                                               5         3\n       5 – stalagnat                                               6\n       6 – stalaktyt                            4\n       7 – wywierzysko\n                                                                  2",
+      "exercise_text": "A. Uzupełnij poniższy tekst, podkreślając jedną spośród czterech odpowiedzi podanych w nawiasach.\n   Kras to zjawiska związane z rozpuszczaniem skał m.in. węglanowych, przez wody powierzchniowe\n   i podziemne. Sprzyja temu przede wszystkim obecny w wodzie (dwutlenek węgla / podtlenek węgla /\n   tlenek węgla / wolny tlen), który tworzy z nią kwas (chlorowęglowy / dwuwodorowęglanowy / octowy /\n   węglowy). Intensywność krasowienia zależy głównie od (cyrkulacji powietrza / ilości wody i temperatury /\n   ukształtowania terenu / uławicenia skał). Najdłuższa jaskinia w Polsce to (Czarna / Miętusia /\n   Niedźwiedzia / Wielka Śnieżna).\nB. Na przekroju przez jaskinię zamaskowano różne formy krasowe. Każdy z narysowanych prostokątów\n   zasłania w całości jedną formę i jest dopasowany do jej rozmiarów. Wybierz pięć spośród siedmiu\n   poniższych propozycji odpowiedzi (liczb 1-7) i wpisz je w obrębie poszczególnych prostokątów na\n   przekroju.\n\n       1 – mogot\n       2 – perły jaskiniowe\n       3 – polewa naciekowa\n       4 – stalagmit\n       5 – stalagnat\n       6 – stalaktyt\n       7 – wywierzysko"
+    },
+    {
+      "id": "OG_051_II_P3_Q17",
+      "edition_id": "OG_051",
+      "question_number": 17,
+      "pdf_pages": [
+        3
+      ],
+      "part_ids": [
+        "OG_051_II_P3_Q17_A",
+        "OG_051_II_P3_Q17_B",
+        "OG_051_II_P3_Q17_C",
+        "OG_051_II_P3_Q17_D",
+        "OG_051_II_P3_Q17_E"
+      ],
+      "original_source_text_with_key": "Uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie kwadraty (w każdym przypadku poprawna\njest jedna odpowiedź).\nA. Obszar, z którego rzeki spływają do danego oceanu to:\n    dorzecze           dział wód       zlewisko            zlewnia\nB. Typowe wezbrania rzek na Niżu Polskim występują w okresie:\n    luty-kwiecień         maj-sierpień         lipiec-wrzesień         listopad-grudzień\nC. Informacja, że na danym obszarze spadło w ciągu doby 144 mm opadu atmosferycznego oznacza, że:\n    nie wystąpił grad\n    nie wystąpił opad przelotny\n    średnio na 1 m2 spadły 144 litry wody\n    w ciągu każdej minuty spadło średnio 0,1 dm3 śniegu\nD. Na stacji meteorologicznej pomiar temperatury powietrza wykonuje się standardowo na wysokości\n   nad poziomem gruntu:\n    1m          1,5 m         2m          3m\nE. Czarnoziemy nie są glebami, które:\n    powstają na glinach  powstają na lessach\n    wykształciły się na skale macierzystej  zajmują większość Wyżyny Lubelskiej",
+      "exercise_text": "Uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie kwadraty (w każdym przypadku poprawna\njest jedna odpowiedź).\n\nA. Obszar, z którego rzeki spływają do danego oceanu to:\n□ dorzecze\n□ dział wód\n□ zlewisko\n□ zlewnia\n\nB. Typowe wezbrania rzek na Niżu Polskim występują w okresie:\n□ luty-kwiecień\n□ maj-sierpień\n□ lipiec-wrzesień\n□ listopad-grudzień\n\nC. Informacja, że na danym obszarze spadło w ciągu doby 144 mm opadu atmosferycznego oznacza, że:\n□ nie wystąpił grad\n□ nie wystąpił opad przelotny\n□ średnio na 1 m2 spadły 144 litry wody\n□ w ciągu każdej minuty spadło średnio 0,1 dm3 śniegu\n\nD. Na stacji meteorologicznej pomiar temperatury powietrza wykonuje się standardowo na wysokości nad poziomem gruntu:\n□ 1m\n□ 1,5 m\n□ 2m\n□ 3m\n\nE. Czarnoziemy nie są glebami, które:\n□ powstają na glinach\n□ powstają na lessach\n□ wykształciły się na skale macierzystej\n□ zajmują większość Wyżyny Lubelskiej"
+    }
+  ],
+  "school_year": "2024/2025",
+  "archive_selection": true
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "topics",
+  "items": [
+    {
+      "id": "OG_051.p2.q9",
+      "department": "Kartografia",
+      "theme": "Kartografia",
+      "topic": "Ortodroma, czas i górowanie Słońca",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_051_II_P2_Q09_1",
+        "OG_051_II_P2_Q09_2",
+        "OG_051_II_P2_Q09_3",
+        "OG_051_II_P2_Q09_4",
+        "OG_051_II_P2_Q09_5",
+        "OG_051_II_P2_Q09_6",
+        "OG_051_II_P2_Q09_7",
+        "OG_051_II_P2_Q09_8",
+        "OG_051_II_P2_Q09_9",
+        "OG_051_II_P2_Q09_10",
+        "OG_051_II_P2_Q09_11",
+        "OG_051_II_P2_Q09_12",
+        "OG_051_II_P2_Q09_13",
+        "OG_051_II_P2_Q09_14"
+      ]
+    },
+    {
+      "id": "OG_051.p2.q11",
+      "department": "Kartografia",
+      "theme": "Kartografia",
+      "topic": "Modele kształtu Ziemi",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_051_II_P2_Q11_1",
+        "OG_051_II_P2_Q11_2",
+        "OG_051_II_P2_Q11_3",
+        "OG_051_II_P2_Q11_4",
+        "OG_051_II_P2_Q11_5"
+      ]
+    },
+    {
+      "id": "OG_051.p2.q12",
+      "department": "Kartografia",
+      "theme": "Kartografia",
+      "topic": "Odwzorowanie mapy i izolinie",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_051_II_P2_Q12_B",
+        "OG_051_II_P2_Q12_D"
+      ]
+    }
+  ]
+}

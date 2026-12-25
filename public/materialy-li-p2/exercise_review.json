@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "texts": {
+    "OG_051_II_P2_Q09": "Uzupełnij poniższy tekst, wpisując poprawne odpowiedzi lub podkreślając jedną z propozycji podanych\nw nawiasach.\n\nPodczas Igrzysk Olimpijskich w Paryżu w 2024 r. rywalizacja w surfingu przebiegała w miejscowości\nTeahupoʻo (17°51' S, 149°16' W) na wyspie Tahiti. Jest ona częścią wspólnoty zamorskiej Francji, która\nnazywa się ......................................................... Stolicą tego terytorium jest miasto (Apia / Nukuʻalofa /\nPapeete / Suva), oddalone od Paryża o około (6 / 11 / 16 / 21) tys. km. Najkrótsza linia łącząca te miasta\npoprowadzona po powierzchni Ziemi, określana jako ........................................, przebiega przez terytorium\n(Brazylii i Algierii / Chin i Niemiec / Kanady i Irlandii / Meksyku i Hiszpanii). Natomiast punkt położony na\nprzeciwległym krańcu Ziemi względem Teahupoʻo, czyli na jego (antypodach / biegunie geograficznym /\nkontrapunkcie / paraleli), znajduje się najbliżej (Brazylii / Norwegii / Republiki Zielonego Przylądka /\nSudanu).\n\nTahiti jest położone w strefie czasowej UTC (-8 / -10 / +10 / +13), która też wyznacza tam bezpośrednio\nczas urzędowy (na wyspie nie jest wprowadzany czas letni). Zatem jeżeli transmisja na żywo z finału\nzawodów surferów rozpoczęła się we wtorek 6 sierpnia 2024 r. o godzinie 00:54 CEST (Central European\nSummer Time), to na miejscu zegary wskazywały godzinę ......................... (poprzedniego / tego samego /\nnastępnego) dnia. Różnica między czasem słonecznym a czasem strefowym dla tego miasta wynosi\nw przybliżeniu (3 minuty / 16 minut / 44 minuty / 54 minuty). Wiedząc, że tego dnia słońce górowało\nw zenicie nad równoleżnikiem 16°51ꞌ N, wysokość Słońca podczas górowania w dniu zawodów wyniosła\n............°.............ꞌ. Na tej samej wysokości, lecz po przeciwnej stronie nieba można było zobaczyć słońce\nw (Buenos Aires / Dakarze / Londynie / Tokio).\n\n",
+    "OG_051_II_P2_Q11": "W tabeli scharakteryzowano modele Ziemi. Uzupełnij ją, wstawiając znak „X” w odpowiednie rubryki.\nUwaga! Każdy z opisów dotyczy co najwyżej dwóch modeli, zatem w każdym wierszu możesz wstawić jeden\n        lub dwa znaki „X”. Wstaw łącznie nie więcej niż sześć znaków „X”.\n\n                                                                Elipsoida\n                     Opis modelu Ziemi                                          Geoida         Kula\n                                                                obrotowa\n\n jest bryłą, która opisuje kształt Ziemi najmniej precyzyjnie\n\n jest bryłą, która uwzględnia spłaszczenie Ziemi\n\n jest bryłą, którą można najdokładniej opisać kształt Ziemi\n w całości za pomocą jednego równania matematycznego\n jest wyznaczona przez średni poziom wód oceanicznych\n przedłużony pod lądami\n wszystkie południki na niej zawsze mają długość równą\n połowie długości równika",
+    "OG_051_II_P2_Q12": "Uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie kwadraty (w każdym przypadku poprawna\njest jedna odpowiedź).\n\nB. W odwzorowaniu równokątnym azymutalnym z głównym punktem przyłożenia układu o współrzędnych 52°10ꞌ N, 19°10ꞌ E, największe zniekształcenia odległości na mapie obszaru Polski będą:\n□ na obszarach przygranicznych\n□ w centrum kraju\n□ wzdłuż południka 19°10ꞌ E\n□ wzdłuż równoleżnika 52°10ꞌ N\n\nD. Linia, która łączy na mapie punkty o jednakowej wartości zasolenia wód to:\n□ izohemina\n□ izohelena\n□ izohiena\n□ izohalina"
+  },
+  "layouts": {
+    "OG_051_II_P2_Q09": [
+      {
+        "text": "Uzupełnij poniższy tekst, wpisując poprawne odpowiedzi lub podkreślając jedną z propozycji podanych\nw nawiasach.\n\nPodczas Igrzysk Olimpijskich w Paryżu w 2024 r. rywalizacja w surfingu przebiegała w miejscowości\nTeahupoʻo (17°51' S, 149°16' W) na wyspie Tahiti. Jest ona częścią wspólnoty zamorskiej Francji, która\nnazywa się {{OG_051_II_P2_Q09_1}} Stolicą tego terytorium jest miasto {{OG_051_II_P2_Q09_2}}, oddalone od Paryża o około {{OG_051_II_P2_Q09_3}} tys. km. Najkrótsza linia łącząca te miasta\npoprowadzona po powierzchni Ziemi, określana jako {{OG_051_II_P2_Q09_4}}, przebiega przez terytorium\n{{OG_051_II_P2_Q09_5}}. Natomiast punkt położony na\nprzeciwległym krańcu Ziemi względem Teahupoʻo, czyli na jego {{OG_051_II_P2_Q09_6}}, znajduje się najbliżej {{OG_051_II_P2_Q09_7}}.\n\nTahiti jest położone w strefie czasowej UTC {{OG_051_II_P2_Q09_8}}, która też wyznacza tam bezpośrednio\nczas urzędowy (na wyspie nie jest wprowadzany czas letni). Zatem jeżeli transmisja na żywo z finału\nzawodów surferów rozpoczęła się we wtorek 6 sierpnia 2024 r. o godzinie 00:54 CEST (Central European\nSummer Time), to na miejscu zegary wskazywały godzinę {{OG_051_II_P2_Q09_9}} {{OG_051_II_P2_Q09_10}} dnia. Różnica między czasem słonecznym a czasem strefowym dla tego miasta wynosi\nw przybliżeniu {{OG_051_II_P2_Q09_11}}. Wiedząc, że tego dnia słońce górowało\nw zenicie nad równoleżnikiem 16°51ꞌ N, wysokość Słońca podczas górowania w dniu zawodów wyniosła\n{{OG_051_II_P2_Q09_12}}°{{OG_051_II_P2_Q09_13}}ꞌ. Na tej samej wysokości, lecz po przeciwnej stronie nieba można było zobaczyć słońce\nw {{OG_051_II_P2_Q09_14}}."
+      }
+    ],
+    "OG_051_II_P2_Q11": [
+      {
+        "text": "W tabeli scharakteryzowano modele Ziemi. Uzupełnij ją, wstawiając znak „X” w odpowiednie rubryki. Uwaga! Każdy z opisów dotyczy co najwyżej dwóch modeli, zatem w każdym wierszu możesz wstawić jeden lub dwa znaki „X”. Wstaw łącznie nie więcej niż sześć znaków „X”. Elipsoida"
+      },
+      {
+        "matrix": [
+          "OG_051_II_P2_Q11_1",
+          "OG_051_II_P2_Q11_2",
+          "OG_051_II_P2_Q11_3",
+          "OG_051_II_P2_Q11_4",
+          "OG_051_II_P2_Q11_5"
+        ],
+        "heading": "Opis modelu Ziemi",
+        "options": [
+          "Elipsoida obrotowa",
+          "Geoida",
+          "Kula"
+        ],
+        "maxPerRow": 2,
+        "maxTotal": 6
+      }
+    ],
+    "OG_051_II_P2_Q12": [
+      {
+        "text": "Uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie kwadraty (w każdym przypadku poprawna jest jedna odpowiedź)."
+      },
+      {
+        "part": "OG_051_II_P2_Q12_B",
+        "kind": "options"
+      },
+      {
+        "part": "OG_051_II_P2_Q12_D",
+        "kind": "options"
+      }
+    ]
+  },
+  "assets": {}
+}

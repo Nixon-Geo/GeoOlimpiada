@@ -65,3 +65,32 @@ Opcjonalne `layouts` w `exercise_review.json` mapuje identyfikator zadania na bl
 Zachowaj pełne brzmienie poleceń, uwag i wariantów zgodnie z `AGENTS.md`. W `exercise_review.json` blok układu `{"rows":["OG_052_II_P3_Q17_1","OG_052_II_P3_Q17_2"],"headers":["Produkty przetwórstwa przemysłowego","Miejscowość"],"answerFirst":false}` wyświetla wiersze w kolejności identyfikatorów. Każdy wiersz łączy treść `prompt` z polem odpowiedzi. Ustaw `answerFirst` na `true`, jeśli odpowiedź jest w pierwszej kolumnie, i podaj nagłówki w kolejności z arkusza. Wszystkie podpunkty zadania muszą wystąpić w jego układzie.
 
 Dla bloku `kind: "options"` można podać `data.option_labels` w tej samej kolejności co `data.options`. Pozwala to odtworzyć formy gramatyczne z PDF-u i zachować wartości używane przez wcześniejsze szkice oraz klucz.
+
+## Kolejne arkusze i opisy wariantów
+
+- Opcjonalne pole `school_year` w `questions.json` ma postać `2025/2026`. Dla oficjalnego identyfikatora `OG_NNN` aplikacja może wyliczyć rok z numeru edycji.
+- Słownik `data.option_texts` przechowuje pełne brzmienie wariantu bez litery, np. `{"A":"komin wulkaniczny przebijający wapienie"}`. Dla konkretnego pola tabeli można podać `{"genesis":{"A":"komin wulkaniczny przebijający wapienie"}}`. Pole `data.field_options` pozwala zdefiniować wartości list, np. `{"genesis":["A","B"]}`. Wartości w szkicach i kluczu nadal używają kodów. Proste legendy aplikacja rozpoznaje z przejrzanego tekstu. Gdy litera ma różne znaczenie w kilku podpunktach, podaj jawne opisy.
+- Pole `answer: null` sygnalizuje brak klucza. Aplikacja zgłasza brak w ustawieniach pakietu. Punktację dodawaj wyłącznie na podstawie źródła.
+
+## Przygotowanie i import partii
+
+```sh
+node scripts/worksheet.mjs extract ARKUSZ.pdf katalog KLUCZ.pdf
+node scripts/worksheet.mjs pack katalog pakiet.zip
+```
+
+Pierwszy krok wymaga Popplera. Zachowuje PDF-y i wyodrębnia tekst z układem. W katalogu uzupełnij `questions.json`, `topics.json`, `exercise_review.json` i ilustracje. Porównaj polecenia, warianty, tabele, ilustracje i klucz z PDF-ami. Bez osobnej transkrypcji klucza przekaż tylko dwa argumenty po poleceniu `extract`. Narzędzie `pack` waliduje strukturę i sprawdza wskazane ilustracje. Gdy etap przygotowania pomija lekcje, tworzy pustą kolekcję materiałów.
+
+Wybierz gotowe pliki ZIP razem w Ustawieniach. Aplikacja zapisuje każdy poprawny pakiet osobno i zgłasza odrzucone pliki. Tożsamość arkusza wynika z edycji, etapu i części, a kolizje identyfikatorów zadań są odrzucane. Otwórz każdy arkusz i sprawdź jego pola, materiały i ocenianie.
+
+## Oficjalne archiwum II stopnia
+
+```sh
+python3 scripts/archive_worksheets.py --edition 51
+python3 scripts/archive_worksheets.py
+python3 scripts/archive_release.py scripts/archive-reviews/LI-P2.json KATALOG --zip PAKIET.zip
+```
+
+Skrypty wymagają Pythona, PyMuPDF, lxml i Popplera. Pierwsze polecenie przetwarza jedną edycję, drugie wszystkie pary w oficjalnej tabeli w kolejności od najnowszej. `--refresh` odświeża indeks. `archive-work/registry.json` i katalogi edycji przechowują sumy, PDF-y, ekstrakcję i kandydatów. Migawkę rejestru zapisano w `scripts/archive-reviews/registry.json`. Pełne dopasowanie numerów nigdy samo nie kwalifikuje zadania. Skany bez warstwy tekstowej są oznaczane do OCR lub przeglądu.
+
+Manifest zweryfikowanego arkusza przypina sumy obu PDF-ów i opisuje tylko dopuszczone podpunkty. Konwerter sprawdza oznaczenia kolorystyczne w kluczu dla obsługiwanych luk. Przy zaznaczonych kwadratach i tabelach indeksy odpowiedzi wynikają z odczytu wskazanej strony oficjalnego klucza. Zadania z nieobsługiwanym kluczem wymagają oddzielnej kwalifikacji. Pole `archive_selection: true` oznacza wybrane zadania z arkusza. Pole `official_source` wskazuje oba dokumenty i strony. Arkusze bez jawnej punktacji przechowują `points: null`.

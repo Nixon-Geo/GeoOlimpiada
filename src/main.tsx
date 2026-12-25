@@ -1,3 +1,4 @@
+import { TaskLibrary, taskProgress } from './TaskLibrary'
 import { lazy, Suspense, useEffect, useMemo, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { BarChart3, BookOpen, ChevronRight, CircleCheck, UserRound, FileText, House, Map as MapIcon, Menu, Moon, RotateCcw, Settings as Gear, Sun, Timer, WifiOff, X } from 'lucide-react'
@@ -14,11 +15,11 @@ import '@fontsource/plus-jakarta-sans/latin-ext-700.css'
 import '@fontsource/plus-jakarta-sans/latin-800.css'
 import '@fontsource/plus-jakarta-sans/latin-ext-800.css'
 import { builtInPacks, catalog, type Pack } from './data'
-import { all, defaults, get, persistAttempts, persistPack, put, type Attempt, type Exam, type Settings as Preferences } from './storage'
+import { all, defaults, get, persistAttempts, persistPack, put, type Attempt, type Draft, type Exam, type Settings as Preferences } from './storage'
 import { evidence } from './learning'
 import { Analytics, Dashboard } from './Dashboard'
 import { Learn } from './Learn'
-import { Practice, Reviews, TaskList } from './Task'
+import { Practice, Reviews } from './Task'
 import { Simulation } from './Simulation'
 import { Settings } from './Settings'
 import { Empty } from './ui'
@@ -45,6 +46,7 @@ function App() {
   const [base,setBase] = useState<Pack[]>([])
   const [imported,setImported] = useState<Pack[]>([])
   const [attempts,setAttempts] = useState<Attempt[]>([])
+  const [drafts,setDrafts] = useState<Draft[]>([])
   const [exams,setExams] = useState<Exam[]>([])
   const [settings,setSettings] = useState<Preferences>(defaults)
   const [ready,setReady] = useState(false)
@@ -57,6 +59,12 @@ function App() {
   const data = useMemo(() => catalog(packs), [packs])
   const stats = useMemo(() => evidence(attempts.filter(a => data.questions.has(a.questionId)),now), [attempts,data,now])
 
+  const progress = useMemo(()=>taskProgress(packs,stats,drafts,exams),[packs,stats,drafts,exams])
+  useEffect(()=>{
+    if (page === '' || (page === 'tasks' && (!id || id === 'poprawki'))) void refreshDrafts()
+  },[page,id,ready])
+  async function refreshDrafts() { setDrafts((await all<Draft | null>('drafts')).filter((d): d is Draft=>!!d)) }
+
   useEffect(()=>{
     const update = () => refresh(x=>x+1)
     async function remote(event: Event) {
@@ -64,6 +72,7 @@ function App() {
       const [page,id] = readRoute()
       const current = page === 'tasks' ? 'drafts:' : page === 'simulation' ? 'exams:' : ''
       if ([...ids].some(key=>key.startsWith('attempts:') || key.startsWith('exams:') || key==='settings:settings')) await reload()
+      if ([...ids].some(key=>key.startsWith('drafts:'))) await refreshDrafts()
       if (current && id && ids.has(current+encodeURIComponent(id))) setRevision(x=>x+1)
       update()
     }
@@ -100,7 +109,7 @@ function App() {
 
   async function changeSettings(s: Preferences) {await put('settings','settings',s);setSettings(s)}
   function mergeAttempts(items: Attempt[]) {setAttempts(list => { const merged = new Map(list.map(a => [a.id,a])); items.forEach(a => merged.set(a.id,a)); return [...merged.values()] });setNow(Date.now())}
-  async function savePractice(items: Attempt[], draft: string) {await persistAttempts(items,draft);mergeAttempts(items)}
+  async function savePractice(items: Attempt[], draft: string) {await persistAttempts(items,draft);mergeAttempts(items);setDrafts(list=>list.filter(d=>d.id!==draft))}
   async function changeExam(exam: Exam, completed?: Attempt[]) {
     if (completed) {await persistAttempts(completed,undefined,exam);mergeAttempts(completed)}
     else await put('exams',exam.id,exam)
@@ -121,17 +130,17 @@ function App() {
     switch(page) {
       case 'learn': return <Learn key={id ?? 'learn'} data={data} packs={packs} stats={stats} id={id}/>
       case 'tasks': {
-        if (!id) return <TaskList packs={packs} stats={stats}/>
+        if (!id || id === 'poprawki') return <TaskLibrary key={id} entries={progress} repair={id === 'poprawki'}/>
         const pack = packs.find(p => p.parents.some(parent => parent.id===id))
         const parent = pack?.parents.find(p => p.id===id)
-        return pack && parent ? <Practice key={id + ':' + sub + ':' + revision} pack={pack} parent={parent} questionId={sub} data={data} onSave={savePractice}/> : <Empty title="Brak takiego zadania" />
+        return pack && parent ? <Practice key={id + ':' + sub + ':' + revision} pack={pack} parent={parent} questionId={sub} data={data} status={progress.find(e=>e.parent.id===id)!.status} nextUnsolved={progress.find(e=>e.ready && e.status==='fresh' && e.parent.id!==id)?.path} onSave={savePractice}/> : <Empty title="Brak takiego zadania" />
       }
       case 'reviews': return <Reviews data={data} stats={stats} topic={id}/>
       case 'simulation': return <Simulation key={revision} packs={packs} exams={exams} attempts={attempts} id={id} update={changeExam}/>
       case 'atlas': return <Suspense fallback={<Empty title="Ładowanie atlasu…" />}><Atlas data={data} key={id ?? 'atlas'} initial={id}/></Suspense>
       case 'analytics': return <Analytics data={data} packs={packs} stats={stats}/>
       case 'settings': return <Settings key={settings.minutes + settings.date} preferences={settings} change={changeSettings} packs={packs} add={addPack} reload={reload}/>
-      default: return <Dashboard data={data} packs={packs} stats={stats} settings={settings} exams={exams} updateMinutes={minutes=>changeSettings({...settings,minutes}).catch(()=>setError('Nie zapisano czasu nauki.'))}/>
+      default: return <Dashboard progress={progress} data={data} packs={packs} stats={stats} settings={settings} exams={exams} updateMinutes={minutes=>changeSettings({...settings,minutes}).catch(()=>setError('Nie zapisano czasu nauki.'))}/>
     }
   }
   return <div className={'app-shell' + (id && ['tasks','simulation'].includes(page) ? ' exercise-shell' : '')}>

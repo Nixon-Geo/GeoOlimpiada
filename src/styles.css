@@ -487,3 +487,30 @@ dialog .network-tile {margin:12px auto;max-width: min(100%,60vh)}
   .map-prompt + .atlas-map {height:48dvh}
   .dashboard-body > .panel, .atlas-grid .stack {min-width:0}
 }
+
+.library-overview,.library-edition {margin-bottom:14px}
+.library-actions,.library-counts,.library-filters {display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.library-actions {margin-top:8px}
+.library-actions .button {white-space:normal}
+.library-filters {margin-bottom:14px}
+.library-filters input {flex:1 1 200px;min-width:0}
+.library-filters select {max-width:100%}
+.library-summary {display:grid;gap:6px;margin:6px 0;font-size:13px}
+.library-summary.compact {font-size:12px}
+.library-bars {display:flex;gap:8px}
+.library-bars progress {width:50%;height:7px;accent-color:var(--green)}
+.library-bars progress:first-child {accent-color:#478cbd}
+.task-status {display:inline-flex;align-items:center;gap:5px;font-weight:600}
+.task-status::before {content:'';border-radius:50%;width:9px;height:9px;background:#a0a9aa;flex:none}
+.task-status.started::before {background:#e87822}
+.task-status.retry::before {background:#dc454b}
+.task-status.mastered::before {background:#259e64}
+.library-sheet {border-top:1px solid var(--line);padding:10px 0}
+.library-sheet summary {cursor:pointer;font-weight:700}
+.library-sheet summary small {font-weight:500;color:var(--muted)}
+.choice-select {display:inline-flex;align-items:center;max-width:100%;min-width:0;gap:4px}
+.choice-select select {min-width:0;max-width:100%}
+.choice-read {flex:none;cursor:pointer;background:var(--surface);color:var(--green);border:1px solid var(--line);border-radius:6px;min-width:30px;min-height:32px}
+.material-shortcut {position:sticky;top:56px;z-index:3;display:flex;justify-content:flex-end;pointer-events:none;margin:0 0 8px}
+.material-shortcut > button,.material-shortcut dialog {pointer-events:auto}
+.import-report {white-space:pre-line}

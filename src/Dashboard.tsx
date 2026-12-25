@@ -1,12 +1,15 @@
+import { LibraryActions, taskProgress } from './TaskLibrary'
 import { ArrowDownRight, ArrowRight, BookOpen, CalendarDays, ChevronRight, Clock3, FileText, History, ListChecks, RotateCcw, Target, TrendingUp } from 'lucide-react'
 import { packTitle, type Catalog, type Pack } from './data'
 import type { Exam, Settings } from './storage'
 import { answered, confirmed, skill, examDays, dateLabel, mastery, mean, percent, plan, priorities, topicLevel, type Evidence } from './learning'
 import { Empty, Heading, Jump, Meter, TopicIcon } from './ui'
 
-interface Props { data: Catalog; packs: Pack[]; stats: Evidence; settings: Settings; exams: Exam[]; updateMinutes: (minutes: number) => void }
-export function Dashboard({ data, packs, stats, settings, exams, updateMinutes }: Props) {
-  const ranked = priorities(data, stats, settings)
+interface Props { progress: ReturnType<typeof taskProgress>; data: Catalog; packs: Pack[]; stats: Evidence; settings: Settings; exams: Exam[]; updateMinutes: (minutes: number) => void }
+export function Dashboard({ data, packs, progress, stats, settings, exams, updateMinutes }: Props) {
+  const pending = progress.find(e=>e.ready && e.status === 'fresh') ?? progress.find(e=>e.ready && e.status === 'started')
+  const unfinished = new Set(progress.filter(e=>e.status === 'fresh' || e.status === 'started').map(e=>e.parent.id))
+  const ranked = priorities(data, stats, settings).filter(item=>!pending || unfinished.has(item.question.parent_id))
   const {schedule,done,goal} = plan(ranked, settings.minutes, stats)
   const gaps = weaknesses(data,stats).slice(0,3)
   const first = schedule[0]
@@ -35,9 +38,9 @@ export function Dashboard({ data, packs, stats, settings, exams, updateMinutes }
       <section className="hero">
         <div className="hero-copy">
           <div className="hero-kicker"><span /> REKOMENDACJA NA DZIŚ</div>
-          <h2>{first ? first.due ? 'Sprawdź, co pamiętasz' : 'Spróbuj rozwiązać zadanie' : done >= goal ? 'Plan na dziś wykonany' : 'Czas na przerwę'}</h2>
+          {pending ? <><h2>Rozwiąż oryginalne arkusze</h2><LibraryActions entries={progress}/></> : <><h2>{first ? first.due ? 'Sprawdź, co pamiętasz' : 'Spróbuj rozwiązać zadanie' : done >= goal ? 'Plan na dziś wykonany' : 'Czas na przerwę'}</h2>
           <p>{first ? first.topic.topic + ' · ' + first.reason : 'Kolejne powtórki pojawią się w swoim terminie.'}</p>
-          <Jump to={first?.path ?? '/analytics'}>{first?.due ? 'Rozpocznij powtórkę' : first ? 'Rozpocznij naukę' : 'Zobacz postępy'}</Jump>
+          <Jump to={first?.path ?? '/analytics'}>{first?.due ? 'Rozpocznij powtórkę' : first ? 'Rozpocznij naukę' : 'Zobacz postępy'}</Jump></>}
         </div>
       </section>
       <section className="countdown panel"><span className="icon-chip mint"><CalendarDays size={20} /></span>
@@ -62,7 +65,7 @@ export function Dashboard({ data, packs, stats, settings, exams, updateMinutes }
         </div>
         {schedule.length ? <div className="rows">{schedule.map(({topic, question, pack, reason, minutes, skill, path, departmentCount}) => <a className="study-row" href={'#' + path} key={question.id}>
           <TopicIcon department={topic.department} /><div className="row-copy"><strong>{topic.topic}</strong><small>{reason} · {skill}</small><small>{topic.department} · dział w {departmentCount} z {packs.length} ark.</small><small>{pack.name} · cz. {pack.session} · zad. {question.question_number}, {question.subpart_id}</small></div><span className="row-time">{minutes} min</span><ChevronRight size={17} />
-        </a>)}</div> : <Empty title="Brak kolejnych zadań na dziś" />}
+        </a>)}</div> : <Empty title={done >= goal ? "Plan na dziś wykonany" : "Brak kolejnych zadań na dziś"} />}
       </section>
       <section className="panel mastery-panel">
         <div className="panel-heading"><div><h2>Opanowanie działów</h2><p>Postęp na podstawie prób</p></div><a className="icon-button" href="#/analytics" aria-label="Otwórz analizę opanowania"><ArrowDownRight size={18} /></a></div>

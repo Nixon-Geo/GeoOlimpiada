@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "texts": {
+    "OG_051_II_P3_Q14": "Przeanalizuj przekrój geologiczny, na którym przedstawiono wzajemne położenie pięciu kompleksów\nskał (A-E). Uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie kwadraty (w każdym przypadku\npoprawna jest jedna odpowiedź).\n\n1. Widoczna na przekroju intruzja powstała:\n□ przed fałdowaniem\n□ w trakcie fałdowania\n□ w trakcie tworzenia kompleksu D\n□ po utworzeniu kompleksu D, ale przed powstaniem kompleksu E\n\n2. Forma wskazana strzałką to:\n□ batolit\n□ dajka\n□ lakolit\n□ sill\n\n3. Uskok ma charakter:\n□ normalny\n□ odwrócony\n□ przesuwczy\n□ nie da się tego określić\n\n4. Zrzut uskoku wynosi około:\n□ 10 m\n□ 20 m\n□ 40 m\n□ 80 m\n\n5. Ile etapów erozji można zidentyfikować na podstawie przekroju?\n□ 2\n□ 3\n□ 4\n□ 5\n\n6. Sekwencja skał widocznych na przekroju stanowi:\n□ kompletny zapis czasu\n□ niekompletny zapis czasu, na co wskazują ślady erozji\n□ niekompletny zapis czasu, na co wskazuje obecność fałdów\n□ niekompletny zapis czasu, na co wskazuje obecność uskoku",
+    "OG_051_II_P3_Q16": "A. Uzupełnij poniższy tekst, podkreślając jedną spośród czterech odpowiedzi podanych w nawiasach.\n   Kras to zjawiska związane z rozpuszczaniem skał m.in. węglanowych, przez wody powierzchniowe\n   i podziemne. Sprzyja temu przede wszystkim obecny w wodzie (dwutlenek węgla / podtlenek węgla /\n   tlenek węgla / wolny tlen), który tworzy z nią kwas (chlorowęglowy / dwuwodorowęglanowy / octowy /\n   węglowy). Intensywność krasowienia zależy głównie od (cyrkulacji powietrza / ilości wody i temperatury /\n   ukształtowania terenu / uławicenia skał). Najdłuższa jaskinia w Polsce to (Czarna / Miętusia /\n   Niedźwiedzia / Wielka Śnieżna).\nB. Na przekroju przez jaskinię zamaskowano różne formy krasowe. Każdy z narysowanych prostokątów\n   zasłania w całości jedną formę i jest dopasowany do jej rozmiarów. Wybierz pięć spośród siedmiu\n   poniższych propozycji odpowiedzi (liczb 1-7) i wpisz je w obrębie poszczególnych prostokątów na\n   przekroju.\n\n       1 – mogot\n       2 – perły jaskiniowe\n       3 – polewa naciekowa\n       4 – stalagmit\n       5 – stalagnat\n       6 – stalaktyt\n       7 – wywierzysko",
+    "OG_051_II_P3_Q17": "Uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie kwadraty (w każdym przypadku poprawna\njest jedna odpowiedź).\n\nA. Obszar, z którego rzeki spływają do danego oceanu to:\n□ dorzecze\n□ dział wód\n□ zlewisko\n□ zlewnia\n\nB. Typowe wezbrania rzek na Niżu Polskim występują w okresie:\n□ luty-kwiecień\n□ maj-sierpień\n□ lipiec-wrzesień\n□ listopad-grudzień\n\nC. Informacja, że na danym obszarze spadło w ciągu doby 144 mm opadu atmosferycznego oznacza, że:\n□ nie wystąpił grad\n□ nie wystąpił opad przelotny\n□ średnio na 1 m2 spadły 144 litry wody\n□ w ciągu każdej minuty spadło średnio 0,1 dm3 śniegu\n\nD. Na stacji meteorologicznej pomiar temperatury powietrza wykonuje się standardowo na wysokości nad poziomem gruntu:\n□ 1m\n□ 1,5 m\n□ 2m\n□ 3m\n\nE. Czarnoziemy nie są glebami, które:\n□ powstają na glinach\n□ powstają na lessach\n□ wykształciły się na skale macierzystej\n□ zajmują większość Wyżyny Lubelskiej"
+  },
+  "layouts": {
+    "OG_051_II_P3_Q14": [
+      {
+        "text": "Przeanalizuj przekrój geologiczny, na którym przedstawiono wzajemne położenie pięciu kompleksów skał (A-E). Uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie kwadraty (w każdym przypadku poprawna jest jedna odpowiedź)."
+      },
+      {
+        "art": "illustrations/p01-22.png"
+      },
+      {
+        "part": "OG_051_II_P3_Q14_1",
+        "kind": "options"
+      },
+      {
+        "part": "OG_051_II_P3_Q14_2",
+        "kind": "options"
+      },
+      {
+        "part": "OG_051_II_P3_Q14_3",
+        "kind": "options"
+      },
+      {
+        "part": "OG_051_II_P3_Q14_4",
+        "kind": "options"
+      },
+      {
+        "part": "OG_051_II_P3_Q14_5",
+        "kind": "options"
+      },
+      {
+        "part": "OG_051_II_P3_Q14_6",
+        "kind": "options"
+      }
+    ],
+    "OG_051_II_P3_Q16": [
+      {
+        "text": "A. Uzupełnij poniższy tekst, podkreślając jedną spośród czterech odpowiedzi podanych w nawiasach.\n   Kras to zjawiska związane z rozpuszczaniem skał m.in. węglanowych, przez wody powierzchniowe\n   i podziemne. Sprzyja temu przede wszystkim obecny w wodzie {{OG_051_II_P3_Q16_A1}}, który tworzy z nią kwas {{OG_051_II_P3_Q16_A2}}. Intensywność krasowienia zależy głównie od {{OG_051_II_P3_Q16_A3}}. Najdłuższa jaskinia w Polsce to {{OG_051_II_P3_Q16_A4}}."
+      },
+      {
+        "text": "B. Na przekroju przez jaskinię zamaskowano różne formy krasowe. Każdy z narysowanych prostokątów\n   zasłania w całości jedną formę i jest dopasowany do jej rozmiarów. Wybierz pięć spośród siedmiu\n   poniższych propozycji odpowiedzi (liczb 1-7) i wpisz je w obrębie poszczególnych prostokątów na\n   przekroju.\n\n       1 – mogot\n       2 – perły jaskiniowe\n       3 – polewa naciekowa\n       4 – stalagmit\n       5 – stalagnat\n       6 – stalaktyt\n       7 – wywierzysko"
+      },
+      {
+        "diagram": "illustrations/p03-30.png",
+        "slots": [
+          [
+            "OG_051_II_P3_Q16_B1",
+            22,
+            70,
+            10
+          ],
+          [
+            "OG_051_II_P3_Q16_B2",
+            55,
+            53,
+            10
+          ],
+          [
+            "OG_051_II_P3_Q16_B3",
+            51,
+            90,
+            10
+          ],
+          [
+            "OG_051_II_P3_Q16_B4",
+            75,
+            42,
+            10
+          ],
+          [
+            "OG_051_II_P3_Q16_B5",
+            92,
+            42,
+            10
+          ]
+        ]
+      }
+    ],
+    "OG_051_II_P3_Q17": [
+      {
+        "text": "Uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie kwadraty (w każdym przypadku poprawna jest jedna odpowiedź)."
+      },
+      {
+        "part": "OG_051_II_P3_Q17_A",
+        "kind": "options"
+      },
+      {
+        "part": "OG_051_II_P3_Q17_B",
+        "kind": "options"
+      },
+      {
+        "part": "OG_051_II_P3_Q17_C",
+        "kind": "options"
+      },
+      {
+        "part": "OG_051_II_P3_Q17_D",
+        "kind": "options"
+      },
+      {
+        "part": "OG_051_II_P3_Q17_E",
+        "kind": "options"
+      }
+    ]
+  },
+  "assets": {
+    "illustrations/p01-22.png": "illustrations/p01-22.png",
+    "illustrations/p03-30.png": "illustrations/p03-30.png"
+  }
+}

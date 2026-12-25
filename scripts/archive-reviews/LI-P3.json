@@ -1,0 +1,95 @@
+{
+  "archive_id": "OG_051/P3",
+  "sha256": {
+    "source": "84fdfa091a71c89a444916157e27a1af94e083e692175356c45b525a98655b39",
+    "key": "9f9b92bddc3d6b0b769ac418f9af72463889c414e38dcd6a4fed5f25592f6d24"
+  },
+  "tasks": [
+    {
+      "number": 14,
+      "key_page": 1,
+      "kind": "checkboxes",
+      "chosen": [
+        4,
+        3,
+        1,
+        2,
+        4,
+        2
+      ],
+      "topic": "Interpretacja przekroju geologicznego",
+      "department": "Geologia",
+      "pictures": [
+        {
+          "file": "p01-22.png",
+          "label": "Przekrój geologiczny z arkusza"
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "key_page": 3,
+      "kind": "green-cloze",
+      "count": 4,
+      "prefix": "A",
+      "before": "B. Na przekroju",
+      "topic": "Kras i jaskinie",
+      "department": "Geomorfologia",
+      "pictures": [
+        {
+          "file": "p03-30.png",
+          "label": "Przekrój przez jaskinię"
+        }
+      ],
+      "diagram": {
+        "slots": [
+          [
+            4,
+            22,
+            70,
+            10
+          ],
+          [
+            6,
+            55,
+            53,
+            10
+          ],
+          [
+            2,
+            51,
+            90,
+            10
+          ],
+          [
+            5,
+            75,
+            42,
+            10
+          ],
+          [
+            3,
+            92,
+            42,
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "number": 17,
+      "key_page": 3,
+      "kind": "checkboxes",
+      "separator": ".",
+      "chosen": [
+        3,
+        1,
+        3,
+        3,
+        4
+      ],
+      "topic": "Zlewiska, opad, temperatura i gleby",
+      "department": "Geografia fizyczna"
+    }
+  ]
+}

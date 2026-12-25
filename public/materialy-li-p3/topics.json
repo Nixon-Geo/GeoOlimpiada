@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "topics",
+  "items": [
+    {
+      "id": "OG_051.p3.q14",
+      "department": "Geologia",
+      "theme": "Geologia",
+      "topic": "Interpretacja przekroju geologicznego",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_051_II_P3_Q14_1",
+        "OG_051_II_P3_Q14_2",
+        "OG_051_II_P3_Q14_3",
+        "OG_051_II_P3_Q14_4",
+        "OG_051_II_P3_Q14_5",
+        "OG_051_II_P3_Q14_6"
+      ]
+    },
+    {
+      "id": "OG_051.p3.q16",
+      "department": "Geomorfologia",
+      "theme": "Geomorfologia",
+      "topic": "Kras i jaskinie",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_051_II_P3_Q16_A1",
+        "OG_051_II_P3_Q16_A2",
+        "OG_051_II_P3_Q16_A3",
+        "OG_051_II_P3_Q16_A4",
+        "OG_051_II_P3_Q16_B1",
+        "OG_051_II_P3_Q16_B2",
+        "OG_051_II_P3_Q16_B3",
+        "OG_051_II_P3_Q16_B4",
+        "OG_051_II_P3_Q16_B5"
+      ]
+    },
+    {
+      "id": "OG_051.p3.q17",
+      "department": "Geografia fizyczna",
+      "theme": "Geografia fizyczna",
+      "topic": "Zlewiska, opad, temperatura i gleby",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_051_II_P3_Q17_A",
+        "OG_051_II_P3_Q17_B",
+        "OG_051_II_P3_Q17_C",
+        "OG_051_II_P3_Q17_D",
+        "OG_051_II_P3_Q17_E"
+      ]
+    }
+  ]
+}

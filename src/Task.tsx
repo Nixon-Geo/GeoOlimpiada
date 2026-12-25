@@ -1,6 +1,8 @@
+import { optionLabel, readLegend, type Legend } from './answerLabels'
+import { StatusBadge } from './TaskLibrary'
 import { Transfer } from './Transfer'
-import { Fragment, useEffect, useRef, useState } from 'react'
-import { ArrowLeft, ArrowRight, BookOpen, Check, ChevronRight, CircleHelp, FileText, Lightbulb, MapPinned, Maximize2, X } from 'lucide-react'
+import { createContext, Fragment, useContext, useEffect, useMemo, useRef, useState } from 'react'
+import { ArrowLeft, ArrowRight, BookOpen, Check, ChevronRight, CircleHelp, Lightbulb, MapPinned, Maximize2, X } from 'lucide-react'
 import { assetUrl, atlasTopics, isReady, layoutField, record, type Catalog, type LayoutBlock, type Pack, type Parent, type Question, type Value } from './data'
 import { answered, dateLabel, matchesResponse, mean, percent, scoreResponse, type Evidence } from './learning'
 import { practiceDraft, put, type Attempt, type Draft } from './storage'
@@ -35,11 +37,24 @@ function indicator(verdict: Verdict) {
   return { 'data-verdict': verdict, 'aria-invalid': verdict === 'incorrect' || undefined,
     title: verdict === 'incorrect' ? 'Niepoprawna odpowiedź' : verdict === 'correct' ? 'Poprawna odpowiedź' : undefined }
 }
-function select(label: string, value: Value | undefined, options: Value[], change: (v: Value) => void, verdict?: Verdict, inline = false) {
-  return <select className={inline ? 'inline-choice' : undefined} aria-label={label} {...indicator(verdict)} value={value == null ? '' : String(value)} onChange={event => change(options.find(o => String(o) === event.target.value) ?? '')}>
-    <option value="">Wybierz odpowiedź</option>
-    {options.map(o => <option value={String(o)} key={String(o)}>{String(o).replace(/\s+/g,' ')}</option>)}
-  </select>
+const AnswerLegendContext = createContext<Legend>(new Map())
+function select(label: string, value: Value | undefined, options: Value[], change: (v: Value) => void, verdict?: Verdict, inline = false, q?: Question, field?: string) {
+  return <ChoiceSelect {...{label,value,options,change,verdict,inline,q,field}}/>
+}
+function ChoiceSelect({label,value,options,change,verdict,inline,q,field}: {
+  label:string; value?:Value; options:Value[]; change:(value:Value)=>void; verdict?:Verdict; inline?:boolean; q?:Question; field?:string
+}) {
+  const legend = useContext(AnswerLegendContext)
+  const [open,setOpen] = useState(false)
+  const items = options.map(v=>[v,optionLabel(v,legend,q,field)] as const)
+  return <span className="choice-select">
+    <select className={inline ? 'inline-choice' : undefined} aria-label={label} {...indicator(verdict)} value={value == null ? '' : String(value)} onChange={event => change(options.find(o => String(o) === event.target.value) ?? '')}>
+      <option value="">Wybierz odpowiedź</option>
+      {items.map(([v,text]) => <option value={String(v)} key={String(v)}>{text}</option>)}
+    </select>
+    {items.some(([,text])=>text.length > 32) && <button type="button" className="choice-read" aria-label={'Pokaż pełne warianty · '+label} onClick={()=>setOpen(true)}>…</button>}
+    {open && <Modal title="Warianty odpowiedzi" close={()=>setOpen(false)}><ul>{items.map(([v,text])=><li key={String(v)}>{text}</li>)}</ul></Modal>}
+  </span>
 }
 function AnswerInput({ label, expected, value, change, live }: {
   label: string; expected?: Value; value?: Value; change: (value: string) => void; live: boolean
@@ -50,7 +65,13 @@ function AnswerInput({ label, expected, value, change, live }: {
 const range = Array.from({ length: 9 }, (_, i) => i + 1)
 const labels: Record<string, string> = { rock: 'Nazwa skały', age: 'Wiek', genesis: 'Geneza', height_m: 'Wysokość n.p.m. [m]', value: 'Różnica wysokości [m]', city: 'Miasto' }
 
+function fieldOptions(q: Question, field: string) {
+  const values = record(record(q.data).field_options)[field]
+  return Array.isArray(values) ? values : undefined
+}
+
 function QuestionField({ q, fields, value, set, live, reviewScore }: { q: Question; fields?: Record<string, string>; value: Value | undefined; set: (v: Value) => void; live: boolean; reviewScore?: number }) {
+  const legend = useContext(AnswerLegendContext)
   const data = record(q.data)
   const answer = record(q.answer)
   const current = record(value)
@@ -80,26 +101,26 @@ function QuestionField({ q, fields, value, set, live, reviewScore }: { q: Questi
     if (q.type === 'ustalanie kolejności') {
       return <div className="field-grid">{data.options.map((_, index) => <label key={index}>Pozycja {index + 1}{select('Pozycja ' + (index + 1), Array.isArray(value) ? value[index] : undefined, data.options as Value[], v => {
         const result = Array.isArray(value) ? [...value] : []; result[index] = v; set(result)
-      }, mark(Array.isArray(q.answer) ? q.answer[index] : undefined,Array.isArray(value) ? value[index] : undefined,live))}</label>)}</div>
+      }, mark(Array.isArray(q.answer) ? q.answer[index] : undefined,Array.isArray(value) ? value[index] : undefined,live),false,q)}</label>)}</div>
     }
     if (Array.isArray(q.answer)) return <div className="options">{data.options.map(option => {
       const current = Array.isArray(value) ? value : []
       const checked = current.includes(option)
       const valid = Array.isArray(q.answer) && q.answer.some(answer => matchesResponse(answer,option))
       const verdict = mark(true,valid,live,checked)
-      return <label key={String(option)} data-verdict={verdict}><input type="checkbox" aria-label={String(option)} checked={checked} {...indicator(verdict)}
-        onChange={e => set(e.target.checked ? [...current, option] : current.filter(v => v !== option))} />{String(option)}</label>
+      return <label key={String(option)} data-verdict={verdict}><input type="checkbox" aria-label={optionLabel(option,legend,q)} checked={checked} {...indicator(verdict)}
+        onChange={e => set(e.target.checked ? [...current, option] : current.filter(v => v !== option))} />{optionLabel(option,legend,q)}</label>
     })}</div>
-    return select(q.prompt, value, data.options, set, mark(q.answer,value,live))
+    return select(q.prompt, value, data.options, set, mark(q.answer,value,live),false,q)
   }
-  if (q.type === 'kartograficzne' && fields === undefined && q.parent_id === 'OG_052_II_P1_Q04') return select(q.prompt, value, ['A','B','C','D'], set, mark(q.answer,value,live))
+  if (q.type === 'kartograficzne' && fields === undefined && q.parent_id === 'OG_052_II_P1_Q04') return select(q.prompt, value, ['A','B','C','D'], set, mark(q.answer,value,live),false,q)
   if (q.id === 'OG_052_II_P1_Q04_C') return <div className="field-grid">{[0, 1].map(i => <label key={i}>Warstwa {i + 1}{select('Warstwa ' + (i + 1), Array.isArray(value) ? value[i] : undefined, range, v => {
     const next = Array.isArray(value) ? [...value] : ['', '']; next[i] = v; set(next)
   })}</label>)}</div>
   if (Object.keys(answer).length) return <div className="field-grid">{Object.keys(answer).filter(key => key !== 'unit').map(key => {
     const label = fields?.[key] ?? labels[key] ?? key
-    const alternatives = key === 'city' ? Object.keys(record(data.options)) : q.id === 'OG_052_II_P1_Q07_A' ? [...'abcdefgh'] : undefined
-    return <label key={key}>{label}{alternatives?.length ? select(label, current[key], alternatives, v => setField(key,v), mark(answer[key],current[key],live)) : <AnswerInput label={label} expected={answer[key]} value={current[key]} change={v => setField(key,v)} live={live} />}</label>
+    const alternatives = fieldOptions(q,key) ?? (key === 'city' ? Object.keys(record(data.options)) : q.id === 'OG_052_II_P1_Q07_A' ? [...'abcdefgh'] : undefined)
+    return <label key={key}>{label}{alternatives?.length ? select(label, current[key], alternatives, v => setField(key,v), mark(answer[key],current[key],live),false,q,key) : <AnswerInput label={label} expected={answer[key]} value={current[key]} change={v => setField(key,v)} live={live} />}</label>
   })}</div>
   if (data.answer_format === 'exact_text') {
     const score = live && answered(value) ? scoreResponse(q, value) : undefined
@@ -120,7 +141,7 @@ function RockTable({ questions, answers, change, live }: { questions: Question[]
     {questions.map(q => {
       const data = record(q.data)
       const row = record(answers[q.id])
-      return <tr key={q.id} id={q.id}><th scope="row">{String(data.name)}</th><td className="rock-region">{String(data.region)}</td>{['rock','age','genesis'].map(field => <td key={field} data-label={labels[field]}>{field === 'rock' && data.prefilled_rock ? <span className="muted">{String(data.prefilled_rock)}</span> : select(String(data.name) + ' — ' + labels[field], row[field], field === 'rock' ? ['bazalty','gipsy','granity','hornfelsy','piaski i gliny','piaskowce i łupki','piaskowce kwarcytowe'] : field === 'age' ? ['P','M','K'] : [...'ABCDEFG'], value => change(q.id, {...row,[field]:value}), mark(record(q.answer)[field],row[field],live))}</td>)}</tr>
+      return <tr key={q.id} id={q.id}><th scope="row">{String(data.name)}</th><td className="rock-region">{String(data.region)}</td>{['rock','age','genesis'].map(field => <td key={field} data-label={labels[field]}>{field === 'rock' && data.prefilled_rock ? <span className="muted">{String(data.prefilled_rock)}</span> : select(String(data.name) + ' — ' + labels[field], row[field], field === 'rock' ? ['bazalty','gipsy','granity','hornfelsy','piaski i gliny','piaskowce i łupki','piaskowce kwarcytowe'] : field === 'age' ? ['P','M','K'] : [...'ABCDEFG'], value => change(q.id, {...row,[field]:value}), mark(record(q.answer)[field],row[field],live),false,q,field)}</td>)}</tr>
     })}
   </tbody></table></div>
 }
@@ -160,9 +181,10 @@ function InlineField({ question: q, field, value, change, live, focusId }: {
       }, mark(true,valid,live,answered(selected)), true)}
     </span>
   }
-  if (Array.isArray(options) && field === undefined) return <span id={q.id} className={className}>
+  const variants = field === undefined ? options : fieldOptions(q,field)
+  if (Array.isArray(variants)) return <span id={q.id} className={className}>
     <span className="cloze-number" aria-hidden="true">{q.subpart_id}</span>
-    {select(q.prompt, value, options, change, mark(expected,value,live), true)}
+    {select(field ? labels[field] ?? field : q.prompt, current, variants, write, mark(expected,current,live), true,q,field)}
     {String(value ?? '').length > 32 && <span className="cloze-value" aria-hidden="true">{String(value).replace(/\s+/g,' ')}</span>}
   </span>
   if (!field && record(q.data).answer_format === 'exact_text') {
@@ -181,10 +203,10 @@ function OptionGroup({ q, value, change, live }: { q: Question; value?: Value; c
   const city = Object.hasOwn(record(q.answer), 'city')
   const current = city ? record(value).city : value
   const expected = city ? record(q.answer).city : q.answer
-  const labels = record(q.data).option_labels
+  const legend = useContext(AnswerLegendContext)
   const alternatives = Array.isArray(options) ? options : city ? Object.keys(record(options)) : [...'ABCD']
-  return <div className="choice-group" role="radiogroup" aria-label={q.prompt}>{alternatives.map((option,i) => {
-    const label = Array.isArray(labels) && typeof labels[i] === 'string' ? labels[i] : String(option)
+  return <div className="choice-group" role="radiogroup" aria-label={q.prompt}>{alternatives.map(option => {
+    const label = optionLabel(option,legend,q)
     const checked = matchesResponse(option,current)
     const verdict = mark(expected,option,live,checked)
     return <label key={String(option)} data-verdict={verdict}>
@@ -198,13 +220,14 @@ function OptionGroup({ q, value, change, live }: { q: Question; value?: Value; c
 function Stages({ q, fields, value, change, live }: {
   q: Question; fields: Record<string, string>; value?: Value; change: (value: Value) => void; live: boolean
 }) {
+  const legend = useContext(AnswerLegendContext)
   return <div className="stage-options">{Object.entries(fields).map(([field,label]) => <div key={field} className="stage-row">
     <strong>{label}</strong>
     <div role="radiogroup" aria-label={label}>{[...'abcdefgh'].map(letter => {
       const checked = record(value)[field] === letter
       const verdict = mark(record(q.answer)[field],letter,live,checked)
       return <label key={letter} data-verdict={verdict}><input type="radio" name={q.id + '-' + field} value={letter} aria-label={label + ' — ' + letter}
-        checked={checked} {...indicator(verdict)} onChange={() => change({ ...record(value), [field]:letter })} /><span>{letter}</span></label>
+        checked={checked} {...indicator(verdict)} onChange={() => change({ ...record(value), [field]:letter })} /><span>{optionLabel(letter,legend,q,field)}</span></label>
     })}</div>
   </div>)}</div>
 }
@@ -242,6 +265,7 @@ function Diagram({ block, label, pack, parts, answers, change, live, locked, foc
   block: Extract<LayoutBlock, { diagram: string }>
   label: string
 }) {
+  const legend = useContext(AnswerLegendContext)
   const [zoom, setZoom] = useState(false)
   const [url, setUrl] = useState('')
   useEffect(() => {
@@ -267,10 +291,10 @@ function Diagram({ block, label, pack, parts, answers, change, live, locked, foc
                 {...indicator(mark(q.answer,value,live))}
                 onChange={event => change(id, options.find(v => String(v) === event.target.value) ?? '')}>
                 <option value="">{venn ? '?' : '–'}</option>
-                {options.map(o => <option key={String(o)} value={String(o)}>{String(o)}</option>)}
+                {options.map(o => <option key={String(o)} value={String(o)}>{optionLabel(o,legend,q)}</option>)}
               </select>
             : <input type="radio" name={id + (expanded ? '-zoom' : '')} value={option}
-                aria-label={q.prompt + ' ' + option} disabled={locked} checked={selected}
+                aria-label={q.prompt + ' ' + optionLabel(option,legend,q)} disabled={locked} checked={selected}
                 {...indicator(mark(q.answer,option,live,selected))} onChange={()=>change(id,option)}/>}
         </span>
       })}
@@ -300,6 +324,32 @@ function ResponseTable({ block, parts, answers, change, live, locked, focusId }:
   </fieldset>
 }
 
+function ChoiceMatrix({block,parts,answers,change,live,locked,focusId}: Omit<SheetProps,'pack'> & {
+  block: Extract<LayoutBlock,{matrix:string[]}>
+}) {
+  const count = block.matrix.reduce((sum,id)=>sum+(Array.isArray(answers[id]) ? answers[id].length : 0),0)
+  return <fieldset className="exercise-fields" disabled={locked}>
+    <table className="answer-table responsive-table check-table"><thead><tr>
+      <th scope="col">{block.heading}</th>
+      {block.options.map(option=><th key={option} scope="col">{option}</th>)}
+    </tr></thead><tbody>
+      {block.matrix.map(id=>{
+        const q = parts.get(id)!
+        const current = Array.isArray(answers[id]) ? answers[id] : []
+        return <tr id={id} key={id} className={id===focusId?'focus-part':undefined}><th scope="row">{q.prompt}</th>
+          {block.options.map(option=>{
+            const checked = current.includes(option)
+            const verdict = mark(true,Array.isArray(q.answer) && q.answer.includes(option),live,checked)
+            return <td key={option} data-label={option}><input type="checkbox" checked={checked} aria-label={option}
+              disabled={!checked && (count >= block.maxTotal || current.length >= block.maxPerRow)}
+              {...indicator(verdict)} onChange={()=>change(id,checked ? current.filter(v=>v!==option) : [...current,option])}/></td>
+          })}
+        </tr>
+      })}
+    </tbody></table>
+  </fieldset>
+}
+
 function ExerciseLayout({ layout, pack, questions, answers, change, live, locked, focusId, scores }: {
   layout: LayoutBlock[]; pack: Pack; questions: Question[]; answers: Answers; change: (id: string, value: Value) => void; live: boolean; locked?: boolean; focusId?: string; scores?: Record<string, number>
 }) {
@@ -311,6 +361,7 @@ function ExerciseLayout({ layout, pack, questions, answers, change, live, locked
       {...{block,pack,parts,answers,change,live,locked,focusId}} />
     if ('columns' in block) return <ResponseTable key={index} {...{block,parts,answers,change,live,locked,focusId}} />
     if ('art' in block) return <Fragment key={index}>{image(block.art)}</Fragment>
+    if ('matrix' in block) return <ChoiceMatrix key={index} {...{block,parts,answers,change,live,locked,focusId}}/>
     if ('rows' in block) return <fieldset key={index} disabled={locked} className="exercise-fields">
       <table className="answer-table responsive-table matching-table">
         <thead><tr>{block.headers.map((title,i) => <th scope="col" key={i}>{title}</th>)}</tr></thead>
@@ -382,7 +433,7 @@ function NetworkMaps({ pack, parent, questions, answers, change, hiddenResults, 
       {...indicator(mark(q.answer, answers[q.id], Boolean(locked && !hiddenResults)))}
       onChange={event => change(q.id, event.target.value)}>
       <option value="">–</option>
-      {options.map(option => <option key={option} value={option} aria-label={option}>{option[0]}</option>)}
+      {options.map(option => <option key={option} value={option} aria-label={option}>{option}</option>)}
     </select>
   }
   const legend = <ul className="network-key">{options.map(option =>
@@ -407,27 +458,39 @@ function NetworkMaps({ pack, parent, questions, answers, change, hiddenResults, 
 }
 
 export function Exercise({ pack, parent, questions, answers, change, hiddenResults, focusId, locked, scores }: { pack: Pack; parent: Parent; questions: Question[]; answers: Answers; change: (id: string, value: Value) => void; hiddenResults?: boolean; focusId?: string; locked?: boolean; scores?: Record<string, number> }) {
+  const textSource = pack.review?.texts[parent.id] ?? ''
+  const legend = useMemo(()=>readLegend(textSource),[textSource])
+  const [materials,setMaterials] = useState(false)
   if (!isReady(pack, parent)) return <Empty title="Zadanie wymaga przeglądu">Sprawdź polecenie bez klucza i dostępność wszystkich ilustracji w ustawieniach pakietu.</Empty>
   const layout = pack.review?.layouts?.[parent.id]
   const showResults = Boolean(locked && !hiddenResults)
-  const source = !hiddenResults && <p className="source-note">Źródło: {pack.name}, II etap, cz. {pack.session}, str. {parent.pdf_pages.join(', ')}</p>
-  if (pack.base && parent.id === 'OG_052_II_P3_Q16') return <>
+  const source = !hiddenResults && <p className="source-note">Źródło: {pack.name}, etap {pack.stage}, cz. {pack.session}, str. {parent.pdf_pages.join(', ')}</p>
+  const art = new Map(questions.flatMap(q=>q.illustrations.map(a=>[a.path,a.description] as const)))
+  for (const block of layout ?? []) {
+    const images = 'art' in block ? [block.art] : 'diagram' in block ? [block.diagram] : 'charts' in block ? Object.values(block.charts) : []
+    for (const path of images) if (!art.has(path)) art.set(path,'Materiał zadania')
+  }
+  const shortcuts = art.size > 0 && <div className="material-shortcut"><button type="button" className="button secondary" onClick={()=>setMaterials(true)}>Materiały zadania</button>
+    {materials && <Modal title="Materiały zadania" close={()=>setMaterials(false)}><Gallery items={[...art].map(([path,label])=>({pack,path:pack.review!.assets[path],label}))}/></Modal>}
+  </div>
+  const wrap = (sheet: React.ReactNode) => <AnswerLegendContext.Provider value={legend}>{shortcuts}{sheet}</AnswerLegendContext.Provider>
+  if (pack.base && parent.id === 'OG_052_II_P3_Q16') return wrap( <>
     <NetworkMaps {...{pack,parent,questions,answers,change,hiddenResults,locked,focusId}} />{source}
-  </>
-  if (layout) return <><ExerciseLayout layout={layout} pack={pack} questions={questions} answers={answers} change={change}
-    live={showResults} locked={locked} focusId={focusId} scores={scores} />{source}</>
+  </>)
+  if (layout) return wrap(<><ExerciseLayout layout={layout} pack={pack} questions={questions} answers={answers} change={change}
+    live={showResults} locked={locked} focusId={focusId} scores={scores} />{source}</>)
   const text = pack.review!.texts[parent.id].replace(/(?<!\n)\n(?!\n|[ \t]*(?:[•☐]|[A-Z]\.|Kolumna \d|[A-G] –))/g, ' ')
   const { parts, matches, used } = formatOriginal(text, questions)
   const groupArts = [...new Map(questionGroup(pack, parent).flatMap(q => q.illustrations.map(art => [art.path, art] as const))).values()]
   const table = questions.every(q => q.type === 'tabela dopasowań' && Boolean(record(q.data).name))
   const other = questions.filter(q => !used.has(q.id))
-  return <>
+  return wrap(<>
     {matches.size > 0 && <p className="muted exercise-instruction">Dotknij numerowanej luki w tekście, aby wybrać odpowiedź.</p>}
     <fieldset className="source-text exercise-fields" disabled={locked}>{parts.map((part, i) => {
       const q = matches.get(i)
       return q ? <span id={q.id} className={'cloze-control' + (q.id === focusId ? ' focus-part' : '')} key={i}>
         <span className="cloze-number" aria-hidden="true">{q.subpart_id}</span>
-        {select(q.prompt, answers[q.id], record(q.data).options as Value[], v => change(q.id,v), mark(q.answer,answers[q.id],showResults), true)}
+        {select(q.prompt, answers[q.id], record(q.data).options as Value[], v => change(q.id,v), mark(q.answer,answers[q.id],showResults), true,q)}
         {String(answers[q.id] ?? '').length > 32 && <span className="cloze-value" aria-hidden="true">{String(answers[q.id]).replace(/\s+/g,' ')}</span>}
       </span> : <Fragment key={i}>{matches.has(i - 1) && /^[.,;:]/.test(part)
         ? <><span className="cloze-punctuation">{part[0]}</span>{part.slice(1)}</> : part}</Fragment>
@@ -439,7 +502,7 @@ export function Exercise({ pack, parent, questions, answers, change, hiddenResul
       <QuestionField q={q} fields={pack.review?.fields[q.id]} value={answers[q.id]} set={v => change(q.id,v)} live={showResults} reviewScore={scores?.[q.id]} />
     </section>)}</fieldset>
     {source}
-  </>
+  </>)
 }
 function answerText(value: Value): string {
   if (value === null) return 'brak'
@@ -456,6 +519,10 @@ export function Feedback({ pack, questions, answers, scores, setScore }: { pack:
       <div className="question-label"><span>{q.subpart_id}</span><h3>{q.prompt}</h3>{score !== undefined && <span className={'score ' + (score === 1 ? 'correct' : '')}>{score === 1 ? <Check size={15} /> : score === 0 ? <X size={15} /> : null}{percent(score)}</span>}</div>
       <p className="muted">Twoja odpowiedź: {answered(answers[q.id]) ? answerText(answers[q.id]) : 'pominięta'}</p>
       <p><strong>Klucz:</strong> {answerText(q.answer)}</p>
+      {q.official_source && <p className="source-note">
+        <a href={q.official_source.worksheet+'#page='+q.official_source.worksheet_pages[0]} target="_blank" rel="noreferrer">Oryginalny arkusz</a>
+        {' · '}<a href={q.official_source.key+'#page='+q.official_source.key_pages[0]} target="_blank" rel="noreferrer">Oficjalny klucz, str. {q.official_source.key_pages.join(', ')}</a>
+      </p>}
       {coaching ? <><div className="reasoning"><h4>Jak dojść do odpowiedzi</h4><p>{coaching.reasoning}</p></div>
         <p className="common-mistake"><strong>Typowa pułapka.</strong> {coaching.trap}</p></> :
         q.geographic_explanation && <div className="reasoning"><h4>Jak dojść do odpowiedzi</h4><p>{q.geographic_explanation}</p></div>}
@@ -484,7 +551,7 @@ function Hint({ q, data, pack, level }: { q: Question; data: Catalog; pack: Pack
   if (level === 3) return <p>{q.required_skills.join(' · ') || 'Porównaj dostępne dane i uzasadnij, które pasują do polecenia.'}</p>
   return <p>{coaching?.hint || 'Porównaj każdą odpowiedź z informacjami w poleceniu. Pełne omówienie zobaczysz po sprawdzeniu zadania.'}</p>
 }
-export function Practice({ pack, parent, questionId, data, onSave }: { pack: Pack; parent: Parent; questionId?: string; data: Catalog; onSave: (items: Attempt[], draft: string) => Promise<void> }) {
+export function Practice({ pack, parent, questionId, data, status, nextUnsolved, onSave }: { pack: Pack; parent: Parent; questionId?: string; data: Catalog; status: Parameters<typeof StatusBadge>[0]['status']; nextUnsolved?: string; onSave: (items: Attempt[], draft: string) => Promise<void> }) {
   const questions = questionGroup(pack, parent)
   const focus = questions.find(q => q.id === questionId)
   const draftId = parent.id
@@ -514,7 +581,6 @@ export function Practice({ pack, parent, questionId, data, onSave }: { pack: Pac
     put('drafts', draftId, draft).catch(() => setError('Nie zapisano szkicu odpowiedzi.'))
   }
   const done = questions.filter(q => answered(answers[q.id])).length
-  const next = pack.parents[pack.parents.findIndex(p => p.id === parent.id) + 1]
   const graded = focus ? questions.filter(q => answered(answers[q.id])) : questions
   const total = phase === 'solve' ? 0 : mean(graded.map(q => scores[q.id] ?? scoreResponse(q, answers[q.id]) ?? 0))
   const hint = questions.find(q => q.id === hintPart)
@@ -534,7 +600,7 @@ export function Practice({ pack, parent, questionId, data, onSave }: { pack: Pac
   }
   return <>
     <a className="back" href="#/tasks"><ArrowLeft size={17} /> Wszystkie zadania</a>
-    <Heading title={'Zadanie ' + parent.question_number}>{pack.name} · II etap · część {pack.session}</Heading>
+    <Heading title={'Zadanie ' + parent.question_number}>{pack.name} · etap {pack.stage} · arkusz {pack.session} · <StatusBadge status={status === 'fresh' && done ? 'started' : status}/></Heading>
     {!questions.length || !isReady(pack, parent) ? <Empty title="Zadanie wymaga przeglądu" /> : <div className="detail-grid practice-grid">
       <section ref={exerciseRef} className={'panel padded task-main' + (phase !== 'solve' ? ' checked-sheet' : '')}>
         <h2>{phase === 'solve' ? 'Polecenie i materiały' : 'Twoje odpowiedzi w arkuszu'}</h2>
@@ -552,7 +618,7 @@ export function Practice({ pack, parent, questionId, data, onSave }: { pack: Pac
           {phase === 'grade' ? <button className="button primary" disabled={pending || missingGrades(graded,answers,scores)} onClick={save}><Check size={17} /> Zapisz wynik</button> : <>
             <a className="button secondary" href="#/">Wróć do planu</a>
             <button className="button secondary" onClick={() => { setAnswers({}); setLegacyHints(0); setPartHints({}); setScores({}); setPhase('solve'); window.scrollTo(0,0) }}>Rozwiąż ponownie</button>
-            {next && <a className="button primary" href={'#/tasks/' + next.id}>Kolejne zadanie <ArrowRight size={17} /></a>}
+            {nextUnsolved && <a className="button primary" href={'#/tasks/' + nextUnsolved}>Następne niezrobione zadanie <ArrowRight size={17} /></a>}
             {focus && <a className="button primary" href="#/reviews">Wróć do powtórek <ArrowRight size={17} /></a>}
           </>}
         </div>
@@ -568,19 +634,6 @@ export function Practice({ pack, parent, questionId, data, onSave }: { pack: Pac
       </aside>
     </div>}
     {error && <p className="warning" role="alert">{error}</p>}
-  </>
-}
-
-export function TaskList({ packs, stats }: { packs: Pack[]; stats: Evidence }) {
-  return <><Heading title="Zadania olimpijskie">Oryginalne polecenia, podpunkty i materiały źródłowe.</Heading>
-    {packs.map(pack => <section className="panel padded archive" key={pack.id}><div className="panel-heading"><div><h2>{pack.name}</h2><p>Etap {pack.stage} · część {pack.session} · {pack.parents.length} zadań · {pack.questions.length} jedn. odpowiedzi</p></div><span className="icon-chip mint"><FileText size={21}/></span></div>
-      {pack.parents.map(parent => {
-        const list = questionGroup(pack,parent)
-        const tried = list.filter(q => stats.levels.has(q.id))
-        const topic = pack.topics.find(t => t.id === list[0]?.topic_ids[0])
-        return <a className="study-row" key={parent.id} href={'#/tasks/' + parent.id}><span className="number-chip">{parent.question_number}</span><div className="row-copy"><strong>Zadanie {parent.question_number} · {topic?.topic ?? 'Arkusz'}</strong><small>{list.length} jedn. · str. {parent.pdf_pages.join(', ')}{isReady(pack,parent) ? '' : ' · wymaga przeglądu'}</small></div><span className="row-time">{tried.length ? tried.length + '/' + list.length : 'Do zrobienia'}</span><ChevronRight size={17} /></a>
-      })}
-    </section>)}
   </>
 }
 

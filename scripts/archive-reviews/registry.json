@@ -1,0 +1,5378 @@
+{
+  "OG_051/P1": {
+    "edition": 51,
+    "roman": "LI",
+    "school_year": "2024/2025",
+    "session": 1,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P1.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P1-odp.pdf"
+    ],
+    "state": "w bazie"
+  },
+  "OG_051/P2": {
+    "edition": 51,
+    "roman": "LI",
+    "school_year": "2024/2025",
+    "session": 2,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P2-odp.pdf"
+    ],
+    "directory": "2024-2025-LI/P2",
+    "hashes": {
+      "source": [
+        "225cb56db907f9f8064322a406483d76063792615bf56d4a1f175adce297de4a"
+      ],
+      "key": [
+        "ecd538ebe99c2139695e55f8ab967a55f518bfc005b55828009a6371b6d26e67"
+      ]
+    },
+    "identity": [
+      "225cb56db907f9f8064322a406483d76063792615bf56d4a1f175adce297de4a",
+      "ecd538ebe99c2139695e55f8ab967a55f518bfc005b55828009a6371b6d26e67"
+    ],
+    "state": "w bazie po kwalifikacji",
+    "tasks": 5,
+    "matched": 5,
+    "qualified": 3,
+    "package": "public/materialy-li-p2",
+    "qualification": {
+      "9": {
+        "state": "zakwalifikowane",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false,
+        "excluded_subparts": {}
+      },
+      "10": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "11": {
+        "state": "zakwalifikowane",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false,
+        "excluded_subparts": {}
+      },
+      "12": {
+        "state": "zakwalifikowane",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false,
+        "excluded_subparts": {
+          "A": "nieprzydatne · biografia",
+          "C": "nieprzydatne · biografia"
+        }
+      },
+      "13": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4,
+          5
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_051/P3": {
+    "edition": 51,
+    "roman": "LI",
+    "school_year": "2024/2025",
+    "session": 3,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf"
+    ],
+    "directory": "2024-2025-LI/P3",
+    "hashes": {
+      "source": [
+        "84fdfa091a71c89a444916157e27a1af94e083e692175356c45b525a98655b39"
+      ],
+      "key": [
+        "9f9b92bddc3d6b0b769ac418f9af72463889c414e38dcd6a4fed5f25592f6d24"
+      ]
+    },
+    "identity": [
+      "84fdfa091a71c89a444916157e27a1af94e083e692175356c45b525a98655b39",
+      "9f9b92bddc3d6b0b769ac418f9af72463889c414e38dcd6a4fed5f25592f6d24"
+    ],
+    "state": "w bazie po kwalifikacji",
+    "tasks": 6,
+    "matched": 6,
+    "qualified": 3,
+    "package": "public/materialy-li-p3",
+    "qualification": {
+      "14": {
+        "state": "zakwalifikowane",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false,
+        "excluded_subparts": {}
+      },
+      "15": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "16": {
+        "state": "zakwalifikowane",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false,
+        "excluded_subparts": {}
+      },
+      "17": {
+        "state": "zakwalifikowane",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false,
+        "excluded_subparts": {}
+      },
+      "18": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4,
+          5
+        ],
+        "check_currency": false
+      },
+      "19": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          5
+        ],
+        "key_pages": [
+          5
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_052/P1": {
+    "edition": 52,
+    "roman": "LII",
+    "school_year": "2025/2026",
+    "session": 1,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2026/03/P1_LII.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2026/03/P1_O_LII.pdf"
+    ],
+    "state": "w bazie"
+  },
+  "OG_052/P2": {
+    "edition": 52,
+    "roman": "LII",
+    "school_year": "2025/2026",
+    "session": 2,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2026/03/P2_LII.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2026/03/P2_O_LII.pdf"
+    ],
+    "state": "w bazie"
+  },
+  "OG_052/P3": {
+    "edition": 52,
+    "roman": "LII",
+    "school_year": "2025/2026",
+    "session": 3,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2026/03/P3_LII-1.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2026/03/P3-odp_LII.pdf"
+    ],
+    "state": "w bazie"
+  },
+  "OG_050/P1": {
+    "edition": 50,
+    "roman": "L",
+    "school_year": "2023/2024",
+    "session": 1,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2024/02/P1-zielone-1.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2024/02/P1-zielone.pdf"
+    ],
+    "directory": "2023-2024-L/P1",
+    "hashes": {
+      "source": [
+        "5f20244936d2969f2f22a781fb53a3bcae716ae31e9a14b2ab8822765ef9d128"
+      ],
+      "key": [
+        "6d07de66bbbbb60ee7c17f22d69f4f22fbea897e9f8e81cf2a787f7530eb49f4"
+      ]
+    },
+    "identity": [
+      "5f20244936d2969f2f22a781fb53a3bcae716ae31e9a14b2ab8822765ef9d128",
+      "6d07de66bbbbb60ee7c17f22d69f4f22fbea897e9f8e81cf2a787f7530eb49f4"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 7,
+    "matched": 7,
+    "qualification": {
+      "1": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ],
+        "check_currency": false
+      },
+      "2": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "3": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "4": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "5": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4,
+          5
+        ],
+        "check_currency": false
+      },
+      "6": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          5,
+          6
+        ],
+        "key_pages": [
+          5,
+          6
+        ],
+        "check_currency": false
+      },
+      "7": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          6
+        ],
+        "key_pages": [
+          6
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_050/P2": {
+    "edition": 50,
+    "roman": "L",
+    "school_year": "2023/2024",
+    "session": 2,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2024/02/P2-zielone-1.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2024/02/P2-zielone.pdf"
+    ],
+    "directory": "2023-2024-L/P2",
+    "hashes": {
+      "source": [
+        "f23e267e8c4908fbd0f9444e52be270922c6671439bf7771a1f840bcbdc2eeab"
+      ],
+      "key": [
+        "33fa22169f16b7856f4889913c0a22af6fe18ded9d0dc895be8421c80f5fd364"
+      ]
+    },
+    "identity": [
+      "f23e267e8c4908fbd0f9444e52be270922c6671439bf7771a1f840bcbdc2eeab",
+      "33fa22169f16b7856f4889913c0a22af6fe18ded9d0dc895be8421c80f5fd364"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 6,
+    "matched": 6,
+    "qualification": {
+      "8": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "9": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "10": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "11": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4,
+          5
+        ],
+        "key_pages": [
+          3,
+          4,
+          5
+        ],
+        "check_currency": false
+      },
+      "12": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          5,
+          6
+        ],
+        "key_pages": [
+          5,
+          6
+        ],
+        "check_currency": false
+      },
+      "13": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          6
+        ],
+        "key_pages": [
+          6
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_050/P3": {
+    "edition": 50,
+    "roman": "L",
+    "school_year": "2023/2024",
+    "session": 3,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2024/02/P3-zielone-1.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2024/02/P3-zielone.pdf"
+    ],
+    "directory": "2023-2024-L/P3",
+    "hashes": {
+      "source": [
+        "c70753e8b366be96bc130038d2398032b847cef76c59559c37eabd8af6034809"
+      ],
+      "key": [
+        "5f02068e6f97a219919838e14c0e59828a60f2f9dcb2d517c88ca325c0895681"
+      ]
+    },
+    "identity": [
+      "c70753e8b366be96bc130038d2398032b847cef76c59559c37eabd8af6034809",
+      "5f02068e6f97a219919838e14c0e59828a60f2f9dcb2d517c88ca325c0895681"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 8,
+    "matched": 8,
+    "qualification": {
+      "14": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ],
+        "check_currency": false
+      },
+      "15": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "16": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "17": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "18": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "19": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      },
+      "20": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4,
+          5
+        ],
+        "check_currency": false
+      },
+      "21": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          5
+        ],
+        "key_pages": [
+          5
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_049/P1": {
+    "edition": 49,
+    "roman": "XLIX",
+    "school_year": "2022/2023",
+    "session": 1,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P1.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P1-odp.pdf"
+    ],
+    "directory": "2022-2023-XLIX/P1",
+    "hashes": {
+      "source": [
+        "7e5639a560207cf1d397928c765cb11703f3fb9b14e37041ba24566a951cc575"
+      ],
+      "key": [
+        "f1ab2238c36aec06b2bfcb0b218cf2bfd05e4bb3decaeafc493bb0706132c0e7"
+      ]
+    },
+    "identity": [
+      "7e5639a560207cf1d397928c765cb11703f3fb9b14e37041ba24566a951cc575",
+      "f1ab2238c36aec06b2bfcb0b218cf2bfd05e4bb3decaeafc493bb0706132c0e7"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 9,
+    "matched": 9,
+    "qualification": {
+      "1": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "2": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "3": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      },
+      "4": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "5": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      },
+      "6": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4,
+          5
+        ],
+        "check_currency": false
+      },
+      "7": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          5
+        ],
+        "key_pages": [
+          5
+        ],
+        "check_currency": false
+      },
+      "8": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          5,
+          6
+        ],
+        "key_pages": [
+          5,
+          6
+        ],
+        "check_currency": false
+      },
+      "9": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          6
+        ],
+        "key_pages": [
+          6
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_049/P2": {
+    "edition": 49,
+    "roman": "XLIX",
+    "school_year": "2022/2023",
+    "session": 2,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P2.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P2-odp.pdf"
+    ],
+    "directory": "2022-2023-XLIX/P2",
+    "hashes": {
+      "source": [
+        "4822c4fbfaf04af67ff2d8d58c6cb263f130f5ea1e3081d00eccda3f8190cc3e"
+      ],
+      "key": [
+        "7b1a02cda38de853a33fdd827624ac54ae6cea7b161848f2fbf654132f18b910"
+      ]
+    },
+    "identity": [
+      "4822c4fbfaf04af67ff2d8d58c6cb263f130f5ea1e3081d00eccda3f8190cc3e",
+      "7b1a02cda38de853a33fdd827624ac54ae6cea7b161848f2fbf654132f18b910"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 10,
+    "matched": 10,
+    "qualification": {
+      "10": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "11": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "12": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "13": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "14": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      },
+      "15": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      },
+      "16": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4,
+          5
+        ],
+        "check_currency": false
+      },
+      "17": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          5,
+          6
+        ],
+        "key_pages": [
+          5,
+          6
+        ],
+        "check_currency": false
+      },
+      "18": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          6
+        ],
+        "key_pages": [
+          6
+        ],
+        "check_currency": false
+      },
+      "19": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          6
+        ],
+        "key_pages": [
+          6
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_049/P3": {
+    "edition": 49,
+    "roman": "XLIX",
+    "school_year": "2022/2023",
+    "session": 3,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3-odp.pdf"
+    ],
+    "directory": "2022-2023-XLIX/P3",
+    "hashes": {
+      "source": [
+        "1731946525d5dac434a2c18d4b705bdeb9d7e84142c3afec6943c9e41af31e02"
+      ],
+      "key": [
+        "a085294413917a877b280df267245bb32d16f0d304dace5f48d7e096064bc055"
+      ]
+    },
+    "identity": [
+      "1731946525d5dac434a2c18d4b705bdeb9d7e84142c3afec6943c9e41af31e02",
+      "a085294413917a877b280df267245bb32d16f0d304dace5f48d7e096064bc055"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 9,
+    "matched": 9,
+    "qualification": {
+      "20": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "21": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "22": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "23": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4,
+          5
+        ],
+        "check_currency": false
+      },
+      "24": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          5,
+          6
+        ],
+        "key_pages": [
+          5,
+          6
+        ],
+        "check_currency": false
+      },
+      "25": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          6,
+          7
+        ],
+        "key_pages": [
+          6,
+          7
+        ],
+        "check_currency": false
+      },
+      "26": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          7,
+          8
+        ],
+        "key_pages": [
+          7,
+          8
+        ],
+        "check_currency": false
+      },
+      "27": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          8
+        ],
+        "key_pages": [
+          8
+        ],
+        "check_currency": false
+      },
+      "28": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          8
+        ],
+        "key_pages": [
+          8
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_048/P1": {
+    "edition": 48,
+    "roman": "XLVIII",
+    "school_year": "2021/2022",
+    "session": 1,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P1-zielone.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P1-odp-zielone.pdf"
+    ],
+    "directory": "2021-2022-XLVIII/P1",
+    "hashes": {
+      "source": [
+        "ba3ec7062be8e5fdb11aa74a0b294579a4b976848e7f32dfb0beee248d75b680"
+      ],
+      "key": [
+        "1275eb92456e8d4251f099d36dac9ef1cf3d6dfbba66e1a81c187d4b839e0280"
+      ]
+    },
+    "identity": [
+      "ba3ec7062be8e5fdb11aa74a0b294579a4b976848e7f32dfb0beee248d75b680",
+      "1275eb92456e8d4251f099d36dac9ef1cf3d6dfbba66e1a81c187d4b839e0280"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 8,
+    "matched": 8,
+    "qualification": {
+      "1": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "2": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "3": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "4": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      },
+      "5": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4,
+          5
+        ],
+        "check_currency": false
+      },
+      "6": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          5,
+          6
+        ],
+        "key_pages": [
+          5,
+          6
+        ],
+        "check_currency": false
+      },
+      "7": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          6
+        ],
+        "key_pages": [
+          6
+        ],
+        "check_currency": false
+      },
+      "8": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          6
+        ],
+        "key_pages": [
+          6
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_048/P2": {
+    "edition": 48,
+    "roman": "XLVIII",
+    "school_year": "2021/2022",
+    "session": 2,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P2-zielone.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P2-odp-zielone.pdf"
+    ],
+    "directory": "2021-2022-XLVIII/P2",
+    "hashes": {
+      "source": [
+        "c30fcde46aeb39d85fe5a64b6e69457b9c8a7f28121c1218d158913ed776d603"
+      ],
+      "key": [
+        "b3444679f19bd209eaf11c546a0ecfba77fe3debc0732866493f8170a6b74c2b"
+      ]
+    },
+    "identity": [
+      "c30fcde46aeb39d85fe5a64b6e69457b9c8a7f28121c1218d158913ed776d603",
+      "b3444679f19bd209eaf11c546a0ecfba77fe3debc0732866493f8170a6b74c2b"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 9,
+    "matched": 9,
+    "qualification": {
+      "9": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "10": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "11": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "12": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "13": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      },
+      "14": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4,
+          5
+        ],
+        "check_currency": false
+      },
+      "15": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          5
+        ],
+        "key_pages": [
+          5
+        ],
+        "check_currency": false
+      },
+      "16": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          5,
+          6
+        ],
+        "key_pages": [
+          5,
+          6
+        ],
+        "check_currency": false
+      },
+      "17": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          6
+        ],
+        "key_pages": [
+          6
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_048/P3": {
+    "edition": 48,
+    "roman": "XLVIII",
+    "school_year": "2021/2022",
+    "session": 3,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P3-zielone.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P3-odp-zielone.pdf"
+    ],
+    "directory": "2021-2022-XLVIII/P3",
+    "hashes": {
+      "source": [
+        "43d625a9a2ed9c492e96bee683ea99a2ba40bdd9ce74f7728208f93e6da5f996"
+      ],
+      "key": [
+        "5abc242aded8918345bdea0d0a3afa089496c264d95b54b833be8244f0b171d9"
+      ]
+    },
+    "identity": [
+      "43d625a9a2ed9c492e96bee683ea99a2ba40bdd9ce74f7728208f93e6da5f996",
+      "5abc242aded8918345bdea0d0a3afa089496c264d95b54b833be8244f0b171d9"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 8,
+    "matched": 8,
+    "qualification": {
+      "18": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "19": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "20": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": true
+      },
+      "21": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "22": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4,
+          5
+        ],
+        "check_currency": false
+      },
+      "23": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          5,
+          6
+        ],
+        "key_pages": [
+          5,
+          6
+        ],
+        "check_currency": false
+      },
+      "24": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          6
+        ],
+        "key_pages": [
+          6
+        ],
+        "check_currency": false
+      },
+      "25": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          6
+        ],
+        "key_pages": [
+          6
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_047/P1": {
+    "edition": 47,
+    "roman": "XLVII",
+    "school_year": "2020/2021",
+    "session": 1,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2021/02/P1-zielone.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2021/02/P1-odp-zielone.pdf"
+    ],
+    "directory": "2020-2021-XLVII/P1",
+    "hashes": {
+      "source": [
+        "af1f299086bba2b7f32e6a372e2792a159b801c0bc82731072d162e1f7420072"
+      ],
+      "key": [
+        "2198d86cca5236b3677a0eda302fcbc25ac23853180ae9c6d0abf879bea23e72"
+      ]
+    },
+    "identity": [
+      "af1f299086bba2b7f32e6a372e2792a159b801c0bc82731072d162e1f7420072",
+      "2198d86cca5236b3677a0eda302fcbc25ac23853180ae9c6d0abf879bea23e72"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 7,
+    "matched": 7,
+    "qualification": {
+      "1": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ],
+        "check_currency": false
+      },
+      "2": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "3": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "4": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      },
+      "5": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "6": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      },
+      "7": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_047/P2": {
+    "edition": 47,
+    "roman": "XLVII",
+    "school_year": "2020/2021",
+    "session": 2,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2021/02/P2-zielone.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2021/02/P2-odp-zielone.pdf"
+    ],
+    "directory": "2020-2021-XLVII/P2",
+    "hashes": {
+      "source": [
+        "d2b25b353ba1ea02ede2a6d12663f9a94d3486774d1452f4cefff0ca69d41f04"
+      ],
+      "key": [
+        "5af652be377e03e830cc4a5ec7d06bcd454317046370341de1e374553a013c3d"
+      ]
+    },
+    "identity": [
+      "d2b25b353ba1ea02ede2a6d12663f9a94d3486774d1452f4cefff0ca69d41f04",
+      "5af652be377e03e830cc4a5ec7d06bcd454317046370341de1e374553a013c3d"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 8,
+    "matched": 8,
+    "qualification": {
+      "8": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "9": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "10": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "11": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4,
+          5
+        ],
+        "check_currency": false
+      },
+      "12": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          5,
+          6
+        ],
+        "key_pages": [
+          5,
+          6
+        ],
+        "check_currency": false
+      },
+      "13": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          6,
+          7
+        ],
+        "key_pages": [
+          6,
+          7
+        ],
+        "check_currency": true
+      },
+      "14": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          7
+        ],
+        "key_pages": [
+          7
+        ],
+        "check_currency": false
+      },
+      "15": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          7,
+          8
+        ],
+        "key_pages": [
+          7
+        ],
+        "check_currency": true
+      }
+    }
+  },
+  "OG_047/P3": {
+    "edition": 47,
+    "roman": "XLVII",
+    "school_year": "2020/2021",
+    "session": 3,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2021/02/P3-zielone.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2021/02/P3-odp-zielone.pdf"
+    ],
+    "directory": "2020-2021-XLVII/P3",
+    "hashes": {
+      "source": [
+        "766d258060632ae051e459e6f670b94c30611e47771e968752c9a5599e187910"
+      ],
+      "key": [
+        "b4fb0c6c8187f7aefa1344715fdcf4580936abe726bca429b6465a83eda60b22"
+      ]
+    },
+    "identity": [
+      "766d258060632ae051e459e6f670b94c30611e47771e968752c9a5599e187910",
+      "b4fb0c6c8187f7aefa1344715fdcf4580936abe726bca429b6465a83eda60b22"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 9,
+    "matched": 9,
+    "qualification": {
+      "16": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ],
+        "check_currency": false
+      },
+      "17": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "18": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "19": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "20": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      },
+      "21": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4,
+          5
+        ],
+        "check_currency": false
+      },
+      "22": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          5,
+          6
+        ],
+        "key_pages": [
+          5,
+          6
+        ],
+        "check_currency": false
+      },
+      "23": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          6
+        ],
+        "key_pages": [
+          6
+        ],
+        "check_currency": false
+      },
+      "24": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          6
+        ],
+        "key_pages": [
+          6
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_046/P1": {
+    "edition": 46,
+    "roman": "XLVI",
+    "school_year": "2019/2020",
+    "session": 1,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P1_XLVIOG.pdf",
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P1_za%C5%82%C4%85cznik-1_XLVIOG.pdf",
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P1_za%C5%82%C4%85cznik-2_XLVIOG.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P1_odp_XLVIOG.pdf",
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P1_za%C5%82%C4%85cznik-1_odp_XLVIOG.pdf"
+    ],
+    "directory": "2019-2020-XLVI/P1",
+    "hashes": {
+      "source": [
+        "d600f6fdcb0bb143367c466b939e3152cde167cb60ade1a230abd8dea7dcc683",
+        "53b695d28b7f4214cb6cb1c12e24408e3c0c285f8f4b45037a47234ac805a821",
+        "1d10c0306716a9a5123eebbe70552333341ac1e736fe255155bc810f166f3a4e"
+      ],
+      "key": [
+        "da9c30ba72dcec00ad0ea1b8a78be95a1ee538dc6956560c7f7776485bac366c",
+        "fd04e0a4801a50380661b0bf49f1c0f41daa391eacc5a9a3982d3bfef190a3dd"
+      ]
+    },
+    "identity": [
+      "d600f6fdcb0bb143367c466b939e3152cde167cb60ade1a230abd8dea7dcc683",
+      "da9c30ba72dcec00ad0ea1b8a78be95a1ee538dc6956560c7f7776485bac366c"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 10,
+    "matched": 10,
+    "qualification": {
+      "1": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ],
+        "check_currency": false
+      },
+      "2": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "3": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "4": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "5": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      },
+      "6": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      },
+      "7": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "8": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      },
+      "9": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4,
+          5
+        ],
+        "check_currency": false
+      },
+      "10": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          5
+        ],
+        "key_pages": [
+          5
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_046/P2": {
+    "edition": 46,
+    "roman": "XLVI",
+    "school_year": "2019/2020",
+    "session": 2,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P2_XLVIOG.pdf",
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P2_za%C5%82%C4%85cznik-1_XLVIOG.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P2_odp_XLVIOG.pdf"
+    ],
+    "directory": "2019-2020-XLVI/P2",
+    "hashes": {
+      "source": [
+        "e75d3b7474f21cbdf3b0b8dd1bbc557c297f0c05971b2cff47781dec42e8f097",
+        "fbfefa0df5b82fe0c54cbcbb67eb0e3f41c55ff2db6836f9395932c5da1c9c95"
+      ],
+      "key": [
+        "76544c536a275c0e47cee470d7e515b12502697de2f77d3e5b2f36cc89ddc227"
+      ]
+    },
+    "identity": [
+      "e75d3b7474f21cbdf3b0b8dd1bbc557c297f0c05971b2cff47781dec42e8f097",
+      "76544c536a275c0e47cee470d7e515b12502697de2f77d3e5b2f36cc89ddc227"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 10,
+    "matched": 10,
+    "qualification": {
+      "11": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "12": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "13": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "14": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "15": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      },
+      "16": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      },
+      "17": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4,
+          5
+        ],
+        "check_currency": false
+      },
+      "18": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          5,
+          6
+        ],
+        "key_pages": [
+          5,
+          6
+        ],
+        "check_currency": false
+      },
+      "19": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          6
+        ],
+        "key_pages": [
+          6
+        ],
+        "check_currency": false
+      },
+      "20": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          6
+        ],
+        "key_pages": [
+          6
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_046/P3": {
+    "edition": 46,
+    "roman": "XLVI",
+    "school_year": "2019/2020",
+    "session": 3,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P3_XLVIOG.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P3_odp_XLVIOG.pdf"
+    ],
+    "directory": "2019-2020-XLVI/P3",
+    "hashes": {
+      "source": [
+        "1307e6c7a89b258a24669287727b9b1ab21c20df66286b04aa7ef7e7b3c4f042"
+      ],
+      "key": [
+        "a00a2380ed737ed0979b9c98edea5245935d7c3b91c79ddab5d324de32e754dc"
+      ]
+    },
+    "identity": [
+      "1307e6c7a89b258a24669287727b9b1ab21c20df66286b04aa7ef7e7b3c4f042",
+      "a00a2380ed737ed0979b9c98edea5245935d7c3b91c79ddab5d324de32e754dc"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 11,
+    "matched": 11,
+    "qualification": {
+      "21": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ],
+        "check_currency": false
+      },
+      "22": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "23": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "24": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "25": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "26": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      },
+      "27": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "28": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      },
+      "29": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4,
+          5
+        ],
+        "check_currency": false
+      },
+      "30": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          5,
+          6
+        ],
+        "key_pages": [
+          5,
+          6
+        ],
+        "check_currency": false
+      },
+      "31": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          6
+        ],
+        "key_pages": [
+          6
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_045/P1": {
+    "edition": 45,
+    "roman": "XLV",
+    "school_year": "2018/2019",
+    "session": 1,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2019/03/XLV_P1.pdf",
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2019/03/XLV_P1_Z.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2019/03/XLV_P1_odp.pdf",
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2019/03/XLV_P1_odp_Z.pdf"
+    ],
+    "directory": "2018-2019-XLV/P1",
+    "hashes": {
+      "source": [
+        "e868622e39a7eeaad9b113eb888af408920d1e89ca6b1e66b27b57cb8d57ab36",
+        "b93aa2beaac690ac229dad8f31806d80d37d0562d05b3d6f1d869e8d1145c50a"
+      ],
+      "key": [
+        "fc985e62b4d34d6d51ab17b521c6bacb9ec36530028a5ac36bdd63645dcf51c8",
+        "31f9468644586ebc172b3e292470afbcfddf55480e6bc481c8012a70a3484f24"
+      ]
+    },
+    "identity": [
+      "e868622e39a7eeaad9b113eb888af408920d1e89ca6b1e66b27b57cb8d57ab36",
+      "fc985e62b4d34d6d51ab17b521c6bacb9ec36530028a5ac36bdd63645dcf51c8"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 10,
+    "matched": 10,
+    "qualification": {
+      "1": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ],
+        "check_currency": false
+      },
+      "2": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "3": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "4": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "5": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      },
+      "6": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "7": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      },
+      "8": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4,
+          5
+        ],
+        "check_currency": false
+      },
+      "9": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          5
+        ],
+        "key_pages": [
+          5
+        ],
+        "check_currency": false
+      },
+      "10": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          5
+        ],
+        "key_pages": [
+          5
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_045/P2": {
+    "edition": 45,
+    "roman": "XLV",
+    "school_year": "2018/2019",
+    "session": 2,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2019/03/XLV_P2.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2019/03/XLV_P2_ODP.pdf"
+    ],
+    "directory": "2018-2019-XLV/P2",
+    "hashes": {
+      "source": [
+        "07ffef8b4437bc1e4a90276a9908eb9a2dfd1a63c60b62f6d36d4d80d042bc11"
+      ],
+      "key": [
+        "e62a60eef01a060bb56fd0a6225d56b9e5da20301874fd5b69ff452a4ebfe09c"
+      ]
+    },
+    "identity": [
+      "07ffef8b4437bc1e4a90276a9908eb9a2dfd1a63c60b62f6d36d4d80d042bc11",
+      "e62a60eef01a060bb56fd0a6225d56b9e5da20301874fd5b69ff452a4ebfe09c"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 11,
+    "matched": 11,
+    "qualification": {
+      "11": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ],
+        "check_currency": false
+      },
+      "12": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "13": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "14": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "15": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      },
+      "16": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": true
+      },
+      "17": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      },
+      "18": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4,
+          5
+        ],
+        "check_currency": false
+      },
+      "19": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          5,
+          6
+        ],
+        "key_pages": [
+          5,
+          6
+        ],
+        "check_currency": false
+      },
+      "20": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          6
+        ],
+        "key_pages": [
+          6
+        ],
+        "check_currency": false
+      },
+      "21": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          6
+        ],
+        "key_pages": [
+          6
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_045/P3": {
+    "edition": 45,
+    "roman": "XLV",
+    "school_year": "2018/2019",
+    "session": 3,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2019/03/XLV_P3.pdf",
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2019/03/XLV_P3_Z.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2019/03/XLV_P3_ODP.pdf",
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2019/03/XLV_P3_ODP_Z.pdf"
+    ],
+    "directory": "2018-2019-XLV/P3",
+    "hashes": {
+      "source": [
+        "112dec1f77fe43b8ddca55dedd54c37d036ba4d4da1ed3b73bf315444ff07aeb",
+        "a1840c8b988efd290c843926a9de06ed9a1d9c3dbe506a8dddf5d2cf057ffe94"
+      ],
+      "key": [
+        "4bf62bb8e7294e5ceca0c2f3afd2ca92127eb1d637dd508e73b849bb5876777b",
+        "32e30a74142ac49fa35b45595a5a8858973d0ebe91e648d264f41c03368e4c36"
+      ]
+    },
+    "identity": [
+      "112dec1f77fe43b8ddca55dedd54c37d036ba4d4da1ed3b73bf315444ff07aeb",
+      "4bf62bb8e7294e5ceca0c2f3afd2ca92127eb1d637dd508e73b849bb5876777b"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 8,
+    "matched": 8,
+    "qualification": {
+      "22": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ],
+        "check_currency": false
+      },
+      "23": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "24": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "25": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "26": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      },
+      "27": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "28": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      },
+      "29": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_044/P1": {
+    "edition": 44,
+    "roman": "XLIV",
+    "school_year": "2017/2018",
+    "session": 1,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2018/03/P1_zielone_II_XLIV.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2018/03/P1_odp_zielone_II_XLIV.pdf"
+    ],
+    "directory": "2017-2018-XLIV/P1",
+    "hashes": {
+      "source": [
+        "8c8ea27f300967a7a19c0421801417d5c34b9afc58c961732ae719bd8d8e8592"
+      ],
+      "key": [
+        "4e1cfd9673069d702f8de76bc3a3f3b67c5e1854a24adb7a06cf7b11ad692b10"
+      ]
+    },
+    "identity": [
+      "8c8ea27f300967a7a19c0421801417d5c34b9afc58c961732ae719bd8d8e8592",
+      "4e1cfd9673069d702f8de76bc3a3f3b67c5e1854a24adb7a06cf7b11ad692b10"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 6,
+    "matched": 6,
+    "qualification": {
+      "1": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ],
+        "check_currency": false
+      },
+      "2": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "3": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "4": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "5": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      },
+      "6": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_044/P2": {
+    "edition": 44,
+    "roman": "XLIV",
+    "school_year": "2017/2018",
+    "session": 2,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2018/03/P2_zielone_II_XLIV.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2018/03/P2_odp_zielone_II_XLIV.pdf"
+    ],
+    "directory": "2017-2018-XLIV/P2",
+    "hashes": {
+      "source": [
+        "fda7f0428ed4ea100060f9c6fd53324ef5a6d4d844e42b75a7e1faaac6d91fb5"
+      ],
+      "key": [
+        "b6e6934cbf9cd1938f1fe9dd8075093c5469405631dfa307d377172ef3742c06"
+      ]
+    },
+    "identity": [
+      "fda7f0428ed4ea100060f9c6fd53324ef5a6d4d844e42b75a7e1faaac6d91fb5",
+      "b6e6934cbf9cd1938f1fe9dd8075093c5469405631dfa307d377172ef3742c06"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 6,
+    "matched": 6,
+    "qualification": {
+      "7": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "8": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "9": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      },
+      "10": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "11": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4,
+          5
+        ],
+        "check_currency": false
+      },
+      "12": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          5
+        ],
+        "key_pages": [
+          5
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_044/P3": {
+    "edition": 44,
+    "roman": "XLIV",
+    "school_year": "2017/2018",
+    "session": 3,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2018/03/P3_zielone_II_XLIV.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2018/03/P3_odp_zielone_II_XLIV.pdf"
+    ],
+    "directory": "2017-2018-XLIV/P3",
+    "hashes": {
+      "source": [
+        "36d74dfa0be6d7b394ac5fbf3424d16073572deb7ebb1f6ded7c8437e2465e55"
+      ],
+      "key": [
+        "d8605899286e9a3fc8e90b58b0594de8134876674442228c8da19fe5f7398cb8"
+      ]
+    },
+    "identity": [
+      "36d74dfa0be6d7b394ac5fbf3424d16073572deb7ebb1f6ded7c8437e2465e55",
+      "d8605899286e9a3fc8e90b58b0594de8134876674442228c8da19fe5f7398cb8"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 9,
+    "matched": 9,
+    "qualification": {
+      "13": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "14": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "15": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "16": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      },
+      "17": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "18": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      },
+      "19": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4,
+          5
+        ],
+        "check_currency": false
+      },
+      "20": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          5
+        ],
+        "key_pages": [
+          5
+        ],
+        "check_currency": false
+      },
+      "21": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          5
+        ],
+        "key_pages": [
+          5
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_043/P1": {
+    "edition": 43,
+    "roman": "XLIII",
+    "school_year": "2016/2017",
+    "session": 1,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2017/03/P1_XLIII_okregi.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2017/03/P1_odp_XLIII_okregi.pdf"
+    ],
+    "directory": "2016-2017-XLIII/P1",
+    "hashes": {
+      "source": [
+        "a3715e55c5735ff276a0a7c5ba0e636c20e0efdd48e57bbb5b1fc094df64382d"
+      ],
+      "key": [
+        "3ced2980c1a4396ff9fc7512ca30c4ad905bb83838bd2c6ccf3a4fa383e10cf6"
+      ]
+    },
+    "identity": [
+      "a3715e55c5735ff276a0a7c5ba0e636c20e0efdd48e57bbb5b1fc094df64382d",
+      "3ced2980c1a4396ff9fc7512ca30c4ad905bb83838bd2c6ccf3a4fa383e10cf6"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 4,
+    "matched": 4,
+    "qualification": {
+      "1": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "2": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "3": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "4": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_043/P2": {
+    "edition": 43,
+    "roman": "XLIII",
+    "school_year": "2016/2017",
+    "session": 2,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2017/03/P2_XLIII_okregi.pdf",
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2017/03/P2_za%C5%82%C4%85cznik_XLIII_okregi.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2017/03/P2_odp_XLIII_okregi.pdf"
+    ],
+    "directory": "2016-2017-XLIII/P2",
+    "hashes": {
+      "source": [
+        "64c79b624e0b483b303d4de8578aaf1e117b9ff222c6035bbbfc49c5cc7a2f8e",
+        "6bd20553fa601ef49257c30bdef1ab2827bffb58791fc70e5eb69f9a35251e59"
+      ],
+      "key": [
+        "ac8710f4c8b9cef2bc4e700fdc016dacbb77ad82e10b7954efcb830148ce28c3"
+      ]
+    },
+    "identity": [
+      "64c79b624e0b483b303d4de8578aaf1e117b9ff222c6035bbbfc49c5cc7a2f8e",
+      "ac8710f4c8b9cef2bc4e700fdc016dacbb77ad82e10b7954efcb830148ce28c3"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 8,
+    "matched": 8,
+    "qualification": {
+      "5": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "6": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "7": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "8": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      },
+      "9": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      },
+      "10": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "11": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      },
+      "12": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_043/P3": {
+    "edition": 43,
+    "roman": "XLIII",
+    "school_year": "2016/2017",
+    "session": 3,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2017/03/P3_XLIII_okregi.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2017/03/P3_odp_XLIII_okregi.pdf"
+    ],
+    "directory": "2016-2017-XLIII/P3",
+    "hashes": {
+      "source": [
+        "b45016ed8f8b924899612cae72666ceda4c1ecd5df7c578584ae9fe1ef81f5d7"
+      ],
+      "key": [
+        "be7c380a0ae7a49d825424c2286384b80b57141d886fc2212782f2d226e5db65"
+      ]
+    },
+    "identity": [
+      "b45016ed8f8b924899612cae72666ceda4c1ecd5df7c578584ae9fe1ef81f5d7",
+      "be7c380a0ae7a49d825424c2286384b80b57141d886fc2212782f2d226e5db65"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 9,
+    "matched": 9,
+    "qualification": {
+      "13": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "14": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "15": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "16": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "17": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      },
+      "18": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4,
+          5
+        ],
+        "check_currency": true
+      },
+      "19": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          5
+        ],
+        "key_pages": [
+          5
+        ],
+        "check_currency": false
+      },
+      "20": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          5,
+          6
+        ],
+        "key_pages": [
+          5,
+          6
+        ],
+        "check_currency": false
+      },
+      "21": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          6
+        ],
+        "key_pages": [
+          6
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_042/P1": {
+    "edition": 42,
+    "roman": "XLII",
+    "school_year": "2015/2016",
+    "session": 1,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2016/03/P1.pdf",
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2016/03/P1_za%C5%82%C4%85cznik.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2016/03/P1_odp.pdf"
+    ],
+    "directory": "2015-2016-XLII/P1",
+    "hashes": {
+      "source": [
+        "8e99aefb8761b9c07e4a6be481de6b2d579113048a95f8b3f0bbbfe5840ce1ba",
+        "c9a1afea74159f32049af817df22c6183f842888179501ed3dfec8e04796f6fb"
+      ],
+      "key": [
+        "f65220679aa4b2b33357455e1724d1f6a6d714380ce25039eaf9290649c9a968"
+      ]
+    },
+    "identity": [
+      "8e99aefb8761b9c07e4a6be481de6b2d579113048a95f8b3f0bbbfe5840ce1ba",
+      "f65220679aa4b2b33357455e1724d1f6a6d714380ce25039eaf9290649c9a968"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 5,
+    "matched": 5,
+    "qualification": {
+      "1": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "2": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "3": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      },
+      "4": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "5": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_042/P2": {
+    "edition": 42,
+    "roman": "XLII",
+    "school_year": "2015/2016",
+    "session": 2,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2016/03/P2.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2016/03/P2_odp.pdf"
+    ],
+    "directory": "2015-2016-XLII/P2",
+    "hashes": {
+      "source": [
+        "686943b425bf0f8dd92332ed788fc773f382e193cc0906f46724e5aecba92ed1"
+      ],
+      "key": [
+        "86e46659a492bfeb1fd3278cc28f5135cd47cdfe6fb2aaebf1e83d615eb65a2a"
+      ]
+    },
+    "identity": [
+      "686943b425bf0f8dd92332ed788fc773f382e193cc0906f46724e5aecba92ed1",
+      "86e46659a492bfeb1fd3278cc28f5135cd47cdfe6fb2aaebf1e83d615eb65a2a"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 9,
+    "matched": 9,
+    "qualification": {
+      "6": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ],
+        "check_currency": false
+      },
+      "7": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1
+        ],
+        "check_currency": false
+      },
+      "8": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "9": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": true
+      },
+      "10": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "11": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "12": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          5
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      },
+      "13": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          5,
+          6
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": true
+      },
+      "14": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          6
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": true
+      }
+    }
+  },
+  "OG_042/P3": {
+    "edition": 42,
+    "roman": "XLII",
+    "school_year": "2015/2016",
+    "session": 3,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2016/03/P3.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2016/03/P3_odp.pdf"
+    ],
+    "directory": "2015-2016-XLII/P3",
+    "hashes": {
+      "source": [
+        "60e7df7453225ab6654452442583acd33abd47e6d7aff388fd929b28f6d416a6"
+      ],
+      "key": [
+        "98bfee248cecc551b1b529797d043847f98c3a12e55c288de1ffcaa200185622"
+      ]
+    },
+    "identity": [
+      "60e7df7453225ab6654452442583acd33abd47e6d7aff388fd929b28f6d416a6",
+      "98bfee248cecc551b1b529797d043847f98c3a12e55c288de1ffcaa200185622"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 9,
+    "matched": 9,
+    "qualification": {
+      "15": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1
+        ],
+        "check_currency": false
+      },
+      "16": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "17": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "18": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "19": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      },
+      "20": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      },
+      "21": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          5
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "22": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          5,
+          6
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      },
+      "23": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          6
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_041/P1": {
+    "edition": 41,
+    "roman": "XLI",
+    "school_year": "2014/2015",
+    "session": 1,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2015/03/P1-zad.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2015/03/P1_odp.pdf"
+    ],
+    "directory": "2014-2015-XLI/P1",
+    "hashes": {
+      "source": [
+        "12f5667b16cc487947039b58b6ce92c46e6721d1468348b525d7a55db19160f4"
+      ],
+      "key": [
+        "c1e0db86ce59da8fa845e5a481a96b450c62419337c7802639e21125c63eab70"
+      ]
+    },
+    "identity": [
+      "12f5667b16cc487947039b58b6ce92c46e6721d1468348b525d7a55db19160f4",
+      "c1e0db86ce59da8fa845e5a481a96b450c62419337c7802639e21125c63eab70"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 11,
+    "matched": 11,
+    "qualification": {
+      "1": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ],
+        "check_currency": false
+      },
+      "2": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "3": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "4": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": true
+      },
+      "5": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "6": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      },
+      "7": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      },
+      "8": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "9": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      },
+      "10": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      },
+      "11": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_041/P2": {
+    "edition": 41,
+    "roman": "XLI",
+    "school_year": "2014/2015",
+    "session": 2,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2015/03/P2-zad.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2015/03/P2_odp.pdf"
+    ],
+    "directory": "2014-2015-XLI/P2",
+    "hashes": {
+      "source": [
+        "c270173831a597c930053d22423e1c6407429f0d4de8a35cfc1e271aa635aec8"
+      ],
+      "key": [
+        "7a1eba3231c99968015ca10486e2b13f67e7987e4010c5560b504ad1b4cfdc46"
+      ]
+    },
+    "identity": [
+      "c270173831a597c930053d22423e1c6407429f0d4de8a35cfc1e271aa635aec8",
+      "7a1eba3231c99968015ca10486e2b13f67e7987e4010c5560b504ad1b4cfdc46"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 8,
+    "matched": 8,
+    "qualification": {
+      "12": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1
+        ],
+        "check_currency": false
+      },
+      "13": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          1
+        ],
+        "check_currency": false
+      },
+      "14": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "15": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "16": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "17": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "18": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      },
+      "19": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_041/P3": {
+    "edition": 41,
+    "roman": "XLI",
+    "school_year": "2014/2015",
+    "session": 3,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2015/03/P3-zad.pdf",
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2015/03/P3_zal.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2015/03/P3_odp.pdf"
+    ],
+    "directory": "2014-2015-XLI/P3",
+    "hashes": {
+      "source": [
+        "d3bd655abfc723f420369281abf1db01cf3b7e7784a14db9be8637db9130212a",
+        "6c65bcfaee5284d58287b77891e2c5ea8c16eac47203eb17d8115d3775f2393b"
+      ],
+      "key": [
+        "33740d3e5cc6a9434607f6ca3a40a09031cb393fa0083347a2d637452d9b8f6e"
+      ]
+    },
+    "identity": [
+      "d3bd655abfc723f420369281abf1db01cf3b7e7784a14db9be8637db9130212a",
+      "33740d3e5cc6a9434607f6ca3a40a09031cb393fa0083347a2d637452d9b8f6e"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 5,
+    "matched": 5,
+    "qualification": {
+      "20": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "21": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": true
+      },
+      "22": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      },
+      "23": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "24": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_040/P1": {
+    "edition": 40,
+    "roman": "XL",
+    "school_year": "2013/2014",
+    "session": 1,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2014/03/P1.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2014/03/P1_odp.pdf"
+    ],
+    "directory": "2013-2014-XL/P1",
+    "hashes": {
+      "source": [
+        "f7cb08056e27902e762e4174651b5e32a66d576cf98f747dd18c342dfb71dfbb"
+      ],
+      "key": [
+        "2f92fbfa6eec3ef18594743198be34015159f784203b7fe81ddcb36266806ac7"
+      ]
+    },
+    "identity": [
+      "f7cb08056e27902e762e4174651b5e32a66d576cf98f747dd18c342dfb71dfbb",
+      "2f92fbfa6eec3ef18594743198be34015159f784203b7fe81ddcb36266806ac7"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 6,
+    "matched": 6,
+    "qualification": {
+      "1": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ],
+        "check_currency": false
+      },
+      "2": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "3": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "4": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "5": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      },
+      "6": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_040/P2": {
+    "edition": 40,
+    "roman": "XL",
+    "school_year": "2013/2014",
+    "session": 2,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2014/03/P2.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2014/03/P2_odp.pdf"
+    ],
+    "directory": "2013-2014-XL/P2",
+    "hashes": {
+      "source": [
+        "510d85abcadfb729d1d474f640c763c6dd8d0bc090116a0f88b7c85f51d0bea6"
+      ],
+      "key": [
+        "aa7ebc9ba2d4287bd8b0d23f6faf5bf3c5108a6d6b62bc0a4387feb81d67d337"
+      ]
+    },
+    "identity": [
+      "510d85abcadfb729d1d474f640c763c6dd8d0bc090116a0f88b7c85f51d0bea6",
+      "aa7ebc9ba2d4287bd8b0d23f6faf5bf3c5108a6d6b62bc0a4387feb81d67d337"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 7,
+    "matched": 7,
+    "qualification": {
+      "7": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "8": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "9": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "10": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      },
+      "11": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "12": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      },
+      "13": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_040/P3": {
+    "edition": 40,
+    "roman": "XL",
+    "school_year": "2013/2014",
+    "session": 3,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2014/03/P3.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2014/03/P3_odp.pdf"
+    ],
+    "directory": "2013-2014-XL/P3",
+    "hashes": {
+      "source": [
+        "b48b3f35117e191b0238b1412a19654a0c94fdda8f17c1c2174bbc7d65b778b1"
+      ],
+      "key": [
+        "5bbf045288b1a36b6684ae7e3f38f4b376f984d33a7b501f8a26ac628280afe3"
+      ]
+    },
+    "identity": [
+      "b48b3f35117e191b0238b1412a19654a0c94fdda8f17c1c2174bbc7d65b778b1",
+      "5bbf045288b1a36b6684ae7e3f38f4b376f984d33a7b501f8a26ac628280afe3"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 5,
+    "matched": 5,
+    "qualification": {
+      "14": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "15": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "16": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "17": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      },
+      "18": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_039/P1": {
+    "edition": 39,
+    "roman": "XXXIX",
+    "school_year": "2012/2013",
+    "session": 1,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf"
+    ],
+    "directory": "2012-2013-XXXIX/P1",
+    "hashes": {
+      "source": [
+        "7ae68a42185267db9842b3c8a1da834bcc8c5268aa516a75ae17e2e813cfced1"
+      ],
+      "key": [
+        "638602033322918b25d6b026a13cb5be375cee4749fc0493a6f2e10d7f318510"
+      ]
+    },
+    "identity": [
+      "7ae68a42185267db9842b3c8a1da834bcc8c5268aa516a75ae17e2e813cfced1",
+      "638602033322918b25d6b026a13cb5be375cee4749fc0493a6f2e10d7f318510"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 5,
+    "matched": 5,
+    "qualification": {
+      "1": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "2": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "3": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "4": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "5": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_039/P2": {
+    "edition": 39,
+    "roman": "XXXIX",
+    "school_year": "2012/2013",
+    "session": 2,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_2_T.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_2_O.pdf"
+    ],
+    "directory": "2012-2013-XXXIX/P2",
+    "hashes": {
+      "source": [
+        "f4dcc9eba77a90d6b8a5607bbdf894b998335be69785be99815d24200d630bb2"
+      ],
+      "key": [
+        "cb2ed28db4b8f96efe84e2dcda093fb10e35a438080890149e849ca56e76a15b"
+      ]
+    },
+    "identity": [
+      "f4dcc9eba77a90d6b8a5607bbdf894b998335be69785be99815d24200d630bb2",
+      "cb2ed28db4b8f96efe84e2dcda093fb10e35a438080890149e849ca56e76a15b"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 8,
+    "matched": 8,
+    "qualification": {
+      "6": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "7": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "8": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "9": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "10": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      },
+      "11": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "12": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      },
+      "13": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_039/P3": {
+    "edition": 39,
+    "roman": "XXXIX",
+    "school_year": "2012/2013",
+    "session": 3,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_3_T.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_3_O.pdf"
+    ],
+    "directory": "2012-2013-XXXIX/P3",
+    "hashes": {
+      "source": [
+        "5fcabed6922691551ab60c8c64eae9d4e98cf036562b5384cc26f77d59b5b019"
+      ],
+      "key": [
+        "55465e738e7ab20032a6b1b41c92dcbdbc7e958d349da6cfb28947983e925dae"
+      ]
+    },
+    "identity": [
+      "5fcabed6922691551ab60c8c64eae9d4e98cf036562b5384cc26f77d59b5b019",
+      "55465e738e7ab20032a6b1b41c92dcbdbc7e958d349da6cfb28947983e925dae"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 2,
+    "matched": 2,
+    "qualification": {
+      "14": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2,
+          3
+        ],
+        "key_pages": [
+          1,
+          2,
+          3
+        ],
+        "check_currency": true
+      },
+      "15": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4,
+          5
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_038/P1": {
+    "edition": 38,
+    "roman": "XXXVIII",
+    "school_year": "2011/2012",
+    "session": 1,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2012/02/XXXVIII_O_1_T.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2012/03/XXXVIII_O_1_O.pdf"
+    ],
+    "directory": "2011-2012-XXXVIII/P1",
+    "hashes": {
+      "source": [
+        "8bc0d1e2ecb0719df749f352e1037e1e1c305804f9ba94f697f75369734489ce"
+      ],
+      "key": [
+        "5a342ee5ce677607668a4f57701986d492e5bff73397486a4e4bd79e03148ee1"
+      ]
+    },
+    "identity": [
+      "8bc0d1e2ecb0719df749f352e1037e1e1c305804f9ba94f697f75369734489ce",
+      "5a342ee5ce677607668a4f57701986d492e5bff73397486a4e4bd79e03148ee1"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 6,
+    "matched": 6,
+    "qualification": {
+      "1": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "2": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "3": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "4": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      },
+      "5": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "6": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_038/P2": {
+    "edition": 38,
+    "roman": "XXXVIII",
+    "school_year": "2011/2012",
+    "session": 2,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2012/02/XXXVIII_O_2_T.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2012/03/XXXVIII_O_2_O.pdf"
+    ],
+    "directory": "2011-2012-XXXVIII/P2",
+    "hashes": {
+      "source": [
+        "5cd902e96f836275d12ffa0c47986902e1740ed073632dca4833cd8d6f0f0475"
+      ],
+      "key": [
+        "2873ad592e2a3ae6a2528acecb9cd2bcfc3ce7e40bc12290be27cca82ccf33d7"
+      ]
+    },
+    "identity": [
+      "5cd902e96f836275d12ffa0c47986902e1740ed073632dca4833cd8d6f0f0475",
+      "2873ad592e2a3ae6a2528acecb9cd2bcfc3ce7e40bc12290be27cca82ccf33d7"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 7,
+    "matched": 7,
+    "qualification": {
+      "7": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ],
+        "check_currency": false
+      },
+      "8": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "9": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "10": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "11": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      },
+      "12": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "13": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": true
+      }
+    }
+  },
+  "OG_038/P3": {
+    "edition": 38,
+    "roman": "XXXVIII",
+    "school_year": "2011/2012",
+    "session": 3,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2012/02/XXXVIII_O_3_T.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2012/03/XXXVIII_O_3_O.pdf"
+    ],
+    "directory": "2011-2012-XXXVIII/P3",
+    "hashes": {
+      "source": [
+        "73e39ab76f76a03818d9c23224f4e42a2e17a43b91d174fd2d29ecde20e58d55"
+      ],
+      "key": [
+        "dbfb3f29b4194ea0fb13462bc1389bc9ae0e0c7cab02d3f8c47bea316f111828"
+      ]
+    },
+    "identity": [
+      "73e39ab76f76a03818d9c23224f4e42a2e17a43b91d174fd2d29ecde20e58d55",
+      "dbfb3f29b4194ea0fb13462bc1389bc9ae0e0c7cab02d3f8c47bea316f111828"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 9,
+    "matched": 9,
+    "qualification": {
+      "14": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ],
+        "check_currency": false
+      },
+      "15": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": true
+      },
+      "16": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "17": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "18": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "19": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      },
+      "20": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      },
+      "21": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3,
+          4
+        ],
+        "check_currency": false
+      },
+      "22": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_037/P1": {
+    "edition": 37,
+    "roman": "XXXVII",
+    "school_year": "2010/2011",
+    "session": 1,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVII_O_1_T.pdf"
+    ],
+    "key": [],
+    "state": "brak oficjalnej pary"
+  },
+  "OG_037/P2": {
+    "edition": 37,
+    "roman": "XXXVII",
+    "school_year": "2010/2011",
+    "session": 2,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVII_O_2_T.pdf"
+    ],
+    "key": [],
+    "state": "brak oficjalnej pary"
+  },
+  "OG_037/P3": {
+    "edition": 37,
+    "roman": "XXXVII",
+    "school_year": "2010/2011",
+    "session": 3,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVII_O_3_T.pdf"
+    ],
+    "key": [],
+    "state": "brak oficjalnej pary"
+  },
+  "OG_036/P1": {
+    "edition": 36,
+    "roman": "XXXVI",
+    "school_year": "2009/2010",
+    "session": 1,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_1_T.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_1_O.pdf"
+    ],
+    "directory": "2009-2010-XXXVI/P1",
+    "hashes": {
+      "source": [
+        "5d5b37cddc893566222b861368cf882543e411cb2d6a79300e03825b7e79d4a3"
+      ],
+      "key": [
+        "1e96601a28422de4899145af80fe6dabb97099dbaf9985d21c5502f99e37953e"
+      ]
+    },
+    "identity": [
+      "5d5b37cddc893566222b861368cf882543e411cb2d6a79300e03825b7e79d4a3",
+      "1e96601a28422de4899145af80fe6dabb97099dbaf9985d21c5502f99e37953e"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 5,
+    "matched": 5,
+    "qualification": {
+      "1": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ],
+        "check_currency": false
+      },
+      "2": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1
+        ],
+        "check_currency": false
+      },
+      "3": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "4": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "5": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_036/P2": {
+    "edition": 36,
+    "roman": "XXXVI",
+    "school_year": "2009/2010",
+    "session": 2,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_T.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_O.pdf"
+    ],
+    "directory": "2009-2010-XXXVI/P2",
+    "hashes": {
+      "source": [
+        "c0da5d1b94766a73e03431c1458077108602ed8a9d2d615b65e88be50f1d5f18"
+      ],
+      "key": [
+        "d654985787bc9f9bd736aced5241d6a3dd453efc36027ba3538f357742586189"
+      ]
+    },
+    "identity": [
+      "c0da5d1b94766a73e03431c1458077108602ed8a9d2d615b65e88be50f1d5f18",
+      "d654985787bc9f9bd736aced5241d6a3dd453efc36027ba3538f357742586189"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 5,
+    "matched": 5,
+    "qualification": {
+      "6": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ],
+        "check_currency": false
+      },
+      "7": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "8": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "9": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "10": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_036/P3": {
+    "edition": 36,
+    "roman": "XXXVI",
+    "school_year": "2009/2010",
+    "session": 3,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_3_T.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_3_O.pdf"
+    ],
+    "directory": "2009-2010-XXXVI/P3",
+    "hashes": {
+      "source": [
+        "d78868f1e620ae25a756b75a05346c9a6663e5c242ea154c77e7b617185837e3"
+      ],
+      "key": [
+        "1d53dbf79e5c613534a4b45465c09b8d150d114573aafa9ecb6b61ebacd2813d"
+      ]
+    },
+    "identity": [
+      "d78868f1e620ae25a756b75a05346c9a6663e5c242ea154c77e7b617185837e3",
+      "1d53dbf79e5c613534a4b45465c09b8d150d114573aafa9ecb6b61ebacd2813d"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 6,
+    "matched": 6,
+    "qualification": {
+      "11": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ],
+        "check_currency": false
+      },
+      "12": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1
+        ],
+        "check_currency": false
+      },
+      "13": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "14": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "15": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "16": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_035/P1": {
+    "edition": 35,
+    "roman": "XXXV",
+    "school_year": "2008/2009",
+    "session": 1,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXV_O_1_T.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXV_O_1_O.pdf"
+    ],
+    "directory": "2008-2009-XXXV/P1",
+    "hashes": {
+      "source": [
+        "9fed05016cea3a861cd092dac4a436bf661f323c6cf50d9f6a01556efd7c6151"
+      ],
+      "key": [
+        "85167b97cd15e90ff56c6d36fdde4bd924971c4e8ec25c880c69fcc6d8b4e0cd"
+      ]
+    },
+    "identity": [
+      "9fed05016cea3a861cd092dac4a436bf661f323c6cf50d9f6a01556efd7c6151",
+      "85167b97cd15e90ff56c6d36fdde4bd924971c4e8ec25c880c69fcc6d8b4e0cd"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 4,
+    "matched": 4,
+    "qualification": {
+      "1": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "2": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "3": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "4": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3,
+          4,
+          5
+        ],
+        "key_pages": [
+          3,
+          4,
+          5
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_035/P2": {
+    "edition": 35,
+    "roman": "XXXV",
+    "school_year": "2008/2009",
+    "session": 2,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXV_O_2_T.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXV_O_2_O.pdf"
+    ],
+    "directory": "2008-2009-XXXV/P2",
+    "hashes": {
+      "source": [
+        "82d8c8799d771ddc57c86374299563c517060a221aaabe497a8bf6eaf74cbe32"
+      ],
+      "key": [
+        "404bd4ee5aa5f9c65d5a528e921a2664be36c24318a8bf8ba1629ce54983be70"
+      ]
+    },
+    "identity": [
+      "82d8c8799d771ddc57c86374299563c517060a221aaabe497a8bf6eaf74cbe32",
+      "404bd4ee5aa5f9c65d5a528e921a2664be36c24318a8bf8ba1629ce54983be70"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 6,
+    "matched": 6,
+    "qualification": {
+      "5": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ],
+        "check_currency": false
+      },
+      "6": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "7": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "8": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ],
+        "check_currency": false
+      },
+      "9": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "10": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_035/P3": {
+    "edition": 35,
+    "roman": "XXXV",
+    "school_year": "2008/2009",
+    "session": 3,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXV_O_3_T.pdf"
+    ],
+    "key": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXV_O_3_O.pdf"
+    ],
+    "directory": "2008-2009-XXXV/P3",
+    "hashes": {
+      "source": [
+        "a1e5dfadf0165472cfee6b279f0750d822bd6b9a11c3f232d167fb5b20baaca2"
+      ],
+      "key": [
+        "1cf8c9f052f3a1fe826453dfc4da278083caf93e568b0773fa5b864307e75767"
+      ]
+    },
+    "identity": [
+      "a1e5dfadf0165472cfee6b279f0750d822bd6b9a11c3f232d167fb5b20baaca2",
+      "1cf8c9f052f3a1fe826453dfc4da278083caf93e568b0773fa5b864307e75767"
+    ],
+    "state": "wyodrębniono",
+    "tasks": 4,
+    "matched": 4,
+    "qualification": {
+      "11": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ],
+        "check_currency": false
+      },
+      "12": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1,
+          2
+        ],
+        "check_currency": false
+      },
+      "13": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ],
+        "check_currency": false
+      },
+      "14": {
+        "state": "wymagające weryfikacji",
+        "source_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ],
+        "check_currency": false
+      }
+    }
+  },
+  "OG_034/P1": {
+    "edition": 34,
+    "roman": "XXXIV",
+    "school_year": "2007/2008",
+    "session": 1,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXIV_O_1.pdf"
+    ],
+    "key": [],
+    "state": "brak oficjalnej pary"
+  },
+  "OG_034/P2": {
+    "edition": 34,
+    "roman": "XXXIV",
+    "school_year": "2007/2008",
+    "session": 2,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXIV_O_2.pdf"
+    ],
+    "key": [],
+    "state": "brak oficjalnej pary"
+  },
+  "OG_034/P3": {
+    "edition": 34,
+    "roman": "XXXIV",
+    "school_year": "2007/2008",
+    "session": 3,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXIV_O_3.pdf"
+    ],
+    "key": [],
+    "state": "brak oficjalnej pary"
+  },
+  "OG_033/P1": {
+    "edition": 33,
+    "roman": "XXXIII",
+    "school_year": "2006/2007",
+    "session": 1,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXIII_O_1.pdf"
+    ],
+    "key": [],
+    "state": "brak oficjalnej pary"
+  },
+  "OG_033/P2": {
+    "edition": 33,
+    "roman": "XXXIII",
+    "school_year": "2006/2007",
+    "session": 2,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXIII_O_2.pdf"
+    ],
+    "key": [],
+    "state": "brak oficjalnej pary"
+  },
+  "OG_033/P3": {
+    "edition": 33,
+    "roman": "XXXIII",
+    "school_year": "2006/2007",
+    "session": 3,
+    "source": [
+      "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXIII_O_3.pdf"
+    ],
+    "key": [],
+    "state": "brak oficjalnej pary"
+  }
+}
