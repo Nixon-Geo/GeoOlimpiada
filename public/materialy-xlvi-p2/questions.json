@@ -1,0 +1,253 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "questions",
+  "items": [
+    {
+      "id": "OG_046_II_P2_Q13_A",
+      "edition_id": "OG_046",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_046_II_P2_Q13",
+      "question_number": 13,
+      "subpart_id": "A",
+      "pdf_page": 2,
+      "prompt": "Najdłuższy dzień na terytorium Polski trwa około:",
+      "answer": "17 godzin",
+      "data": {
+        "options": [
+          "15 godzin",
+          "17 godzin",
+          "19 godzin",
+          "21 godzin"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_046.p2.q13"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P2_XLVIOG.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P2_odp_XLVIOG.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_046_II_P2_Q13_B",
+      "edition_id": "OG_046",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_046_II_P2_Q13",
+      "question_number": 13,
+      "subpart_id": "B",
+      "pdf_page": 2,
+      "prompt": "Najniższa w ciągu roku wysokość górowania Słońca nad horyzontem w Warszawie wynosi około:",
+      "answer": "15°",
+      "data": {
+        "options": [
+          "10°",
+          "15°",
+          "20°",
+          "25°"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_046.p2.q13"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P2_XLVIOG.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P2_odp_XLVIOG.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_046_II_P2_Q13_C",
+      "edition_id": "OG_046",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_046_II_P2_Q13",
+      "question_number": 13,
+      "subpart_id": "C",
+      "pdf_page": 2,
+      "prompt": "Gdy w Krakowie (50°N, 20°E) jest wtorek godzina 13:00 czasu słonecznego, to na antypodach Krakowa jest:",
+      "answer": "wtorek, 01:00",
+      "data": {
+        "options": [
+          "poniedziałek, 01:00",
+          "wtorek, 01:00",
+          "środa, 01:00",
+          "środa, 13:00"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_046.p2.q13"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P2_XLVIOG.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P2_odp_XLVIOG.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_046_II_P2_Q13_D",
+      "edition_id": "OG_046",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_046_II_P2_Q13",
+      "question_number": 13,
+      "subpart_id": "D",
+      "pdf_page": 2,
+      "prompt": "W której stolicy państwa Słońce nie góruje w zenicie przynajmniej raz w roku?",
+      "answer": "Montevideo",
+      "data": {
+        "options": [
+          "Bogota",
+          "Brasilia",
+          "Caracas",
+          "Montevideo"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_046.p2.q13"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P2_XLVIOG.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P2_odp_XLVIOG.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_046_II_P2_Q13_E",
+      "edition_id": "OG_046",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_046_II_P2_Q13",
+      "question_number": 13,
+      "subpart_id": "E",
+      "pdf_page": 2,
+      "prompt": "Pozorny ruch Słońca po ekliptyce jest najszybszy:",
+      "answer": "w grudniu i styczniu",
+      "data": {
+        "options": [
+          "w grudniu i styczniu",
+          "w marcu i kwietniu",
+          "w czerwcu i lipcu",
+          "we wrześniu i październiku"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_046.p2.q13"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P2_XLVIOG.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P2_odp_XLVIOG.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    }
+  ],
+  "edition_id": "OG_046",
+  "parents": [
+    {
+      "id": "OG_046_II_P2_Q13",
+      "edition_id": "OG_046",
+      "question_number": 13,
+      "pdf_pages": [
+        2
+      ],
+      "part_ids": [
+        "OG_046_II_P2_Q13_A",
+        "OG_046_II_P2_Q13_B",
+        "OG_046_II_P2_Q13_C",
+        "OG_046_II_P2_Q13_D",
+        "OG_046_II_P2_Q13_E"
+      ],
+      "original_source_text_with_key": "Przy każdym zdaniu zaznacz jedną prawidłową odpowiedź, wstawiając znak „X” w odpowiedni kwadrat.\n\nA. Najdłuższy dzień na terytorium Polski trwa około:\n    15 godzin                 17 godzin                19 godzin                21 godzin\n\nB. Najniższa w ciągu roku wysokość górowania Słońca nad horyzontem w Warszawie wynosi około:\n    10°                       15°                      20°                      25°\n\nC. Gdy w Krakowie (50°N, 20°E) jest wtorek godzina 13:00 czasu słonecznego, to na antypodach Krakowa jest:\n    poniedziałek, 01:00       wtorek, 01:00            środa, 01:00             środa, 13:00\n\nD. W której stolicy państwa Słońce nie góruje w zenicie przynajmniej raz w roku?\n    Bogota                    Brasilia                  Caracas                  Montevideo\n\nE. Pozorny ruch Słońca po ekliptyce jest najszybszy:\n    w grudniu i styczniu          w marcu i kwietniu             w czerwcu i lipcu             we wrześniu i\n   październiku",
+      "exercise_text": "Przy każdym zdaniu zaznacz jedną prawidłową odpowiedź, wstawiając znak „X” w odpowiedni kwadrat.\n\nA. Najdłuższy dzień na terytorium Polski trwa około:\n□ 15 godzin\n□ 17 godzin\n□ 19 godzin\n□ 21 godzin\n\nB. Najniższa w ciągu roku wysokość górowania Słońca nad horyzontem w Warszawie wynosi około:\n□ 10°\n□ 15°\n□ 20°\n□ 25°\n\nC. Gdy w Krakowie (50°N, 20°E) jest wtorek godzina 13:00 czasu słonecznego, to na antypodach Krakowa jest:\n□ poniedziałek, 01:00\n□ wtorek, 01:00\n□ środa, 01:00\n□ środa, 13:00\n\nD. W której stolicy państwa Słońce nie góruje w zenicie przynajmniej raz w roku?\n□ Bogota\n□ Brasilia\n□ Caracas\n□ Montevideo\n\nE. Pozorny ruch Słońca po ekliptyce jest najszybszy:\n□ w grudniu i styczniu\n□ w marcu i kwietniu\n□ w czerwcu i lipcu\n□ we wrześniu i październiku"
+    }
+  ],
+  "school_year": "2019/2020",
+  "archive_selection": true
+}

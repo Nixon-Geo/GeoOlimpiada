@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "texts": {
+    "OG_045_II_P3_Q28": "Przeczytaj uważnie poniższe zdania i uzupełnij brakujące fragmenty, podkreślając jedną spośród czterech\npropozycji przedstawionych w nawiasach.\nA. W niższych partiach gór na obrzeżu Morza Śródziemnego naturalną roślinność stanowiły głównie lasy\n   (bukszpanowe / dębowe / jodłowe / laurowe).\n\nB. Najwyższe piętro leśne w górach na Bliskim Wschodzie i w Atlasie stanowiły lasy (bukowe / cedrowe /\n   świerkowe / wrzoścowe).\n\nC. Na stromych stokach i na obszarach zdegradowanych rosną kolczaste zarośla (chapparalu / knysna / makii\n   / tamaryszku).\n\nD. Współcześnie duże i coraz to większe powierzchnie zajmują sztuczne nasadzenia – lasy (araukariowe /\n   cisowe / eukaliptusowe / jodły kanadyjskiej)."
+  },
+  "layouts": {
+    "OG_045_II_P3_Q28": [
+      {
+        "text": "Przeczytaj uważnie poniższe zdania i uzupełnij brakujące fragmenty, podkreślając jedną spośród czterech\npropozycji przedstawionych w nawiasach.\nA. W niższych partiach gór na obrzeżu Morza Śródziemnego naturalną roślinność stanowiły głównie lasy\n   {{OG_045_II_P3_Q28_1}}.\n\nB. Najwyższe piętro leśne w górach na Bliskim Wschodzie i w Atlasie stanowiły lasy {{OG_045_II_P3_Q28_2}}.\n\nC. Na stromych stokach i na obszarach zdegradowanych rosną kolczaste zarośla {{OG_045_II_P3_Q28_3}}.\n\nD. Współcześnie duże i coraz to większe powierzchnie zajmują sztuczne nasadzenia – lasy {{OG_045_II_P3_Q28_4}}."
+      }
+    ]
+  },
+  "assets": {}
+}

@@ -1,0 +1,132 @@
+{
+  "archive_id": "OG_049/P3",
+  "sha256": {
+    "source": "1731946525d5dac434a2c18d4b705bdeb9d7e84142c3afec6943c9e41af31e02",
+    "key": "a085294413917a877b280df267245bb32d16f0d304dace5f48d7e096064bc055"
+  },
+  "tasks": [
+    {
+      "number": 20,
+      "key_page": 1,
+      "kind": "matched-boxes",
+      "topic": "Wulkan tarczowy",
+      "department": "Geologia",
+      "groups": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "pictures": [
+        {
+          "file": "p01-19.png",
+          "label": "Przekrój przez wulkan"
+        },
+        {
+          "file": "p01-20.png",
+          "label": "Mapa rozmieszczenia wulkanów"
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "key_page": 2,
+      "kind": "matched-boxes",
+      "topic": "Sejsmologia",
+      "department": "Geologia",
+      "groups": [
+        "A",
+        "B",
+        "C"
+      ],
+      "pictures": [
+        {
+          "file": "p02-16.png",
+          "label": "Schemat trzęsienia ziemi"
+        }
+      ],
+      "excluded_subparts": {
+        "D": "dwa zaznaczenia wymagają weryfikacji"
+      }
+    },
+    {
+      "number": 22,
+      "key_page": 3,
+      "kind": "matched-boxes",
+      "topic": "Procesy krasowe i rzeźba gór",
+      "department": "Geomorfologia",
+      "groups": [
+        "A",
+        "C"
+      ],
+      "excluded_subparts": {
+        "B": "odpowiedzi przy fotografiach wymagają weryfikacji"
+      }
+    },
+    {
+      "number": 23,
+      "key_page": 4,
+      "kind": "matched-boxes",
+      "topic": "Interpretacja przekroju geologicznego",
+      "department": "Geologia",
+      "groups": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "pictures": [
+        {
+          "file": "p04-11.png",
+          "label": "Przekrój geologiczny"
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "key_page": 5,
+      "kind": "matched-boxes",
+      "topic": "Czytanie profili geologicznych",
+      "department": "Geologia",
+      "groups": [
+        "A",
+        "B",
+        "C"
+      ],
+      "pictures": [
+        {
+          "file": "p05-15.png",
+          "label": "Profile geologiczne I i II"
+        },
+        {
+          "file": "p05-16.png",
+          "label": "Diagramy przedziałów czasu"
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "key_page": 6,
+      "kind": "matched-boxes",
+      "topic": "Sandry Polski",
+      "department": "Geomorfologia",
+      "groups": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "pictures": [
+        {
+          "file": "p06-18.png",
+          "label": "Mapa największych sandrów w Polsce"
+        }
+      ]
+    }
+  ]
+}

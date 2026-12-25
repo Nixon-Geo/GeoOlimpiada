@@ -1,0 +1,1633 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "questions",
+  "items": [
+    {
+      "id": "OG_049_II_P3_Q20_A",
+      "edition_id": "OG_049",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_049_II_P3_Q20",
+      "question_number": 20,
+      "subpart_id": "A",
+      "pdf_page": 1,
+      "prompt": "Część wulkanu wskazana strzałką i oznaczona na rysunku liczbą I to:",
+      "answer": "komin",
+      "data": {
+        "options": [
+          "dajka",
+          "komin",
+          "komora magmowa",
+          "krater",
+          "sill"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_049.p3.q20"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p01-19.png",
+          "pdf_page": 1,
+          "bbox_pt": [
+            72.92500305175781,
+            204.0899658203125,
+            321.7449951171875,
+            289.0899658203125
+          ],
+          "description": "Przekrój przez wulkan"
+        },
+        {
+          "path": "illustrations/p01-20.png",
+          "pdf_page": 1,
+          "bbox_pt": [
+            330.1700134277344,
+            198.89796447753906,
+            522.3699951171875,
+            289.5899658203125
+          ],
+          "description": "Mapa rozmieszczenia wulkanów"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3-odp.pdf",
+        "worksheet_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_049_II_P3_Q20_B",
+      "edition_id": "OG_049",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_049_II_P3_Q20",
+      "question_number": 20,
+      "subpart_id": "B",
+      "pdf_page": 1,
+      "prompt": "Typowym elementem wulkanów tarczowych są potoki lawowe (jeden z nich na rysunku wskazano strzałką i oznaczono liczbą II). Skały, które tworzą te potoki to najczęściej:",
+      "answer": "bazalty",
+      "data": {
+        "options": [
+          "bazalty",
+          "gabra",
+          "gnejsy",
+          "granity",
+          "kwarcyty"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_049.p3.q20"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p01-19.png",
+          "pdf_page": 1,
+          "bbox_pt": [
+            72.92500305175781,
+            204.0899658203125,
+            321.7449951171875,
+            289.0899658203125
+          ],
+          "description": "Przekrój przez wulkan"
+        },
+        {
+          "path": "illustrations/p01-20.png",
+          "pdf_page": 1,
+          "bbox_pt": [
+            330.1700134277344,
+            198.89796447753906,
+            522.3699951171875,
+            289.5899658203125
+          ],
+          "description": "Mapa rozmieszczenia wulkanów"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3-odp.pdf",
+        "worksheet_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_049_II_P3_Q20_C",
+      "edition_id": "OG_049",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_049_II_P3_Q20",
+      "question_number": 20,
+      "subpart_id": "C",
+      "pdf_page": 1,
+      "prompt": "O tym, czy magma jest kwaśna, czy zasadowa, decyduje zawartość:",
+      "answer": "krzemionki",
+      "data": {
+        "options": [
+          "dwutlenku węgla",
+          "glinu",
+          "krzemionki",
+          "węglanu wapnia",
+          "żelaza"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_049.p3.q20"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p01-19.png",
+          "pdf_page": 1,
+          "bbox_pt": [
+            72.92500305175781,
+            204.0899658203125,
+            321.7449951171875,
+            289.0899658203125
+          ],
+          "description": "Przekrój przez wulkan"
+        },
+        {
+          "path": "illustrations/p01-20.png",
+          "pdf_page": 1,
+          "bbox_pt": [
+            330.1700134277344,
+            198.89796447753906,
+            522.3699951171875,
+            289.5899658203125
+          ],
+          "description": "Mapa rozmieszczenia wulkanów"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3-odp.pdf",
+        "worksheet_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_049_II_P3_Q20_D",
+      "edition_id": "OG_049",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_049_II_P3_Q20",
+      "question_number": 20,
+      "subpart_id": "D",
+      "pdf_page": 1,
+      "prompt": "Wulkany tarczowe (efuzywne) powstają zazwyczaj:",
+      "answer": "nad plamami gorąca",
+      "data": {
+        "options": [
+          "na tarczach kontynentalnych",
+          "nad plamami gorąca",
+          "w strefach subdukcji",
+          "w strefach ruchów epejrogenicznych",
+          "we wszystkich wymienionych obszarach"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_049.p3.q20"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p01-19.png",
+          "pdf_page": 1,
+          "bbox_pt": [
+            72.92500305175781,
+            204.0899658203125,
+            321.7449951171875,
+            289.0899658203125
+          ],
+          "description": "Przekrój przez wulkan"
+        },
+        {
+          "path": "illustrations/p01-20.png",
+          "pdf_page": 1,
+          "bbox_pt": [
+            330.1700134277344,
+            198.89796447753906,
+            522.3699951171875,
+            289.5899658203125
+          ],
+          "description": "Mapa rozmieszczenia wulkanów"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3-odp.pdf",
+        "worksheet_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_049_II_P3_Q20_E",
+      "edition_id": "OG_049",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_049_II_P3_Q20",
+      "question_number": 20,
+      "subpart_id": "E",
+      "pdf_page": 1,
+      "prompt": "Na powyższej ilustracji lokalizację wulkanu tarczowego oznaczono literą:",
+      "answer": "a",
+      "data": {
+        "options": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_049.p3.q20"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p01-19.png",
+          "pdf_page": 1,
+          "bbox_pt": [
+            72.92500305175781,
+            204.0899658203125,
+            321.7449951171875,
+            289.0899658203125
+          ],
+          "description": "Przekrój przez wulkan"
+        },
+        {
+          "path": "illustrations/p01-20.png",
+          "pdf_page": 1,
+          "bbox_pt": [
+            330.1700134277344,
+            198.89796447753906,
+            522.3699951171875,
+            289.5899658203125
+          ],
+          "description": "Mapa rozmieszczenia wulkanów"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3-odp.pdf",
+        "worksheet_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_049_II_P3_Q20_F",
+      "edition_id": "OG_049",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_049_II_P3_Q20",
+      "question_number": 20,
+      "subpart_id": "F",
+      "pdf_page": 1,
+      "prompt": "W Polsce, dawnym wulkanem jest:",
+      "answer": "Ostrzyca (Pogórze Kaczawskie)",
+      "data": {
+        "options": [
+          "Babia Góra (Beskidy)",
+          "Kościelec (Tatry)",
+          "Miedzianka (Góry Świętokrzyskie)",
+          "Ostrzyca (Pogórze Kaczawskie)",
+          "Śnieżka (Sudety)"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_049.p3.q20"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p01-19.png",
+          "pdf_page": 1,
+          "bbox_pt": [
+            72.92500305175781,
+            204.0899658203125,
+            321.7449951171875,
+            289.0899658203125
+          ],
+          "description": "Przekrój przez wulkan"
+        },
+        {
+          "path": "illustrations/p01-20.png",
+          "pdf_page": 1,
+          "bbox_pt": [
+            330.1700134277344,
+            198.89796447753906,
+            522.3699951171875,
+            289.5899658203125
+          ],
+          "description": "Mapa rozmieszczenia wulkanów"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3-odp.pdf",
+        "worksheet_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_049_II_P3_Q21_A",
+      "edition_id": "OG_049",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_049_II_P3_Q21",
+      "question_number": 21,
+      "subpart_id": "A",
+      "pdf_page": 2,
+      "prompt": "Źródło fal sejsmicznych emitowanych podczas trzęsienia ziemi (oznaczone na rysunku literą Z) jest określane pojęciem:",
+      "answer": "hipocentrum",
+      "data": {
+        "options": [
+          "centryklina",
+          "depocentrum",
+          "epicentrum",
+          "hipocentrum",
+          "perycentyl"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_049.p3.q21"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p02-16.png",
+          "pdf_page": 2,
+          "bbox_pt": [
+            210.07000732421875,
+            171.58998107910156,
+            399.4000244140625,
+            270.78997802734375
+          ],
+          "description": "Schemat trzęsienia ziemi"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3-odp.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_049_II_P3_Q21_B",
+      "edition_id": "OG_049",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_049_II_P3_Q21",
+      "question_number": 21,
+      "subpart_id": "B",
+      "pdf_page": 2,
+      "prompt": "Do określania intensywności trzęsień Ziemi stosuje się skalę:",
+      "answer": "Mercallego",
+      "data": {
+        "options": [
+          "Kuipera",
+          "Mercallego",
+          "Mercatora",
+          "Mohorovičicia",
+          "Mohsa"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_049.p3.q21"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p02-16.png",
+          "pdf_page": 2,
+          "bbox_pt": [
+            210.07000732421875,
+            171.58998107910156,
+            399.4000244140625,
+            270.78997802734375
+          ],
+          "description": "Schemat trzęsienia ziemi"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3-odp.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_049_II_P3_Q21_C",
+      "edition_id": "OG_049",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_049_II_P3_Q21",
+      "question_number": 21,
+      "subpart_id": "C",
+      "pdf_page": 2,
+      "prompt": "Trzęsienia ziemi współcześnie występujące na Półwyspie Skandynawskim są związane z:",
+      "answer": "ruchami glaciizostatycznymi",
+      "data": {
+        "options": [
+          "aktywnością wulkaniczną",
+          "fałdowaniem orogenu",
+          "kolizją płyt litosfery",
+          "powstawaniem płyt litosfery",
+          "ruchami glaciizostatycznymi"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_049.p3.q21"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p02-16.png",
+          "pdf_page": 2,
+          "bbox_pt": [
+            210.07000732421875,
+            171.58998107910156,
+            399.4000244140625,
+            270.78997802734375
+          ],
+          "description": "Schemat trzęsienia ziemi"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3-odp.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_049_II_P3_Q22_A",
+      "edition_id": "OG_049",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_049_II_P3_Q22",
+      "question_number": 22,
+      "subpart_id": "A",
+      "pdf_page": 3,
+      "prompt": "Choć wapienie nie są skałami najłatwiej rozpuszczalnymi, jednak to właśnie w nich intensywnie rozwijają się procesy krasowe. Czynnikiem ułatwiającym rozpuszczanie wapieni jest to, że:",
+      "answer": "w wodzie wnikającej w skały obecny jest dwutlenek węgla",
+      "data": {
+        "options": [
+          "często mają domieszki substancji organicznych",
+          "mają przełam muszlowy",
+          "w atmosferze znajduje się argon",
+          "w wodzie wnikającej w skały obecny jest dwutlenek węgla",
+          "zawierają liczne skamieniałości"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_049.p3.q22"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3-odp.pdf",
+        "worksheet_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_049_II_P3_Q22_C",
+      "edition_id": "OG_049",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_049_II_P3_Q22",
+      "question_number": 22,
+      "subpart_id": "C",
+      "pdf_page": 3,
+      "prompt": "Niższe wysokości bezwzględne Gór Świętokrzyskich niż Tatr Zachodnich to przede wszystkim efekt:",
+      "answer": "dłuższego czasu oddziaływania procesów wietrzeniowych",
+      "data": {
+        "options": [
+          "braku deformacji tektonicznych",
+          "dłuższego czasu oddziaływania procesów wietrzeniowych",
+          "obecności fałdów o mniej skomplikowanej geometrii",
+          "obecności skał o mniejszej odporności na wietrzenie",
+          "położenia bardziej na północ"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_049.p3.q22"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3-odp.pdf",
+        "worksheet_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_049_II_P3_Q23_A",
+      "edition_id": "OG_049",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_049_II_P3_Q23",
+      "question_number": 23,
+      "subpart_id": "A",
+      "pdf_page": 4,
+      "prompt": "Widoczny na przekroju geologicznym uskok:",
+      "answer": "utworzył się przed powstaniem kompleksu skał oznaczonego liczbą 3",
+      "data": {
+        "options": [
+          "jest najmłodszym elementem budowy geologicznej",
+          "jest najstarszym elementem budowy geologicznej",
+          "powstał przed fałdowaniem",
+          "utworzył się po powstaniu kompleksu skał oznaczonego liczbą 3",
+          "utworzył się przed powstaniem kompleksu skał oznaczonego liczbą 3"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_049.p3.q23"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p04-11.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            96.375,
+            109.65000915527344,
+            498.885009765625,
+            322.20001220703125
+          ],
+          "description": "Przekrój geologiczny"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3-odp.pdf",
+        "worksheet_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_049_II_P3_Q23_B",
+      "edition_id": "OG_049",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_049_II_P3_Q23",
+      "question_number": 23,
+      "subpart_id": "B",
+      "pdf_page": 4,
+      "prompt": "Interpretacja tego przekroju geologicznego:",
+      "answer": "pozwala na określenie wieku względnego struktur",
+      "data": {
+        "options": [
+          "pozwala na określenie wieku bezwzględnego struktur",
+          "pozwala na określenie wieku względnego struktur",
+          "pozwala na określenie wieku względnego tylko struktur powstałych po utworzeniu uskoku",
+          "pozwala na określenie zarówno wieku względnego, jak i bezwzględnego struktur",
+          "nie pozwala na określenie ani wieku względnego, ani bezwzględnego struktur"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_049.p3.q23"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p04-11.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            96.375,
+            109.65000915527344,
+            498.885009765625,
+            322.20001220703125
+          ],
+          "description": "Przekrój geologiczny"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3-odp.pdf",
+        "worksheet_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_049_II_P3_Q23_C",
+      "edition_id": "OG_049",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_049_II_P3_Q23",
+      "question_number": 23,
+      "subpart_id": "C",
+      "pdf_page": 4,
+      "prompt": "Zmiany litologii skał w kompleksach oznaczony liczbami 1 i 2 wskazują, że kolejne warstwy tworzyły się:",
+      "answer": "w stopniowo spłycającym się zbiorniku morskim",
+      "data": {
+        "options": [
+          "na lądzie, na który stopniowo wkraczało morze",
+          "na lądzie, w trakcie intensywnego dźwigania tego obszaru",
+          "w stopniowo pogłębiającym się zbiorniku morskim",
+          "w stopniowo spłycającym się zbiorniku morskim",
+          "w trakcie stopniowego przeobrażania skał osadowych w metamorficzne"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_049.p3.q23"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p04-11.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            96.375,
+            109.65000915527344,
+            498.885009765625,
+            322.20001220703125
+          ],
+          "description": "Przekrój geologiczny"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3-odp.pdf",
+        "worksheet_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_049_II_P3_Q23_D",
+      "edition_id": "OG_049",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_049_II_P3_Q23",
+      "question_number": 23,
+      "subpart_id": "D",
+      "pdf_page": 4,
+      "prompt": "Z obecnością deformacji tektonicznych z pewnością związane są następujące elementy przekroju:",
+      "answer": "ułożenie warstw w obrębie kompleksów oznaczonych liczbami 1 i 2 oraz uskok, który je przecina",
+      "data": {
+        "options": [
+          "kompleks skał oznaczony liczbą 3",
+          "pagórkowata rzeźba terenu",
+          "powierzchnia ścięcia erozyjnego poniżej kompleksu skał oznaczonego liczbą 3",
+          "ułożenie warstw w obrębie kompleksów oznaczonych liczbami 1 i 2 oraz uskok, który je przecina",
+          "ułożenie warstw w obrębie kompleksów oznaczonych liczbami 3 i 4"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_049.p3.q23"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p04-11.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            96.375,
+            109.65000915527344,
+            498.885009765625,
+            322.20001220703125
+          ],
+          "description": "Przekrój geologiczny"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3-odp.pdf",
+        "worksheet_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_049_II_P3_Q24_A",
+      "edition_id": "OG_049",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_049_II_P3_Q24",
+      "question_number": 24,
+      "subpart_id": "A",
+      "pdf_page": 5,
+      "prompt": "Nie znając historii geologicznej obszaru, określenie wzajemnej relacji wiekowej skał widocznych w dwóch oddalonych od siebie odsłonięciach:",
+      "answer": "jest możliwe, jeśli w jednym odsłonięciu znajdziemy trylobity, a w drugim belemnity",
+      "data": {
+        "options": [
+          "jest możliwe, jeśli w jednym odsłonięciu znajdziemy amonity",
+          "jest możliwe, jeśli w jednym odsłonięciu znajdziemy trylobity, a w drugim belemnity",
+          "jest możliwe, jeśli w jednym odsłonięciu znajdziemy wapienie, a w drugim piaskowce",
+          "jest możliwe, jeśli w jednym odsłonięciu znajdziemy warstwy o miąższości kilku centymetrów, a w drugim kilku metrów",
+          "nigdy nie jest możliwe"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_049.p3.q24"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p05-15.png",
+          "pdf_page": 5,
+          "bbox_pt": [
+            221.14999389648438,
+            290.78997802734375,
+            373.70001220703125,
+            446.65997314453125
+          ],
+          "description": "Profile geologiczne I i II"
+        },
+        {
+          "path": "illustrations/p05-16.png",
+          "pdf_page": 5,
+          "bbox_pt": [
+            89.9000015258789,
+            607.97998046875,
+            505.04998779296875,
+            692.97998046875
+          ],
+          "description": "Diagramy przedziałów czasu"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3-odp.pdf",
+        "worksheet_pages": [
+          5,
+          6
+        ],
+        "key_pages": [
+          5
+        ]
+      }
+    },
+    {
+      "id": "OG_049_II_P3_Q24_B",
+      "edition_id": "OG_049",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_049_II_P3_Q24",
+      "question_number": 24,
+      "subpart_id": "B",
+      "pdf_page": 5,
+      "prompt": "Profile geologiczne oznaczone literami I i II różnią się od siebie – w profilu II brakuje pakietu skał, które na profilu I oznaczono liczbą 2. Spośród wymienionych niżej przyczyn wskaż tę, która może odpowiadać za brak tego pakietu skał w profilu II.",
+      "answer": "działanie erozji po powstaniu pakietu warstw 1, ale przed powstaniem pakietu warstw 3",
+      "data": {
+        "options": [
+          "działanie erozji po powstaniu pakietu warstw 1, ale przed powstaniem pakietu warstw 2",
+          "działanie erozji po powstaniu pakietu warstw 1, ale przed powstaniem pakietu warstw 3",
+          "działanie erozji po powstaniu pakietu warstw 3",
+          "przerwa w sedymentacji w rejonie profilu II, po osadzeniu pakietu warstw 2",
+          "wystąpienie fałdowania po osadzeniu pakietu warstw 2"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_049.p3.q24"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p05-15.png",
+          "pdf_page": 5,
+          "bbox_pt": [
+            221.14999389648438,
+            290.78997802734375,
+            373.70001220703125,
+            446.65997314453125
+          ],
+          "description": "Profile geologiczne I i II"
+        },
+        {
+          "path": "illustrations/p05-16.png",
+          "pdf_page": 5,
+          "bbox_pt": [
+            89.9000015258789,
+            607.97998046875,
+            505.04998779296875,
+            692.97998046875
+          ],
+          "description": "Diagramy przedziałów czasu"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3-odp.pdf",
+        "worksheet_pages": [
+          5,
+          6
+        ],
+        "key_pages": [
+          5
+        ]
+      }
+    },
+    {
+      "id": "OG_049_II_P3_Q24_C",
+      "edition_id": "OG_049",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_049_II_P3_Q24",
+      "question_number": 24,
+      "subpart_id": "C",
+      "pdf_page": 5,
+      "prompt": "Na którym diagramie poprawnie zaznaczono przedziały czasu, w których tworzyły się pakiety warstw przedstawione i oznaczone liczbami 1-3 na profilu II?",
+      "answer": "d",
+      "data": {
+        "options": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_049.p3.q24"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p05-15.png",
+          "pdf_page": 5,
+          "bbox_pt": [
+            221.14999389648438,
+            290.78997802734375,
+            373.70001220703125,
+            446.65997314453125
+          ],
+          "description": "Profile geologiczne I i II"
+        },
+        {
+          "path": "illustrations/p05-16.png",
+          "pdf_page": 5,
+          "bbox_pt": [
+            89.9000015258789,
+            607.97998046875,
+            505.04998779296875,
+            692.97998046875
+          ],
+          "description": "Diagramy przedziałów czasu"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3-odp.pdf",
+        "worksheet_pages": [
+          5,
+          6
+        ],
+        "key_pages": [
+          5
+        ]
+      }
+    },
+    {
+      "id": "OG_049_II_P3_Q25_A",
+      "edition_id": "OG_049",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_049_II_P3_Q25",
+      "question_number": 25,
+      "subpart_id": "A",
+      "pdf_page": 6,
+      "prompt": "Stożek sandrowy na Kurpiach oznaczono literą:",
+      "answer": "d",
+      "data": {
+        "options": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_049.p3.q25"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p06-18.png",
+          "pdf_page": 6,
+          "bbox_pt": [
+            215.14999389648438,
+            109.65000915527344,
+            380.04998779296875,
+            262.69000244140625
+          ],
+          "description": "Mapa największych sandrów w Polsce"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3-odp.pdf",
+        "worksheet_pages": [
+          6,
+          7
+        ],
+        "key_pages": [
+          6
+        ]
+      }
+    },
+    {
+      "id": "OG_049_II_P3_Q25_B",
+      "edition_id": "OG_049",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_049_II_P3_Q25",
+      "question_number": 25,
+      "subpart_id": "B",
+      "pdf_page": 6,
+      "prompt": "Stożek sandrowy na Kurpiach powstał podczas zlodowacenia:",
+      "answer": "Wisły",
+      "data": {
+        "options": [
+          "Nidy",
+          "Odry",
+          "Sanu",
+          "Warty",
+          "Wisły"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_049.p3.q25"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p06-18.png",
+          "pdf_page": 6,
+          "bbox_pt": [
+            215.14999389648438,
+            109.65000915527344,
+            380.04998779296875,
+            262.69000244140625
+          ],
+          "description": "Mapa największych sandrów w Polsce"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3-odp.pdf",
+        "worksheet_pages": [
+          6,
+          7
+        ],
+        "key_pages": [
+          6
+        ]
+      }
+    },
+    {
+      "id": "OG_049_II_P3_Q25_C",
+      "edition_id": "OG_049",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_049_II_P3_Q25",
+      "question_number": 25,
+      "subpart_id": "C",
+      "pdf_page": 6,
+      "prompt": "Stożek sandrowy na Kurpiach jest głównie rezultatem osadzania materiału klastycznego:",
+      "answer": "przez rzeki polodowcowe na przedpolu lądolodu",
+      "data": {
+        "options": [
+          "na skutek zatrzymania odpływu wód pra-Wisły",
+          "przez rzeki polodowcowe na przedpolu lądolodu",
+          "w szczelinach w obrębie lądolodu",
+          "wyciśniętego spod lądolodu",
+          "wytopionego w spągu lądolodu"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_049.p3.q25"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p06-18.png",
+          "pdf_page": 6,
+          "bbox_pt": [
+            215.14999389648438,
+            109.65000915527344,
+            380.04998779296875,
+            262.69000244140625
+          ],
+          "description": "Mapa największych sandrów w Polsce"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3-odp.pdf",
+        "worksheet_pages": [
+          6,
+          7
+        ],
+        "key_pages": [
+          6
+        ]
+      }
+    },
+    {
+      "id": "OG_049_II_P3_Q25_D",
+      "edition_id": "OG_049",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_049_II_P3_Q25",
+      "question_number": 25,
+      "subpart_id": "D",
+      "pdf_page": 6,
+      "prompt": "Dominującym materiałem budującym stożek sandrowy na Kurpiach są:",
+      "answer": "piaski i żwiry",
+      "data": {
+        "options": [
+          "iły i muły",
+          "iły i żwiry",
+          "piaski i żwiry",
+          "żwiry i głazy",
+          "mieszaniny wszystkich wymienionych"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_049.p3.q25"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p06-18.png",
+          "pdf_page": 6,
+          "bbox_pt": [
+            215.14999389648438,
+            109.65000915527344,
+            380.04998779296875,
+            262.69000244140625
+          ],
+          "description": "Mapa największych sandrów w Polsce"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3-odp.pdf",
+        "worksheet_pages": [
+          6,
+          7
+        ],
+        "key_pages": [
+          6
+        ]
+      }
+    },
+    {
+      "id": "OG_049_II_P3_Q25_E",
+      "edition_id": "OG_049",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_049_II_P3_Q25",
+      "question_number": 25,
+      "subpart_id": "E",
+      "pdf_page": 6,
+      "prompt": "W materiale budującym stożek sandrowy na Kurpiach licznie występują:",
+      "answer": "bursztyny",
+      "data": {
+        "options": [
+          "bursztyny",
+          "głazy narzutowe",
+          "konkrecje fosforytowe",
+          "okruchy złota",
+          "skamieniałości bezkręgowców"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_049.p3.q25"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p06-18.png",
+          "pdf_page": 6,
+          "bbox_pt": [
+            215.14999389648438,
+            109.65000915527344,
+            380.04998779296875,
+            262.69000244140625
+          ],
+          "description": "Mapa największych sandrów w Polsce"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3-odp.pdf",
+        "worksheet_pages": [
+          6,
+          7
+        ],
+        "key_pages": [
+          6
+        ]
+      }
+    },
+    {
+      "id": "OG_049_II_P3_Q25_F",
+      "edition_id": "OG_049",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_049_II_P3_Q25",
+      "question_number": 25,
+      "subpart_id": "F",
+      "pdf_page": 6,
+      "prompt": "Typowymi formami rzeźby występującymi na powierzchni stożków sandrowych są:",
+      "answer": "wydmy",
+      "data": {
+        "options": [
+          "ozy",
+          "starorzecza",
+          "wąwozy",
+          "wydmy",
+          "żleby"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_049.p3.q25"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p06-18.png",
+          "pdf_page": 6,
+          "bbox_pt": [
+            215.14999389648438,
+            109.65000915527344,
+            380.04998779296875,
+            262.69000244140625
+          ],
+          "description": "Mapa największych sandrów w Polsce"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3-odp.pdf",
+        "worksheet_pages": [
+          6,
+          7
+        ],
+        "key_pages": [
+          6
+        ]
+      }
+    },
+    {
+      "id": "OG_049_II_P3_Q25_G",
+      "edition_id": "OG_049",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_049_II_P3_Q25",
+      "question_number": 25,
+      "subpart_id": "G",
+      "pdf_page": 6,
+      "prompt": "Współcześnie powierzchnie sandrów porastają zwykle:",
+      "answer": "bory sosnowe",
+      "data": {
+        "options": [
+          "bory sosnowe",
+          "dąbrowy",
+          "grądy",
+          "łęgi",
+          "olsy"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_049.p3.q25"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p06-18.png",
+          "pdf_page": 6,
+          "bbox_pt": [
+            215.14999389648438,
+            109.65000915527344,
+            380.04998779296875,
+            262.69000244140625
+          ],
+          "description": "Mapa największych sandrów w Polsce"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P3-odp.pdf",
+        "worksheet_pages": [
+          6,
+          7
+        ],
+        "key_pages": [
+          6
+        ]
+      }
+    }
+  ],
+  "edition_id": "OG_049",
+  "parents": [
+    {
+      "id": "OG_049_II_P3_Q20",
+      "edition_id": "OG_049",
+      "question_number": 20,
+      "pdf_pages": [
+        1
+      ],
+      "part_ids": [
+        "OG_049_II_P3_Q20_A",
+        "OG_049_II_P3_Q20_B",
+        "OG_049_II_P3_Q20_C",
+        "OG_049_II_P3_Q20_D",
+        "OG_049_II_P3_Q20_E",
+        "OG_049_II_P3_Q20_F"
+      ],
+      "original_source_text_with_key": "Na rysunku przedstawiono przekrój przez wulkan tarczowy (efuzywny). Uzupełnij poniższe zdania,\nwstawiając znak „X” w odpowiednie kwadraty (w każdym przypadku poprawna jest jedna odpowiedź).\n\n\n\n\nA. Część wulkanu wskazana strzałką i oznaczona na rysunku liczbą I to:\n    dajka         komin          komora magmowa              krater        sill\n\nB. Typowym elementem wulkanów tarczowych są potoki lawowe (jeden z nich na rysunku wskazano\n   strzałką i oznaczono liczbą II). Skały, które tworzą te potoki to najczęściej:\n    bazalty          gabra        gnejsy         granity        kwarcyty\n\nC. O tym, czy magma jest kwaśna, czy zasadowa, decyduje zawartość:\n    dwutlenku węgla            glinu       krzemionki          węglanu wapnia       żelaza\n\nD. Wulkany tarczowe (efuzywne) powstają zazwyczaj:\n    na tarczach kontynentalnych      nad plamami gorąca     w strefach subdukcji\n    w strefach ruchów epejrogenicznych     we wszystkich wymienionych obszarach\n\nE. Na powyższej ilustracji lokalizację wulkanu tarczowego oznaczono literą:\n    a          b       c         d         e\n\nF. W Polsce, dawnym wulkanem jest:\n    Babia Góra (Beskidy)      Kościelec (Tatry)    Miedzianka (Góry Świętokrzyskie)\n    Ostrzyca (Pogórze Kaczawskie)     Śnieżka (Sudety)",
+      "exercise_text": "Na rysunku przedstawiono przekrój przez wulkan tarczowy (efuzywny). Uzupełnij poniższe zdania,\nwstawiając znak „X” w odpowiednie kwadraty (w każdym przypadku poprawna jest jedna odpowiedź).\n\nA. Część wulkanu wskazana strzałką i oznaczona na rysunku liczbą I to:\n□ dajka\n□ komin\n□ komora magmowa\n□ krater\n□ sill\n\nB. Typowym elementem wulkanów tarczowych są potoki lawowe (jeden z nich na rysunku wskazano strzałką i oznaczono liczbą II). Skały, które tworzą te potoki to najczęściej:\n□ bazalty\n□ gabra\n□ gnejsy\n□ granity\n□ kwarcyty\n\nC. O tym, czy magma jest kwaśna, czy zasadowa, decyduje zawartość:\n□ dwutlenku węgla\n□ glinu\n□ krzemionki\n□ węglanu wapnia\n□ żelaza\n\nD. Wulkany tarczowe (efuzywne) powstają zazwyczaj:\n□ na tarczach kontynentalnych\n□ nad plamami gorąca\n□ w strefach subdukcji\n□ w strefach ruchów epejrogenicznych\n□ we wszystkich wymienionych obszarach\n\nE. Na powyższej ilustracji lokalizację wulkanu tarczowego oznaczono literą:\n□ a\n□ b\n□ c\n□ d\n□ e\n\nF. W Polsce, dawnym wulkanem jest:\n□ Babia Góra (Beskidy)\n□ Kościelec (Tatry)\n□ Miedzianka (Góry Świętokrzyskie)\n□ Ostrzyca (Pogórze Kaczawskie)\n□ Śnieżka (Sudety)"
+    },
+    {
+      "id": "OG_049_II_P3_Q21",
+      "edition_id": "OG_049",
+      "question_number": 21,
+      "pdf_pages": [
+        2
+      ],
+      "part_ids": [
+        "OG_049_II_P3_Q21_A",
+        "OG_049_II_P3_Q21_B",
+        "OG_049_II_P3_Q21_C"
+      ],
+      "original_source_text_with_key": "Uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie kwadraty (w każdym przypadku poprawna\njest jedna odpowiedź).\n\nA. Źródło fal sejsmicznych emitowanych podczas trzęsienia ziemi (oznaczone na rysunku literą Z) jest\n   określane pojęciem:\n    centryklina        depocentrum           epicentrum          hipocentrum       perycentyl\n\n\n\n\nB. Do określania intensywności trzęsień Ziemi stosuje się skalę:\n    Kuipera          Mercallego          Mercatora          Mohorovičicia         Mohsa\n\nC. Trzęsienia ziemi współcześnie występujące na Półwyspie Skandynawskim są związane z:\n    aktywnością wulkaniczną              fałdowaniem orogenu          kolizją płyt litosfery\n    powstawaniem płyt litosfery          ruchami glaciizostatycznymi\n\nD. Spośród poniższych regionów Polski najmniejsze prawdopodobieństwo powstania trzęsienia ziemi\n   występuje:\n    na Mazurach       na Podhalu    na Pomorzu Zachodnim\n    w Beskidzie Sądeckim     w Sudetach,\n   a przyczyną tego jest:\n    obecność grubej pokrywy osadów polodowcowych\n    obecność w podłożu sztywnej platformy wschodnioeuropejskiej\n    obecność w podłożu warstw pochłaniających fale sejsmiczne\n    podłoże zbudowane z bloków rozdzielonych uskokami, które są barierami dla fal sejsmicznych\n    skomplikowana tektonika, uniemożliwiająca rozchodzenie się fal sejsmicznych",
+      "exercise_text": "Uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie kwadraty (w każdym przypadku poprawna\njest jedna odpowiedź).\n\nA. Źródło fal sejsmicznych emitowanych podczas trzęsienia ziemi (oznaczone na rysunku literą Z) jest określane pojęciem:\n□ centryklina\n□ depocentrum\n□ epicentrum\n□ hipocentrum\n□ perycentyl\n\nB. Do określania intensywności trzęsień Ziemi stosuje się skalę:\n□ Kuipera\n□ Mercallego\n□ Mercatora\n□ Mohorovičicia\n□ Mohsa\n\nC. Trzęsienia ziemi współcześnie występujące na Półwyspie Skandynawskim są związane z:\n□ aktywnością wulkaniczną\n□ fałdowaniem orogenu\n□ kolizją płyt litosfery\n□ powstawaniem płyt litosfery\n□ ruchami glaciizostatycznymi"
+    },
+    {
+      "id": "OG_049_II_P3_Q22",
+      "edition_id": "OG_049",
+      "question_number": 22,
+      "pdf_pages": [
+        3
+      ],
+      "part_ids": [
+        "OG_049_II_P3_Q22_A",
+        "OG_049_II_P3_Q22_C"
+      ],
+      "original_source_text_with_key": "Uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie kwadraty (w każdym przypadku poprawna\njest jedna odpowiedź).\n\nA. Choć wapienie nie są skałami najłatwiej rozpuszczalnymi, jednak to właśnie w nich intensywnie\n   rozwijają się procesy krasowe. Czynnikiem ułatwiającym rozpuszczanie wapieni jest to, że:\n    często mają domieszki substancji organicznych\n    mają przełam muszlowy\n    w atmosferze znajduje się argon\n    w wodzie wnikającej w skały obecny jest dwutlenek węgla\n    zawierają liczne skamieniałości\n\nB. Na którym zdjęciu znajdują się formy rzeźby powstałe głównie w wyniku działania procesów krasowych?\n   Wstaw znak „X” w kwadrat w lewym górnym rogu odpowiedniego zdjęcia.\n\n\n\n\nC. Niższe wysokości bezwzględne Gór Świętokrzyskich niż Tatr Zachodnich to przede wszystkim efekt:\n    braku deformacji tektonicznych\n    dłuższego czasu oddziaływania procesów wietrzeniowych\n    obecności fałdów o mniej skomplikowanej geometrii\n    obecności skał o mniejszej odporności na wietrzenie\n    położenia bardziej na północ",
+      "exercise_text": "Uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie kwadraty (w każdym przypadku poprawna\njest jedna odpowiedź).\n\nA. Choć wapienie nie są skałami najłatwiej rozpuszczalnymi, jednak to właśnie w nich intensywnie rozwijają się procesy krasowe. Czynnikiem ułatwiającym rozpuszczanie wapieni jest to, że:\n□ często mają domieszki substancji organicznych\n□ mają przełam muszlowy\n□ w atmosferze znajduje się argon\n□ w wodzie wnikającej w skały obecny jest dwutlenek węgla\n□ zawierają liczne skamieniałości\n\nC. Niższe wysokości bezwzględne Gór Świętokrzyskich niż Tatr Zachodnich to przede wszystkim efekt:\n□ braku deformacji tektonicznych\n□ dłuższego czasu oddziaływania procesów wietrzeniowych\n□ obecności fałdów o mniej skomplikowanej geometrii\n□ obecności skał o mniejszej odporności na wietrzenie\n□ położenia bardziej na północ"
+    },
+    {
+      "id": "OG_049_II_P3_Q23",
+      "edition_id": "OG_049",
+      "question_number": 23,
+      "pdf_pages": [
+        4
+      ],
+      "part_ids": [
+        "OG_049_II_P3_Q23_A",
+        "OG_049_II_P3_Q23_B",
+        "OG_049_II_P3_Q23_C",
+        "OG_049_II_P3_Q23_D"
+      ],
+      "original_source_text_with_key": "Przeanalizuj przekrój geologiczny i uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie\nkwadraty (w każdym przypadku poprawna jest jedna odpowiedź).\n\n\n\n\nA. Widoczny na przekroju geologicznym uskok:\n    jest najmłodszym elementem budowy geologicznej\n    jest najstarszym elementem budowy geologicznej\n    powstał przed fałdowaniem\n    utworzył się po powstaniu kompleksu skał oznaczonego liczbą 3\n    utworzył się przed powstaniem kompleksu skał oznaczonego liczbą 3\n\nB. Interpretacja tego przekroju geologicznego:\n    pozwala na określenie wieku bezwzględnego struktur\n    pozwala na określenie wieku względnego struktur\n    pozwala na określenie wieku względnego tylko struktur powstałych po utworzeniu uskoku\n    pozwala na określenie zarówno wieku względnego, jak i bezwzględnego struktur\n    nie pozwala na określenie ani wieku względnego, ani bezwzględnego struktur\n\nC. Zmiany litologii skał w kompleksach oznaczony liczbami 1 i 2 wskazują, że kolejne warstwy tworzyły się:\n    na lądzie, na który stopniowo wkraczało morze\n    na lądzie, w trakcie intensywnego dźwigania tego obszaru\n    w stopniowo pogłębiającym się zbiorniku morskim\n    w stopniowo spłycającym się zbiorniku morskim\n    w trakcie stopniowego przeobrażania skał osadowych w metamorficzne\n\nD. Z obecnością deformacji tektonicznych z pewnością związane są następujące elementy przekroju:\n    kompleks skał oznaczony liczbą 3\n    pagórkowata rzeźba terenu\n    powierzchnia ścięcia erozyjnego poniżej kompleksu skał oznaczonego liczbą 3\n    ułożenie warstw w obrębie kompleksów oznaczonych liczbami 1 i 2 oraz uskok, który je przecina\n    ułożenie warstw w obrębie kompleksów oznaczonych liczbami 3 i 4",
+      "exercise_text": "Przeanalizuj przekrój geologiczny i uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie\nkwadraty (w każdym przypadku poprawna jest jedna odpowiedź).\n\nA. Widoczny na przekroju geologicznym uskok:\n□ jest najmłodszym elementem budowy geologicznej\n□ jest najstarszym elementem budowy geologicznej\n□ powstał przed fałdowaniem\n□ utworzył się po powstaniu kompleksu skał oznaczonego liczbą 3\n□ utworzył się przed powstaniem kompleksu skał oznaczonego liczbą 3\n\nB. Interpretacja tego przekroju geologicznego:\n□ pozwala na określenie wieku bezwzględnego struktur\n□ pozwala na określenie wieku względnego struktur\n□ pozwala na określenie wieku względnego tylko struktur powstałych po utworzeniu uskoku\n□ pozwala na określenie zarówno wieku względnego, jak i bezwzględnego struktur\n□ nie pozwala na określenie ani wieku względnego, ani bezwzględnego struktur\n\nC. Zmiany litologii skał w kompleksach oznaczony liczbami 1 i 2 wskazują, że kolejne warstwy tworzyły się:\n□ na lądzie, na który stopniowo wkraczało morze\n□ na lądzie, w trakcie intensywnego dźwigania tego obszaru\n□ w stopniowo pogłębiającym się zbiorniku morskim\n□ w stopniowo spłycającym się zbiorniku morskim\n□ w trakcie stopniowego przeobrażania skał osadowych w metamorficzne\n\nD. Z obecnością deformacji tektonicznych z pewnością związane są następujące elementy przekroju:\n□ kompleks skał oznaczony liczbą 3\n□ pagórkowata rzeźba terenu\n□ powierzchnia ścięcia erozyjnego poniżej kompleksu skał oznaczonego liczbą 3\n□ ułożenie warstw w obrębie kompleksów oznaczonych liczbami 1 i 2 oraz uskok, który je przecina\n□ ułożenie warstw w obrębie kompleksów oznaczonych liczbami 3 i 4"
+    },
+    {
+      "id": "OG_049_II_P3_Q24",
+      "edition_id": "OG_049",
+      "question_number": 24,
+      "pdf_pages": [
+        5
+      ],
+      "part_ids": [
+        "OG_049_II_P3_Q24_A",
+        "OG_049_II_P3_Q24_B",
+        "OG_049_II_P3_Q24_C"
+      ],
+      "original_source_text_with_key": "Uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie kwadraty (w każdym przypadku poprawna\njest jedna odpowiedź).\n\nA. Nie znając historii geologicznej obszaru, określenie wzajemnej relacji wiekowej skał widocznych\n   w dwóch oddalonych od siebie odsłonięciach:\n    jest możliwe, jeśli w jednym odsłonięciu znajdziemy amonity\n    jest możliwe, jeśli w jednym odsłonięciu znajdziemy trylobity, a w drugim belemnity\n    jest możliwe, jeśli w jednym odsłonięciu znajdziemy wapienie, a w drugim piaskowce\n    jest możliwe, jeśli w jednym odsłonięciu znajdziemy warstwy o miąższości kilku centymetrów,\n     a w drugim kilku metrów\n    nigdy nie jest możliwe\n\nB. Profile geologiczne oznaczone literami I i II różnią się od siebie – w profilu II brakuje pakietu skał,\n   które na profilu I oznaczono liczbą 2. Spośród wymienionych niżej przyczyn wskaż tę, która może\n   odpowiadać za brak tego pakietu skał w profilu II.\n\n\n\n\n    działanie erozji po powstaniu pakietu warstw 1, ale przed powstaniem pakietu warstw 2\n    działanie erozji po powstaniu pakietu warstw 1, ale przed powstaniem pakietu warstw 3\n    działanie erozji po powstaniu pakietu warstw 3\n    przerwa w sedymentacji w rejonie profilu II, po osadzeniu pakietu warstw 2\n    wystąpienie fałdowania po osadzeniu pakietu warstw 2\n\nC. Na którym diagramie poprawnie zaznaczono przedziały czasu, w których tworzyły się pakiety warstw\n   przedstawione i oznaczone liczbami 1-3 na profilu II?\n\n          a                  b                   c                  d                   e",
+      "exercise_text": "Uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie kwadraty (w każdym przypadku poprawna\njest jedna odpowiedź).\n\nA. Nie znając historii geologicznej obszaru, określenie wzajemnej relacji wiekowej skał widocznych w dwóch oddalonych od siebie odsłonięciach:\n□ jest możliwe, jeśli w jednym odsłonięciu znajdziemy amonity\n□ jest możliwe, jeśli w jednym odsłonięciu znajdziemy trylobity, a w drugim belemnity\n□ jest możliwe, jeśli w jednym odsłonięciu znajdziemy wapienie, a w drugim piaskowce\n□ jest możliwe, jeśli w jednym odsłonięciu znajdziemy warstwy o miąższości kilku centymetrów, a w drugim kilku metrów\n□ nigdy nie jest możliwe\n\nB. Profile geologiczne oznaczone literami I i II różnią się od siebie – w profilu II brakuje pakietu skał, które na profilu I oznaczono liczbą 2. Spośród wymienionych niżej przyczyn wskaż tę, która może odpowiadać za brak tego pakietu skał w profilu II.\n□ działanie erozji po powstaniu pakietu warstw 1, ale przed powstaniem pakietu warstw 2\n□ działanie erozji po powstaniu pakietu warstw 1, ale przed powstaniem pakietu warstw 3\n□ działanie erozji po powstaniu pakietu warstw 3\n□ przerwa w sedymentacji w rejonie profilu II, po osadzeniu pakietu warstw 2\n□ wystąpienie fałdowania po osadzeniu pakietu warstw 2\n\nC. Na którym diagramie poprawnie zaznaczono przedziały czasu, w których tworzyły się pakiety warstw przedstawione i oznaczone liczbami 1-3 na profilu II?\n□ a\n□ b\n□ c\n□ d\n□ e"
+    },
+    {
+      "id": "OG_049_II_P3_Q25",
+      "edition_id": "OG_049",
+      "question_number": 25,
+      "pdf_pages": [
+        6
+      ],
+      "part_ids": [
+        "OG_049_II_P3_Q25_A",
+        "OG_049_II_P3_Q25_B",
+        "OG_049_II_P3_Q25_C",
+        "OG_049_II_P3_Q25_D",
+        "OG_049_II_P3_Q25_E",
+        "OG_049_II_P3_Q25_F",
+        "OG_049_II_P3_Q25_G"
+      ],
+      "original_source_text_with_key": "Mapa przedstawia lokalizację największych sandrów w Polsce. Uzupełnij poniższe zdania, wstawiając\nznak „X” w odpowiednie kwadraty (w każdym przypadku poprawna jest jedna odpowiedź).\n\n\n\n\nA. Stożek sandrowy na Kurpiach oznaczono literą:\n    a        b         c         d        e\n\nB. Stożek sandrowy na Kurpiach powstał podczas zlodowacenia:\n    Nidy         Odry          Sanu         Warty         Wisły\n\nC. Stożek sandrowy na Kurpiach jest głównie rezultatem osadzania materiału klastycznego:\n    na skutek zatrzymania odpływu wód pra-Wisły\n    przez rzeki polodowcowe na przedpolu lądolodu\n    w szczelinach w obrębie lądolodu\n    wyciśniętego spod lądolodu\n    wytopionego w spągu lądolodu\n\nD. Dominującym materiałem budującym stożek sandrowy na Kurpiach są:\n    iły i muły\n    iły i żwiry\n    piaski i żwiry\n    żwiry i głazy\n    mieszaniny wszystkich wymienionych\n\nE. W materiale budującym stożek sandrowy na Kurpiach licznie występują:\n    bursztyny\n    głazy narzutowe\n    konkrecje fosforytowe\n    okruchy złota\n    skamieniałości bezkręgowców\n\nF. Typowymi formami rzeźby występującymi na powierzchni stożków sandrowych są:\n    ozy         starorzecza        wąwozy            wydmy         żleby\n\nG. Współcześnie powierzchnie sandrów porastają zwykle:\n    bory sosnowe         dąbrowy          grądy         łęgi         olsy",
+      "exercise_text": "Mapa przedstawia lokalizację największych sandrów w Polsce. Uzupełnij poniższe zdania, wstawiając\nznak „X” w odpowiednie kwadraty (w każdym przypadku poprawna jest jedna odpowiedź).\n\nA. Stożek sandrowy na Kurpiach oznaczono literą:\n□ a\n□ b\n□ c\n□ d\n□ e\n\nB. Stożek sandrowy na Kurpiach powstał podczas zlodowacenia:\n□ Nidy\n□ Odry\n□ Sanu\n□ Warty\n□ Wisły\n\nC. Stożek sandrowy na Kurpiach jest głównie rezultatem osadzania materiału klastycznego:\n□ na skutek zatrzymania odpływu wód pra-Wisły\n□ przez rzeki polodowcowe na przedpolu lądolodu\n□ w szczelinach w obrębie lądolodu\n□ wyciśniętego spod lądolodu\n□ wytopionego w spągu lądolodu\n\nD. Dominującym materiałem budującym stożek sandrowy na Kurpiach są:\n□ iły i muły\n□ iły i żwiry\n□ piaski i żwiry\n□ żwiry i głazy\n□ mieszaniny wszystkich wymienionych\n\nE. W materiale budującym stożek sandrowy na Kurpiach licznie występują:\n□ bursztyny\n□ głazy narzutowe\n□ konkrecje fosforytowe\n□ okruchy złota\n□ skamieniałości bezkręgowców\n\nF. Typowymi formami rzeźby występującymi na powierzchni stożków sandrowych są:\n□ ozy\n□ starorzecza\n□ wąwozy\n□ wydmy\n□ żleby\n\nG. Współcześnie powierzchnie sandrów porastają zwykle:\n□ bory sosnowe\n□ dąbrowy\n□ grądy\n□ łęgi\n□ olsy"
+    }
+  ],
+  "school_year": "2022/2023",
+  "archive_selection": true
+}

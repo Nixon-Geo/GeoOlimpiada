@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "texts": {
+    "OG_039_II_P1_Q04": "Podaj nazwy izolinii, których opisy zamieszczono w tabeli. Odpowiedzi wybierz spośród poniższych.\nizobara, izobata, izochrona, izodensa, izohieta, izohipsa, izotacha, izoterma\n\n\n                          Opis izolinii                                 Nazwa izolinii\n\n      Linia jednakowej gęstości zjawiska\n\n      Linia jednakowej głębokości wód\n\n      Linia jednakowej odległości czasowej\n\n      Linia jednakowych opadów atmosferycznych"
+  },
+  "layouts": {
+    "OG_039_II_P1_Q04": [
+      {
+        "text": "Podaj nazwy izolinii, których opisy zamieszczono w tabeli. Odpowiedzi wybierz spośród poniższych.\nizobara, izobata, izochrona, izodensa, izohieta, izohipsa, izotacha, izoterma"
+      },
+      {
+        "columns": [
+          "Opis izolinii",
+          "Nazwa izolinii"
+        ],
+        "body": [
+          [
+            "Linia jednakowej gęstości zjawiska",
+            "@OG_039_II_P1_Q04_1_1"
+          ],
+          [
+            "Linia jednakowej głębokości wód",
+            "@OG_039_II_P1_Q04_2_1"
+          ],
+          [
+            "Linia jednakowej odległości czasowej",
+            "@OG_039_II_P1_Q04_3_1"
+          ],
+          [
+            "Linia jednakowych opadów atmosferycznych",
+            "@OG_039_II_P1_Q04_4_1"
+          ]
+        ]
+      }
+    ]
+  },
+  "assets": {}
+}

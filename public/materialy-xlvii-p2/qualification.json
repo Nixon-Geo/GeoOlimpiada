@@ -1,0 +1,99 @@
+{
+  "8": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      1,
+      2
+    ],
+    "key_pages": [
+      1,
+      2
+    ],
+    "check_currency": false
+  },
+  "9": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      2,
+      3
+    ],
+    "key_pages": [
+      2,
+      3
+    ],
+    "check_currency": false
+  },
+  "10": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      3,
+      4
+    ],
+    "key_pages": [
+      3,
+      4
+    ],
+    "check_currency": false
+  },
+  "11": {
+    "state": "zakwalifikowane",
+    "source_pages": [
+      4,
+      5
+    ],
+    "key_pages": [
+      4,
+      5
+    ],
+    "check_currency": false,
+    "excluded_subparts": {}
+  },
+  "12": {
+    "state": "zakwalifikowane",
+    "source_pages": [
+      5,
+      6
+    ],
+    "key_pages": [
+      5,
+      6
+    ],
+    "check_currency": false,
+    "excluded_subparts": {
+      "C": "zmienna wysokość orbity ISS"
+    }
+  },
+  "13": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      6,
+      7
+    ],
+    "key_pages": [
+      6,
+      7
+    ],
+    "check_currency": true
+  },
+  "14": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      7
+    ],
+    "key_pages": [
+      7
+    ],
+    "check_currency": false
+  },
+  "15": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      7,
+      8
+    ],
+    "key_pages": [
+      7
+    ],
+    "check_currency": true
+  }
+}

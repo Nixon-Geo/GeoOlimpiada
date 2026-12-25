@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "questions",
+  "items": [
+    {
+      "id": "OG_040_II_P2_Q07_B1",
+      "edition_id": "OG_040",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_040_II_P2_Q07",
+      "question_number": 7,
+      "subpart_id": "B1",
+      "pdf_page": 1,
+      "prompt": "Uzupełnij lukę B1",
+      "answer": "10",
+      "data": {
+        "options": [
+          "7",
+          "10",
+          "17"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_040.p2.q7"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p01-13.png",
+          "pdf_page": 1,
+          "bbox_pt": [
+            42.79999923706055,
+            229.9000244140625,
+            552.7999877929688,
+            544.1500244140625
+          ],
+          "description": "Czas trwania dni i nocy"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2014/03/P2.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2014/03/P2_odp.pdf",
+        "worksheet_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_040_II_P2_Q07_B2",
+      "edition_id": "OG_040",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_040_II_P2_Q07",
+      "question_number": 7,
+      "subpart_id": "B2",
+      "pdf_page": 1,
+      "prompt": "Uzupełnij lukę B2",
+      "answer": "135",
+      "data": {
+        "options": [
+          "115",
+          "135",
+          "245"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_040.p2.q7"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p01-13.png",
+          "pdf_page": 1,
+          "bbox_pt": [
+            42.79999923706055,
+            229.9000244140625,
+            552.7999877929688,
+            544.1500244140625
+          ],
+          "description": "Czas trwania dni i nocy"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2014/03/P2.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2014/03/P2_odp.pdf",
+        "worksheet_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_040_II_P2_Q07_B3",
+      "edition_id": "OG_040",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_040_II_P2_Q07",
+      "question_number": 7,
+      "subpart_id": "B3",
+      "pdf_page": 1,
+      "prompt": "Uzupełnij lukę B3",
+      "answer": "Z",
+      "data": {
+        "options": [
+          "X",
+          "Y",
+          "Z"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_040.p2.q7"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p01-13.png",
+          "pdf_page": 1,
+          "bbox_pt": [
+            42.79999923706055,
+            229.9000244140625,
+            552.7999877929688,
+            544.1500244140625
+          ],
+          "description": "Czas trwania dni i nocy"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2014/03/P2.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2014/03/P2_odp.pdf",
+        "worksheet_pages": [
+          1,
+          2
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    }
+  ],
+  "edition_id": "OG_040",
+  "parents": [
+    {
+      "id": "OG_040_II_P2_Q07",
+      "edition_id": "OG_040",
+      "question_number": 7,
+      "pdf_pages": [
+        1
+      ],
+      "part_ids": [
+        "OG_040_II_P2_Q07_B1",
+        "OG_040_II_P2_Q07_B2",
+        "OG_040_II_P2_Q07_B3"
+      ],
+      "original_source_text_with_key": "Na rysunkach przedstawiono czas trwania dni (na biało) i nocy (na szaro) w ciągu roku w różnych szerokościach\ngeograficznych.\nA. W wykropkowane miejsca pod rysunkami wpisz odpowiednią szerokość geograficzną. Odpowiedzi wybierz\n   spośród poniższych.\n  0°, 23°26'N, 23°26'S, 50°N, 50°S, 66°34'N, 66°34'S, 90°N, 90°S\n\n\n\n\nB. W każdym z poniższych zdań podkreśl poprawną odpowiedź.\n\n  a) Różnica między najdłuższym i najkrótszym dniem w roku na rysunku I wynosi około (7 / 10 / 17) godzin.\n\n  b) Na rysunku IV liczba nocy w roku o długości co najmniej 18 godzin wynosi około (115 / 135 / 245).\n\n  c) Zjawisko białej nocy występuje w dniu oznaczonym na rysunku literą (X / Y / Z).",
+      "exercise_text": "B. W każdym z poniższych zdań podkreśl poprawną odpowiedź.\n\n  a) Różnica między najdłuższym i najkrótszym dniem w roku na rysunku I wynosi około (7 / 10 / 17) godzin.\n\n  b) Na rysunku IV liczba nocy w roku o długości co najmniej 18 godzin wynosi około (115 / 135 / 245).\n\n  c) Zjawisko białej nocy występuje w dniu oznaczonym na rysunku literą (X / Y / Z)."
+    }
+  ],
+  "school_year": "2013/2014",
+  "archive_selection": true
+}

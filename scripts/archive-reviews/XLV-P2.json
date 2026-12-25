@@ -1,0 +1,44 @@
+{
+  "archive_id": "OG_045/P2",
+  "sha256": {
+    "source": "07ffef8b4437bc1e4a90276a9908eb9a2dfd1a63c60b62f6d36d4d80d042bc11",
+    "key": "e62a60eef01a060bb56fd0a6225d56b9e5da20301874fd5b69ff452a4ebfe09c"
+  },
+  "tasks": [
+    {
+      "number": 14,
+      "key_page": 2,
+      "kind": "matched-boxes",
+      "topic": "Urbanizacja statystyczna",
+      "department": "Geografia społeczno-ekonomiczna",
+      "groups": [
+        "A"
+      ],
+      "excluded_subparts": {
+        "B": "dane historyczne",
+        "C": "dane historyczne",
+        "D": "dane historyczne"
+      }
+    },
+    {
+      "number": 20,
+      "key_page": 6,
+      "kind": "matched-boxes",
+      "topic": "Współrzędne na kuli ziemskiej",
+      "department": "Kartografia",
+      "groups": [
+        "A"
+      ],
+      "pictures": [
+        {
+          "file": "p06-01.png",
+          "label": "Położenie punktu P na kuli ziemskiej"
+        }
+      ],
+      "excluded_subparts": {
+        "B": "rysunek do weryfikacji",
+        "C": "odczyt odpowiedzi otwartej do weryfikacji"
+      }
+    }
+  ]
+}

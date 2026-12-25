@@ -63,7 +63,7 @@ def qualified(root, spec, output):
         page = candidate['pages'][0]
         parent = f"{edition}_II_P{row['session']}_Q{number:02d}"
         topic = f"{edition}.p{row['session']}.q{number}"
-        text = question_text(candidate)
+        text = question_text(candidate).removesuffix('Prawa autorskie zastrzeżone').rstrip()
         parts, layout, illustrations = [],[],[]
         for picture in task.get('pictures',[]):
             image = next(im for im in extraction['images'] if im['path']==picture['file'] and im['page'] in candidate['pages'])
@@ -84,10 +84,71 @@ def qualified(root, spec, output):
                 type=kind,points=None,grading_criteria=None,difficulty=3,topic_ids=[topic],required_skills=[],
                 solution_steps=[],geographic_explanation='',verification_status='verified_pdf',
                 explanation_provenance='official_key',illustrations=illustrations,source='source.pdf',
-                official_source=dict(worksheet=row['source'][0],key=row['key'][0],worksheet_pages=[page],key_pages=[task['key_page']])))
+                official_source=dict(worksheet=row['source'][0],key=row['key'][0],worksheet_pages=candidate['pages'],key_pages=[task['key_page']])))
             return id
         kind = task['kind']
-        if kind == 'green-cloze':
+        if kind == 'matched-choices':
+            from archive_marks import GROUP, key_regions, marks, normalized
+            source_text = text
+            # Marks are selected only within the numbered task in the pinned key.
+            lookup = marks(key_regions(key)[number])
+            if task.get('from'):
+                _, marker, tail = text.partition(task['from'])
+                if not marker:
+                    raise ValueError('Brak początku kwalifikowanego podpunktu.')
+                text = marker + tail
+            if task.get('before'):
+                text, marker, _ = text.partition(task['before'])
+                if not marker:
+                    raise ValueError('Brak końca kwalifikowanego podpunktu.')
+            if re.search(r'\.{4,}|…{2,}|'+SQUARE,text):
+                raise ValueError('W treści zostało pole bez obsługi.')
+            def substitute(match):
+                options = [flat(p) for p in match[1].split('/')]
+                selected, pages = lookup[tuple(map(normalized,options))]
+                code = task.get('prefix','') + str(len(parts)+1)
+                id = add(code,'Uzupełnij lukę '+code,options[selected],options)
+                items[-1]['official_source']['key_pages'] = pages
+                return '{{'+id+'}}'
+            inline = GROUP.sub(substitute,text).strip()
+            if len(parts) != task['count']:
+                raise ValueError('Liczba wariantów różni się od przeglądu.')
+            if task.get('common'):
+                common, marker, _ = source_text.partition(task['common'])
+                if not marker:
+                    raise ValueError('Nie znaleziono wspólnego polecenia.')
+                layout.append(dict(text=common.strip()))
+            layout.extend(dict(art=img['path']) for img in illustrations)
+            layout.append(dict(text=inline))
+        elif kind == 'matched-boxes':
+            from archive_checks import key_boxes, options as check_options
+            keyed = key_boxes(key)[number]
+            lookup = {}
+            for entry in check_options(''.join(c for c,_ in keyed)):
+                crosses = [i for i,c in enumerate(re.findall('[□☒]',entry[-1])) if c=='☒']
+                if len(crosses)==1:
+                    if entry[:3] in lookup:
+                        raise ValueError('Powtórzony blok klucza.')
+                    lookup[entry[:3]] = (crosses[0],keyed[entry[3]][1])
+            source_groups = check_options(text)
+            intro, marker, _ = text.partition(task['intro_before']) if task.get('intro_before') else (text[:source_groups[0][3]],'','')
+            if intro.strip():
+                layout.append(dict(text=intro.strip()))
+            layout.extend(dict(art=img['path']) for img in illustrations)
+            visible = [intro.strip()]
+            for group in source_groups:
+                label,prompt,options,_,_,_ = group
+                if label not in task['groups']:
+                    continue
+                selected,page_key = lookup[group[:3]]
+                id = add(label,prompt,options[selected],list(options))
+                items[-1]['official_source']['key_pages'] = [page_key]
+                visible.append(label+'. '+prompt+'\n'+'\n'.join('□ '+o for o in options))
+                layout.append(dict(part=id,kind='options'))
+            if len(parts) != len(task['groups']):
+                raise ValueError('Nie wszystkie wybrane kwadraty mają zweryfikowany klucz.')
+            text = '\n\n'.join(visible)
+        elif kind == 'green-cloze':
             original_text = text
             remainder = ''
             if task.get('before'):
@@ -142,6 +203,34 @@ def qualified(root, spec, output):
                 visible.append(label+'. '+prompt+'\n'+'\n'.join('□ '+o for o in options))
                 layout.append(dict(part=id,kind='options'))
             text = '\n\n'.join(visible)
+        elif kind == 'aligned-table':
+            label = task['table_marker']
+            header,marker,_ = text.partition(label)
+            if not marker:
+                raise ValueError('Brak oznaczenia tabeli.')
+            if header.strip():
+                layout.append(dict(text=header.strip()))
+            # Every key value must be in the same row as its prompt, in the
+            # published order. A line with extra columns or an alias is held.
+            raw_rows = [re.split(r' {2,}',ln.strip()) for ln in question_text(key_task).splitlines()]
+            columns = task['columns']
+            variants = task['variants']
+            body = []
+            for n,prompt in enumerate(task['rows'],1):
+                matches = [row for row in raw_rows if row and row[0]==prompt and len(row)==len(columns)]
+                if len(matches) != 1 or prompt not in flat(text):
+                    raise ValueError('Brak jednoznacznego wiersza '+prompt)
+                cells = [prompt]
+                for i,(answer,opts) in enumerate(zip(matches[0][1:],variants),1):
+                    id = add(f'{n}_{i}',prompt+' · '+columns[i],answer,opts)
+                    cells.append('@'+id)
+                body.append(cells)
+            layout.append(dict(columns=columns,body=body))
+            if task.get('after'):
+                _,marker,tail = text.partition(task['after'])
+                if not marker:
+                    raise ValueError('Brak wykazu wariantów tabeli.')
+                layout.append(dict(text=(marker+tail).split('Prawa autorskie zastrzeżone')[0].strip()))
         elif kind == 'table':
             header,marker,_ = text.partition(task['table_marker'])
             if not marker:
@@ -149,7 +238,7 @@ def qualified(root, spec, output):
             layout.append(dict(text=flat(header)))
             options = task['columns']
             for i,(prompt,indices) in enumerate(task['rows'],1):
-                if prompt not in flat(text):
+                if prompt not in flat(re.sub(r'([a-ząćęłńóśźż])-\n\s*([a-ząćęłńóśźż])', r'\1\2', text)) and prompt not in flat(text):
                     raise ValueError('Nie znaleziono oryginalnego wiersza '+prompt)
                 add(str(i),prompt,[options[n-1] for n in indices],options,kind='wielokrotny wybór')
             layout.append(dict(matrix=parts.copy(),heading=task['table_marker'],options=options,maxPerRow=task['max_per_row'],maxTotal=task['max_total']))

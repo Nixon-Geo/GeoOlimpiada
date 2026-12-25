@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "topics",
+  "items": [
+    {
+      "id": "OG_045.p3.q28",
+      "department": "Biogeografia",
+      "theme": "Biogeografia",
+      "topic": "Roślinność śródziemnomorska",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_045_II_P3_Q28_1",
+        "OG_045_II_P3_Q28_2",
+        "OG_045_II_P3_Q28_3",
+        "OG_045_II_P3_Q28_4"
+      ]
+    }
+  ]
+}

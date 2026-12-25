@@ -1,0 +1,37 @@
+{
+  "archive_id": "OG_045/P1",
+  "sha256": {
+    "source": "e868622e39a7eeaad9b113eb888af408920d1e89ca6b1e66b27b57cb8d57ab36",
+    "key": "fc985e62b4d34d6d51ab17b521c6bacb9ec36530028a5ac36bdd63645dcf51c8"
+  },
+  "tasks": [
+    {
+      "number": 5,
+      "key_page": 3,
+      "kind": "matched-boxes",
+      "topic": "Obszary bezodpływowe",
+      "department": "Hydrologia",
+      "groups": [
+        "B"
+      ],
+      "intro_before": "A. Na wykresach",
+      "excluded_subparts": {
+        "A": "dopasowania do wykresu wymagają weryfikacji"
+      }
+    },
+    {
+      "number": 8,
+      "key_page": 4,
+      "kind": "matched-boxes",
+      "topic": "Produktywność biomasy",
+      "department": "Biogeografia",
+      "groups": [
+        "B"
+      ],
+      "intro_before": "A. Roczna",
+      "excluded_subparts": {
+        "A": "układ tabeli wymaga weryfikacji"
+      }
+    }
+  ]
+}

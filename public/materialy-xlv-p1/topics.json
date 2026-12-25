@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "topics",
+  "items": [
+    {
+      "id": "OG_045.p1.q5",
+      "department": "Hydrologia",
+      "theme": "Hydrologia",
+      "topic": "Obszary bezodpływowe",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_045_II_P1_Q05_B"
+      ]
+    },
+    {
+      "id": "OG_045.p1.q8",
+      "department": "Biogeografia",
+      "theme": "Biogeografia",
+      "topic": "Produktywność biomasy",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_045_II_P1_Q08_B"
+      ]
+    }
+  ]
+}

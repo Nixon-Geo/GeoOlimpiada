@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "topics",
+  "items": [
+    {
+      "id": "OG_045.p2.q14",
+      "department": "Geografia społeczno-ekonomiczna",
+      "theme": "Geografia społeczno-ekonomiczna",
+      "topic": "Urbanizacja statystyczna",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_045_II_P2_Q14_A"
+      ]
+    },
+    {
+      "id": "OG_045.p2.q20",
+      "department": "Kartografia",
+      "theme": "Kartografia",
+      "topic": "Współrzędne na kuli ziemskiej",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_045_II_P2_Q20_A"
+      ]
+    }
+  ]
+}

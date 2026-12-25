@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "texts": {
+    "OG_046_II_P3_Q28": "Przy każdym zdaniu zaznacz prawidłową odpowiedź, wstawiając znak „X” w odpowiedni kwadrat.\n\nA. Stopę bezrobocia rejestrowanego oblicza się, dzieląc liczbę zarejestrowanych bezrobotnych przez:\n□ liczbę mieszkańców\n□ liczbę mieszkańców aktywnych zawodowo\n□ liczbę mieszkańców powyżej 18. roku życia\n□ liczbę pracujących\n\nB. Stopa bezrobocia rejestrowanego w Polsce wykazuje cykliczne wahania, to znaczy:\n□ jest wyższa w miesiącach letnich i jesiennych, a niższa w miesiącach zimowych\n□ jest wyższa w miesiącach zimowych, a niższa w miesiącach letnich i jesiennych\n□ jest wyższa w miesiącach rozpoczynających kwartały (styczeń, kwiecień, lipiec, październik)\n□ rośnie wraz ze wzrostem PKB, a spada wraz ze spadkiem PKB"
+  },
+  "layouts": {
+    "OG_046_II_P3_Q28": [
+      {
+        "text": "Przy każdym zdaniu zaznacz prawidłową odpowiedź, wstawiając znak „X” w odpowiedni kwadrat."
+      },
+      {
+        "part": "OG_046_II_P3_Q28_A",
+        "kind": "options"
+      },
+      {
+        "part": "OG_046_II_P3_Q28_B",
+        "kind": "options"
+      }
+    ]
+  },
+  "assets": {}
+}

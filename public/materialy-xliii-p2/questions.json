@@ -1,0 +1,287 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "questions",
+  "items": [
+    {
+      "id": "OG_043_II_P2_Q09_1",
+      "edition_id": "OG_043",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_043_II_P2_Q09",
+      "question_number": 9,
+      "subpart_id": "1",
+      "pdf_page": 3,
+      "prompt": "Uzupełnij lukę 1",
+      "answer": "tlenu",
+      "data": {
+        "options": [
+          "azotu",
+          "argonu",
+          "tlenu"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_043.p2.q9"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2017/03/P2_XLIII_okregi.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2017/03/P2_odp_XLIII_okregi.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_043_II_P2_Q09_2",
+      "edition_id": "OG_043",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_043_II_P2_Q09",
+      "question_number": 9,
+      "subpart_id": "2",
+      "pdf_page": 3,
+      "prompt": "Uzupełnij lukę 2",
+      "answer": "stratosferze",
+      "data": {
+        "options": [
+          "stratosferze",
+          "mezosferze",
+          "termosferze"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_043.p2.q9"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2017/03/P2_XLIII_okregi.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2017/03/P2_odp_XLIII_okregi.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_043_II_P2_Q09_3",
+      "edition_id": "OG_043",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_043_II_P2_Q09",
+      "question_number": 9,
+      "subpart_id": "3",
+      "pdf_page": 3,
+      "prompt": "Uzupełnij lukę 3",
+      "answer": "ultrafioletowym",
+      "data": {
+        "options": [
+          "radiowym",
+          "rentgenowskim",
+          "ultrafioletowym"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_043.p2.q9"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2017/03/P2_XLIII_okregi.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2017/03/P2_odp_XLIII_okregi.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_043_II_P2_Q09_4",
+      "edition_id": "OG_043",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_043_II_P2_Q09",
+      "question_number": 9,
+      "subpart_id": "4",
+      "pdf_page": 3,
+      "prompt": "Uzupełnij lukę 4",
+      "answer": "temperatury powietrza",
+      "data": {
+        "options": [
+          "gęstości powietrza",
+          "prędkości wiatru",
+          "temperatury powietrza"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_043.p2.q9"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2017/03/P2_XLIII_okregi.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2017/03/P2_odp_XLIII_okregi.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_043_II_P2_Q09_5",
+      "edition_id": "OG_043",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_043_II_P2_Q09",
+      "question_number": 9,
+      "subpart_id": "5",
+      "pdf_page": 3,
+      "prompt": "Uzupełnij lukę 5",
+      "answer": "wyładowań elektrycznych",
+      "data": {
+        "options": [
+          "silnej odwilży",
+          "wyładowań elektrycznych",
+          "zamieci pyłowej"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_043.p2.q9"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2017/03/P2_XLIII_okregi.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2017/03/P2_odp_XLIII_okregi.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_043_II_P2_Q09_6",
+      "edition_id": "OG_043",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_043_II_P2_Q09",
+      "question_number": 9,
+      "subpart_id": "6",
+      "pdf_page": 3,
+      "prompt": "Uzupełnij lukę 6",
+      "answer": "słoneczne i gorące",
+      "data": {
+        "options": [
+          "mroźne i wietrzne",
+          "pochmurne i deszczowe",
+          "słoneczne i gorące"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_043.p2.q9"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2017/03/P2_XLIII_okregi.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2017/03/P2_odp_XLIII_okregi.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    }
+  ],
+  "edition_id": "OG_043",
+  "parents": [
+    {
+      "id": "OG_043_II_P2_Q09",
+      "edition_id": "OG_043",
+      "question_number": 9,
+      "pdf_pages": [
+        3
+      ],
+      "part_ids": [
+        "OG_043_II_P2_Q09_1",
+        "OG_043_II_P2_Q09_2",
+        "OG_043_II_P2_Q09_3",
+        "OG_043_II_P2_Q09_4",
+        "OG_043_II_P2_Q09_5",
+        "OG_043_II_P2_Q09_6"
+      ],
+      "original_source_text_with_key": "W każdym z poniższych zdań podkreśl poprawną odpowiedź.\n\n      Ozon to trójatomowa cząsteczka (azotu / argonu / tlenu). W stanie wolnym zwiększona koncentracja\n\nozonu występuje w warstwie zwanej ozonosferą, która znajduje się głównie w (stratosferze / mezosferze /\n\ntermosferze). Ozonosfera jest bardzo ważna dla życia na Ziemi, ponieważ chroni przed szkodliwym dla\n\norganizmów żywych promieniowaniem (radiowym / rentgenowskim / ultrafioletowym). W wyniku pochłaniania\n\ntego promieniowania w ozonosferze występuje wzrost (gęstości powietrza / prędkości wiatru / temperatury\n\npowietrza). W warunkach naturalnych ozon może również powstawać przy powierzchni Ziemi w trakcie\n\n(silnej odwilży / wyładowań elektrycznych / zamieci pyłowej). Do jego powstania dochodzi także w miastach,\n\nprzy dużym ruchu ulicznym, zwłaszcza w dni (mroźne i wietrzne / pochmurne i deszczowe / słoneczne i gorące).",
+      "exercise_text": "W każdym z poniższych zdań podkreśl poprawną odpowiedź.\n\n        Ozon to trójatomowa cząsteczka (azotu / argonu / tlenu). W stanie wolnym zwiększona koncentracja\n\nozonu występuje w warstwie zwanej ozonosferą, która znajduje się głównie w (stratosferze / mezosferze /\n\ntermosferze). Ozonosfera jest bardzo ważna dla życia na Ziemi, ponieważ chroni przed szkodliwym dla\n\norganizmów żywych promieniowaniem (radiowym / rentgenowskim / ultrafioletowym). W wyniku pochłaniania\n\ntego promieniowania w ozonosferze występuje wzrost (gęstości powietrza / prędkości wiatru / temperatury\n\npowietrza). W warunkach naturalnych ozon może również powstawać przy powierzchni Ziemi w trakcie\n\n(silnej odwilży / wyładowań elektrycznych / zamieci pyłowej). Do jego powstania dochodzi także w miastach,\n\nprzy dużym ruchu ulicznym, zwłaszcza w dni (mroźne i wietrzne / pochmurne i deszczowe / słoneczne i gorące)."
+    }
+  ],
+  "school_year": "2016/2017",
+  "archive_selection": true
+}

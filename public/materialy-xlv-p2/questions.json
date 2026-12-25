@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "questions",
+  "items": [
+    {
+      "id": "OG_045_II_P2_Q14_A",
+      "edition_id": "OG_045",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_045_II_P2_Q14",
+      "question_number": 14,
+      "subpart_id": "A",
+      "pdf_page": 2,
+      "prompt": "Urbanizacja statystyczna to:",
+      "answer": "udział ludności zamieszkałej w miastach w całkowitej populacji",
+      "data": {
+        "options": [
+          "udział ludności zamieszkałej w gminach miejskich i miejsko-wiejskich w całkowitej populacji",
+          "udział ludności zamieszkałej w gminach miejskich w całkowitej populacji",
+          "udział ludności zamieszkałej w miastach w całkowitej populacji",
+          "udział pracujących w miastach w ogóle pracujących"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_045.p2.q14"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2019/03/XLV_P2.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2019/03/XLV_P2_ODP.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_045_II_P2_Q20_A",
+      "edition_id": "OG_045",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_045_II_P2_Q20",
+      "question_number": 20,
+      "subpart_id": "A",
+      "pdf_page": 6,
+      "prompt": "Które z podanych współrzędnych geograficznych prawidłowo określają położenie punktu P na kuli ziemskiej (patrz rysunek poniżej)? Wstaw znak „X” w odpowiedni kwadrat.",
+      "answer": "φ = 30°N, λ = 140°W",
+      "data": {
+        "options": [
+          "φ = 30°N, λ = 40°E",
+          "φ = 30°N, λ = 140°W",
+          "φ = 60°N, λ = 40°E",
+          "φ = 60°N, λ = 40°W"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_045.p2.q20"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p06-01.png",
+          "pdf_page": 6,
+          "bbox_pt": [
+            196.1999969482422,
+            262.699951171875,
+            437.0999755859375,
+            481.52996826171875
+          ],
+          "description": "Położenie punktu P na kuli ziemskiej"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2019/03/XLV_P2.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2019/03/XLV_P2_ODP.pdf",
+        "worksheet_pages": [
+          6
+        ],
+        "key_pages": [
+          6
+        ]
+      }
+    }
+  ],
+  "edition_id": "OG_045",
+  "parents": [
+    {
+      "id": "OG_045_II_P2_Q14",
+      "edition_id": "OG_045",
+      "question_number": 14,
+      "pdf_pages": [
+        2
+      ],
+      "part_ids": [
+        "OG_045_II_P2_Q14_A"
+      ],
+      "original_source_text_with_key": "Uzupełnij poniższe zdania, wstawiając znak „X” w kwadrat obok poprawnej odpowiedzi.\n\nA. Urbanizacja statystyczna to:\n    udział ludności zamieszkałej w gminach miejskich i miejsko-wiejskich w całkowitej populacji\n    udział ludności zamieszkałej w gminach miejskich w całkowitej populacji\n    udział ludności zamieszkałej w miastach w całkowitej populacji\n    udział pracujących w miastach w ogóle pracujących\n\nB. Najwięcej miast powyżej 50 tys. mieszkańców jest w województwie:\n    dolnośląskim\n    małopolskim\n    śląskim\n    wielkopolskim\n\nC. Najwięcej miast (wszystkich) jest w województwie wielkopolskim i wynika to z jego:\n    dużej gęstości zaludnienia\n    szybkiego wzrostu po II wojnie światowej i nadawania praw miejskich dotychczasowym wsiom\n    umiastowienia jeszcze przed rozbiorami Polski\n    wysokiego poziomu urbanizacji statystycznej\n\nD. W Polsce liczba miast w latach 2014-2018:\n    spadła\n    nie zmieniła się\n    wzrosła o mniej niż 10\n    wzrosła o więcej niż 10",
+      "exercise_text": "Uzupełnij poniższe zdania, wstawiając znak „X” w kwadrat obok poprawnej odpowiedzi.\n\nA. Urbanizacja statystyczna to:\n□ udział ludności zamieszkałej w gminach miejskich i miejsko-wiejskich w całkowitej populacji\n□ udział ludności zamieszkałej w gminach miejskich w całkowitej populacji\n□ udział ludności zamieszkałej w miastach w całkowitej populacji\n□ udział pracujących w miastach w ogóle pracujących"
+    },
+    {
+      "id": "OG_045_II_P2_Q20",
+      "edition_id": "OG_045",
+      "question_number": 20,
+      "pdf_pages": [
+        6
+      ],
+      "part_ids": [
+        "OG_045_II_P2_Q20_A"
+      ],
+      "original_source_text_with_key": "A. Które z podanych współrzędnych geograficznych prawidłowo określają położenie punktu P na kuli ziemskiej\n   (patrz rysunek poniżej)? Wstaw znak „X” w odpowiedni kwadrat.\n    φ = 30°N, λ = 40°E\n    φ = 30°N, λ = 140°W\n    φ = 60°N, λ = 40°E\n    φ = 60°N, λ = 40°W\n\nB. Wrysuj rysunku czerwoną kredką kąt szerokości geograficznej punktu P oraz opisz go literą φ.\nC. Współrzędne geograficzne punktu K to φ = 35°S, λ = 105°W. Podaj współrzędne punktu położonego na\n   antypodach punktu K.\n   φ = 35°N λ = 75°E",
+      "exercise_text": "\n\nA. Które z podanych współrzędnych geograficznych prawidłowo określają położenie punktu P na kuli ziemskiej (patrz rysunek poniżej)? Wstaw znak „X” w odpowiedni kwadrat.\n□ φ = 30°N, λ = 40°E\n□ φ = 30°N, λ = 140°W\n□ φ = 60°N, λ = 40°E\n□ φ = 60°N, λ = 40°W"
+    }
+  ],
+  "school_year": "2018/2019",
+  "archive_selection": true
+}

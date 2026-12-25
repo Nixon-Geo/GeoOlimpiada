@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "questions",
+  "items": [
+    {
+      "id": "OG_050_II_P3_Q20_A",
+      "edition_id": "OG_050",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_050_II_P3_Q20",
+      "question_number": 20,
+      "subpart_id": "A",
+      "pdf_page": 4,
+      "prompt": "Proces, w którym pewna część miasta zmienia swój charakter na bardziej elitarny poprzez napływ zamożniejszych mieszkańców to:",
+      "answer": "gentryfikacja",
+      "data": {
+        "options": [
+          "gerrymandering",
+          "gentryfikacja",
+          "pauperyzacja",
+          "petryfikacja"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_050.p3.q20"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2024/02/P3-zielone-1.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2024/02/P3-zielone.pdf",
+        "worksheet_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_050_II_P3_Q20_B",
+      "edition_id": "OG_050",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_050_II_P3_Q20",
+      "question_number": 20,
+      "subpart_id": "B",
+      "pdf_page": 4,
+      "prompt": "Prawne ustalenie granicy państwowej to:",
+      "answer": "delimitacja",
+      "data": {
+        "options": [
+          "borderyzacja",
+          "deglomeracja",
+          "delimitacja",
+          "delinizacja"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_050.p3.q20"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2024/02/P3-zielone-1.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2024/02/P3-zielone.pdf",
+        "worksheet_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_050_II_P3_Q20_C",
+      "edition_id": "OG_050",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_050_II_P3_Q20",
+      "question_number": 20,
+      "subpart_id": "C",
+      "pdf_page": 4,
+      "prompt": "Wskutek programów rozwoju rolnictwa FAO prowadzonych głównie w biednych państwach świata w latach 60. i 70. ubiegłego wieku, określanych jako „zielona rewolucja” udało się:",
+      "answer": "wyhodować nowe odmiany pszenicy",
+      "data": {
+        "options": [
+          "ograniczyć emisję gazów cieplarnianych w produkcji rolniczej",
+          "poprawić różnorodność biologiczną ekosystemów",
+          "wyhodować nowe odmiany pszenicy",
+          "zmniejszyć wykorzystanie pestycydów"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_050.p3.q20"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2024/02/P3-zielone-1.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2024/02/P3-zielone.pdf",
+        "worksheet_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    }
+  ],
+  "edition_id": "OG_050",
+  "parents": [
+    {
+      "id": "OG_050_II_P3_Q20",
+      "edition_id": "OG_050",
+      "question_number": 20,
+      "pdf_pages": [
+        4
+      ],
+      "part_ids": [
+        "OG_050_II_P3_Q20_A",
+        "OG_050_II_P3_Q20_B",
+        "OG_050_II_P3_Q20_C"
+      ],
+      "original_source_text_with_key": "Uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie kwadraty (w każdym przypadku poprawna\njest jedna odpowiedź).\nA. Proces, w którym pewna część miasta zmienia swój charakter na bardziej elitarny poprzez napływ\n   zamożniejszych mieszkańców to:\n    gerrymandering        gentryfikacja        pauperyzacja         petryfikacja\nB. Prawne ustalenie granicy państwowej to:\n    borderyzacja         deglomeracja              delimitacja        delinizacja\nC. Wskutek programów rozwoju rolnictwa FAO prowadzonych głównie w biednych państwach świata\n   w latach 60. i 70. ubiegłego wieku, określanych jako „zielona rewolucja” udało się:\n    ograniczyć emisję gazów cieplarnianych w produkcji rolniczej\n    poprawić różnorodność biologiczną ekosystemów\n    wyhodować nowe odmiany pszenicy\n    zmniejszyć wykorzystanie pestycydów\nD. Zapora Trzech Przełomów w Chinach:\n    była zaprojektowana już w XVIII wieku\n    produkuje energię elektryczną w zależności od sumy opadów w dorzeczu Huang He\n    produkuje maksymalnie około 10 TWh energii rocznie, co wynosi więcej niż roczne zapotrzebowanie\n      Polski na energię elektryczną\n    spowodowała zmiany w ruchu obrotowym Ziemi",
+      "exercise_text": "Uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie kwadraty (w każdym przypadku poprawna\njest jedna odpowiedź).\n\nA. Proces, w którym pewna część miasta zmienia swój charakter na bardziej elitarny poprzez napływ zamożniejszych mieszkańców to:\n□ gerrymandering\n□ gentryfikacja\n□ pauperyzacja\n□ petryfikacja\n\nB. Prawne ustalenie granicy państwowej to:\n□ borderyzacja\n□ deglomeracja\n□ delimitacja\n□ delinizacja\n\nC. Wskutek programów rozwoju rolnictwa FAO prowadzonych głównie w biednych państwach świata w latach 60. i 70. ubiegłego wieku, określanych jako „zielona rewolucja” udało się:\n□ ograniczyć emisję gazów cieplarnianych w produkcji rolniczej\n□ poprawić różnorodność biologiczną ekosystemów\n□ wyhodować nowe odmiany pszenicy\n□ zmniejszyć wykorzystanie pestycydów"
+    }
+  ],
+  "school_year": "2023/2024",
+  "archive_selection": true
+}

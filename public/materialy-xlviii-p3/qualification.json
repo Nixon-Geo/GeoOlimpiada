@@ -1,0 +1,95 @@
+{
+  "18": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      1,
+      2
+    ],
+    "key_pages": [
+      1,
+      2
+    ],
+    "check_currency": false
+  },
+  "19": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      2
+    ],
+    "key_pages": [
+      2
+    ],
+    "check_currency": false
+  },
+  "20": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      2,
+      3
+    ],
+    "key_pages": [
+      2,
+      3
+    ],
+    "check_currency": true
+  },
+  "21": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      3,
+      4
+    ],
+    "key_pages": [
+      3,
+      4
+    ],
+    "check_currency": false
+  },
+  "22": {
+    "state": "zakwalifikowane",
+    "source_pages": [
+      4,
+      5
+    ],
+    "key_pages": [
+      4,
+      5
+    ],
+    "check_currency": false,
+    "excluded_subparts": {
+      "E": "historyczny kontekst pandemii, pominięto"
+    }
+  },
+  "23": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      5,
+      6
+    ],
+    "key_pages": [
+      5,
+      6
+    ],
+    "check_currency": false
+  },
+  "24": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      6
+    ],
+    "key_pages": [
+      6
+    ],
+    "check_currency": false
+  },
+  "25": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      6
+    ],
+    "key_pages": [
+      6
+    ],
+    "check_currency": false
+  }
+}

@@ -1,0 +1,1033 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "questions",
+  "items": [
+    {
+      "id": "OG_036_II_P2_Q10_1_1",
+      "edition_id": "OG_036",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_036_II_P2_Q10",
+      "question_number": 10,
+      "subpart_id": "1_1",
+      "pdf_page": 3,
+      "prompt": "czwartorzęd · Skała",
+      "answer": "glina zwałowa",
+      "data": {
+        "options": [
+          "dolomity kruszconośne",
+          "glina zwałowa",
+          "kreda pisząca",
+          "kwarcyty",
+          "piaskowce ciężkowickie",
+          "sól kamienna",
+          "wapienie",
+          "węgiel brunatny",
+          "węgiel kamienny"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_036.p2.q10"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_O.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_036_II_P2_Q10_1_2",
+      "edition_id": "OG_036",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_036_II_P2_Q10",
+      "question_number": 10,
+      "subpart_id": "1_2",
+      "pdf_page": 3,
+      "prompt": "czwartorzęd · Miejsce występowania",
+      "answer": "Wieżyca",
+      "data": {
+        "options": [
+          "Chełm (miasto)",
+          "okolice Chęcin",
+          "Górny Śląsk",
+          "Kłodawa",
+          "Konin",
+          "Łysica",
+          "„Maczuga Herkulesa” k. Ojcowa",
+          "okolice Olkusza",
+          "rezerwat „Prządki” k. Krosna",
+          "Wieżyca"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_036.p2.q10"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_O.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_036_II_P2_Q10_2_1",
+      "edition_id": "OG_036",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_036_II_P2_Q10",
+      "question_number": 10,
+      "subpart_id": "2_1",
+      "pdf_page": 3,
+      "prompt": "neogen · Skała",
+      "answer": "węgiel brunatny",
+      "data": {
+        "options": [
+          "dolomity kruszconośne",
+          "glina zwałowa",
+          "kreda pisząca",
+          "kwarcyty",
+          "piaskowce ciężkowickie",
+          "sól kamienna",
+          "wapienie",
+          "węgiel brunatny",
+          "węgiel kamienny"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_036.p2.q10"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_O.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_036_II_P2_Q10_2_2",
+      "edition_id": "OG_036",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_036_II_P2_Q10",
+      "question_number": 10,
+      "subpart_id": "2_2",
+      "pdf_page": 3,
+      "prompt": "neogen · Miejsce występowania",
+      "answer": "Konin",
+      "data": {
+        "options": [
+          "Chełm (miasto)",
+          "okolice Chęcin",
+          "Górny Śląsk",
+          "Kłodawa",
+          "Konin",
+          "Łysica",
+          "„Maczuga Herkulesa” k. Ojcowa",
+          "okolice Olkusza",
+          "rezerwat „Prządki” k. Krosna",
+          "Wieżyca"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_036.p2.q10"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_O.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_036_II_P2_Q10_3_1",
+      "edition_id": "OG_036",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_036_II_P2_Q10",
+      "question_number": 10,
+      "subpart_id": "3_1",
+      "pdf_page": 3,
+      "prompt": "paleogen · Skała",
+      "answer": "piaskowce ciężkowickie",
+      "data": {
+        "options": [
+          "dolomity kruszconośne",
+          "glina zwałowa",
+          "kreda pisząca",
+          "kwarcyty",
+          "piaskowce ciężkowickie",
+          "sól kamienna",
+          "wapienie",
+          "węgiel brunatny",
+          "węgiel kamienny"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_036.p2.q10"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_O.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_036_II_P2_Q10_3_2",
+      "edition_id": "OG_036",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_036_II_P2_Q10",
+      "question_number": 10,
+      "subpart_id": "3_2",
+      "pdf_page": 3,
+      "prompt": "paleogen · Miejsce występowania",
+      "answer": "rezerwat „Prządki” k. Krosna",
+      "data": {
+        "options": [
+          "Chełm (miasto)",
+          "okolice Chęcin",
+          "Górny Śląsk",
+          "Kłodawa",
+          "Konin",
+          "Łysica",
+          "„Maczuga Herkulesa” k. Ojcowa",
+          "okolice Olkusza",
+          "rezerwat „Prządki” k. Krosna",
+          "Wieżyca"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_036.p2.q10"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_O.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_036_II_P2_Q10_4_1",
+      "edition_id": "OG_036",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_036_II_P2_Q10",
+      "question_number": 10,
+      "subpart_id": "4_1",
+      "pdf_page": 3,
+      "prompt": "kreda · Skała",
+      "answer": "kreda pisząca",
+      "data": {
+        "options": [
+          "dolomity kruszconośne",
+          "glina zwałowa",
+          "kreda pisząca",
+          "kwarcyty",
+          "piaskowce ciężkowickie",
+          "sól kamienna",
+          "wapienie",
+          "węgiel brunatny",
+          "węgiel kamienny"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_036.p2.q10"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_O.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_036_II_P2_Q10_4_2",
+      "edition_id": "OG_036",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_036_II_P2_Q10",
+      "question_number": 10,
+      "subpart_id": "4_2",
+      "pdf_page": 3,
+      "prompt": "kreda · Miejsce występowania",
+      "answer": "Chełm (miasto)",
+      "data": {
+        "options": [
+          "Chełm (miasto)",
+          "okolice Chęcin",
+          "Górny Śląsk",
+          "Kłodawa",
+          "Konin",
+          "Łysica",
+          "„Maczuga Herkulesa” k. Ojcowa",
+          "okolice Olkusza",
+          "rezerwat „Prządki” k. Krosna",
+          "Wieżyca"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_036.p2.q10"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_O.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_036_II_P2_Q10_5_1",
+      "edition_id": "OG_036",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_036_II_P2_Q10",
+      "question_number": 10,
+      "subpart_id": "5_1",
+      "pdf_page": 3,
+      "prompt": "jura · Skała",
+      "answer": "wapienie",
+      "data": {
+        "options": [
+          "dolomity kruszconośne",
+          "glina zwałowa",
+          "kreda pisząca",
+          "kwarcyty",
+          "piaskowce ciężkowickie",
+          "sól kamienna",
+          "wapienie",
+          "węgiel brunatny",
+          "węgiel kamienny"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_036.p2.q10"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_O.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_036_II_P2_Q10_5_2",
+      "edition_id": "OG_036",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_036_II_P2_Q10",
+      "question_number": 10,
+      "subpart_id": "5_2",
+      "pdf_page": 3,
+      "prompt": "jura · Miejsce występowania",
+      "answer": "„Maczuga Herkulesa” k. Ojcowa",
+      "data": {
+        "options": [
+          "Chełm (miasto)",
+          "okolice Chęcin",
+          "Górny Śląsk",
+          "Kłodawa",
+          "Konin",
+          "Łysica",
+          "„Maczuga Herkulesa” k. Ojcowa",
+          "okolice Olkusza",
+          "rezerwat „Prządki” k. Krosna",
+          "Wieżyca"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_036.p2.q10"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_O.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_036_II_P2_Q10_6_1",
+      "edition_id": "OG_036",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_036_II_P2_Q10",
+      "question_number": 10,
+      "subpart_id": "6_1",
+      "pdf_page": 3,
+      "prompt": "trias · Skała",
+      "answer": "dolomity kruszconośne",
+      "data": {
+        "options": [
+          "dolomity kruszconośne",
+          "glina zwałowa",
+          "kreda pisząca",
+          "kwarcyty",
+          "piaskowce ciężkowickie",
+          "sól kamienna",
+          "wapienie",
+          "węgiel brunatny",
+          "węgiel kamienny"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_036.p2.q10"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_O.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_036_II_P2_Q10_6_2",
+      "edition_id": "OG_036",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_036_II_P2_Q10",
+      "question_number": 10,
+      "subpart_id": "6_2",
+      "pdf_page": 3,
+      "prompt": "trias · Miejsce występowania",
+      "answer": "okolice Olkusza",
+      "data": {
+        "options": [
+          "Chełm (miasto)",
+          "okolice Chęcin",
+          "Górny Śląsk",
+          "Kłodawa",
+          "Konin",
+          "Łysica",
+          "„Maczuga Herkulesa” k. Ojcowa",
+          "okolice Olkusza",
+          "rezerwat „Prządki” k. Krosna",
+          "Wieżyca"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_036.p2.q10"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_O.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_036_II_P2_Q10_7_1",
+      "edition_id": "OG_036",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_036_II_P2_Q10",
+      "question_number": 10,
+      "subpart_id": "7_1",
+      "pdf_page": 3,
+      "prompt": "perm · Skała",
+      "answer": "sól kamienna",
+      "data": {
+        "options": [
+          "dolomity kruszconośne",
+          "glina zwałowa",
+          "kreda pisząca",
+          "kwarcyty",
+          "piaskowce ciężkowickie",
+          "sól kamienna",
+          "wapienie",
+          "węgiel brunatny",
+          "węgiel kamienny"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_036.p2.q10"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_O.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_036_II_P2_Q10_7_2",
+      "edition_id": "OG_036",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_036_II_P2_Q10",
+      "question_number": 10,
+      "subpart_id": "7_2",
+      "pdf_page": 3,
+      "prompt": "perm · Miejsce występowania",
+      "answer": "Kłodawa",
+      "data": {
+        "options": [
+          "Chełm (miasto)",
+          "okolice Chęcin",
+          "Górny Śląsk",
+          "Kłodawa",
+          "Konin",
+          "Łysica",
+          "„Maczuga Herkulesa” k. Ojcowa",
+          "okolice Olkusza",
+          "rezerwat „Prządki” k. Krosna",
+          "Wieżyca"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_036.p2.q10"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_O.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_036_II_P2_Q10_8_1",
+      "edition_id": "OG_036",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_036_II_P2_Q10",
+      "question_number": 10,
+      "subpart_id": "8_1",
+      "pdf_page": 3,
+      "prompt": "karbon · Skała",
+      "answer": "węgiel kamienny",
+      "data": {
+        "options": [
+          "dolomity kruszconośne",
+          "glina zwałowa",
+          "kreda pisząca",
+          "kwarcyty",
+          "piaskowce ciężkowickie",
+          "sól kamienna",
+          "wapienie",
+          "węgiel brunatny",
+          "węgiel kamienny"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_036.p2.q10"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_O.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_036_II_P2_Q10_8_2",
+      "edition_id": "OG_036",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_036_II_P2_Q10",
+      "question_number": 10,
+      "subpart_id": "8_2",
+      "pdf_page": 3,
+      "prompt": "karbon · Miejsce występowania",
+      "answer": "Górny Śląsk",
+      "data": {
+        "options": [
+          "Chełm (miasto)",
+          "okolice Chęcin",
+          "Górny Śląsk",
+          "Kłodawa",
+          "Konin",
+          "Łysica",
+          "„Maczuga Herkulesa” k. Ojcowa",
+          "okolice Olkusza",
+          "rezerwat „Prządki” k. Krosna",
+          "Wieżyca"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_036.p2.q10"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_O.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_036_II_P2_Q10_9_1",
+      "edition_id": "OG_036",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_036_II_P2_Q10",
+      "question_number": 10,
+      "subpart_id": "9_1",
+      "pdf_page": 3,
+      "prompt": "dewon · Skała",
+      "answer": "wapienie",
+      "data": {
+        "options": [
+          "dolomity kruszconośne",
+          "glina zwałowa",
+          "kreda pisząca",
+          "kwarcyty",
+          "piaskowce ciężkowickie",
+          "sól kamienna",
+          "wapienie",
+          "węgiel brunatny",
+          "węgiel kamienny"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_036.p2.q10"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_O.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_036_II_P2_Q10_9_2",
+      "edition_id": "OG_036",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_036_II_P2_Q10",
+      "question_number": 10,
+      "subpart_id": "9_2",
+      "pdf_page": 3,
+      "prompt": "dewon · Miejsce występowania",
+      "answer": "okolice Chęcin",
+      "data": {
+        "options": [
+          "Chełm (miasto)",
+          "okolice Chęcin",
+          "Górny Śląsk",
+          "Kłodawa",
+          "Konin",
+          "Łysica",
+          "„Maczuga Herkulesa” k. Ojcowa",
+          "okolice Olkusza",
+          "rezerwat „Prządki” k. Krosna",
+          "Wieżyca"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_036.p2.q10"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_O.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_036_II_P2_Q10_10_1",
+      "edition_id": "OG_036",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_036_II_P2_Q10",
+      "question_number": 10,
+      "subpart_id": "10_1",
+      "pdf_page": 3,
+      "prompt": "kambr · Skała",
+      "answer": "kwarcyty",
+      "data": {
+        "options": [
+          "dolomity kruszconośne",
+          "glina zwałowa",
+          "kreda pisząca",
+          "kwarcyty",
+          "piaskowce ciężkowickie",
+          "sól kamienna",
+          "wapienie",
+          "węgiel brunatny",
+          "węgiel kamienny"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_036.p2.q10"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_O.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_036_II_P2_Q10_10_2",
+      "edition_id": "OG_036",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_036_II_P2_Q10",
+      "question_number": 10,
+      "subpart_id": "10_2",
+      "pdf_page": 3,
+      "prompt": "kambr · Miejsce występowania",
+      "answer": "Łysica",
+      "data": {
+        "options": [
+          "Chełm (miasto)",
+          "okolice Chęcin",
+          "Górny Śląsk",
+          "Kłodawa",
+          "Konin",
+          "Łysica",
+          "„Maczuga Herkulesa” k. Ojcowa",
+          "okolice Olkusza",
+          "rezerwat „Prządki” k. Krosna",
+          "Wieżyca"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_036.p2.q10"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXVI_O_2_O.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    }
+  ],
+  "edition_id": "OG_036",
+  "parents": [
+    {
+      "id": "OG_036_II_P2_Q10",
+      "edition_id": "OG_036",
+      "question_number": 10,
+      "pdf_pages": [
+        3
+      ],
+      "part_ids": [
+        "OG_036_II_P2_Q10_1_1",
+        "OG_036_II_P2_Q10_1_2",
+        "OG_036_II_P2_Q10_2_1",
+        "OG_036_II_P2_Q10_2_2",
+        "OG_036_II_P2_Q10_3_1",
+        "OG_036_II_P2_Q10_3_2",
+        "OG_036_II_P2_Q10_4_1",
+        "OG_036_II_P2_Q10_4_2",
+        "OG_036_II_P2_Q10_5_1",
+        "OG_036_II_P2_Q10_5_2",
+        "OG_036_II_P2_Q10_6_1",
+        "OG_036_II_P2_Q10_6_2",
+        "OG_036_II_P2_Q10_7_1",
+        "OG_036_II_P2_Q10_7_2",
+        "OG_036_II_P2_Q10_8_1",
+        "OG_036_II_P2_Q10_8_2",
+        "OG_036_II_P2_Q10_9_1",
+        "OG_036_II_P2_Q10_9_2",
+        "OG_036_II_P2_Q10_10_1",
+        "OG_036_II_P2_Q10_10_2"
+      ],
+      "original_source_text_with_key": "Okres geologiczny                      Skała                          Miejsce występowania\n czwartorzęd               glina zwałowa                           Wieżyca\n neogen                    węgiel brunatny                         Konin\n paleogen                  piaskowce ciężkowickie                  rezerwat „Prządki” k. Krosna\n kreda                     kreda pisząca                           Chełm (miasto)\n jura                      wapienie                                „Maczuga Herkulesa” k. Ojcowa\n trias                     dolomity kruszconośne                   okolice Olkusza\n perm                      sól kamienna                            Kłodawa\n karbon                    węgiel kamienny                         Górny Śląsk\n dewon                     wapienie                                okolice Chęcin\n kambr                     kwarcyty                                Łysica\n\n\n\n\n                                     Prawa autorskie zastrzeżone",
+      "exercise_text": "Przyporządkuj do okresów geologicznych nazwy powstałych w nich skał oraz miejsca ich występowania\nw Polsce. Odpowiedzi wybierz spośród listy zamieszczonej poniżej.\n\nOkres geologiczny                           Skała                                  Miejsce występowania\nczwartorzęd\nneogen\npaleogen\nkreda\njura\ntrias\nperm\nkarbon\ndewon\nkambr\n\nSkały: dolomity kruszconośne, glina zwałowa, kreda pisząca, kwarcyty, piaskowce ciężkowickie,\n       sól kamienna, wapienie, wapienie, węgiel brunatny, węgiel kamienny\nMiejsce występowania: Chełm (miasto), okolice Chęcin, Górny Śląsk, Kłodawa, Konin, Łysica,\n      „Maczuga Herkulesa” k. Ojcowa, okolice Olkusza, rezerwat „Prządki” k. Krosna, Wieżyca"
+    }
+  ],
+  "school_year": "2009/2010",
+  "archive_selection": true
+}

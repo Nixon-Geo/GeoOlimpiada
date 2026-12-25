@@ -1,0 +1,60 @@
+{
+  "archive_id": "OG_036/P2",
+  "sha256": {
+    "source": "c0da5d1b94766a73e03431c1458077108602ed8a9d2d615b65e88be50f1d5f18",
+    "key": "d654985787bc9f9bd736aced5241d6a3dd453efc36027ba3538f357742586189"
+  },
+  "tasks": [
+    {
+      "number": 10,
+      "key_page": 2,
+      "kind": "aligned-table",
+      "topic": "Skały i okresy geologiczne",
+      "department": "Geologia",
+      "table_marker": "Okres geologiczny",
+      "columns": [
+        "Okres geologiczny",
+        "Skała",
+        "Miejsce występowania"
+      ],
+      "after": "Skały:",
+      "variants": [
+        [
+          "dolomity kruszconośne",
+          "glina zwałowa",
+          "kreda pisząca",
+          "kwarcyty",
+          "piaskowce ciężkowickie",
+          "sól kamienna",
+          "wapienie",
+          "węgiel brunatny",
+          "węgiel kamienny"
+        ],
+        [
+          "Chełm (miasto)",
+          "okolice Chęcin",
+          "Górny Śląsk",
+          "Kłodawa",
+          "Konin",
+          "Łysica",
+          "„Maczuga Herkulesa” k. Ojcowa",
+          "okolice Olkusza",
+          "rezerwat „Prządki” k. Krosna",
+          "Wieżyca"
+        ]
+      ],
+      "rows": [
+        "czwartorzęd",
+        "neogen",
+        "paleogen",
+        "kreda",
+        "jura",
+        "trias",
+        "perm",
+        "karbon",
+        "dewon",
+        "kambr"
+      ]
+    }
+  ]
+}

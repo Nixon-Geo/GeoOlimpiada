@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "topics",
+  "items": [
+    {
+      "id": "OG_048.p3.q22",
+      "department": "Geografia społeczno-ekonomiczna",
+      "theme": "Geografia społeczno-ekonomiczna",
+      "topic": "Osadnictwo, przemysł i rozwój społeczny",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_048_II_P3_Q22_A",
+        "OG_048_II_P3_Q22_B",
+        "OG_048_II_P3_Q22_C",
+        "OG_048_II_P3_Q22_D"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "texts": {
+    "OG_045_II_P1_Q05": "\n\nB. Największą powierzchnię w skali świata (bez Antarktydy) ma (wstaw znak „X” w odpowiedni kwadrat):\n□ obszar bezodpływowy\n□ zlewisko Oceanu Atlantyckiego\n□ zlewisko Oceanu Indyjskiego\n□ zlewisko Oceanu Spokojnego",
+    "OG_045_II_P1_Q08": "\n\nB. Bioróżnorodność jest to rozmaitość form życia oraz bogactwo gatunkowe na danym obszarze. Która z poniższych formacji roślinnych (w obrębie całego swojego zasięgu występowania na Ziemi) charakteryzuje się największą bioróżnorodnością florystyczną? Wstaw znak „X” w odpowiedni kwadrat.\n□ lasy namorzynowe\n□ pustynie i półpustynie strefy zwrotnikowej\n□ tajga\n□ zarośla i lasy strefy śródziemnomorskiej"
+  },
+  "layouts": {
+    "OG_045_II_P1_Q05": [
+      {
+        "part": "OG_045_II_P1_Q05_B",
+        "kind": "options"
+      }
+    ],
+    "OG_045_II_P1_Q08": [
+      {
+        "part": "OG_045_II_P1_Q08_B",
+        "kind": "options"
+      }
+    ]
+  },
+  "assets": {}
+}

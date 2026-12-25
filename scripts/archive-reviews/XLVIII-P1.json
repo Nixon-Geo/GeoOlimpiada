@@ -1,0 +1,75 @@
+{
+  "archive_id": "OG_048/P1",
+  "sha256": {
+    "source": "ba3ec7062be8e5fdb11aa74a0b294579a4b976848e7f32dfb0beee248d75b680",
+    "key": "1275eb92456e8d4251f099d36dac9ef1cf3d6dfbba66e1a81c187d4b839e0280"
+  },
+  "tasks": [
+    {
+      "number": 6,
+      "key_page": 5,
+      "kind": "matched-choices",
+      "topic": "Budowa i rozwój Tatr",
+      "department": "Geologia",
+      "count": 3,
+      "before": "B. ",
+      "prefix": "A",
+      "excluded_subparts": {
+        "B": "tabela do weryfikacji",
+        "C": "tabela do weryfikacji"
+      }
+    },
+    {
+      "number": 7,
+      "key_page": 6,
+      "kind": "matched-choices",
+      "topic": "Miejska wyspa ciepła",
+      "department": "Klimatologia",
+      "count": 3,
+      "from": "B. Uzupełnij poniższy tekst",
+      "prefix": "B",
+      "excluded_subparts": {
+        "A": "twierdzenia zależne od historycznego raportu i wydarzenia"
+      }
+    },
+    {
+      "number": 4,
+      "key_page": 4,
+      "kind": "matched-boxes",
+      "topic": "Krajobraz młodoglacjalny",
+      "department": "Geomorfologia",
+      "groups": [
+        "B",
+        "D"
+      ],
+      "intro_before": "A. Granicę",
+      "excluded_subparts": {
+        "A": "odczyt klucza wymaga sprawdzenia",
+        "C": "tabela do sprawdzenia"
+      }
+    },
+    {
+      "number": 5,
+      "key_page": 4,
+      "kind": "matched-boxes",
+      "topic": "Drzewa i piętra roślinności",
+      "department": "Biogeografia",
+      "groups": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "pictures": [
+        {
+          "file": "p04-31.png",
+          "label": "Gałązka z szyszką"
+        },
+        {
+          "file": "p04-33.png",
+          "label": "Mapa zasięgu drzewa"
+        }
+      ]
+    }
+  ]
+}

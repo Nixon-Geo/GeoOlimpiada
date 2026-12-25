@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "questions",
+  "items": [
+    {
+      "id": "OG_045_II_P1_Q05_B",
+      "edition_id": "OG_045",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_045_II_P1_Q05",
+      "question_number": 5,
+      "subpart_id": "B",
+      "pdf_page": 3,
+      "prompt": "Największą powierzchnię w skali świata (bez Antarktydy) ma (wstaw znak „X” w odpowiedni kwadrat):",
+      "answer": "zlewisko Oceanu Atlantyckiego",
+      "data": {
+        "options": [
+          "obszar bezodpływowy",
+          "zlewisko Oceanu Atlantyckiego",
+          "zlewisko Oceanu Indyjskiego",
+          "zlewisko Oceanu Spokojnego"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_045.p1.q5"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2019/03/XLV_P1.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2019/03/XLV_P1_odp.pdf",
+        "worksheet_pages": [
+          3
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_045_II_P1_Q08_B",
+      "edition_id": "OG_045",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_045_II_P1_Q08",
+      "question_number": 8,
+      "subpart_id": "B",
+      "pdf_page": 4,
+      "prompt": "Bioróżnorodność jest to rozmaitość form życia oraz bogactwo gatunkowe na danym obszarze. Która z poniższych formacji roślinnych (w obrębie całego swojego zasięgu występowania na Ziemi) charakteryzuje się największą bioróżnorodnością florystyczną? Wstaw znak „X” w odpowiedni kwadrat.",
+      "answer": "zarośla i lasy strefy śródziemnomorskiej",
+      "data": {
+        "options": [
+          "lasy namorzynowe",
+          "pustynie i półpustynie strefy zwrotnikowej",
+          "tajga",
+          "zarośla i lasy strefy śródziemnomorskiej"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_045.p1.q8"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2019/03/XLV_P1.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2019/03/XLV_P1_odp.pdf",
+        "worksheet_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    }
+  ],
+  "edition_id": "OG_045",
+  "parents": [
+    {
+      "id": "OG_045_II_P1_Q05",
+      "edition_id": "OG_045",
+      "question_number": 5,
+      "pdf_pages": [
+        3
+      ],
+      "part_ids": [
+        "OG_045_II_P1_Q05_B"
+      ],
+      "original_source_text_with_key": "A. Na wykresach przedstawiono udział zlewisk oceanów i obszarów bezodpływowych w powierzchni czterech\n   kontynentów. Wpisz nazwy kontynentów poniżej odpowiedniego wykresu. Odpowiedzi wybierz spośród\n   poniższych.\n   Afryka, Ameryka Południowa, Ameryka Północna, Australia, Azja, Europa\n\n\n\n\nB. Największą powierzchnię w skali świata (bez Antarktydy) ma (wstaw znak „X” w odpowiedni kwadrat):\n    obszar bezodpływowy\n    zlewisko Oceanu Atlantyckiego\n    zlewisko Oceanu Indyjskiego\n    zlewisko Oceanu Spokojnego",
+      "exercise_text": "\n\nB. Największą powierzchnię w skali świata (bez Antarktydy) ma (wstaw znak „X” w odpowiedni kwadrat):\n□ obszar bezodpływowy\n□ zlewisko Oceanu Atlantyckiego\n□ zlewisko Oceanu Indyjskiego\n□ zlewisko Oceanu Spokojnego"
+    },
+    {
+      "id": "OG_045_II_P1_Q08",
+      "edition_id": "OG_045",
+      "question_number": 8,
+      "pdf_pages": [
+        4
+      ],
+      "part_ids": [
+        "OG_045_II_P1_Q08_B"
+      ],
+      "original_source_text_with_key": "A. Roczna produktywność (w t/ha) suchej biomasy roślinnej (fitomasy) formacji roślinnych uzależniona jest\n   od położenia geograficznego i dostępności wody słodkiej. Uszereguj poniższe formacje roślinne Ziemi\n   (w obrębie całego ich zasięgu występowania) według średniej rocznej produktywności suchej fitomasy.\n                                                              Średnia roczna produktywność suchej fitomasy\n    Formacja roślinna                                      (wpisz cyfry 1-6, gdzie: 1 – najmniejsza produktywność\n                                                                       6 – największa produktywność)\n    Bagna klimatu gorącego                                                           6\n    Lasy liściaste i mieszane klimatu umiarkowanego                                  4\n    Lasy deszczowe strefy gorącej                                                    5\n    Sawanny                                                                          3\n    Stepy                                                                            1\n    Tajga                                                                            2\n\nB. Bioróżnorodność jest to rozmaitość form życia oraz bogactwo gatunkowe na danym obszarze. Która\n   z poniższych formacji roślinnych (w obrębie całego swojego zasięgu występowania na Ziemi)\n   charakteryzuje się największą bioróżnorodnością florystyczną? Wstaw znak „X” w odpowiedni kwadrat.\n    lasy namorzynowe\n    pustynie i półpustynie strefy zwrotnikowej\n    tajga\n    zarośla i lasy strefy śródziemnomorskiej",
+      "exercise_text": "\n\nB. Bioróżnorodność jest to rozmaitość form życia oraz bogactwo gatunkowe na danym obszarze. Która z poniższych formacji roślinnych (w obrębie całego swojego zasięgu występowania na Ziemi) charakteryzuje się największą bioróżnorodnością florystyczną? Wstaw znak „X” w odpowiedni kwadrat.\n□ lasy namorzynowe\n□ pustynie i półpustynie strefy zwrotnikowej\n□ tajga\n□ zarośla i lasy strefy śródziemnomorskiej"
+    }
+  ],
+  "school_year": "2018/2019",
+  "archive_selection": true
+}

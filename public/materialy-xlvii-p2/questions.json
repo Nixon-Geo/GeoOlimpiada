@@ -1,0 +1,321 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "questions",
+  "items": [
+    {
+      "id": "OG_047_II_P2_Q11_A",
+      "edition_id": "OG_047",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_047_II_P2_Q11",
+      "question_number": 11,
+      "subpart_id": "A",
+      "pdf_page": 4,
+      "prompt": "Największy obiekt kulisty oznaczono literą:",
+      "answer": "c",
+      "data": {
+        "options": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_047.p2.q11"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2021/02/P2-zielone.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2021/02/P2-odp-zielone.pdf",
+        "worksheet_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_047_II_P2_Q11_B",
+      "edition_id": "OG_047",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_047_II_P2_Q11",
+      "question_number": 11,
+      "subpart_id": "B",
+      "pdf_page": 4,
+      "prompt": "Najmniejszy obiekt kulisty oznaczono literą:",
+      "answer": "b",
+      "data": {
+        "options": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_047.p2.q11"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2021/02/P2-zielone.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2021/02/P2-odp-zielone.pdf",
+        "worksheet_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_047_II_P2_Q12_A",
+      "edition_id": "OG_047",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_047_II_P2_Q12",
+      "question_number": 12,
+      "subpart_id": "A",
+      "pdf_page": 5,
+      "prompt": "Spłaszczenie elipsoidy to miara jej odstępstwa od kształtu kulistego, wyznaczana poprzez odniesienie różnicy długości promienia równikowego i biegunowego do długości promienia równikowego. Spłaszczenie elipsoidy ziemskiej najlepiej wyraża stosunek:",
+      "answer": "1:298",
+      "data": {
+        "options": [
+          "1:21",
+          "1:126",
+          "1:298",
+          "1:378",
+          "1:504"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_047.p2.q12"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2021/02/P2-zielone.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2021/02/P2-odp-zielone.pdf",
+        "worksheet_pages": [
+          5,
+          6
+        ],
+        "key_pages": [
+          5
+        ]
+      }
+    },
+    {
+      "id": "OG_047_II_P2_Q12_B",
+      "edition_id": "OG_047",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_047_II_P2_Q12",
+      "question_number": 12,
+      "subpart_id": "B",
+      "pdf_page": 5,
+      "prompt": "Wspólny środek masy (barycentrum) układu Ziemia-Księżyc jest oddalony od środka Ziemi o około:",
+      "answer": "4 600 km",
+      "data": {
+        "options": [
+          "16 km",
+          "160 km",
+          "4 600 km",
+          "26 300 km",
+          "120 000 km"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_047.p2.q12"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2021/02/P2-zielone.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2021/02/P2-odp-zielone.pdf",
+        "worksheet_pages": [
+          5,
+          6
+        ],
+        "key_pages": [
+          5
+        ]
+      }
+    },
+    {
+      "id": "OG_047_II_P2_Q12_D",
+      "edition_id": "OG_047",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_047_II_P2_Q12",
+      "question_number": 12,
+      "subpart_id": "D",
+      "pdf_page": 5,
+      "prompt": "Orbita geosynchroniczna Ziemi:",
+      "answer": "ma okres obiegu równy jednej dobie",
+      "data": {
+        "options": [
+          "jest najniższą możliwą orbitą Ziemi",
+          "ma okres obiegu równy jednej dobie",
+          "ma okres obiegu równy jednemu miesiącowi",
+          "ma okres obiegu równy jednemu rokowi",
+          "znajduje się w połowie odległości między Ziemią a Księżycem"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_047.p2.q12"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2021/02/P2-zielone.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2021/02/P2-odp-zielone.pdf",
+        "worksheet_pages": [
+          5,
+          6
+        ],
+        "key_pages": [
+          5
+        ]
+      }
+    },
+    {
+      "id": "OG_047_II_P2_Q12_E",
+      "edition_id": "OG_047",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_047_II_P2_Q12",
+      "question_number": 12,
+      "subpart_id": "E",
+      "pdf_page": 5,
+      "prompt": "Gdy Księżyc znajduje się w pierwszej kwadrze:",
+      "answer": "Ziemia, Księżyc i Słońce wyznaczają kąt prosty",
+      "data": {
+        "options": [
+          "z powierzchni Księżyca widoczne jest zaćmienie Ziemi",
+          "Ziemia jest niewidoczna z powierzchni Księżyca",
+          "Ziemia, Księżyc i Słońce znajdują się w jednej linii",
+          "Ziemia, Księżyc i Słońce wyznaczają kąt prosty",
+          "Ziemia, Księżyc i Słońce wyznaczają kąt 60°"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_047.p2.q12"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2021/02/P2-zielone.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2021/02/P2-odp-zielone.pdf",
+        "worksheet_pages": [
+          5,
+          6
+        ],
+        "key_pages": [
+          5
+        ]
+      }
+    }
+  ],
+  "edition_id": "OG_047",
+  "parents": [
+    {
+      "id": "OG_047_II_P2_Q11",
+      "edition_id": "OG_047",
+      "question_number": 11,
+      "pdf_pages": [
+        4
+      ],
+      "part_ids": [
+        "OG_047_II_P2_Q11_A",
+        "OG_047_II_P2_Q11_B"
+      ],
+      "original_source_text_with_key": "Wykorzystując własną wiedzę o rozmiarach Ziemi, wyobraź sobie wielkość przedstawionych poniżej\nkulistych obiektów i uzupełnij zdania dotyczące rozmiarów tych obiektów, wstawiając znak „X”\nw kwadraty obok poprawnych odpowiedzi.\na – kula armatnia (średnica 40 cm)\nb – kula do kręgli (średnica 16 cm)\nc – globus w skali 1:20 000 000\nd – globus w skali 1:30 000 000\ne – globus w skali 1:60 000 000\nf – piłka do koszykówki (średnica 24 cm)\ng – piłka plażowa (średnica 50 cm)\n\nA. Największy obiekt kulisty oznaczono literą:\n    a         b         c          d           e       f         g\nB. Najmniejszy obiekt kulisty oznaczono literą:\n    a         b         c          d           e       f         g\nC. Obiekt kulisty, który charakteryzuje się tym, że trzy spośród obiektów a-g są od niego większe i trzy\n   mniejsze, oznaczono literą:\n    a         b         c          d           e       f         g",
+      "exercise_text": "Wykorzystując własną wiedzę o rozmiarach Ziemi, wyobraź sobie wielkość przedstawionych poniżej\nkulistych obiektów i uzupełnij zdania dotyczące rozmiarów tych obiektów, wstawiając znak „X”\nw kwadraty obok poprawnych odpowiedzi.\na – kula armatnia (średnica 40 cm)\nb – kula do kręgli (średnica 16 cm)\nc – globus w skali 1:20 000 000\nd – globus w skali 1:30 000 000\ne – globus w skali 1:60 000 000\nf – piłka do koszykówki (średnica 24 cm)\ng – piłka plażowa (średnica 50 cm)\n\nA. Największy obiekt kulisty oznaczono literą:\n□ a\n□ b\n□ c\n□ d\n□ e\n□ f\n□ g\n\nB. Najmniejszy obiekt kulisty oznaczono literą:\n□ a\n□ b\n□ c\n□ d\n□ e\n□ f\n□ g"
+    },
+    {
+      "id": "OG_047_II_P2_Q12",
+      "edition_id": "OG_047",
+      "question_number": 12,
+      "pdf_pages": [
+        5
+      ],
+      "part_ids": [
+        "OG_047_II_P2_Q12_A",
+        "OG_047_II_P2_Q12_B",
+        "OG_047_II_P2_Q12_D",
+        "OG_047_II_P2_Q12_E"
+      ],
+      "original_source_text_with_key": "Uzupełnij poniższe zdania, wstawiając znak „X” w kwadraty obok właściwych odpowiedzi (tylko jedna\njest poprawna).\nA. Spłaszczenie elipsoidy to miara jej odstępstwa od kształtu kulistego, wyznaczana poprzez odniesienie\n   różnicy długości promienia równikowego i biegunowego do długości promienia równikowego.\n   Spłaszczenie elipsoidy ziemskiej najlepiej wyraża stosunek:\n    1:21\n    1:126\n    1:298\n    1:378\n    1:504\n\nB. Wspólny środek masy (barycentrum) układu Ziemia-Księżyc jest oddalony od środka Ziemi o około:\n    16 km\n    160 km\n    4 600 km\n    26 300 km\n    120 000 km\n\nC. Międzynarodowa Stacja Kosmiczna (ISS) orbituje wokół Ziemi na wysokości około:\n    50 km\n    400 km\n    4 000 km\n    40 000 km\n    250 000 km\n\nD. Orbita geosynchroniczna Ziemi:\n    jest najniższą możliwą orbitą Ziemi\n    ma okres obiegu równy jednej dobie\n    ma okres obiegu równy jednemu miesiącowi\n    ma okres obiegu równy jednemu rokowi\n    znajduje się w połowie odległości między Ziemią a Księżycem\n\nE. Gdy Księżyc znajduje się w pierwszej kwadrze:\n    z powierzchni Księżyca widoczne jest zaćmienie Ziemi\n    Ziemia jest niewidoczna z powierzchni Księżyca\n    Ziemia, Księżyc i Słońce znajdują się w jednej linii\n    Ziemia, Księżyc i Słońce wyznaczają kąt prosty\n    Ziemia, Księżyc i Słońce wyznaczają kąt 60°",
+      "exercise_text": "Uzupełnij poniższe zdania, wstawiając znak „X” w kwadraty obok właściwych odpowiedzi (w każdym\nzdaniu tylko jedna odpowiedź jest poprawna).\n\nA. Spłaszczenie elipsoidy to miara jej odstępstwa od kształtu kulistego, wyznaczana poprzez odniesienie różnicy długości promienia równikowego i biegunowego do długości promienia równikowego. Spłaszczenie elipsoidy ziemskiej najlepiej wyraża stosunek:\n□ 1:21\n□ 1:126\n□ 1:298\n□ 1:378\n□ 1:504\n\nB. Wspólny środek masy (barycentrum) układu Ziemia-Księżyc jest oddalony od środka Ziemi o około:\n□ 16 km\n□ 160 km\n□ 4 600 km\n□ 26 300 km\n□ 120 000 km\n\nD. Orbita geosynchroniczna Ziemi:\n□ jest najniższą możliwą orbitą Ziemi\n□ ma okres obiegu równy jednej dobie\n□ ma okres obiegu równy jednemu miesiącowi\n□ ma okres obiegu równy jednemu rokowi\n□ znajduje się w połowie odległości między Ziemią a Księżycem\n\nE. Gdy Księżyc znajduje się w pierwszej kwadrze:\n□ z powierzchni Księżyca widoczne jest zaćmienie Ziemi\n□ Ziemia jest niewidoczna z powierzchni Księżyca\n□ Ziemia, Księżyc i Słońce znajdują się w jednej linii\n□ Ziemia, Księżyc i Słońce wyznaczają kąt prosty\n□ Ziemia, Księżyc i Słońce wyznaczają kąt 60°"
+    }
+  ],
+  "school_year": "2020/2021",
+  "archive_selection": true
+}

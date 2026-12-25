@@ -1,0 +1,113 @@
+{
+  "11": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      1,
+      2
+    ],
+    "key_pages": [
+      1,
+      2
+    ],
+    "check_currency": false
+  },
+  "12": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      2
+    ],
+    "key_pages": [
+      2
+    ],
+    "check_currency": false
+  },
+  "13": {
+    "state": "zakwalifikowane",
+    "source_pages": [
+      2,
+      3
+    ],
+    "key_pages": [
+      2,
+      3
+    ],
+    "check_currency": false,
+    "excluded_subparts": {}
+  },
+  "14": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      3,
+      4
+    ],
+    "key_pages": [
+      3,
+      4
+    ],
+    "check_currency": false
+  },
+  "15": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      4
+    ],
+    "key_pages": [
+      4
+    ],
+    "check_currency": false
+  },
+  "16": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      4
+    ],
+    "key_pages": [
+      4
+    ],
+    "check_currency": false
+  },
+  "17": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      4,
+      5
+    ],
+    "key_pages": [
+      4,
+      5
+    ],
+    "check_currency": false
+  },
+  "18": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      5,
+      6
+    ],
+    "key_pages": [
+      5,
+      6
+    ],
+    "check_currency": false
+  },
+  "19": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      6
+    ],
+    "key_pages": [
+      6
+    ],
+    "check_currency": false
+  },
+  "20": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      6
+    ],
+    "key_pages": [
+      6
+    ],
+    "check_currency": false
+  }
+}

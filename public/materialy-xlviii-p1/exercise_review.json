@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "texts": {
+    "OG_048_II_P1_Q06": "A. Uzupełnij poniższe zdania, podkreślając jedną spośród czterech odpowiedzi podanych w nawiasach\n   (w każdym przypadku tylko jedna odpowiedź jest poprawna).\n\n   • Wiek granitów występujących w Tatrach Wysokich został określony na 320±20 mln lat temu,\n     a zatem powstały w (jurze / kambrze / karbonie / neogenie).\n\n   • Tatry stały się elementem dominującym we współczesnej rzeźbie terenu dzięki wypiętrzeniu tego\n     obszaru, które rozpoczęło się w (kambrze / karbonie / jurze / neogenie).\n\n   • Obecnie w Tatrach Wysokich dominującą rolę odgrywa wietrzenie (chemiczne / insolacyjne /\n     laterytowe / mrozowe).\n\n",
+    "OG_048_II_P1_Q07": "B. Uzupełnij poniższy tekst dotyczący specyfiki warunków klimatycznych miasta na tle jego otoczenia.\n   W każdym przypadku podkreśl jedną, prawidłową odpowiedź spośród czterech podanych w nawiasach.\n   Na tle swojego otoczenia duże miasta wyróżniają się wyższą średnią temperaturą powietrza. Zjawisko\n   to nosi nazwę (cyklogeneza miejska / inwersja adwekcyjna / miejska wyspa ciepła / miejskie okno\n   atmosferyczne). Silne nagrzewanie się terenów miejskich może sprzyjać powstawaniu bryzy miejskiej,\n   która oznacza ruch powietrza (wokół miasta, zgodnie z ruchem wskazówek zegara / wokół miasta,\n   przeciwnie do ruchu wskazówek zegara / znad centrum miasta ku obszarom pozamiejskim /\n   znad obszarów pozamiejskich ku centrum miasta). Najlepsze warunki do powstawania w miastach\n   smogu typu Los Angeles (fotochemicznego) występują (w dzień, przy dużym usłonecznieniu / w dzień,\n   przy dużym zachmurzeniu / w nocy, przy silnym wietrze / w nocy, przy dużej wilgotności powietrza).",
+    "OG_048_II_P1_Q04": "\n\nB. Krajobraz młodoglacjalny w Polsce powstał w czasie zlodowacenia (wstaw jeden znak „X”, w odpowiedni kwadrat):\n□ Narwi\n□ Odry\n□ Warty\n□ Wisły\n\nD. Poza Polską w Europie krajobraz młodoglacjalny występuje m.in. w (wstaw jeden znak „X”, w odpowiedni kwadrat):\n□ Bretanii\n□ Dalmacji\n□ Lotaryngii\n□ Meklemburgii",
+    "OG_048_II_P1_Q05": "Uzupełnij poniższe zdania, wstawiając znak „X” w kwadraty obok właściwych odpowiedzi (w każdym\nprzypadku tylko jedna odpowiedź jest poprawna).\n\nA. Na mapie zaznaczono obszar naturalnego występowania pewnego gatunku drzewa. Jego gałązkę z szyszką przedstawiono obok. Drzewem tym jest:\n□ jodła pospolita\n□ modrzew europejski\n□ sosna zwyczajna\n□ świerk pospolity\n\nB. Drzewa iglaste są szczególnie wrażliwe na zanieczyszczenie powietrza. Z tego powodu ich kondycja w wielu regionach Europy jest niepokojąca. Dotyczy to m.in. unikatowego zespołu leśnego w Polsce, w którego nazwie – w nawiązaniu do tytułu dzieła wybitnego polskiego pisarza – upamiętniono pewne drzewo iglaste. Las ten znajduje się w:\n□ Beskidzie Niskim\n□ Górach Świętokrzyskich\n□ Karkonoszach\n□ Pieninach\n\nC. W okresie ostatniego zlodowacenia flora Polski wyraźnie różniła się od współczesnej. Po ociepleniu się klimatu niektóre gatunki roślin z tamtego okresu nie wyginęły i przetrwały na obszarach o sprzyjających dla nich warunkach klimatycznych. Przykładem reliktu glacjalnego we florze Polski, występującym m.in. na torfowiskach Pojezierza Chełmińskiego i w Górach Izerskich, jest:\n□ brzoza karłowata\n□ mak alpejski\n□ skrzyp olbrzymi\n□ szczaw zwyczajny\n\nD. Zakłada się, że postępujące ocieplenie klimatu pozwoli na większą skalę wprowadzić w Polsce niektóre rośliny uprawne. Dotyczy to m.in. rośliny, która była szerzej wykorzystywana w naszym kraju w ciepłym okresie średniowiecza, a obecnie jest coraz bardziej popularna w uprawie w niektórych regionach. Jest to:\n□ kukurydza\n□ oliwka\n□ soja\n□ winorośl"
+  },
+  "layouts": {
+    "OG_048_II_P1_Q06": [
+      {
+        "text": "A. Uzupełnij poniższe zdania, podkreślając jedną spośród czterech odpowiedzi podanych w nawiasach\n   (w każdym przypadku tylko jedna odpowiedź jest poprawna).\n\n   • Wiek granitów występujących w Tatrach Wysokich został określony na 320±20 mln lat temu,\n     a zatem powstały w {{OG_048_II_P1_Q06_A1}}.\n\n   • Tatry stały się elementem dominującym we współczesnej rzeźbie terenu dzięki wypiętrzeniu tego\n     obszaru, które rozpoczęło się w {{OG_048_II_P1_Q06_A2}}.\n\n   • Obecnie w Tatrach Wysokich dominującą rolę odgrywa wietrzenie {{OG_048_II_P1_Q06_A3}}."
+      }
+    ],
+    "OG_048_II_P1_Q07": [
+      {
+        "text": "B. Uzupełnij poniższy tekst dotyczący specyfiki warunków klimatycznych miasta na tle jego otoczenia.\n   W każdym przypadku podkreśl jedną, prawidłową odpowiedź spośród czterech podanych w nawiasach.\n   Na tle swojego otoczenia duże miasta wyróżniają się wyższą średnią temperaturą powietrza. Zjawisko\n   to nosi nazwę {{OG_048_II_P1_Q07_B1}}. Silne nagrzewanie się terenów miejskich może sprzyjać powstawaniu bryzy miejskiej,\n   która oznacza ruch powietrza {{OG_048_II_P1_Q07_B2}}. Najlepsze warunki do powstawania w miastach\n   smogu typu Los Angeles (fotochemicznego) występują {{OG_048_II_P1_Q07_B3}}."
+      }
+    ],
+    "OG_048_II_P1_Q04": [
+      {
+        "part": "OG_048_II_P1_Q04_B",
+        "kind": "options"
+      },
+      {
+        "part": "OG_048_II_P1_Q04_D",
+        "kind": "options"
+      }
+    ],
+    "OG_048_II_P1_Q05": [
+      {
+        "text": "Uzupełnij poniższe zdania, wstawiając znak „X” w kwadraty obok właściwych odpowiedzi (w każdym\nprzypadku tylko jedna odpowiedź jest poprawna)."
+      },
+      {
+        "art": "illustrations/p04-31.png"
+      },
+      {
+        "art": "illustrations/p04-33.png"
+      },
+      {
+        "part": "OG_048_II_P1_Q05_A",
+        "kind": "options"
+      },
+      {
+        "part": "OG_048_II_P1_Q05_B",
+        "kind": "options"
+      },
+      {
+        "part": "OG_048_II_P1_Q05_C",
+        "kind": "options"
+      },
+      {
+        "part": "OG_048_II_P1_Q05_D",
+        "kind": "options"
+      }
+    ]
+  },
+  "assets": {
+    "illustrations/p04-31.png": "illustrations/p04-31.png",
+    "illustrations/p04-33.png": "illustrations/p04-33.png"
+  }
+}

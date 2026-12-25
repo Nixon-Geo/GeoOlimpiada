@@ -1,0 +1,75 @@
+{
+  "8": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      1,
+      2
+    ],
+    "key_pages": [
+      1,
+      2
+    ],
+    "check_currency": false
+  },
+  "9": {
+    "state": "zakwalifikowane",
+    "source_pages": [
+      2
+    ],
+    "key_pages": [
+      2
+    ],
+    "check_currency": false,
+    "excluded_subparts": {
+      "A": "dwie odpowiedzi wymagają weryfikacji"
+    }
+  },
+  "10": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      2,
+      3
+    ],
+    "key_pages": [
+      2,
+      3
+    ],
+    "check_currency": false
+  },
+  "11": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      3,
+      4,
+      5
+    ],
+    "key_pages": [
+      3,
+      4,
+      5
+    ],
+    "check_currency": false
+  },
+  "12": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      5,
+      6
+    ],
+    "key_pages": [
+      5,
+      6
+    ],
+    "check_currency": false
+  },
+  "13": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      6
+    ],
+    "key_pages": [
+      6
+    ],
+    "check_currency": false
+  }
+}

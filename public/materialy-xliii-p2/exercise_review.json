@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "texts": {
+    "OG_043_II_P2_Q09": "W każdym z poniższych zdań podkreśl poprawną odpowiedź.\n\n        Ozon to trójatomowa cząsteczka (azotu / argonu / tlenu). W stanie wolnym zwiększona koncentracja\n\nozonu występuje w warstwie zwanej ozonosferą, która znajduje się głównie w (stratosferze / mezosferze /\n\ntermosferze). Ozonosfera jest bardzo ważna dla życia na Ziemi, ponieważ chroni przed szkodliwym dla\n\norganizmów żywych promieniowaniem (radiowym / rentgenowskim / ultrafioletowym). W wyniku pochłaniania\n\ntego promieniowania w ozonosferze występuje wzrost (gęstości powietrza / prędkości wiatru / temperatury\n\npowietrza). W warunkach naturalnych ozon może również powstawać przy powierzchni Ziemi w trakcie\n\n(silnej odwilży / wyładowań elektrycznych / zamieci pyłowej). Do jego powstania dochodzi także w miastach,\n\nprzy dużym ruchu ulicznym, zwłaszcza w dni (mroźne i wietrzne / pochmurne i deszczowe / słoneczne i gorące)."
+  },
+  "layouts": {
+    "OG_043_II_P2_Q09": [
+      {
+        "text": "W każdym z poniższych zdań podkreśl poprawną odpowiedź.\n\n        Ozon to trójatomowa cząsteczka {{OG_043_II_P2_Q09_1}}. W stanie wolnym zwiększona koncentracja\n\nozonu występuje w warstwie zwanej ozonosferą, która znajduje się głównie w {{OG_043_II_P2_Q09_2}}. Ozonosfera jest bardzo ważna dla życia na Ziemi, ponieważ chroni przed szkodliwym dla\n\norganizmów żywych promieniowaniem {{OG_043_II_P2_Q09_3}}. W wyniku pochłaniania\n\ntego promieniowania w ozonosferze występuje wzrost {{OG_043_II_P2_Q09_4}}. W warunkach naturalnych ozon może również powstawać przy powierzchni Ziemi w trakcie\n\n{{OG_043_II_P2_Q09_5}}. Do jego powstania dochodzi także w miastach,\n\nprzy dużym ruchu ulicznym, zwłaszcza w dni {{OG_043_II_P2_Q09_6}}."
+      }
+    ]
+  },
+  "assets": {}
+}

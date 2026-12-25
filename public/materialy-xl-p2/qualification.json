@@ -1,0 +1,81 @@
+{
+  "7": {
+    "state": "zakwalifikowane",
+    "source_pages": [
+      1,
+      2
+    ],
+    "key_pages": [
+      1,
+      2
+    ],
+    "check_currency": false,
+    "excluded_subparts": {
+      "A": "przypisanie wartości do wykresów wymaga weryfikacji"
+    }
+  },
+  "8": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      2
+    ],
+    "key_pages": [
+      2
+    ],
+    "check_currency": false
+  },
+  "9": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      2,
+      3
+    ],
+    "key_pages": [
+      2,
+      3
+    ],
+    "check_currency": false
+  },
+  "10": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      3
+    ],
+    "key_pages": [
+      3
+    ],
+    "check_currency": false
+  },
+  "11": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      3,
+      4
+    ],
+    "key_pages": [
+      3,
+      4
+    ],
+    "check_currency": false
+  },
+  "12": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      4
+    ],
+    "key_pages": [
+      4
+    ],
+    "check_currency": false
+  },
+  "13": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      4
+    ],
+    "key_pages": [
+      4
+    ],
+    "check_currency": false
+  }
+}

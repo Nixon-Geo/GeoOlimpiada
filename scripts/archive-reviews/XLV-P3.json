@@ -1,0 +1,17 @@
+{
+  "archive_id": "OG_045/P3",
+  "sha256": {
+    "source": "112dec1f77fe43b8ddca55dedd54c37d036ba4d4da1ed3b73bf315444ff07aeb",
+    "key": "4bf62bb8e7294e5ceca0c2f3afd2ca92127eb1d637dd508e73b849bb5876777b"
+  },
+  "tasks": [
+    {
+      "number": 28,
+      "key_page": 4,
+      "kind": "matched-choices",
+      "topic": "Roślinność śródziemnomorska",
+      "department": "Biogeografia",
+      "count": 4
+    }
+  ]
+}

@@ -90,6 +90,20 @@
       ],
       "topic": "Zlewiska, opad, temperatura i gleby",
       "department": "Geografia fizyczna"
+    },
+    {
+      "number": 18,
+      "key_page": 4,
+      "kind": "matched-choices",
+      "topic": "Osuwiska",
+      "department": "Geomorfologia",
+      "count": 6,
+      "before": "B. Blokdiagram",
+      "prefix": "A",
+      "excluded_subparts": {
+        "B": "diagram do weryfikacji",
+        "C": "tabela do weryfikacji"
+      }
     }
   ]
 }

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "texts": {
+    "OG_035_II_P3_Q13": "Obok każdego zdania zaznacz „x” w kolumnie P, jeżeli zdanie jest prawdziwe lub w kolum-\nnie F, jeżeli zdanie jest fałszywe.\n\n P F\n        Zorze polarne można obserwować wyłącznie na obszarach wysokich szerokości\n        geograficznych półkuli północnej.\n        Średnia grubość paku lodowego mórz arktycznych wynosi zaledwie kilka metrów.\n\n        W ostatnich dziesięcioleciach średnia grubość oraz zasięg paku lodowego mórz ark-\n        tycznych wyraźnie zmniejszyły się.\n        Jeden z potężnych szczytów antarktycznych – sięgający niemal 4000 m n.p.m. Ere-\n        bus – to czynny wulkan.\n        W plejstocenie lądolód rozwinął się tylko na półkuli północnej, półkula południowa\n        zaś była wolna od lodów.\n        Przez zdecydowanie większą część znanej nam historii Ziemi na naszej planecie nie\n        występowały lądolody.\n        Średnia wysokość Antarktydy przekracza 2000 m n.p.m., co sprawia, że jest to naj-\n        wyższy kontynent.\n        Proces systematycznego zmniejszania grubości warstwy ozonowej w stratosferze po\n        raz pierwszy stwierdzono w drugiej połowie XX w. nad Arktyką.\n        Dziura ozonowa jest w ostatnim ćwierćwieczu znacznie silniej rozwinięta nad Ark-\n        tyką niż nad Antarktydą.\n        Status prawny Oceanu Arktycznego jest przedmiotem dyskusji, ale nie został do-\n        tychczas uregulowany żadną umową międzynarodową.\n        Układ Antarktyczny, międzynarodowa umowa regulująca sytuację polityczną i\n        prawną Antarktydy, został podpisany w grudniu 1959 r. w Waszyngtonie.\n        Najniższą na Ziemi temperaturę powietrza zmierzono na Syberii, w Wierchojańsku\n        (-89oC), najniższa temperatura zmierzona na Antarktydzie to -84oC."
+  },
+  "layouts": {
+    "OG_035_II_P3_Q13": [
+      {
+        "text": "Obok każdego zdania zaznacz „x” w kolumnie P, jeżeli zdanie jest prawdziwe lub w kolum- nie F, jeżeli zdanie jest fałszywe."
+      },
+      {
+        "matrix": [
+          "OG_035_II_P3_Q13_1",
+          "OG_035_II_P3_Q13_2",
+          "OG_035_II_P3_Q13_3",
+          "OG_035_II_P3_Q13_4",
+          "OG_035_II_P3_Q13_5",
+          "OG_035_II_P3_Q13_6"
+        ],
+        "heading": "P F",
+        "options": [
+          "P",
+          "F"
+        ],
+        "maxPerRow": 1,
+        "maxTotal": 6
+      }
+    ]
+  },
+  "assets": {}
+}

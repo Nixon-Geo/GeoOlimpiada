@@ -1,0 +1,131 @@
+{
+  "11": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      1
+    ],
+    "key_pages": [
+      1
+    ],
+    "check_currency": false
+  },
+  "12": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      1,
+      2
+    ],
+    "key_pages": [
+      1,
+      2
+    ],
+    "check_currency": false
+  },
+  "13": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      2
+    ],
+    "key_pages": [
+      2
+    ],
+    "check_currency": false
+  },
+  "14": {
+    "state": "zakwalifikowane",
+    "source_pages": [
+      2,
+      3
+    ],
+    "key_pages": [
+      2,
+      3
+    ],
+    "check_currency": false,
+    "excluded_subparts": {
+      "B": "dane historyczne",
+      "C": "dane historyczne",
+      "D": "dane historyczne"
+    }
+  },
+  "15": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      3
+    ],
+    "key_pages": [
+      3
+    ],
+    "check_currency": false
+  },
+  "16": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      3,
+      4
+    ],
+    "key_pages": [
+      3,
+      4
+    ],
+    "check_currency": true
+  },
+  "17": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      4
+    ],
+    "key_pages": [
+      4
+    ],
+    "check_currency": false
+  },
+  "18": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      4,
+      5
+    ],
+    "key_pages": [
+      4,
+      5
+    ],
+    "check_currency": false
+  },
+  "19": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      5,
+      6
+    ],
+    "key_pages": [
+      5,
+      6
+    ],
+    "check_currency": false
+  },
+  "20": {
+    "state": "zakwalifikowane",
+    "source_pages": [
+      6
+    ],
+    "key_pages": [
+      6
+    ],
+    "check_currency": false,
+    "excluded_subparts": {
+      "B": "rysunek do weryfikacji",
+      "C": "odczyt odpowiedzi otwartej do weryfikacji"
+    }
+  },
+  "21": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      6
+    ],
+    "key_pages": [
+      6
+    ],
+    "check_currency": false
+  }
+}

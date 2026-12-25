@@ -1,0 +1,253 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "questions",
+  "items": [
+    {
+      "id": "OG_039_II_P2_Q09_1",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_039_II_P2_Q09",
+      "question_number": 9,
+      "subpart_id": "1",
+      "pdf_page": 2,
+      "prompt": "Intensywny transport materiału skalnego po dnie",
+      "answer": [
+        "Rzeka górska"
+      ],
+      "data": {
+        "options": [
+          "Rzeka górska",
+          "Rzeka nizinna"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p2.q9"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_2_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_2_O.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P2_Q09_2",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_039_II_P2_Q09",
+      "question_number": 9,
+      "subpart_id": "2",
+      "pdf_page": 2,
+      "prompt": "Liczne starorzecza",
+      "answer": [
+        "Rzeka nizinna"
+      ],
+      "data": {
+        "options": [
+          "Rzeka górska",
+          "Rzeka nizinna"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p2.q9"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_2_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_2_O.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P2_Q09_3",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_039_II_P2_Q09",
+      "question_number": 9,
+      "subpart_id": "3",
+      "pdf_page": 2,
+      "prompt": "Niewielkie zmiany przepływu po opadach deszczu o lokalnym zasięgu",
+      "answer": [
+        "Rzeka nizinna"
+      ],
+      "data": {
+        "options": [
+          "Rzeka górska",
+          "Rzeka nizinna"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p2.q9"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_2_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_2_O.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P2_Q09_4",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_039_II_P2_Q09",
+      "question_number": 9,
+      "subpart_id": "4",
+      "pdf_page": 2,
+      "prompt": "Przewaga erozji dennej nad boczną",
+      "answer": [
+        "Rzeka górska"
+      ],
+      "data": {
+        "options": [
+          "Rzeka górska",
+          "Rzeka nizinna"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p2.q9"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_2_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_2_O.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P2_Q09_5",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_039_II_P2_Q09",
+      "question_number": 9,
+      "subpart_id": "5",
+      "pdf_page": 2,
+      "prompt": "Transport materiału skalnego głównie w postaci zawiesiny",
+      "answer": [
+        "Rzeka nizinna"
+      ],
+      "data": {
+        "options": [
+          "Rzeka górska",
+          "Rzeka nizinna"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p2.q9"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_2_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_2_O.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    }
+  ],
+  "edition_id": "OG_039",
+  "parents": [
+    {
+      "id": "OG_039_II_P2_Q09",
+      "edition_id": "OG_039",
+      "question_number": 9,
+      "pdf_pages": [
+        2
+      ],
+      "part_ids": [
+        "OG_039_II_P2_Q09_1",
+        "OG_039_II_P2_Q09_2",
+        "OG_039_II_P2_Q09_3",
+        "OG_039_II_P2_Q09_4",
+        "OG_039_II_P2_Q09_5"
+      ],
+      "original_source_text_with_key": "Rozpoznaj cechy typowe dla rzeki górskiej i nizinnej. Wstaw „X” w odpowiednie komórki w tabeli.\n\n                                     Cecha                                  Rzeka górska    Rzeka nizinna\n Intensywny transport materiału skalnego po dnie                                  X\n Liczne starorzecza                                                                                X\n Niewielkie zmiany przepływu po opadach deszczu o lokalnym zasięgu                                 X\n Przewaga erozji dennej nad boczną                                                X\n Transport materiału skalnego głównie w postaci zawiesiny                                          X",
+      "exercise_text": "Rozpoznaj cechy typowe dla rzeki górskiej i nizinnej. Wstaw „X” w odpowiednie komórki w tabeli.\n\n                                     Cecha                                  Rzeka górska           Rzeka nizinna\n Intensywny transport materiału skalnego po dnie\n Liczne starorzecza\n Niewielkie zmiany przepływu po opadach deszczu o lokalnym zasięgu\n Przewaga erozji dennej nad boczną\n Transport materiału skalnego głównie w postaci zawiesiny"
+    }
+  ],
+  "school_year": "2012/2013",
+  "archive_selection": true
+}

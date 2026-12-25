@@ -51,7 +51,8 @@
         "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
         "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
         "worksheet_pages": [
-          1
+          1,
+          2
         ],
         "key_pages": [
           1
@@ -107,7 +108,8 @@
         "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
         "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
         "worksheet_pages": [
-          1
+          1,
+          2
         ],
         "key_pages": [
           1
@@ -163,7 +165,8 @@
         "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
         "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
         "worksheet_pages": [
-          1
+          1,
+          2
         ],
         "key_pages": [
           1
@@ -219,7 +222,8 @@
         "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
         "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
         "worksheet_pages": [
-          1
+          1,
+          2
         ],
         "key_pages": [
           1
@@ -275,7 +279,8 @@
         "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
         "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
         "worksheet_pages": [
-          1
+          1,
+          2
         ],
         "key_pages": [
           1
@@ -331,7 +336,8 @@
         "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
         "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
         "worksheet_pages": [
-          1
+          1,
+          2
         ],
         "key_pages": [
           1
@@ -939,7 +945,8 @@
         "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
         "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
         "worksheet_pages": [
-          3
+          3,
+          4
         ],
         "key_pages": [
           3
@@ -983,7 +990,8 @@
         "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
         "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
         "worksheet_pages": [
-          3
+          3,
+          4
         ],
         "key_pages": [
           3
@@ -1027,7 +1035,8 @@
         "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
         "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
         "worksheet_pages": [
-          3
+          3,
+          4
         ],
         "key_pages": [
           3
@@ -1071,7 +1080,8 @@
         "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
         "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
         "worksheet_pages": [
-          3
+          3,
+          4
         ],
         "key_pages": [
           3
@@ -1115,10 +1125,281 @@
         "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
         "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
         "worksheet_pages": [
-          3
+          3,
+          4
         ],
         "key_pages": [
           3
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P3_Q18_A1",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_051_II_P3_Q18",
+      "question_number": 18,
+      "subpart_id": "A1",
+      "pdf_page": 4,
+      "prompt": "Uzupełnij lukę A1",
+      "answer": "masowych",
+      "data": {
+        "options": [
+          "epejrogenicznych",
+          "eustatycznych",
+          "masowych",
+          "wietrzeniowych"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p3.q18"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
+        "worksheet_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P3_Q18_A2",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_051_II_P3_Q18",
+      "question_number": 18,
+      "subpart_id": "A2",
+      "pdf_page": 4,
+      "prompt": "Uzupełnij lukę A2",
+      "answer": "intensywne deszcze",
+      "data": {
+        "options": [
+          "długotrwałe susze",
+          "intensywne deszcze",
+          "procesy chemiczne w skałach",
+          "silne wiatry"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p3.q18"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
+        "worksheet_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P3_Q18_A3",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_051_II_P3_Q18",
+      "question_number": 18,
+      "subpart_id": "A3",
+      "pdf_page": 4,
+      "prompt": "Uzupełnij lukę A3",
+      "answer": "wiatru o sile 10 stopni w skali Beauforta",
+      "data": {
+        "options": [
+          "dźwięku w powietrzu",
+          "lodowców na Grenlandii",
+          "piechura",
+          "wiatru o sile 10 stopni w skali Beauforta"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p3.q18"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
+        "worksheet_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P3_Q18_A4",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_051_II_P3_Q18",
+      "question_number": 18,
+      "subpart_id": "A4",
+      "pdf_page": 4,
+      "prompt": "Uzupełnij lukę A4",
+      "answer": "asekwentne",
+      "data": {
+        "options": [
+          "asekwentne",
+          "endogeniczne",
+          "insekwentne",
+          "konsekwentne"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p3.q18"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
+        "worksheet_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P3_Q18_A5",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_051_II_P3_Q18",
+      "question_number": 18,
+      "subpart_id": "A5",
+      "pdf_page": 4,
+      "prompt": "Uzupełnij lukę A5",
+      "answer": "piaskowców i łupków ilastych",
+      "data": {
+        "options": [
+          "kwarcytów i granitów",
+          "kwarcytów i wapieni",
+          "piaskowców i łupków ilastych",
+          "piaskowców i wapieni"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p3.q18"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
+        "worksheet_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_051_II_P3_Q18_A6",
+      "edition_id": "OG_051",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_051_II_P3_Q18",
+      "question_number": 18,
+      "subpart_id": "A6",
+      "pdf_page": 4,
+      "prompt": "Uzupełnij lukę A6",
+      "answer": "Gorlic",
+      "data": {
+        "options": [
+          "Giżycka",
+          "Gorlic",
+          "Kłodzka",
+          "Skarżyska-Kamiennej"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_051.p3.q18"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2025/03/P3-odp.pdf",
+        "worksheet_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4
         ]
       }
     }
@@ -1180,6 +1461,24 @@
       ],
       "original_source_text_with_key": "Uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie kwadraty (w każdym przypadku poprawna\njest jedna odpowiedź).\nA. Obszar, z którego rzeki spływają do danego oceanu to:\n    dorzecze           dział wód       zlewisko            zlewnia\nB. Typowe wezbrania rzek na Niżu Polskim występują w okresie:\n    luty-kwiecień         maj-sierpień         lipiec-wrzesień         listopad-grudzień\nC. Informacja, że na danym obszarze spadło w ciągu doby 144 mm opadu atmosferycznego oznacza, że:\n    nie wystąpił grad\n    nie wystąpił opad przelotny\n    średnio na 1 m2 spadły 144 litry wody\n    w ciągu każdej minuty spadło średnio 0,1 dm3 śniegu\nD. Na stacji meteorologicznej pomiar temperatury powietrza wykonuje się standardowo na wysokości\n   nad poziomem gruntu:\n    1m          1,5 m         2m          3m\nE. Czarnoziemy nie są glebami, które:\n    powstają na glinach  powstają na lessach\n    wykształciły się na skale macierzystej  zajmują większość Wyżyny Lubelskiej",
       "exercise_text": "Uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie kwadraty (w każdym przypadku poprawna\njest jedna odpowiedź).\n\nA. Obszar, z którego rzeki spływają do danego oceanu to:\n□ dorzecze\n□ dział wód\n□ zlewisko\n□ zlewnia\n\nB. Typowe wezbrania rzek na Niżu Polskim występują w okresie:\n□ luty-kwiecień\n□ maj-sierpień\n□ lipiec-wrzesień\n□ listopad-grudzień\n\nC. Informacja, że na danym obszarze spadło w ciągu doby 144 mm opadu atmosferycznego oznacza, że:\n□ nie wystąpił grad\n□ nie wystąpił opad przelotny\n□ średnio na 1 m2 spadły 144 litry wody\n□ w ciągu każdej minuty spadło średnio 0,1 dm3 śniegu\n\nD. Na stacji meteorologicznej pomiar temperatury powietrza wykonuje się standardowo na wysokości nad poziomem gruntu:\n□ 1m\n□ 1,5 m\n□ 2m\n□ 3m\n\nE. Czarnoziemy nie są glebami, które:\n□ powstają na glinach\n□ powstają na lessach\n□ wykształciły się na skale macierzystej\n□ zajmują większość Wyżyny Lubelskiej"
+    },
+    {
+      "id": "OG_051_II_P3_Q18",
+      "edition_id": "OG_051",
+      "question_number": 18,
+      "pdf_pages": [
+        4
+      ],
+      "part_ids": [
+        "OG_051_II_P3_Q18_A1",
+        "OG_051_II_P3_Q18_A2",
+        "OG_051_II_P3_Q18_A3",
+        "OG_051_II_P3_Q18_A4",
+        "OG_051_II_P3_Q18_A5",
+        "OG_051_II_P3_Q18_A6"
+      ],
+      "original_source_text_with_key": "A. Uzupełnij poniższy tekst, podkreślając jedną spośród czterech odpowiedzi podanych w nawiasach.\n   Osuwiska to formy powstałe w wyniku ruchów (epejrogenicznych / eustatycznych / masowych /\n   wietrzeniowych), w trakcie których dochodzi do przemieszczania wzdłuż stoku lub/i u jego podnóża\n   materiału skalnego i zwietrzeliny, po powierzchni powstałej na skutek ścięcia. Czynnikiem aktywizującym\n   tego typu zjawiska są na ogół (długotrwałe susze / intensywne deszcze / procesy chemiczne w skałach /\n   silne wiatry). W skrajnych przypadkach największą prędkość przemieszczania materiału w obrębie\n   osuwiska można porównać do prędkości (dźwięku w powietrzu / lodowców na Grenlandii / piechura /\n   wiatru o sile 10 stopni w skali Beauforta). Jeśli osuwisko tworzy się w jednorodnych, niewarstwowanych\n   skałach wówczas jest ono (asekwentne / endogeniczne / insekwentne / konsekwentne).\n   Osuwiska powstają często, zwłaszcza w Polsce, na obszarach zbudowanych z przeławicających się\n   warstw o różnej przepuszczalności, głównie (kwarcytów i granitów / kwarcytów i wapieni /\n   piaskowców i łupków ilastych / piaskowców i wapieni). W Polsce, ze względu na budowę geologiczną,\n   prawdopodobieństwo powstania osuwisk jest największe w okolicy (Giżycka / Gorlic / Kłodzka /\n   Skarżyska-Kamiennej).\n\nB. Blokdiagram przedstawia model osuwiska. W cztery spośród pięciu kwadratów na ilustracji wpisz\n   litery (a-d) odpowiadające nazwom części osuwiska.\n   a – czoło osuwiska\n   b – jęzor osuwiskowy\n   c – nisza osuwiskowa\n   d – powierzchnia poślizgu\n\n\n                                                                       b\n\n                          c\n\n\n                                d\n                                                             a\n\nC. Szczególną formą ruchów masowych są lawiny śnieżne. Obok każdego zdania w tabeli wstaw znak\n   „X” w kolumnie P (jeśli zadanie jest prawdziwe) lub w kolumnie F (jeśli zdanie jest fałszywe).\n\n                                                                                               P     F\n\n    Lawiny mogą przemieszczać się wzdłuż żlebów.                                               X\n\n    Lawiny pyłowe poruszają się z prędkością do około 200 km/h.                                X\n\n    Materiał skalny transportowany przez lawiny śnieżne podlega sortowaniu.                          X\n\n    Większość lawin śnieżnych powstaje na stokach o nachyleniu ponad 60°.                            X",
+      "exercise_text": "A. Uzupełnij poniższy tekst, podkreślając jedną spośród czterech odpowiedzi podanych w nawiasach.\n   Osuwiska to formy powstałe w wyniku ruchów (epejrogenicznych / eustatycznych / masowych /\n   wietrzeniowych), w trakcie których dochodzi do przemieszczania wzdłuż stoku lub/i u jego podnóża\n   materiału skalnego i zwietrzeliny, po powierzchni powstałej na skutek ścięcia. Czynnikiem aktywizującym\n   tego typu zjawiska są na ogół (długotrwałe susze / intensywne deszcze / procesy chemiczne w skałach /\n   silne wiatry). W skrajnych przypadkach największą prędkość przemieszczania materiału w obrębie\n   osuwiska można porównać do prędkości (dźwięku w powietrzu / lodowców na Grenlandii / piechura /\n   wiatru o sile 10 stopni w skali Beauforta). Jeśli osuwisko tworzy się w jednorodnych, niewarstwowanych\n   skałach wówczas jest ono (asekwentne / endogeniczne / insekwentne / konsekwentne).\n   Osuwiska powstają często, zwłaszcza w Polsce, na obszarach zbudowanych z przeławicających się\n   warstw o różnej przepuszczalności, głównie (kwarcytów i granitów / kwarcytów i wapieni /\n   piaskowców i łupków ilastych / piaskowców i wapieni). W Polsce, ze względu na budowę geologiczną,\n   prawdopodobieństwo powstania osuwisk jest największe w okolicy (Giżycka / Gorlic / Kłodzka /\n   Skarżyska-Kamiennej).\n"
     }
   ],
   "school_year": "2024/2025",

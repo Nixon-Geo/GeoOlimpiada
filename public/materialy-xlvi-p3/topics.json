@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "topics",
+  "items": [
+    {
+      "id": "OG_046.p3.q28",
+      "department": "Geografia społeczno-ekonomiczna",
+      "theme": "Geografia społeczno-ekonomiczna",
+      "topic": "Stopa bezrobocia i cykliczność",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_046_II_P3_Q28_A",
+        "OG_046_II_P3_Q28_B"
+      ]
+    }
+  ]
+}

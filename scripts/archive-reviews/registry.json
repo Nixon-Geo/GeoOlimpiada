@@ -135,7 +135,7 @@
     "state": "w bazie po kwalifikacji",
     "tasks": 6,
     "matched": 6,
-    "qualified": 3,
+    "qualified": 4,
     "package": "public/materialy-li-p3",
     "qualification": {
       "14": {
@@ -188,7 +188,7 @@
         "excluded_subparts": {}
       },
       "18": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           4,
           5
@@ -197,7 +197,11 @@
           4,
           5
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {
+          "B": "diagram do weryfikacji",
+          "C": "tabela do weryfikacji"
+        }
       },
       "19": {
         "state": "wymagające weryfikacji",
@@ -384,7 +388,7 @@
       "f23e267e8c4908fbd0f9444e52be270922c6671439bf7771a1f840bcbdc2eeab",
       "33fa22169f16b7856f4889913c0a22af6fe18ded9d0dc895be8421c80f5fd364"
     ],
-    "state": "wyodrębniono",
+    "state": "w bazie po kwalifikacji",
     "tasks": 6,
     "matched": 6,
     "qualification": {
@@ -401,14 +405,17 @@
         "check_currency": false
       },
       "9": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           2
         ],
         "key_pages": [
           2
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {
+          "A": "dwie odpowiedzi wymagają weryfikacji"
+        }
       },
       "10": {
         "state": "wymagające weryfikacji",
@@ -458,7 +465,9 @@
         ],
         "check_currency": false
       }
-    }
+    },
+    "package": "public/materialy-l-p2",
+    "qualified": 1
   },
   "OG_050/P3": {
     "edition": 50,
@@ -484,7 +493,7 @@
       "c70753e8b366be96bc130038d2398032b847cef76c59559c37eabd8af6034809",
       "5f02068e6f97a219919838e14c0e59828a60f2f9dcb2d517c88ca325c0895681"
     ],
-    "state": "wyodrębniono",
+    "state": "w bazie po kwalifikacji",
     "tasks": 8,
     "matched": 8,
     "qualification": {
@@ -499,7 +508,7 @@
         "check_currency": false
       },
       "15": {
-        "state": "wymagające weryfikacji",
+        "state": "odrzucone",
         "source_pages": [
           1,
           2
@@ -508,7 +517,8 @@
           1,
           2
         ],
-        "check_currency": false
+        "check_currency": false,
+        "reason": "Stan prawny języków urzędowych i pomocniczych"
       },
       "16": {
         "state": "wymagające weryfikacji",
@@ -555,7 +565,7 @@
         "check_currency": false
       },
       "20": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           4,
           5
@@ -564,7 +574,10 @@
           4,
           5
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {
+          "D": "nieaktualne porównanie energetyczne"
+        }
       },
       "21": {
         "state": "wymagające weryfikacji",
@@ -576,7 +589,9 @@
         ],
         "check_currency": false
       }
-    }
+    },
+    "package": "public/materialy-l-p3",
+    "qualified": 1
   },
   "OG_049/P1": {
     "edition": 49,
@@ -602,7 +617,7 @@
       "7e5639a560207cf1d397928c765cb11703f3fb9b14e37041ba24566a951cc575",
       "f1ab2238c36aec06b2bfcb0b218cf2bfd05e4bb3decaeafc493bb0706132c0e7"
     ],
-    "state": "wyodrębniono",
+    "state": "w bazie po kwalifikacji",
     "tasks": 9,
     "matched": 9,
     "qualification": {
@@ -653,14 +668,15 @@
         "check_currency": false
       },
       "5": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           4
         ],
         "key_pages": [
           4
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {}
       },
       "6": {
         "state": "wymagające weryfikacji",
@@ -675,14 +691,15 @@
         "check_currency": false
       },
       "7": {
-        "state": "wymagające weryfikacji",
+        "state": "odrzucone",
         "source_pages": [
           5
         ],
         "key_pages": [
           5
         ],
-        "check_currency": false
+        "check_currency": false,
+        "reason": "Członkostwo OPEC i bieżące dane o wydobyciu"
       },
       "8": {
         "state": "wymagające weryfikacji",
@@ -706,7 +723,9 @@
         ],
         "check_currency": false
       }
-    }
+    },
+    "package": "public/materialy-xlix-p1",
+    "qualified": 1
   },
   "OG_049/P2": {
     "edition": 49,
@@ -872,12 +891,12 @@
       "1731946525d5dac434a2c18d4b705bdeb9d7e84142c3afec6943c9e41af31e02",
       "a085294413917a877b280df267245bb32d16f0d304dace5f48d7e096064bc055"
     ],
-    "state": "wyodrębniono",
+    "state": "w bazie po kwalifikacji",
     "tasks": 9,
     "matched": 9,
     "qualification": {
       "20": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           1,
           2
@@ -886,10 +905,11 @@
           1,
           2
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {}
       },
       "21": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           2,
           3
@@ -898,10 +918,13 @@
           2,
           3
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {
+          "D": "dwa zaznaczenia wymagają weryfikacji"
+        }
       },
       "22": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           3,
           4
@@ -910,10 +933,13 @@
           3,
           4
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {
+          "B": "odpowiedzi przy fotografiach wymagają weryfikacji"
+        }
       },
       "23": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           4,
           5
@@ -922,10 +948,11 @@
           4,
           5
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {}
       },
       "24": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           5,
           6
@@ -934,10 +961,11 @@
           5,
           6
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {}
       },
       "25": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           6,
           7
@@ -946,7 +974,8 @@
           6,
           7
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {}
       },
       "26": {
         "state": "wymagające weryfikacji",
@@ -980,7 +1009,9 @@
         ],
         "check_currency": false
       }
-    }
+    },
+    "package": "public/materialy-xlix-p3",
+    "qualified": 6
   },
   "OG_048/P1": {
     "edition": 48,
@@ -1006,7 +1037,7 @@
       "ba3ec7062be8e5fdb11aa74a0b294579a4b976848e7f32dfb0beee248d75b680",
       "1275eb92456e8d4251f099d36dac9ef1cf3d6dfbba66e1a81c187d4b839e0280"
     ],
-    "state": "wyodrębniono",
+    "state": "w bazie po kwalifikacji",
     "tasks": 8,
     "matched": 8,
     "qualification": {
@@ -1047,17 +1078,21 @@
         "check_currency": false
       },
       "4": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           4
         ],
         "key_pages": [
           4
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {
+          "A": "odczyt klucza wymaga sprawdzenia",
+          "C": "tabela do sprawdzenia"
+        }
       },
       "5": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           4,
           5
@@ -1066,10 +1101,11 @@
           4,
           5
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {}
       },
       "6": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           5,
           6
@@ -1078,17 +1114,24 @@
           5,
           6
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {
+          "B": "tabela do weryfikacji",
+          "C": "tabela do weryfikacji"
+        }
       },
       "7": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           6
         ],
         "key_pages": [
           6
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {
+          "A": "twierdzenia zależne od historycznego raportu i wydarzenia"
+        }
       },
       "8": {
         "state": "wymagające weryfikacji",
@@ -1100,7 +1143,9 @@
         ],
         "check_currency": false
       }
-    }
+    },
+    "package": "public/materialy-xlviii-p1",
+    "qualified": 4
   },
   "OG_048/P2": {
     "edition": 48,
@@ -1199,14 +1244,15 @@
         "check_currency": false
       },
       "15": {
-        "state": "wymagające weryfikacji",
+        "state": "odrzucone",
         "source_pages": [
           5
         ],
         "key_pages": [
           5
         ],
-        "check_currency": false
+        "check_currency": false,
+        "reason": "Szczegóły biograficzne i tytuł publikacji"
       },
       "16": {
         "state": "wymagające weryfikacji",
@@ -1256,7 +1302,7 @@
       "43d625a9a2ed9c492e96bee683ea99a2ba40bdd9ce74f7728208f93e6da5f996",
       "5abc242aded8918345bdea0d0a3afa089496c264d95b54b833be8244f0b171d9"
     ],
-    "state": "wyodrębniono",
+    "state": "w bazie po kwalifikacji",
     "tasks": 8,
     "matched": 8,
     "qualification": {
@@ -1307,7 +1353,7 @@
         "check_currency": false
       },
       "22": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           4,
           5
@@ -1316,10 +1362,13 @@
           4,
           5
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {
+          "E": "historyczny kontekst pandemii, pominięto"
+        }
       },
       "23": {
-        "state": "wymagające weryfikacji",
+        "state": "odrzucone",
         "source_pages": [
           5,
           6
@@ -1328,7 +1377,8 @@
           5,
           6
         ],
-        "check_currency": false
+        "check_currency": false,
+        "reason": "Wymaga odtworzenia dawnych rankingów i danych o PKB"
       },
       "24": {
         "state": "wymagające weryfikacji",
@@ -1350,7 +1400,9 @@
         ],
         "check_currency": false
       }
-    }
+    },
+    "package": "public/materialy-xlviii-p3",
+    "qualified": 1
   },
   "OG_047/P1": {
     "edition": 47,
@@ -1482,7 +1534,7 @@
       "d2b25b353ba1ea02ede2a6d12663f9a94d3486774d1452f4cefff0ca69d41f04",
       "5af652be377e03e830cc4a5ec7d06bcd454317046370341de1e374553a013c3d"
     ],
-    "state": "wyodrębniono",
+    "state": "w bazie po kwalifikacji",
     "tasks": 8,
     "matched": 8,
     "qualification": {
@@ -1523,7 +1575,7 @@
         "check_currency": false
       },
       "11": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           4,
           5
@@ -1532,10 +1584,11 @@
           4,
           5
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {}
       },
       "12": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           5,
           6
@@ -1544,7 +1597,10 @@
           5,
           6
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {
+          "C": "zmienna wysokość orbity ISS"
+        }
       },
       "13": {
         "state": "wymagające weryfikacji",
@@ -1579,7 +1635,9 @@
         ],
         "check_currency": true
       }
-    }
+    },
+    "package": "public/materialy-xlvii-p2",
+    "qualified": 2
   },
   "OG_047/P3": {
     "edition": 47,
@@ -1741,7 +1799,7 @@
       "d600f6fdcb0bb143367c466b939e3152cde167cb60ade1a230abd8dea7dcc683",
       "da9c30ba72dcec00ad0ea1b8a78be95a1ee538dc6956560c7f7776485bac366c"
     ],
-    "state": "wyodrębniono",
+    "state": "w bazie po kwalifikacji",
     "tasks": 10,
     "matched": 10,
     "qualification": {
@@ -1768,17 +1826,20 @@
         "check_currency": false
       },
       "3": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           2
         ],
         "key_pages": [
           2
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {
+          "A": "odpowiedzi opisowe do weryfikacji"
+        }
       },
       "4": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           2,
           3
@@ -1787,7 +1848,8 @@
           2,
           3
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {}
       },
       "5": {
         "state": "wymagające weryfikacji",
@@ -1853,7 +1915,9 @@
         ],
         "check_currency": false
       }
-    }
+    },
+    "package": "public/materialy-xlvi-p1",
+    "qualified": 2
   },
   "OG_046/P2": {
     "edition": 46,
@@ -1881,7 +1945,7 @@
       "e75d3b7474f21cbdf3b0b8dd1bbc557c297f0c05971b2cff47781dec42e8f097",
       "76544c536a275c0e47cee470d7e515b12502697de2f77d3e5b2f36cc89ddc227"
     ],
-    "state": "wyodrębniono",
+    "state": "w bazie po kwalifikacji",
     "tasks": 10,
     "matched": 10,
     "qualification": {
@@ -1908,7 +1972,7 @@
         "check_currency": false
       },
       "13": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           2,
           3
@@ -1917,7 +1981,8 @@
           2,
           3
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {}
       },
       "14": {
         "state": "wymagające weryfikacji",
@@ -1995,7 +2060,9 @@
         ],
         "check_currency": false
       }
-    }
+    },
+    "package": "public/materialy-xlvi-p2",
+    "qualified": 1
   },
   "OG_046/P3": {
     "edition": 46,
@@ -2021,7 +2088,7 @@
       "1307e6c7a89b258a24669287727b9b1ab21c20df66286b04aa7ef7e7b3c4f042",
       "a00a2380ed737ed0979b9c98edea5245935d7c3b91c79ddab5d324de32e754dc"
     ],
-    "state": "wyodrębniono",
+    "state": "w bazie po kwalifikacji",
     "tasks": 11,
     "matched": 11,
     "qualification": {
@@ -2102,14 +2169,15 @@
         "check_currency": false
       },
       "28": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           4
         ],
         "key_pages": [
           4
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {}
       },
       "29": {
         "state": "wymagające weryfikacji",
@@ -2145,7 +2213,9 @@
         ],
         "check_currency": false
       }
-    }
+    },
+    "package": "public/materialy-xlvi-p3",
+    "qualified": 1
   },
   "OG_045/P1": {
     "edition": 45,
@@ -2175,7 +2245,7 @@
       "e868622e39a7eeaad9b113eb888af408920d1e89ca6b1e66b27b57cb8d57ab36",
       "fc985e62b4d34d6d51ab17b521c6bacb9ec36530028a5ac36bdd63645dcf51c8"
     ],
-    "state": "wyodrębniono",
+    "state": "w bazie po kwalifikacji",
     "tasks": 10,
     "matched": 10,
     "qualification": {
@@ -2224,14 +2294,17 @@
         "check_currency": false
       },
       "5": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           3
         ],
         "key_pages": [
           3
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {
+          "A": "dopasowania do wykresu wymagają weryfikacji"
+        }
       },
       "6": {
         "state": "wymagające weryfikacji",
@@ -2256,7 +2329,7 @@
         "check_currency": false
       },
       "8": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           4,
           5
@@ -2265,7 +2338,10 @@
           4,
           5
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {
+          "A": "układ tabeli wymaga weryfikacji"
+        }
       },
       "9": {
         "state": "wymagające weryfikacji",
@@ -2287,7 +2363,9 @@
         ],
         "check_currency": false
       }
-    }
+    },
+    "package": "public/materialy-xlv-p1",
+    "qualified": 2
   },
   "OG_045/P2": {
     "edition": 45,
@@ -2313,7 +2391,7 @@
       "07ffef8b4437bc1e4a90276a9908eb9a2dfd1a63c60b62f6d36d4d80d042bc11",
       "e62a60eef01a060bb56fd0a6225d56b9e5da20301874fd5b69ff452a4ebfe09c"
     ],
-    "state": "wyodrębniono",
+    "state": "w bazie po kwalifikacji",
     "tasks": 11,
     "matched": 11,
     "qualification": {
@@ -2350,7 +2428,7 @@
         "check_currency": false
       },
       "14": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           2,
           3
@@ -2359,7 +2437,12 @@
           2,
           3
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {
+          "B": "dane historyczne",
+          "C": "dane historyczne",
+          "D": "dane historyczne"
+        }
       },
       "15": {
         "state": "wymagające weryfikacji",
@@ -2418,14 +2501,18 @@
         "check_currency": false
       },
       "20": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           6
         ],
         "key_pages": [
           6
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {
+          "B": "rysunek do weryfikacji",
+          "C": "odczyt odpowiedzi otwartej do weryfikacji"
+        }
       },
       "21": {
         "state": "wymagające weryfikacji",
@@ -2437,7 +2524,9 @@
         ],
         "check_currency": false
       }
-    }
+    },
+    "package": "public/materialy-xlv-p2",
+    "qualified": 2
   },
   "OG_045/P3": {
     "edition": 45,
@@ -2467,7 +2556,7 @@
       "112dec1f77fe43b8ddca55dedd54c37d036ba4d4da1ed3b73bf315444ff07aeb",
       "4bf62bb8e7294e5ceca0c2f3afd2ca92127eb1d637dd508e73b849bb5876777b"
     ],
-    "state": "wyodrębniono",
+    "state": "w bazie po kwalifikacji",
     "tasks": 8,
     "matched": 8,
     "qualification": {
@@ -2538,14 +2627,15 @@
         "check_currency": false
       },
       "28": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           4
         ],
         "key_pages": [
           4
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {}
       },
       "29": {
         "state": "wymagające weryfikacji",
@@ -2557,7 +2647,9 @@
         ],
         "check_currency": false
       }
-    }
+    },
+    "package": "public/materialy-xlv-p3",
+    "qualified": 1
   },
   "OG_044/P1": {
     "edition": 44,
@@ -2981,7 +3073,7 @@
       "64c79b624e0b483b303d4de8578aaf1e117b9ff222c6035bbbfc49c5cc7a2f8e",
       "ac8710f4c8b9cef2bc4e700fdc016dacbb77ad82e10b7954efcb830148ce28c3"
     ],
-    "state": "wyodrębniono",
+    "state": "w bazie po kwalifikacji",
     "tasks": 8,
     "matched": 8,
     "qualification": {
@@ -3030,14 +3122,15 @@
         "check_currency": false
       },
       "9": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           3
         ],
         "key_pages": [
           3
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {}
       },
       "10": {
         "state": "wymagające weryfikacji",
@@ -3071,7 +3164,9 @@
         ],
         "check_currency": false
       }
-    }
+    },
+    "package": "public/materialy-xliii-p2",
+    "qualified": 1
   },
   "OG_043/P3": {
     "edition": 43,
@@ -4016,12 +4111,12 @@
       "510d85abcadfb729d1d474f640c763c6dd8d0bc090116a0f88b7c85f51d0bea6",
       "aa7ebc9ba2d4287bd8b0d23f6faf5bf3c5108a6d6b62bc0a4387feb81d67d337"
     ],
-    "state": "wyodrębniono",
+    "state": "w bazie po kwalifikacji",
     "tasks": 7,
     "matched": 7,
     "qualification": {
       "7": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           1,
           2
@@ -4030,7 +4125,10 @@
           1,
           2
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {
+          "A": "przypisanie wartości do wykresów wymaga weryfikacji"
+        }
       },
       "8": {
         "state": "wymagające weryfikacji",
@@ -4096,7 +4194,9 @@
         ],
         "check_currency": false
       }
-    }
+    },
+    "package": "public/materialy-xl-p2",
+    "qualified": 1
   },
   "OG_040/P3": {
     "edition": 40,
@@ -4206,7 +4306,7 @@
       "7ae68a42185267db9842b3c8a1da834bcc8c5268aa516a75ae17e2e813cfced1",
       "638602033322918b25d6b026a13cb5be375cee4749fc0493a6f2e10d7f318510"
     ],
-    "state": "wyodrębniono",
+    "state": "w bazie po kwalifikacji",
     "tasks": 5,
     "matched": 5,
     "qualification": {
@@ -4245,7 +4345,7 @@
         "check_currency": false
       },
       "4": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           3,
           4
@@ -4254,7 +4354,8 @@
           3,
           4
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {}
       },
       "5": {
         "state": "wymagające weryfikacji",
@@ -4266,7 +4367,9 @@
         ],
         "check_currency": false
       }
-    }
+    },
+    "package": "public/materialy-xxxix-p1",
+    "qualified": 1
   },
   "OG_039/P2": {
     "edition": 39,
@@ -4292,7 +4395,7 @@
       "f4dcc9eba77a90d6b8a5607bbdf894b998335be69785be99815d24200d630bb2",
       "cb2ed28db4b8f96efe84e2dcda093fb10e35a438080890149e849ca56e76a15b"
     ],
-    "state": "wyodrębniono",
+    "state": "w bazie po kwalifikacji",
     "tasks": 8,
     "matched": 8,
     "qualification": {
@@ -4329,7 +4432,7 @@
         "check_currency": false
       },
       "9": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           2,
           3
@@ -4338,7 +4441,8 @@
           2,
           3
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {}
       },
       "10": {
         "state": "wymagające weryfikacji",
@@ -4382,7 +4486,9 @@
         ],
         "check_currency": false
       }
-    }
+    },
+    "package": "public/materialy-xxxix-p2",
+    "qualified": 1
   },
   "OG_039/P3": {
     "edition": 39,
@@ -4504,14 +4610,15 @@
         "check_currency": false
       },
       "4": {
-        "state": "wymagające weryfikacji",
+        "state": "odrzucone",
         "source_pages": [
           3
         ],
         "key_pages": [
           3
         ],
-        "check_currency": false
+        "check_currency": false,
+        "reason": "Dawny monarcha i stan polityczny z roku arkusza"
       },
       "5": {
         "state": "wymagające weryfikacji",
@@ -4911,7 +5018,7 @@
       "c0da5d1b94766a73e03431c1458077108602ed8a9d2d615b65e88be50f1d5f18",
       "d654985787bc9f9bd736aced5241d6a3dd453efc36027ba3538f357742586189"
     ],
-    "state": "wyodrębniono",
+    "state": "w bazie po kwalifikacji",
     "tasks": 5,
     "matched": 5,
     "qualification": {
@@ -4959,16 +5066,19 @@
         "check_currency": false
       },
       "10": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           3
         ],
         "key_pages": [
           2
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {}
       }
-    }
+    },
+    "package": "public/materialy-xxxvi-p2",
+    "qualified": 1
   },
   "OG_036/P3": {
     "edition": 36,
@@ -4999,14 +5109,15 @@
     "matched": 6,
     "qualification": {
       "11": {
-        "state": "wymagające weryfikacji",
+        "state": "odrzucone",
         "source_pages": [
           1
         ],
         "key_pages": [
           1
         ],
-        "check_currency": false
+        "check_currency": false,
+        "reason": "Dawna struktura zatrudnienia"
       },
       "12": {
         "state": "wymagające weryfikacji",
@@ -5031,7 +5142,7 @@
         "check_currency": false
       },
       "14": {
-        "state": "wymagające weryfikacji",
+        "state": "odrzucone",
         "source_pages": [
           2,
           3
@@ -5039,17 +5150,19 @@
         "key_pages": [
           2
         ],
-        "check_currency": false
+        "check_currency": false,
+        "reason": "Ranking miast na podstawie stanu z 2007 r."
       },
       "15": {
-        "state": "wymagające weryfikacji",
+        "state": "odrzucone",
         "source_pages": [
           3
         ],
         "key_pages": [
           2
         ],
-        "check_currency": false
+        "check_currency": false,
+        "reason": "Ówczesny podział administracyjny i dane o miastach"
       },
       "16": {
         "state": "wymagające weryfikacji",
@@ -5212,7 +5325,7 @@
         "check_currency": false
       },
       "9": {
-        "state": "wymagające weryfikacji",
+        "state": "odrzucone",
         "source_pages": [
           2,
           3
@@ -5221,7 +5334,8 @@
           2,
           3
         ],
-        "check_currency": false
+        "check_currency": false,
+        "reason": "Historyczny ustrój i status polityczny państw"
       },
       "10": {
         "state": "wymagające weryfikacji",
@@ -5259,7 +5373,7 @@
       "a1e5dfadf0165472cfee6b279f0750d822bd6b9a11c3f232d167fb5b20baaca2",
       "1cf8c9f052f3a1fe826453dfc4da278083caf93e568b0773fa5b864307e75767"
     ],
-    "state": "wyodrębniono",
+    "state": "w bazie po kwalifikacji",
     "tasks": 4,
     "matched": 4,
     "qualification": {
@@ -5286,7 +5400,7 @@
         "check_currency": false
       },
       "13": {
-        "state": "wymagające weryfikacji",
+        "state": "zakwalifikowane",
         "source_pages": [
           2,
           3
@@ -5295,7 +5409,10 @@
           2,
           3
         ],
-        "check_currency": false
+        "check_currency": false,
+        "excluded_subparts": {
+          "pozostałe wiersze": "zmienne dane, współczesny stan prawny lub odległe odniesienie czasowe"
+        }
       },
       "14": {
         "state": "wymagające weryfikacji",
@@ -5307,7 +5424,9 @@
         ],
         "check_currency": false
       }
-    }
+    },
+    "package": "public/materialy-xxxv-p3",
+    "qualified": 1
   },
   "OG_034/P1": {
     "edition": 34,

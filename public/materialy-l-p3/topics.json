@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "topics",
+  "items": [
+    {
+      "id": "OG_050.p3.q20",
+      "department": "Geografia społeczno-ekonomiczna",
+      "theme": "Geografia społeczno-ekonomiczna",
+      "topic": "Procesy miejskie, granice i rolnictwo",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_050_II_P3_Q20_A",
+        "OG_050_II_P3_Q20_B",
+        "OG_050_II_P3_Q20_C"
+      ]
+    }
+  ]
+}

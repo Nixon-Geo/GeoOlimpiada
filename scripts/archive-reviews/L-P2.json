@@ -1,0 +1,23 @@
+{
+  "archive_id": "OG_050/P2",
+  "sha256": {
+    "source": "f23e267e8c4908fbd0f9444e52be270922c6671439bf7771a1f840bcbdc2eeab",
+    "key": "33fa22169f16b7856f4889913c0a22af6fe18ded9d0dc895be8421c80f5fd364"
+  },
+  "tasks": [
+    {
+      "number": 9,
+      "key_page": 2,
+      "kind": "matched-boxes",
+      "topic": "Cechy odwzorowań kartograficznych",
+      "department": "Kartografia",
+      "groups": [
+        "B"
+      ],
+      "intro_before": "A. W celu",
+      "excluded_subparts": {
+        "A": "dwie odpowiedzi wymagają weryfikacji"
+      }
+    }
+  ]
+}

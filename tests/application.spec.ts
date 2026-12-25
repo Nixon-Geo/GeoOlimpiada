@@ -24,7 +24,7 @@ const task = (n:number) => '#/tasks/OG_052_II_P1_Q0' + n
 test('dashboard renders real counts, lesson and illustration zoom', async ({page}) => {
   await page.goto('/')
   await head(page,'Centrum nauki')
-  await expect(page.getByText('0 z 240 jedn. odpowiedzi')).toBeVisible()
+  await expect(page.getByText('0 z 365 jedn. odpowiedzi')).toBeVisible()
   await page.getByRole('link',{name:'Niezrobione',exact:true}).click()
   await expect(page).toHaveURL(/#\/tasks\/[^/]+\/\/fresh$/)
   await head(page,'Polecenie i materiały')
@@ -57,7 +57,7 @@ test('practice persists draft, records result, prepares review, and rejects dupl
   await expect(page.getByRole('alert')).toContainText('jest już w bibliotece')
   await page.reload()
   await page.getByRole('link',{name:'Centrum nauki',exact:true}).click()
-  await expect(page.getByText('10 z 240 jedn. odpowiedzi')).toBeVisible()
+  await expect(page.getByText('10 z 365 jedn. odpowiedzi')).toBeVisible()
 })
 
 test('complex tasks grade tables, units, and open answers appropriately', async ({page}) => {
@@ -102,7 +102,7 @@ test('ZIP validates version, reports missing art, merges themes and keeps import
   await page.goto('#/tasks/OG_053_II_P1_Q01')
   await expect(page.getByText('Zadanie wymaga przeglądu',{exact:true})).toBeVisible()
   await page.goto('#/analytics')
-  await expect(page.getByText(/Próba: 7 ark. · 281/)).toBeVisible()
+  await expect(page.getByText(/Próba: 26 ark. · 406/)).toBeVisible()
 })
 
 test('simulation keeps flags after reload and shows results after ending',async ({page}) => {
@@ -171,7 +171,7 @@ test('backup restores answers and settings into another browser profile',async (
     await next.getByLabel('Przywróć kopię').setInputFiles(path!)
     await expect(next.getByRole('status')).toContainText('Przywrócono postępy')
     await next.getByRole('link',{name:'Centrum nauki',exact:true}).click()
-    await expect(next.getByText('1 z 240 jedn. odpowiedzi')).toBeVisible()
+    await expect(next.getByText('1 z 365 jedn. odpowiedzi')).toBeVisible()
     await expect(next.getByText('50%',{exact:true})).toBeVisible()
   } finally { await other.close() }
 })
@@ -401,7 +401,7 @@ test('a complete second pack is usable and preserves results and drafts from the
   await page.goto(task(1))
   await expect(originalDraft).toHaveValue('bazaltów')
   await page.goto('#/')
-  await expect(page.getByText('2 z 281 jedn. odpowiedzi')).toBeVisible()
+  await expect(page.getByText('2 z 406 jedn. odpowiedzi')).toBeVisible()
 })
 
 test('plan and readiness distinguish delayed recall, hints and immediate repairs',async ({page}) => {
@@ -418,7 +418,7 @@ test('plan and readiness distinguish delayed recall, hints and immediate repairs
     buffer:Buffer.from(JSON.stringify({version:1,settings,attempts,drafts:[],exams:[]}))})
   await expect(page.getByRole('status')).toContainText('Przywrócono postępy')
   await page.goto('/#/analytics')
-  await expect(page.getByText('1 z 240 podpunktów',{exact:true})).toBeVisible()
+  await expect(page.getByText('1 z 365 podpunktów',{exact:true})).toBeVisible()
   await expect(page.getByText('Poprawnie z pomocą · 1')).toBeVisible()
   await page.goto('/#/')
   const links = page.locator('.plan-panel').first().locator('.study-row')
@@ -455,7 +455,7 @@ test('mobile atlas point exercise, climate chart and lesson transfer', async ({p
 test('collapsed worksheet library resumes a draft and filters completed attempts', async ({page}) => {
   await page.setViewportSize({width:375,height:812})
   await page.goto('/#/tasks')
-  await expect(page.locator('.library-sheet summary')).toHaveCount(6)
+  await expect(page.locator('.library-sheet summary')).toHaveCount(25)
   await expect(page.locator('.library-sheet .study-row')).toHaveCount(0)
   await page.getByLabel('Rok szkolny').selectOption('2025/2026')
   await expect(page.locator('.library-sheet summary')).toHaveCount(3)

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "texts": {
+    "OG_050_II_P2_Q09": "Uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie kwadraty (w każdy przypadku poprawna\njest jedna odpowiedź).\n\nB. Prostoliniowość i jednakowa długość wszystkich równoleżników to cechy odwzorowania:\n□ azymutalnego w położeniu biegunowym.\n□ azymutalnego w położeniu poprzecznym.\n□ walcowego w położeniu normalnym."
+  },
+  "layouts": {
+    "OG_050_II_P2_Q09": [
+      {
+        "text": "Uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie kwadraty (w każdy przypadku poprawna\njest jedna odpowiedź)."
+      },
+      {
+        "part": "OG_050_II_P2_Q09_B",
+        "kind": "options"
+      }
+    ]
+  },
+  "assets": {}
+}

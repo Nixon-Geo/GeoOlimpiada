@@ -1,0 +1,39 @@
+{
+  "archive_id": "OG_039/P1",
+  "sha256": {
+    "source": "7ae68a42185267db9842b3c8a1da834bcc8c5268aa516a75ae17e2e813cfced1",
+    "key": "638602033322918b25d6b026a13cb5be375cee4749fc0493a6f2e10d7f318510"
+  },
+  "tasks": [
+    {
+      "number": 4,
+      "key_page": 3,
+      "kind": "aligned-table",
+      "topic": "Izolinie",
+      "department": "Kartografia",
+      "table_marker": "Opis izolinii",
+      "columns": [
+        "Opis izolinii",
+        "Nazwa izolinii"
+      ],
+      "variants": [
+        [
+          "izobara",
+          "izobata",
+          "izochrona",
+          "izodensa",
+          "izohieta",
+          "izohipsa",
+          "izotacha",
+          "izoterma"
+        ]
+      ],
+      "rows": [
+        "Linia jednakowej gęstości zjawiska",
+        "Linia jednakowej głębokości wód",
+        "Linia jednakowej odległości czasowej",
+        "Linia jednakowych opadów atmosferycznych"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "archive_id": "OG_049/P1",
+  "sha256": {
+    "source": "7e5639a560207cf1d397928c765cb11703f3fb9b14e37041ba24566a951cc575",
+    "key": "f1ab2238c36aec06b2bfcb0b218cf2bfd05e4bb3decaeafc493bb0706132c0e7"
+  },
+  "tasks": [
+    {
+      "number": 5,
+      "key_page": 4,
+      "kind": "matched-boxes",
+      "topic": "Paliwa i osady organiczne",
+      "department": "Geologia",
+      "groups": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  ]
+}

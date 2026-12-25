@@ -1,0 +1,299 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "questions",
+  "items": [
+    {
+      "id": "OG_035_II_P3_Q13_1",
+      "edition_id": "OG_035",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_035_II_P3_Q13",
+      "question_number": 13,
+      "subpart_id": "1",
+      "pdf_page": 2,
+      "prompt": "Zorze polarne można obserwować wyłącznie na obszarach wysokich szerokości geograficznych półkuli północnej.",
+      "answer": [
+        "F"
+      ],
+      "data": {
+        "options": [
+          "P",
+          "F"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_035.p3.q13"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXV_O_3_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXV_O_3_O.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_035_II_P3_Q13_2",
+      "edition_id": "OG_035",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_035_II_P3_Q13",
+      "question_number": 13,
+      "subpart_id": "2",
+      "pdf_page": 2,
+      "prompt": "Jeden z potężnych szczytów antarktycznych – sięgający niemal 4000 m n.p.m. Erebus – to czynny wulkan.",
+      "answer": [
+        "P"
+      ],
+      "data": {
+        "options": [
+          "P",
+          "F"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_035.p3.q13"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXV_O_3_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXV_O_3_O.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_035_II_P3_Q13_3",
+      "edition_id": "OG_035",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_035_II_P3_Q13",
+      "question_number": 13,
+      "subpart_id": "3",
+      "pdf_page": 2,
+      "prompt": "W plejstocenie lądolód rozwinął się tylko na półkuli północnej, półkula południowa zaś była wolna od lodów.",
+      "answer": [
+        "F"
+      ],
+      "data": {
+        "options": [
+          "P",
+          "F"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_035.p3.q13"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXV_O_3_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXV_O_3_O.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_035_II_P3_Q13_4",
+      "edition_id": "OG_035",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_035_II_P3_Q13",
+      "question_number": 13,
+      "subpart_id": "4",
+      "pdf_page": 2,
+      "prompt": "Przez zdecydowanie większą część znanej nam historii Ziemi na naszej planecie nie występowały lądolody.",
+      "answer": [
+        "P"
+      ],
+      "data": {
+        "options": [
+          "P",
+          "F"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_035.p3.q13"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXV_O_3_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXV_O_3_O.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_035_II_P3_Q13_5",
+      "edition_id": "OG_035",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_035_II_P3_Q13",
+      "question_number": 13,
+      "subpart_id": "5",
+      "pdf_page": 2,
+      "prompt": "Średnia wysokość Antarktydy przekracza 2000 m n.p.m., co sprawia, że jest to najwyższy kontynent.",
+      "answer": [
+        "P"
+      ],
+      "data": {
+        "options": [
+          "P",
+          "F"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_035.p3.q13"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXV_O_3_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXV_O_3_O.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_035_II_P3_Q13_6",
+      "edition_id": "OG_035",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_035_II_P3_Q13",
+      "question_number": 13,
+      "subpart_id": "6",
+      "pdf_page": 2,
+      "prompt": "Proces systematycznego zmniejszania grubości warstwy ozonowej w stratosferze po raz pierwszy stwierdzono w drugiej połowie XX w. nad Arktyką.",
+      "answer": [
+        "F"
+      ],
+      "data": {
+        "options": [
+          "P",
+          "F"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_035.p3.q13"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXV_O_3_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2011/11/XXXV_O_3_O.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    }
+  ],
+  "edition_id": "OG_035",
+  "parents": [
+    {
+      "id": "OG_035_II_P3_Q13",
+      "edition_id": "OG_035",
+      "question_number": 13,
+      "pdf_pages": [
+        2
+      ],
+      "part_ids": [
+        "OG_035_II_P3_Q13_1",
+        "OG_035_II_P3_Q13_2",
+        "OG_035_II_P3_Q13_3",
+        "OG_035_II_P3_Q13_4",
+        "OG_035_II_P3_Q13_5",
+        "OG_035_II_P3_Q13_6"
+      ],
+      "original_source_text_with_key": "Obok każdego zdania zaznacz „x” w kolumnie P, jeżeli zdanie jest prawdziwe lub w kolumnie F,\njeżeli zdanie jest fałszywe.\n\n P F\n          Zorze polarne można obserwować wyłącznie na obszarach wysokich szerokości geo-\n     X\n          graficznych półkuli północnej.\nX         Średnia grubość paku lodowego mórz arktycznych wynosi zaledwie kilka metrów.\n\n          W ostatnich dziesięcioleciach średnia grubość oraz zasięg paku lodowego mórz ark-\nX         tycznych wyraźnie zmniejszyły się.\n          Jeden z potężnych szczytów antarktycznych – sięgający niemal 4000 m n.p.m. Erebus –\nX\n          to czynny wulkan.\n          W plejstocenie lądolód rozwinął się tylko na półkuli północnej, półkula południowa zaś\n     X\n          była wolna od lodów.\n          Przez zdecydowanie większą część znanej nam historii Ziemi na naszej planecie nie\nX\n          występowały lądolody.\n          Średnia wysokość Antarktydy przekracza 2000 m n.p.m., co sprawia, że jest to najwyż-\nX\n          szy kontynent.\n          Proces systematycznego zmniejszania grubości warstwy ozonowej w stratosferze po raz\n     X\n          pierwszy stwierdzono w drugiej połowie XX w. nad Arktyką.\n          Dziura ozonowa jest w ostatnim ćwierćwieczu znacznie silniej rozwinięta nad Arktyką\n     X\n          niż nad Antarktydą.\n          Status prawny Oceanu Arktycznego jest przedmiotem dyskusji, ale nie został dotych-\nX\n          czas uregulowany żadną umową międzynarodową.\n          Układ Antarktyczny, międzynarodowa umowa regulująca sytuację polityczną i prawną\nX\n          Antarktydy, został podpisany w grudniu 1959 r. w Waszyngtonie.\n          Najniższą na Ziemi temperaturę powietrza zmierzono na Syberii, w Wierchojańsku\n     X\n          (-89oC), najniższa temperatura zmierzona na Antarktydzie to -84oC.",
+      "exercise_text": "Obok każdego zdania zaznacz „x” w kolumnie P, jeżeli zdanie jest prawdziwe lub w kolum-\nnie F, jeżeli zdanie jest fałszywe.\n\n P F\n        Zorze polarne można obserwować wyłącznie na obszarach wysokich szerokości\n        geograficznych półkuli północnej.\n        Średnia grubość paku lodowego mórz arktycznych wynosi zaledwie kilka metrów.\n\n        W ostatnich dziesięcioleciach średnia grubość oraz zasięg paku lodowego mórz ark-\n        tycznych wyraźnie zmniejszyły się.\n        Jeden z potężnych szczytów antarktycznych – sięgający niemal 4000 m n.p.m. Ere-\n        bus – to czynny wulkan.\n        W plejstocenie lądolód rozwinął się tylko na półkuli północnej, półkula południowa\n        zaś była wolna od lodów.\n        Przez zdecydowanie większą część znanej nam historii Ziemi na naszej planecie nie\n        występowały lądolody.\n        Średnia wysokość Antarktydy przekracza 2000 m n.p.m., co sprawia, że jest to naj-\n        wyższy kontynent.\n        Proces systematycznego zmniejszania grubości warstwy ozonowej w stratosferze po\n        raz pierwszy stwierdzono w drugiej połowie XX w. nad Arktyką.\n        Dziura ozonowa jest w ostatnim ćwierćwieczu znacznie silniej rozwinięta nad Ark-\n        tyką niż nad Antarktydą.\n        Status prawny Oceanu Arktycznego jest przedmiotem dyskusji, ale nie został do-\n        tychczas uregulowany żadną umową międzynarodową.\n        Układ Antarktyczny, międzynarodowa umowa regulująca sytuację polityczną i\n        prawną Antarktydy, został podpisany w grudniu 1959 r. w Waszyngtonie.\n        Najniższą na Ziemi temperaturę powietrza zmierzono na Syberii, w Wierchojańsku\n        (-89oC), najniższa temperatura zmierzona na Antarktydzie to -84oC."
+    }
+  ],
+  "school_year": "2008/2009",
+  "archive_selection": true
+}

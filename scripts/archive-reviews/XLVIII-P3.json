@@ -1,0 +1,25 @@
+{
+  "archive_id": "OG_048/P3",
+  "sha256": {
+    "source": "43d625a9a2ed9c492e96bee683ea99a2ba40bdd9ce74f7728208f93e6da5f996",
+    "key": "5abc242aded8918345bdea0d0a3afa089496c264d95b54b833be8244f0b171d9"
+  },
+  "tasks": [
+    {
+      "number": 22,
+      "key_page": 4,
+      "kind": "matched-boxes",
+      "topic": "Osadnictwo, przemysł i rozwój społeczny",
+      "department": "Geografia społeczno-ekonomiczna",
+      "groups": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "excluded_subparts": {
+        "E": "historyczny kontekst pandemii, pominięto"
+      }
+    }
+  ]
+}

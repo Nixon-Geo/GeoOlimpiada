@@ -1,0 +1,287 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "questions",
+  "items": [
+    {
+      "id": "OG_046_II_P1_Q03_B",
+      "edition_id": "OG_046",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_046_II_P1_Q03",
+      "question_number": 3,
+      "subpart_id": "B",
+      "pdf_page": 2,
+      "prompt": "Fronty atmosferyczne przedstawione na ilustracji oddzielają od siebie trzy masy powietrza. Gdzie znajduje się najcieplejsza masa powietrza (wstaw znak „X” w odpowiedni kwadrat)?",
+      "answer": "między frontami I i II",
+      "data": {
+        "options": [
+          "na zachód od frontu I",
+          "między frontami I i II",
+          "na wschód od frontu II",
+          "nie można tego stwierdzić"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_046.p1.q3"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p02-28.png",
+          "pdf_page": 2,
+          "bbox_pt": [
+            230.89999389648438,
+            103.12001037597656,
+            364.0899963378906,
+            223.32000732421875
+          ],
+          "description": "Mapa frontów"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P1_XLVIOG.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P1_odp_XLVIOG.pdf",
+        "worksheet_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_046_II_P1_Q03_C",
+      "edition_id": "OG_046",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_046_II_P1_Q03",
+      "question_number": 3,
+      "subpart_id": "C",
+      "pdf_page": 2,
+      "prompt": "W którym kierunku przemieszczają się fronty atmosferyczne przedstawione na ilustracji (wstaw znak „X” w odpowiedni kwadrat)?",
+      "answer": "oba fronty przemieszczają się na wschód",
+      "data": {
+        "options": [
+          "front I na wschód, a front II na zachód",
+          "front I na zachód, a front II na wschód",
+          "oba fronty przemieszczają się na wschód",
+          "oba fronty przemieszczają się na zachód"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_046.p1.q3"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p02-28.png",
+          "pdf_page": 2,
+          "bbox_pt": [
+            230.89999389648438,
+            103.12001037597656,
+            364.0899963378906,
+            223.32000732421875
+          ],
+          "description": "Mapa frontów"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P1_XLVIOG.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P1_odp_XLVIOG.pdf",
+        "worksheet_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_046_II_P1_Q04_A",
+      "edition_id": "OG_046",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_046_II_P1_Q04",
+      "question_number": 4,
+      "subpart_id": "A",
+      "pdf_page": 2,
+      "prompt": "Front atmosferyczny na mapach synoptycznych reprezentuje miejsca, w których:",
+      "answer": "powierzchnia frontu atmosferycznego styka się z powierzchnią terenu",
+      "data": {
+        "options": [
+          "powierzchnia frontu atmosferycznego styka się z powierzchnią terenu",
+          "występuje główna strefa opadów związana z frontem atmosferycznym",
+          "występuje linia szkwałowa związana z frontem atmosferycznym",
+          "występują najintensywniejsze wyładowania elektryczne"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_046.p1.q4"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P1_XLVIOG.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P1_odp_XLVIOG.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_046_II_P1_Q04_B",
+      "edition_id": "OG_046",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_046_II_P1_Q04",
+      "question_number": 4,
+      "subpart_id": "B",
+      "pdf_page": 2,
+      "prompt": "Chłodny front atmosferyczny na mapach synoptycznych oznacza się kolorem:",
+      "answer": "niebieskim",
+      "data": {
+        "options": [
+          "niebieskim",
+          "szarym",
+          "zielonym",
+          "żółtym"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_046.p1.q4"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P1_XLVIOG.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P1_odp_XLVIOG.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_046_II_P1_Q04_C",
+      "edition_id": "OG_046",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_046_II_P1_Q04",
+      "question_number": 4,
+      "subpart_id": "C",
+      "pdf_page": 2,
+      "prompt": "Która sekwencja zmian rodzajów chmur jest typowa dla zbliżania się frontu ciepłego?",
+      "answer": "Cirrus → Altostratus → Nimbostratus",
+      "data": {
+        "options": [
+          "Altostratus → Stratus → Cirrostratus",
+          "Cirrocumulus → Cumulus → Cumulonimbus",
+          "Cirrus → Altostratus → Nimbostratus",
+          "Cumulonimbus → Altocumulus → Cirrus"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_046.p1.q4"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P1_XLVIOG.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P1_odp_XLVIOG.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    }
+  ],
+  "edition_id": "OG_046",
+  "parents": [
+    {
+      "id": "OG_046_II_P1_Q03",
+      "edition_id": "OG_046",
+      "question_number": 3,
+      "pdf_pages": [
+        2
+      ],
+      "part_ids": [
+        "OG_046_II_P1_Q03_B",
+        "OG_046_II_P1_Q03_C"
+      ],
+      "original_source_text_with_key": "Wykonaj polecenia odnoszące się do poniższej ilustracji.\n\n\n\n\nA.    Rozpoznaj i wpisz w wykropkowane miejsca poniżej rodzaje frontów                      atmosferycznych\n     przemieszczających się nad Polską. Odpowiedzi wybierz spośród poniższych.\n     chłodny, ciepły, zokludowany\n     front I – chłodny\n     front II – ciepły\n\nB. Fronty atmosferyczne przedstawione na ilustracji oddzielają od siebie trzy masy powietrza. Gdzie znajduje\n   się najcieplejsza masa powietrza (wstaw znak „X” w odpowiedni kwadrat)?\n      na zachód od frontu I           między frontami I i II\n      na wschód od frontu II          nie można tego stwierdzić\n\nC. W którym kierunku przemieszczają się fronty atmosferyczne przedstawione na ilustracji (wstaw znak „X”\n   w odpowiedni kwadrat)?\n      front I na wschód, a front II na zachód                    front I na zachód, a front II na wschód\n      oba fronty przemieszczają się na wschód                    oba fronty przemieszczają się na zachód",
+      "exercise_text": "Wykonaj polecenia odnoszące się do poniższej ilustracji.\n\nB. Fronty atmosferyczne przedstawione na ilustracji oddzielają od siebie trzy masy powietrza. Gdzie znajduje się najcieplejsza masa powietrza (wstaw znak „X” w odpowiedni kwadrat)?\n□ na zachód od frontu I\n□ między frontami I i II\n□ na wschód od frontu II\n□ nie można tego stwierdzić\n\nC. W którym kierunku przemieszczają się fronty atmosferyczne przedstawione na ilustracji (wstaw znak „X” w odpowiedni kwadrat)?\n□ front I na wschód, a front II na zachód\n□ front I na zachód, a front II na wschód\n□ oba fronty przemieszczają się na wschód\n□ oba fronty przemieszczają się na zachód"
+    },
+    {
+      "id": "OG_046_II_P1_Q04",
+      "edition_id": "OG_046",
+      "question_number": 4,
+      "pdf_pages": [
+        2
+      ],
+      "part_ids": [
+        "OG_046_II_P1_Q04_A",
+        "OG_046_II_P1_Q04_B",
+        "OG_046_II_P1_Q04_C"
+      ],
+      "original_source_text_with_key": "Przy każdym zdaniu zaznacz prawidłową odpowiedź, wstawiając znak „X” w odpowiedni kwadrat.\n\nA. Front atmosferyczny na mapach synoptycznych reprezentuje miejsca, w których:\n      powierzchnia frontu atmosferycznego styka się z powierzchnią terenu\n      występuje główna strefa opadów związana z frontem atmosferycznym\n      występuje linia szkwałowa związana z frontem atmosferycznym\n      występują najintensywniejsze wyładowania elektryczne\n\nB. Chłodny front atmosferyczny na mapach synoptycznych oznacza się kolorem:\n      niebieskim         szarym    zielonym      żółtym\n\nC. Która sekwencja zmian rodzajów chmur jest typowa dla zbliżania się frontu ciepłego?\n      Altostratus → Stratus → Cirrostratus\n      Cirrocumulus → Cumulus → Cumulonimbus\n      Cirrus → Altostratus → Nimbostratus\n      Cumulonimbus → Altocumulus → Cirrus",
+      "exercise_text": "Przy każdym zdaniu zaznacz prawidłową odpowiedź, wstawiając znak „X” w odpowiedni kwadrat.\n\nA. Front atmosferyczny na mapach synoptycznych reprezentuje miejsca, w których:\n□ powierzchnia frontu atmosferycznego styka się z powierzchnią terenu\n□ występuje główna strefa opadów związana z frontem atmosferycznym\n□ występuje linia szkwałowa związana z frontem atmosferycznym\n□ występują najintensywniejsze wyładowania elektryczne\n\nB. Chłodny front atmosferyczny na mapach synoptycznych oznacza się kolorem:\n□ niebieskim\n□ szarym\n□ zielonym\n□ żółtym\n\nC. Która sekwencja zmian rodzajów chmur jest typowa dla zbliżania się frontu ciepłego?\n□ Altostratus → Stratus → Cirrostratus\n□ Cirrocumulus → Cumulus → Cumulonimbus\n□ Cirrus → Altostratus → Nimbostratus\n□ Cumulonimbus → Altocumulus → Cirrus"
+    }
+  ],
+  "school_year": "2019/2020",
+  "archive_selection": true
+}

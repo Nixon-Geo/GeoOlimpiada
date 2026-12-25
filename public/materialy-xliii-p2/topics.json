@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "topics",
+  "items": [
+    {
+      "id": "OG_043.p2.q9",
+      "department": "Klimatologia",
+      "theme": "Klimatologia",
+      "topic": "Ozon i ozonosfera",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_043_II_P2_Q09_1",
+        "OG_043_II_P2_Q09_2",
+        "OG_043_II_P2_Q09_3",
+        "OG_043_II_P2_Q09_4",
+        "OG_043_II_P2_Q09_5",
+        "OG_043_II_P2_Q09_6"
+      ]
+    }
+  ]
+}

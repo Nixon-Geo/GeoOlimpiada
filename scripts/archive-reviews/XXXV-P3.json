@@ -1,0 +1,64 @@
+{
+  "archive_id": "OG_035/P3",
+  "sha256": {
+    "source": "a1e5dfadf0165472cfee6b279f0750d822bd6b9a11c3f232d167fb5b20baaca2",
+    "key": "1cf8c9f052f3a1fe826453dfc4da278083caf93e568b0773fa5b864307e75767"
+  },
+  "tasks": [
+    {
+      "number": 13,
+      "key_page": 2,
+      "kind": "table",
+      "topic": "Arktyka i Antarktyda",
+      "department": "Geografia fizyczna",
+      "table_marker": "P F",
+      "columns": [
+        "P",
+        "F"
+      ],
+      "max_per_row": 1,
+      "max_total": 6,
+      "rows": [
+        [
+          "Zorze polarne można obserwować wyłącznie na obszarach wysokich szerokości geograficznych półkuli północnej.",
+          [
+            2
+          ]
+        ],
+        [
+          "Jeden z potężnych szczytów antarktycznych – sięgający niemal 4000 m n.p.m. Erebus – to czynny wulkan.",
+          [
+            1
+          ]
+        ],
+        [
+          "W plejstocenie lądolód rozwinął się tylko na półkuli północnej, półkula południowa zaś była wolna od lodów.",
+          [
+            2
+          ]
+        ],
+        [
+          "Przez zdecydowanie większą część znanej nam historii Ziemi na naszej planecie nie występowały lądolody.",
+          [
+            1
+          ]
+        ],
+        [
+          "Średnia wysokość Antarktydy przekracza 2000 m n.p.m., co sprawia, że jest to najwyższy kontynent.",
+          [
+            1
+          ]
+        ],
+        [
+          "Proces systematycznego zmniejszania grubości warstwy ozonowej w stratosferze po raz pierwszy stwierdzono w drugiej połowie XX w. nad Arktyką.",
+          [
+            2
+          ]
+        ]
+      ],
+      "excluded_subparts": {
+        "pozostałe wiersze": "zmienne dane, współczesny stan prawny lub odległe odniesienie czasowe"
+      }
+    }
+  ]
+}

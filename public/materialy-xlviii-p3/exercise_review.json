@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "texts": {
+    "OG_048_II_P3_Q22": "Uzupełnij poniższe zdania, wstawiając znak „X” w kwadrat obok właściwej odpowiedzi (w każdym ze\nzdań należy postawić znak „X” tylko w jednym miejscu).\n\nA. W modelach lokalizacji przemysłu, lokalizacja swobodna to sytuacja, w której masa surowców potrzebnych do produkcji jest w stosunku do masy produktu finalnego:\n□ większa\n□ mniejsza\n□ taka sama\n□ zmienia się cyklicznie\n\nB. Okolnica to:\n□ inaczej wieś szlachecka, w której środku zamieszkiwał starosta\n□ każda wieś, której rozłogi pól mają kształt pełnego owalu lub koła (np. wykarczowane polany leśne)\n□ typ morfogenetyczny w osadnictwie wiejskim pochodzenia słowiańskiego lub germańskiego\n□ współcześnie najczęściej spotykany typ wsi na obszarach, gdzie jest dużo oczek wodnych\n\nC. Wskaźnik rozwoju społecznego (HDI):\n□ składa się z kilku wskaźników, w tym oczekiwanej długości życia\n□ mierzy poziom zaspokojenia ekonomicznych potrzeb gospodarstw domowych\n□ przestał być używany przez UNDP i został zastąpiony innym wskaźnikiem\n□ uszeregowany od wartości najmniejszych do największych, obrazuje stopień wykluczenia społecznego na podstawie około 70 wskaźników cząstkowych\n\nD. Metropolizacja:\n□ polega na wzroście znaczenia powiązań między dużymi miastami na świecie\n□ skutkuje osłabieniem więzi metropolii z otaczającym regionem\n□ występuje w Polsce i na Słowacji\n□ wszystkie odpowiedzi są poprawne"
+  },
+  "layouts": {
+    "OG_048_II_P3_Q22": [
+      {
+        "text": "Uzupełnij poniższe zdania, wstawiając znak „X” w kwadrat obok właściwej odpowiedzi (w każdym ze\nzdań należy postawić znak „X” tylko w jednym miejscu)."
+      },
+      {
+        "part": "OG_048_II_P3_Q22_A",
+        "kind": "options"
+      },
+      {
+        "part": "OG_048_II_P3_Q22_B",
+        "kind": "options"
+      },
+      {
+        "part": "OG_048_II_P3_Q22_C",
+        "kind": "options"
+      },
+      {
+        "part": "OG_048_II_P3_Q22_D",
+        "kind": "options"
+      }
+    ]
+  },
+  "assets": {}
+}

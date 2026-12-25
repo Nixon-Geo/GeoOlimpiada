@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "topics",
+  "items": [
+    {
+      "id": "OG_040.p2.q7",
+      "department": "Astronomia",
+      "theme": "Astronomia",
+      "topic": "Czas trwania dnia i nocy",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_040_II_P2_Q07_B1",
+        "OG_040_II_P2_Q07_B2",
+        "OG_040_II_P2_Q07_B3"
+      ]
+    }
+  ]
+}

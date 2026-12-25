@@ -1,0 +1,29 @@
+{
+  "archive_id": "OG_040/P2",
+  "sha256": {
+    "source": "510d85abcadfb729d1d474f640c763c6dd8d0bc090116a0f88b7c85f51d0bea6",
+    "key": "aa7ebc9ba2d4287bd8b0d23f6faf5bf3c5108a6d6b62bc0a4387feb81d67d337"
+  },
+  "tasks": [
+    {
+      "number": 7,
+      "key_page": 1,
+      "kind": "matched-choices",
+      "topic": "Czas trwania dnia i nocy",
+      "department": "Astronomia",
+      "count": 3,
+      "from": "B. W każdym",
+      "common": "A. W wykropkowane",
+      "prefix": "B",
+      "pictures": [
+        {
+          "file": "p01-13.png",
+          "label": "Czas trwania dni i nocy"
+        }
+      ],
+      "excluded_subparts": {
+        "A": "przypisanie wartości do wykresów wymaga weryfikacji"
+      }
+    }
+  ]
+}

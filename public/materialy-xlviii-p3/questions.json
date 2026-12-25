@@ -1,0 +1,207 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "questions",
+  "items": [
+    {
+      "id": "OG_048_II_P3_Q22_A",
+      "edition_id": "OG_048",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_048_II_P3_Q22",
+      "question_number": 22,
+      "subpart_id": "A",
+      "pdf_page": 4,
+      "prompt": "W modelach lokalizacji przemysłu, lokalizacja swobodna to sytuacja, w której masa surowców potrzebnych do produkcji jest w stosunku do masy produktu finalnego:",
+      "answer": "mniejsza",
+      "data": {
+        "options": [
+          "większa",
+          "mniejsza",
+          "taka sama",
+          "zmienia się cyklicznie"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_048.p3.q22"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P3-zielone.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P3-odp-zielone.pdf",
+        "worksheet_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_048_II_P3_Q22_B",
+      "edition_id": "OG_048",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_048_II_P3_Q22",
+      "question_number": 22,
+      "subpart_id": "B",
+      "pdf_page": 4,
+      "prompt": "Okolnica to:",
+      "answer": "typ morfogenetyczny w osadnictwie wiejskim pochodzenia słowiańskiego lub germańskiego",
+      "data": {
+        "options": [
+          "inaczej wieś szlachecka, w której środku zamieszkiwał starosta",
+          "każda wieś, której rozłogi pól mają kształt pełnego owalu lub koła (np. wykarczowane polany leśne)",
+          "typ morfogenetyczny w osadnictwie wiejskim pochodzenia słowiańskiego lub germańskiego",
+          "współcześnie najczęściej spotykany typ wsi na obszarach, gdzie jest dużo oczek wodnych"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_048.p3.q22"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P3-zielone.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P3-odp-zielone.pdf",
+        "worksheet_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_048_II_P3_Q22_C",
+      "edition_id": "OG_048",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_048_II_P3_Q22",
+      "question_number": 22,
+      "subpart_id": "C",
+      "pdf_page": 4,
+      "prompt": "Wskaźnik rozwoju społecznego (HDI):",
+      "answer": "składa się z kilku wskaźników, w tym oczekiwanej długości życia",
+      "data": {
+        "options": [
+          "składa się z kilku wskaźników, w tym oczekiwanej długości życia",
+          "mierzy poziom zaspokojenia ekonomicznych potrzeb gospodarstw domowych",
+          "przestał być używany przez UNDP i został zastąpiony innym wskaźnikiem",
+          "uszeregowany od wartości najmniejszych do największych, obrazuje stopień wykluczenia społecznego na podstawie około 70 wskaźników cząstkowych"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_048.p3.q22"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P3-zielone.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P3-odp-zielone.pdf",
+        "worksheet_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_048_II_P3_Q22_D",
+      "edition_id": "OG_048",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_048_II_P3_Q22",
+      "question_number": 22,
+      "subpart_id": "D",
+      "pdf_page": 4,
+      "prompt": "Metropolizacja:",
+      "answer": "wszystkie odpowiedzi są poprawne",
+      "data": {
+        "options": [
+          "polega na wzroście znaczenia powiązań między dużymi miastami na świecie",
+          "skutkuje osłabieniem więzi metropolii z otaczającym regionem",
+          "występuje w Polsce i na Słowacji",
+          "wszystkie odpowiedzi są poprawne"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_048.p3.q22"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P3-zielone.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P3-odp-zielone.pdf",
+        "worksheet_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    }
+  ],
+  "edition_id": "OG_048",
+  "parents": [
+    {
+      "id": "OG_048_II_P3_Q22",
+      "edition_id": "OG_048",
+      "question_number": 22,
+      "pdf_pages": [
+        4
+      ],
+      "part_ids": [
+        "OG_048_II_P3_Q22_A",
+        "OG_048_II_P3_Q22_B",
+        "OG_048_II_P3_Q22_C",
+        "OG_048_II_P3_Q22_D"
+      ],
+      "original_source_text_with_key": "Uzupełnij poniższe zdania, wstawiając znak „X” w kwadrat obok właściwej odpowiedzi (w każdym ze\nzdań należy postawić znak „X” tylko w jednym miejscu).\n\nA. W modelach lokalizacji przemysłu, lokalizacja swobodna to sytuacja, w której masa surowców\n   potrzebnych do produkcji jest w stosunku do masy produktu finalnego:\n    większa\n    mniejsza\n    taka sama\n    zmienia się cyklicznie\n\nB. Okolnica to:\n    inaczej wieś szlachecka, w której środku zamieszkiwał starosta\n    każda wieś, której rozłogi pól mają kształt pełnego owalu lub koła (np. wykarczowane polany leśne)\n    typ morfogenetyczny w osadnictwie wiejskim pochodzenia słowiańskiego lub germańskiego\n    współcześnie najczęściej spotykany typ wsi na obszarach, gdzie jest dużo oczek wodnych\n\nC. Wskaźnik rozwoju społecznego (HDI):\n    składa się z kilku wskaźników, w tym oczekiwanej długości życia\n    mierzy poziom zaspokojenia ekonomicznych potrzeb gospodarstw domowych\n    przestał być używany przez UNDP i został zastąpiony innym wskaźnikiem\n    uszeregowany od wartości najmniejszych do największych, obrazuje stopień wykluczenia\n     społecznego na podstawie około 70 wskaźników cząstkowych\n\nD. Metropolizacja:\n    polega na wzroście znaczenia powiązań między dużymi miastami na świecie\n    skutkuje osłabieniem więzi metropolii z otaczającym regionem\n    występuje w Polsce i na Słowacji\n    wszystkie odpowiedzi są poprawne\n\nE. Termin „lockdown” przed światową pandemią COVID-19:\n    był synonimem strajku pracowniczego\n    był używany w różnych kontekstach na określenie blokad informatycznych, medycznych,\n     społecznych itp.\n    określano tak awarię i osiadanie statku w dolnej śluzie\n    to nowe pojęcie, powstałe w 2020 r.",
+      "exercise_text": "Uzupełnij poniższe zdania, wstawiając znak „X” w kwadrat obok właściwej odpowiedzi (w każdym ze\nzdań należy postawić znak „X” tylko w jednym miejscu).\n\nA. W modelach lokalizacji przemysłu, lokalizacja swobodna to sytuacja, w której masa surowców potrzebnych do produkcji jest w stosunku do masy produktu finalnego:\n□ większa\n□ mniejsza\n□ taka sama\n□ zmienia się cyklicznie\n\nB. Okolnica to:\n□ inaczej wieś szlachecka, w której środku zamieszkiwał starosta\n□ każda wieś, której rozłogi pól mają kształt pełnego owalu lub koła (np. wykarczowane polany leśne)\n□ typ morfogenetyczny w osadnictwie wiejskim pochodzenia słowiańskiego lub germańskiego\n□ współcześnie najczęściej spotykany typ wsi na obszarach, gdzie jest dużo oczek wodnych\n\nC. Wskaźnik rozwoju społecznego (HDI):\n□ składa się z kilku wskaźników, w tym oczekiwanej długości życia\n□ mierzy poziom zaspokojenia ekonomicznych potrzeb gospodarstw domowych\n□ przestał być używany przez UNDP i został zastąpiony innym wskaźnikiem\n□ uszeregowany od wartości najmniejszych do największych, obrazuje stopień wykluczenia społecznego na podstawie około 70 wskaźników cząstkowych\n\nD. Metropolizacja:\n□ polega na wzroście znaczenia powiązań między dużymi miastami na świecie\n□ skutkuje osłabieniem więzi metropolii z otaczającym regionem\n□ występuje w Polsce i na Słowacji\n□ wszystkie odpowiedzi są poprawne"
+    }
+  ],
+  "school_year": "2021/2022",
+  "archive_selection": true
+}

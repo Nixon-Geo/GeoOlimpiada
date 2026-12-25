@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "topics",
+  "items": [
+    {
+      "id": "OG_050.p2.q9",
+      "department": "Kartografia",
+      "theme": "Kartografia",
+      "topic": "Cechy odwzorowań kartograficznych",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_050_II_P2_Q09_B"
+      ]
+    }
+  ]
+}

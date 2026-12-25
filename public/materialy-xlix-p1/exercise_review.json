@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "texts": {
+    "OG_049_II_P1_Q05": "Uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie kwadraty (w każdym przypadku poprawna\n jest jedna odpowiedź).\n\nA. Najwyższe emisje CO2 w przeliczeniu na jednostkę wytworzonej energii powoduje spalanie:\n□ gazu ziemnego\n□ oleju opałowego\n□ torfu\n□ węgla kamiennego\n\nB. Koks:\n□ jest produktem ubocznym wytopu stali w wielkim piecu\n□ jest uzyskiwany z węgla kamiennego, a produktem ubocznym jest mazut\n□ jest uzyskiwany z węgla kamiennego, a produktem ubocznym jest gaz (mieszanina węglowodorów)\n□ jest wykorzystywany jako surowiec w hutnictwie metali nieżelaznych ze względu na wysoką zawartość ołowiu\n\nC. Torf:\n□ jest typową skałą macierzystą dla gleb brunatnych\n□ ma pH zwykle powyżej 8\n□ pochodzący z tzw. torfowisk wysokich jest mniej żyzny niż pochodzący z tzw. torfowisk niskich\n□ zawiera co najmniej 75% pierwiastkowego węgla\n\nD. Młoda geografka zaobserwowała na ścianie klifu morskiego w pobliżu Jastrzębiej Góry warstwę brunatnej, kruchej i słabo zwięzłej skały, wyraźnie odznaczającą się od piasków, mułków, iłu i gliny. Jest to:\n□ lateryt z okresu czwartorzędu\n□ łupek bitumiczny z okresu paleogenu\n□ sól potasowa z okresu czwartorzędu\n□ węgiel brunatny z epoki miocenu"
+  },
+  "layouts": {
+    "OG_049_II_P1_Q05": [
+      {
+        "text": "Uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie kwadraty (w każdym przypadku poprawna\n jest jedna odpowiedź)."
+      },
+      {
+        "part": "OG_049_II_P1_Q05_A",
+        "kind": "options"
+      },
+      {
+        "part": "OG_049_II_P1_Q05_B",
+        "kind": "options"
+      },
+      {
+        "part": "OG_049_II_P1_Q05_C",
+        "kind": "options"
+      },
+      {
+        "part": "OG_049_II_P1_Q05_D",
+        "kind": "options"
+      }
+    ]
+  },
+  "assets": {}
+}

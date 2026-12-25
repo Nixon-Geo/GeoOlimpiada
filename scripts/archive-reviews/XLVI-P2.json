@@ -1,0 +1,23 @@
+{
+  "archive_id": "OG_046/P2",
+  "sha256": {
+    "source": "e75d3b7474f21cbdf3b0b8dd1bbc557c297f0c05971b2cff47781dec42e8f097",
+    "key": "76544c536a275c0e47cee470d7e515b12502697de2f77d3e5b2f36cc89ddc227"
+  },
+  "tasks": [
+    {
+      "number": 13,
+      "key_page": 2,
+      "kind": "matched-boxes",
+      "topic": "Astronomia geograficzna",
+      "department": "Astronomia",
+      "groups": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    }
+  ]
+}

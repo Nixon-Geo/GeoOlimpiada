@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "texts": {
+    "OG_040_II_P2_Q07": "B. W każdym z poniższych zdań podkreśl poprawną odpowiedź.\n\n  a) Różnica między najdłuższym i najkrótszym dniem w roku na rysunku I wynosi około (7 / 10 / 17) godzin.\n\n  b) Na rysunku IV liczba nocy w roku o długości co najmniej 18 godzin wynosi około (115 / 135 / 245).\n\n  c) Zjawisko białej nocy występuje w dniu oznaczonym na rysunku literą (X / Y / Z)."
+  },
+  "layouts": {
+    "OG_040_II_P2_Q07": [
+      {
+        "text": "Na rysunkach przedstawiono czas trwania dni (na biało) i nocy (na szaro) w ciągu roku w różnych szerokościach\ngeograficznych."
+      },
+      {
+        "art": "illustrations/p01-13.png"
+      },
+      {
+        "text": "B. W każdym z poniższych zdań podkreśl poprawną odpowiedź.\n\n  a) Różnica między najdłuższym i najkrótszym dniem w roku na rysunku I wynosi około {{OG_040_II_P2_Q07_B1}} godzin.\n\n  b) Na rysunku IV liczba nocy w roku o długości co najmniej 18 godzin wynosi około {{OG_040_II_P2_Q07_B2}}.\n\n  c) Zjawisko białej nocy występuje w dniu oznaczonym na rysunku literą {{OG_040_II_P2_Q07_B3}}."
+      }
+    ]
+  },
+  "assets": {
+    "illustrations/p01-13.png": "illustrations/p01-13.png"
+  }
+}

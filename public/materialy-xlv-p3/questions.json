@@ -1,0 +1,203 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "questions",
+  "items": [
+    {
+      "id": "OG_045_II_P3_Q28_1",
+      "edition_id": "OG_045",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_045_II_P3_Q28",
+      "question_number": 28,
+      "subpart_id": "1",
+      "pdf_page": 4,
+      "prompt": "Uzupełnij lukę 1",
+      "answer": "dębowe",
+      "data": {
+        "options": [
+          "bukszpanowe",
+          "dębowe",
+          "jodłowe",
+          "laurowe"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_045.p3.q28"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2019/03/XLV_P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2019/03/XLV_P3_ODP.pdf",
+        "worksheet_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_045_II_P3_Q28_2",
+      "edition_id": "OG_045",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_045_II_P3_Q28",
+      "question_number": 28,
+      "subpart_id": "2",
+      "pdf_page": 4,
+      "prompt": "Uzupełnij lukę 2",
+      "answer": "cedrowe",
+      "data": {
+        "options": [
+          "bukowe",
+          "cedrowe",
+          "świerkowe",
+          "wrzoścowe"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_045.p3.q28"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2019/03/XLV_P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2019/03/XLV_P3_ODP.pdf",
+        "worksheet_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_045_II_P3_Q28_3",
+      "edition_id": "OG_045",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_045_II_P3_Q28",
+      "question_number": 28,
+      "subpart_id": "3",
+      "pdf_page": 4,
+      "prompt": "Uzupełnij lukę 3",
+      "answer": "makii",
+      "data": {
+        "options": [
+          "chapparalu",
+          "knysna",
+          "makii",
+          "tamaryszku"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_045.p3.q28"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2019/03/XLV_P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2019/03/XLV_P3_ODP.pdf",
+        "worksheet_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_045_II_P3_Q28_4",
+      "edition_id": "OG_045",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_045_II_P3_Q28",
+      "question_number": 28,
+      "subpart_id": "4",
+      "pdf_page": 4,
+      "prompt": "Uzupełnij lukę 4",
+      "answer": "eukaliptusowe",
+      "data": {
+        "options": [
+          "araukariowe",
+          "cisowe",
+          "eukaliptusowe",
+          "jodły kanadyjskiej"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_045.p3.q28"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2019/03/XLV_P3.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2019/03/XLV_P3_ODP.pdf",
+        "worksheet_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    }
+  ],
+  "edition_id": "OG_045",
+  "parents": [
+    {
+      "id": "OG_045_II_P3_Q28",
+      "edition_id": "OG_045",
+      "question_number": 28,
+      "pdf_pages": [
+        4
+      ],
+      "part_ids": [
+        "OG_045_II_P3_Q28_1",
+        "OG_045_II_P3_Q28_2",
+        "OG_045_II_P3_Q28_3",
+        "OG_045_II_P3_Q28_4"
+      ],
+      "original_source_text_with_key": "Przeczytaj uważnie poniższe zdania i uzupełnij brakujące fragmenty, podkreślając jedną spośród czterech\npropozycji przedstawionych w nawiasach.\nA. W niższych partiach gór na obrzeżu Morza Śródziemnego naturalną roślinność stanowiły głównie lasy\n   (bukszpanowe / dębowe / jodłowe / laurowe).\n\nB. Najwyższe piętro leśne w górach na Bliskim Wschodzie i w Atlasie stanowiły lasy (bukowe / cedrowe /\n   świerkowe / wrzoścowe).\n\nC. Na stromych stokach i na obszarach zdegradowanych rosną kolczaste zarośla (chapparalu / knysna / makii\n   / tamaryszku).\n\nD. Współcześnie duże i coraz to większe powierzchnie zajmują sztuczne nasadzenia – lasy (araukariowe /\n   cisowe / eukaliptusowe / jodły kanadyjskiej).",
+      "exercise_text": "Przeczytaj uważnie poniższe zdania i uzupełnij brakujące fragmenty, podkreślając jedną spośród czterech\npropozycji przedstawionych w nawiasach.\nA. W niższych partiach gór na obrzeżu Morza Śródziemnego naturalną roślinność stanowiły głównie lasy\n   (bukszpanowe / dębowe / jodłowe / laurowe).\n\nB. Najwyższe piętro leśne w górach na Bliskim Wschodzie i w Atlasie stanowiły lasy (bukowe / cedrowe /\n   świerkowe / wrzoścowe).\n\nC. Na stromych stokach i na obszarach zdegradowanych rosną kolczaste zarośla (chapparalu / knysna / makii\n   / tamaryszku).\n\nD. Współcześnie duże i coraz to większe powierzchnie zajmują sztuczne nasadzenia – lasy (araukariowe /\n   cisowe / eukaliptusowe / jodły kanadyjskiej)."
+    }
+  ],
+  "school_year": "2018/2019",
+  "archive_selection": true
+}

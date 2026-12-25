@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "topics",
+  "items": [
+    {
+      "id": "OG_049.p3.q20",
+      "department": "Geologia",
+      "theme": "Geologia",
+      "topic": "Wulkan tarczowy",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_049_II_P3_Q20_A",
+        "OG_049_II_P3_Q20_B",
+        "OG_049_II_P3_Q20_C",
+        "OG_049_II_P3_Q20_D",
+        "OG_049_II_P3_Q20_E",
+        "OG_049_II_P3_Q20_F"
+      ]
+    },
+    {
+      "id": "OG_049.p3.q21",
+      "department": "Geologia",
+      "theme": "Geologia",
+      "topic": "Sejsmologia",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_049_II_P3_Q21_A",
+        "OG_049_II_P3_Q21_B",
+        "OG_049_II_P3_Q21_C"
+      ]
+    },
+    {
+      "id": "OG_049.p3.q22",
+      "department": "Geomorfologia",
+      "theme": "Geomorfologia",
+      "topic": "Procesy krasowe i rzeźba gór",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_049_II_P3_Q22_A",
+        "OG_049_II_P3_Q22_C"
+      ]
+    },
+    {
+      "id": "OG_049.p3.q23",
+      "department": "Geologia",
+      "theme": "Geologia",
+      "topic": "Interpretacja przekroju geologicznego",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_049_II_P3_Q23_A",
+        "OG_049_II_P3_Q23_B",
+        "OG_049_II_P3_Q23_C",
+        "OG_049_II_P3_Q23_D"
+      ]
+    },
+    {
+      "id": "OG_049.p3.q24",
+      "department": "Geologia",
+      "theme": "Geologia",
+      "topic": "Czytanie profili geologicznych",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_049_II_P3_Q24_A",
+        "OG_049_II_P3_Q24_B",
+        "OG_049_II_P3_Q24_C"
+      ]
+    },
+    {
+      "id": "OG_049.p3.q25",
+      "department": "Geomorfologia",
+      "theme": "Geomorfologia",
+      "topic": "Sandry Polski",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_049_II_P3_Q25_A",
+        "OG_049_II_P3_Q25_B",
+        "OG_049_II_P3_Q25_C",
+        "OG_049_II_P3_Q25_D",
+        "OG_049_II_P3_Q25_E",
+        "OG_049_II_P3_Q25_F",
+        "OG_049_II_P3_Q25_G"
+      ]
+    }
+  ]
+}

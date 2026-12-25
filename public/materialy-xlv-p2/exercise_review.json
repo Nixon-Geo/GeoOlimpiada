@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "texts": {
+    "OG_045_II_P2_Q14": "Uzupełnij poniższe zdania, wstawiając znak „X” w kwadrat obok poprawnej odpowiedzi.\n\nA. Urbanizacja statystyczna to:\n□ udział ludności zamieszkałej w gminach miejskich i miejsko-wiejskich w całkowitej populacji\n□ udział ludności zamieszkałej w gminach miejskich w całkowitej populacji\n□ udział ludności zamieszkałej w miastach w całkowitej populacji\n□ udział pracujących w miastach w ogóle pracujących",
+    "OG_045_II_P2_Q20": "\n\nA. Które z podanych współrzędnych geograficznych prawidłowo określają położenie punktu P na kuli ziemskiej (patrz rysunek poniżej)? Wstaw znak „X” w odpowiedni kwadrat.\n□ φ = 30°N, λ = 40°E\n□ φ = 30°N, λ = 140°W\n□ φ = 60°N, λ = 40°E\n□ φ = 60°N, λ = 40°W"
+  },
+  "layouts": {
+    "OG_045_II_P2_Q14": [
+      {
+        "text": "Uzupełnij poniższe zdania, wstawiając znak „X” w kwadrat obok poprawnej odpowiedzi."
+      },
+      {
+        "part": "OG_045_II_P2_Q14_A",
+        "kind": "options"
+      }
+    ],
+    "OG_045_II_P2_Q20": [
+      {
+        "art": "illustrations/p06-01.png"
+      },
+      {
+        "part": "OG_045_II_P2_Q20_A",
+        "kind": "options"
+      }
+    ]
+  },
+  "assets": {
+    "illustrations/p06-01.png": "illustrations/p06-01.png"
+  }
+}

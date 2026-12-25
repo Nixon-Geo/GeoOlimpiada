@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "texts": {
+    "OG_046_II_P2_Q13": "Przy każdym zdaniu zaznacz jedną prawidłową odpowiedź, wstawiając znak „X” w odpowiedni kwadrat.\n\nA. Najdłuższy dzień na terytorium Polski trwa około:\n□ 15 godzin\n□ 17 godzin\n□ 19 godzin\n□ 21 godzin\n\nB. Najniższa w ciągu roku wysokość górowania Słońca nad horyzontem w Warszawie wynosi około:\n□ 10°\n□ 15°\n□ 20°\n□ 25°\n\nC. Gdy w Krakowie (50°N, 20°E) jest wtorek godzina 13:00 czasu słonecznego, to na antypodach Krakowa jest:\n□ poniedziałek, 01:00\n□ wtorek, 01:00\n□ środa, 01:00\n□ środa, 13:00\n\nD. W której stolicy państwa Słońce nie góruje w zenicie przynajmniej raz w roku?\n□ Bogota\n□ Brasilia\n□ Caracas\n□ Montevideo\n\nE. Pozorny ruch Słońca po ekliptyce jest najszybszy:\n□ w grudniu i styczniu\n□ w marcu i kwietniu\n□ w czerwcu i lipcu\n□ we wrześniu i październiku"
+  },
+  "layouts": {
+    "OG_046_II_P2_Q13": [
+      {
+        "text": "Przy każdym zdaniu zaznacz jedną prawidłową odpowiedź, wstawiając znak „X” w odpowiedni kwadrat."
+      },
+      {
+        "part": "OG_046_II_P2_Q13_A",
+        "kind": "options"
+      },
+      {
+        "part": "OG_046_II_P2_Q13_B",
+        "kind": "options"
+      },
+      {
+        "part": "OG_046_II_P2_Q13_C",
+        "kind": "options"
+      },
+      {
+        "part": "OG_046_II_P2_Q13_D",
+        "kind": "options"
+      },
+      {
+        "part": "OG_046_II_P2_Q13_E",
+        "kind": "options"
+      }
+    ]
+  },
+  "assets": {}
+}

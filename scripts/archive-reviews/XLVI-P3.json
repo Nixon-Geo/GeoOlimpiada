@@ -1,0 +1,20 @@
+{
+  "archive_id": "OG_046/P3",
+  "sha256": {
+    "source": "1307e6c7a89b258a24669287727b9b1ab21c20df66286b04aa7ef7e7b3c4f042",
+    "key": "a00a2380ed737ed0979b9c98edea5245935d7c3b91c79ddab5d324de32e754dc"
+  },
+  "tasks": [
+    {
+      "number": 28,
+      "key_page": 4,
+      "kind": "matched-boxes",
+      "topic": "Stopa bezrobocia i cykliczność",
+      "department": "Geografia społeczno-ekonomiczna",
+      "groups": [
+        "A",
+        "B"
+      ]
+    }
+  ]
+}

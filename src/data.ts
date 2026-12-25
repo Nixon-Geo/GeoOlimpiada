@@ -1,3 +1,4 @@
+import worksheetFolders from './content/worksheet-folders'
 import Ajv2020 from 'ajv/dist/2020'
 import { strFromU8, unzipSync } from 'fflate'
 import schema from '../public/materialy/schema.json'
@@ -226,11 +227,26 @@ export function parsePack(files: Record<string, unknown>, paths: Set<string>, as
   if (!review?.duration_minutes) warnings.add('Pakiet nie podaje oficjalnego limitu czasu.')
   return {
     id: [q.edition_id, first.stage, first.session].join(':'), edition: q.edition_id, stage: first.stage, session: first.session,
-    name: q.edition_id === 'OG_051' ? 'LI Olimpiada Geograficzna' : q.edition_id === 'OG_052' ? 'LII Olimpiada Geograficzna' : q.edition_id,
+    name: q.edition_id === 'OG_051' || q.edition_id === 'OG_052' || record(q).school_year ? editionName(q.edition_id) : q.edition_id,
     schoolYear: /^\d{4}\/\d{4}$/.test(String(record(q).school_year)) ? String(record(q).school_year) : undefined,
     selection: record(q).archive_selection === true,
     parents: q.parents, questions: q.items, topics: t, lessons: l, review, assets, base, warnings: [...warnings],
   }
+}
+
+const romanDigits = [[50,'L'],[40,'XL'],[10,'X'],[9,'IX'],[5,'V'],[4,'IV'],[1,'I']] as const
+function editionName(id: string) {
+  const match = /^OG_(\d+)$/.exec(id)
+  if (!match) return id
+  let value = Number(match[1])
+  if (value < 1 || value > 99) return id
+  let name = ''
+  for (const [digit,symbol] of romanDigits) {
+    const repeats = Math.floor(value/digit)
+    name += symbol.repeat(repeats)
+    value %= digit
+  }
+  return name + ' Olimpiada Geograficzna'
 }
 
 export function packTitle(packs: Pack[], id: string) {
@@ -239,7 +255,7 @@ export function packTitle(packs: Pack[], id: string) {
 }
 
 export async function builtInPacks() {
-  return Promise.all(['materialy/', 'materialy-p2/', 'materialy-p3/', 'materialy-li-p1/', 'materialy-li-p2/', 'materialy-li-p3/'].map(loadBuiltIn))
+  return Promise.all(worksheetFolders.map(folder => loadBuiltIn(folder + '/')))
 }
 
 async function loadBuiltIn(folder: string) {

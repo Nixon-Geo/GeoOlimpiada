@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "topics",
+  "items": [
+    {
+      "id": "OG_049.p1.q5",
+      "department": "Geologia",
+      "theme": "Geologia",
+      "topic": "Paliwa i osady organiczne",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_049_II_P1_Q05_A",
+        "OG_049_II_P1_Q05_B",
+        "OG_049_II_P1_Q05_C",
+        "OG_049_II_P1_Q05_D"
+      ]
+    }
+  ]
+}

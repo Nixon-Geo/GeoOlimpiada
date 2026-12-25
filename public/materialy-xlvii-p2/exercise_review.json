@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "texts": {
+    "OG_047_II_P2_Q11": "Wykorzystując własną wiedzę o rozmiarach Ziemi, wyobraź sobie wielkość przedstawionych poniżej\nkulistych obiektów i uzupełnij zdania dotyczące rozmiarów tych obiektów, wstawiając znak „X”\nw kwadraty obok poprawnych odpowiedzi.\na – kula armatnia (średnica 40 cm)\nb – kula do kręgli (średnica 16 cm)\nc – globus w skali 1:20 000 000\nd – globus w skali 1:30 000 000\ne – globus w skali 1:60 000 000\nf – piłka do koszykówki (średnica 24 cm)\ng – piłka plażowa (średnica 50 cm)\n\nA. Największy obiekt kulisty oznaczono literą:\n□ a\n□ b\n□ c\n□ d\n□ e\n□ f\n□ g\n\nB. Najmniejszy obiekt kulisty oznaczono literą:\n□ a\n□ b\n□ c\n□ d\n□ e\n□ f\n□ g",
+    "OG_047_II_P2_Q12": "Uzupełnij poniższe zdania, wstawiając znak „X” w kwadraty obok właściwych odpowiedzi (w każdym\nzdaniu tylko jedna odpowiedź jest poprawna).\n\nA. Spłaszczenie elipsoidy to miara jej odstępstwa od kształtu kulistego, wyznaczana poprzez odniesienie różnicy długości promienia równikowego i biegunowego do długości promienia równikowego. Spłaszczenie elipsoidy ziemskiej najlepiej wyraża stosunek:\n□ 1:21\n□ 1:126\n□ 1:298\n□ 1:378\n□ 1:504\n\nB. Wspólny środek masy (barycentrum) układu Ziemia-Księżyc jest oddalony od środka Ziemi o około:\n□ 16 km\n□ 160 km\n□ 4 600 km\n□ 26 300 km\n□ 120 000 km\n\nD. Orbita geosynchroniczna Ziemi:\n□ jest najniższą możliwą orbitą Ziemi\n□ ma okres obiegu równy jednej dobie\n□ ma okres obiegu równy jednemu miesiącowi\n□ ma okres obiegu równy jednemu rokowi\n□ znajduje się w połowie odległości między Ziemią a Księżycem\n\nE. Gdy Księżyc znajduje się w pierwszej kwadrze:\n□ z powierzchni Księżyca widoczne jest zaćmienie Ziemi\n□ Ziemia jest niewidoczna z powierzchni Księżyca\n□ Ziemia, Księżyc i Słońce znajdują się w jednej linii\n□ Ziemia, Księżyc i Słońce wyznaczają kąt prosty\n□ Ziemia, Księżyc i Słońce wyznaczają kąt 60°"
+  },
+  "layouts": {
+    "OG_047_II_P2_Q11": [
+      {
+        "text": "Wykorzystując własną wiedzę o rozmiarach Ziemi, wyobraź sobie wielkość przedstawionych poniżej\nkulistych obiektów i uzupełnij zdania dotyczące rozmiarów tych obiektów, wstawiając znak „X”\nw kwadraty obok poprawnych odpowiedzi.\na – kula armatnia (średnica 40 cm)\nb – kula do kręgli (średnica 16 cm)\nc – globus w skali 1:20 000 000\nd – globus w skali 1:30 000 000\ne – globus w skali 1:60 000 000\nf – piłka do koszykówki (średnica 24 cm)\ng – piłka plażowa (średnica 50 cm)"
+      },
+      {
+        "part": "OG_047_II_P2_Q11_A",
+        "kind": "options"
+      },
+      {
+        "part": "OG_047_II_P2_Q11_B",
+        "kind": "options"
+      }
+    ],
+    "OG_047_II_P2_Q12": [
+      {
+        "text": "Uzupełnij poniższe zdania, wstawiając znak „X” w kwadraty obok właściwych odpowiedzi (w każdym\nzdaniu tylko jedna odpowiedź jest poprawna)."
+      },
+      {
+        "part": "OG_047_II_P2_Q12_A",
+        "kind": "options"
+      },
+      {
+        "part": "OG_047_II_P2_Q12_B",
+        "kind": "options"
+      },
+      {
+        "part": "OG_047_II_P2_Q12_D",
+        "kind": "options"
+      },
+      {
+        "part": "OG_047_II_P2_Q12_E",
+        "kind": "options"
+      }
+    ]
+  },
+  "assets": {}
+}

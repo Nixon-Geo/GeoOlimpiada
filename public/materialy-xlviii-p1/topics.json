@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "topics",
+  "items": [
+    {
+      "id": "OG_048.p1.q6",
+      "department": "Geologia",
+      "theme": "Geologia",
+      "topic": "Budowa i rozwój Tatr",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_048_II_P1_Q06_A1",
+        "OG_048_II_P1_Q06_A2",
+        "OG_048_II_P1_Q06_A3"
+      ]
+    },
+    {
+      "id": "OG_048.p1.q7",
+      "department": "Klimatologia",
+      "theme": "Klimatologia",
+      "topic": "Miejska wyspa ciepła",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_048_II_P1_Q07_B1",
+        "OG_048_II_P1_Q07_B2",
+        "OG_048_II_P1_Q07_B3"
+      ]
+    },
+    {
+      "id": "OG_048.p1.q4",
+      "department": "Geomorfologia",
+      "theme": "Geomorfologia",
+      "topic": "Krajobraz młodoglacjalny",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_048_II_P1_Q04_B",
+        "OG_048_II_P1_Q04_D"
+      ]
+    },
+    {
+      "id": "OG_048.p1.q5",
+      "department": "Biogeografia",
+      "theme": "Biogeografia",
+      "topic": "Drzewa i piętra roślinności",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_048_II_P1_Q05_A",
+        "OG_048_II_P1_Q05_B",
+        "OG_048_II_P1_Q05_C",
+        "OG_048_II_P1_Q05_D"
+      ]
+    }
+  ]
+}

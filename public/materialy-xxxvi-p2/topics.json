@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "topics",
+  "items": [
+    {
+      "id": "OG_036.p2.q10",
+      "department": "Geologia",
+      "theme": "Geologia",
+      "topic": "Skały i okresy geologiczne",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_036_II_P2_Q10_1_1",
+        "OG_036_II_P2_Q10_1_2",
+        "OG_036_II_P2_Q10_2_1",
+        "OG_036_II_P2_Q10_2_2",
+        "OG_036_II_P2_Q10_3_1",
+        "OG_036_II_P2_Q10_3_2",
+        "OG_036_II_P2_Q10_4_1",
+        "OG_036_II_P2_Q10_4_2",
+        "OG_036_II_P2_Q10_5_1",
+        "OG_036_II_P2_Q10_5_2",
+        "OG_036_II_P2_Q10_6_1",
+        "OG_036_II_P2_Q10_6_2",
+        "OG_036_II_P2_Q10_7_1",
+        "OG_036_II_P2_Q10_7_2",
+        "OG_036_II_P2_Q10_8_1",
+        "OG_036_II_P2_Q10_8_2",
+        "OG_036_II_P2_Q10_9_1",
+        "OG_036_II_P2_Q10_9_2",
+        "OG_036_II_P2_Q10_10_1",
+        "OG_036_II_P2_Q10_10_2"
+      ]
+    }
+  ]
+}

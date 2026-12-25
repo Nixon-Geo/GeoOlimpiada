@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "topics",
+  "items": [
+    {
+      "id": "OG_046.p2.q13",
+      "department": "Astronomia",
+      "theme": "Astronomia",
+      "topic": "Astronomia geograficzna",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_046_II_P2_Q13_A",
+        "OG_046_II_P2_Q13_B",
+        "OG_046_II_P2_Q13_C",
+        "OG_046_II_P2_Q13_D",
+        "OG_046_II_P2_Q13_E"
+      ]
+    }
+  ]
+}

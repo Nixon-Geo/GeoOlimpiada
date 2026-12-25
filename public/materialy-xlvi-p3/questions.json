@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "questions",
+  "items": [
+    {
+      "id": "OG_046_II_P3_Q28_A",
+      "edition_id": "OG_046",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_046_II_P3_Q28",
+      "question_number": 28,
+      "subpart_id": "A",
+      "pdf_page": 4,
+      "prompt": "Stopę bezrobocia rejestrowanego oblicza się, dzieląc liczbę zarejestrowanych bezrobotnych przez:",
+      "answer": "liczbę mieszkańców aktywnych zawodowo",
+      "data": {
+        "options": [
+          "liczbę mieszkańców",
+          "liczbę mieszkańców aktywnych zawodowo",
+          "liczbę mieszkańców powyżej 18. roku życia",
+          "liczbę pracujących"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_046.p3.q28"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P3_XLVIOG.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P3_odp_XLVIOG.pdf",
+        "worksheet_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_046_II_P3_Q28_B",
+      "edition_id": "OG_046",
+      "stage": 2,
+      "session": 3,
+      "parent_id": "OG_046_II_P3_Q28",
+      "question_number": 28,
+      "subpart_id": "B",
+      "pdf_page": 4,
+      "prompt": "Stopa bezrobocia rejestrowanego w Polsce wykazuje cykliczne wahania, to znaczy:",
+      "answer": "jest wyższa w miesiącach zimowych, a niższa w miesiącach letnich i jesiennych",
+      "data": {
+        "options": [
+          "jest wyższa w miesiącach letnich i jesiennych, a niższa w miesiącach zimowych",
+          "jest wyższa w miesiącach zimowych, a niższa w miesiącach letnich i jesiennych",
+          "jest wyższa w miesiącach rozpoczynających kwartały (styczeń, kwiecień, lipiec, październik)",
+          "rośnie wraz ze wzrostem PKB, a spada wraz ze spadkiem PKB"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_046.p3.q28"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P3_XLVIOG.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2020/03/P3_odp_XLVIOG.pdf",
+        "worksheet_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    }
+  ],
+  "edition_id": "OG_046",
+  "parents": [
+    {
+      "id": "OG_046_II_P3_Q28",
+      "edition_id": "OG_046",
+      "question_number": 28,
+      "pdf_pages": [
+        4
+      ],
+      "part_ids": [
+        "OG_046_II_P3_Q28_A",
+        "OG_046_II_P3_Q28_B"
+      ],
+      "original_source_text_with_key": "Przy każdym zdaniu zaznacz prawidłową odpowiedź, wstawiając znak „X” w odpowiedni kwadrat.\n\nA. Stopę bezrobocia rejestrowanego oblicza się, dzieląc liczbę zarejestrowanych bezrobotnych przez:\n    liczbę mieszkańców\n    liczbę mieszkańców aktywnych zawodowo\n    liczbę mieszkańców powyżej 18. roku życia\n    liczbę pracujących\n\nB. Stopa bezrobocia rejestrowanego w Polsce wykazuje cykliczne wahania, to znaczy:\n    jest wyższa w miesiącach letnich i jesiennych, a niższa w miesiącach zimowych\n    jest wyższa w miesiącach zimowych, a niższa w miesiącach letnich i jesiennych\n    jest wyższa w miesiącach rozpoczynających kwartały (styczeń, kwiecień, lipiec, październik)\n    rośnie wraz ze wzrostem PKB, a spada wraz ze spadkiem PKB",
+      "exercise_text": "Przy każdym zdaniu zaznacz prawidłową odpowiedź, wstawiając znak „X” w odpowiedni kwadrat.\n\nA. Stopę bezrobocia rejestrowanego oblicza się, dzieląc liczbę zarejestrowanych bezrobotnych przez:\n□ liczbę mieszkańców\n□ liczbę mieszkańców aktywnych zawodowo\n□ liczbę mieszkańców powyżej 18. roku życia\n□ liczbę pracujących\n\nB. Stopa bezrobocia rejestrowanego w Polsce wykazuje cykliczne wahania, to znaczy:\n□ jest wyższa w miesiącach letnich i jesiennych, a niższa w miesiącach zimowych\n□ jest wyższa w miesiącach zimowych, a niższa w miesiącach letnich i jesiennych\n□ jest wyższa w miesiącach rozpoczynających kwartały (styczeń, kwiecień, lipiec, październik)\n□ rośnie wraz ze wzrostem PKB, a spada wraz ze spadkiem PKB"
+    }
+  ],
+  "school_year": "2019/2020",
+  "archive_selection": true
+}

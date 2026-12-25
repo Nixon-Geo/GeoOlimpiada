@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "texts": {
+    "OG_046_II_P1_Q03": "Wykonaj polecenia odnoszące się do poniższej ilustracji.\n\nB. Fronty atmosferyczne przedstawione na ilustracji oddzielają od siebie trzy masy powietrza. Gdzie znajduje się najcieplejsza masa powietrza (wstaw znak „X” w odpowiedni kwadrat)?\n□ na zachód od frontu I\n□ między frontami I i II\n□ na wschód od frontu II\n□ nie można tego stwierdzić\n\nC. W którym kierunku przemieszczają się fronty atmosferyczne przedstawione na ilustracji (wstaw znak „X” w odpowiedni kwadrat)?\n□ front I na wschód, a front II na zachód\n□ front I na zachód, a front II na wschód\n□ oba fronty przemieszczają się na wschód\n□ oba fronty przemieszczają się na zachód",
+    "OG_046_II_P1_Q04": "Przy każdym zdaniu zaznacz prawidłową odpowiedź, wstawiając znak „X” w odpowiedni kwadrat.\n\nA. Front atmosferyczny na mapach synoptycznych reprezentuje miejsca, w których:\n□ powierzchnia frontu atmosferycznego styka się z powierzchnią terenu\n□ występuje główna strefa opadów związana z frontem atmosferycznym\n□ występuje linia szkwałowa związana z frontem atmosferycznym\n□ występują najintensywniejsze wyładowania elektryczne\n\nB. Chłodny front atmosferyczny na mapach synoptycznych oznacza się kolorem:\n□ niebieskim\n□ szarym\n□ zielonym\n□ żółtym\n\nC. Która sekwencja zmian rodzajów chmur jest typowa dla zbliżania się frontu ciepłego?\n□ Altostratus → Stratus → Cirrostratus\n□ Cirrocumulus → Cumulus → Cumulonimbus\n□ Cirrus → Altostratus → Nimbostratus\n□ Cumulonimbus → Altocumulus → Cirrus"
+  },
+  "layouts": {
+    "OG_046_II_P1_Q03": [
+      {
+        "text": "Wykonaj polecenia odnoszące się do poniższej ilustracji."
+      },
+      {
+        "art": "illustrations/p02-28.png"
+      },
+      {
+        "part": "OG_046_II_P1_Q03_B",
+        "kind": "options"
+      },
+      {
+        "part": "OG_046_II_P1_Q03_C",
+        "kind": "options"
+      }
+    ],
+    "OG_046_II_P1_Q04": [
+      {
+        "text": "Przy każdym zdaniu zaznacz prawidłową odpowiedź, wstawiając znak „X” w odpowiedni kwadrat."
+      },
+      {
+        "part": "OG_046_II_P1_Q04_A",
+        "kind": "options"
+      },
+      {
+        "part": "OG_046_II_P1_Q04_B",
+        "kind": "options"
+      },
+      {
+        "part": "OG_046_II_P1_Q04_C",
+        "kind": "options"
+      }
+    ]
+  },
+  "assets": {
+    "illustrations/p02-28.png": "illustrations/p02-28.png"
+  }
+}

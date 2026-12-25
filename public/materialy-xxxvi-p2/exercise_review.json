@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "texts": {
+    "OG_036_II_P2_Q10": "Przyporządkuj do okresów geologicznych nazwy powstałych w nich skał oraz miejsca ich występowania\nw Polsce. Odpowiedzi wybierz spośród listy zamieszczonej poniżej.\n\nOkres geologiczny                           Skała                                  Miejsce występowania\nczwartorzęd\nneogen\npaleogen\nkreda\njura\ntrias\nperm\nkarbon\ndewon\nkambr\n\nSkały: dolomity kruszconośne, glina zwałowa, kreda pisząca, kwarcyty, piaskowce ciężkowickie,\n       sól kamienna, wapienie, wapienie, węgiel brunatny, węgiel kamienny\nMiejsce występowania: Chełm (miasto), okolice Chęcin, Górny Śląsk, Kłodawa, Konin, Łysica,\n      „Maczuga Herkulesa” k. Ojcowa, okolice Olkusza, rezerwat „Prządki” k. Krosna, Wieżyca"
+  },
+  "layouts": {
+    "OG_036_II_P2_Q10": [
+      {
+        "text": "Przyporządkuj do okresów geologicznych nazwy powstałych w nich skał oraz miejsca ich występowania\nw Polsce. Odpowiedzi wybierz spośród listy zamieszczonej poniżej."
+      },
+      {
+        "columns": [
+          "Okres geologiczny",
+          "Skała",
+          "Miejsce występowania"
+        ],
+        "body": [
+          [
+            "czwartorzęd",
+            "@OG_036_II_P2_Q10_1_1",
+            "@OG_036_II_P2_Q10_1_2"
+          ],
+          [
+            "neogen",
+            "@OG_036_II_P2_Q10_2_1",
+            "@OG_036_II_P2_Q10_2_2"
+          ],
+          [
+            "paleogen",
+            "@OG_036_II_P2_Q10_3_1",
+            "@OG_036_II_P2_Q10_3_2"
+          ],
+          [
+            "kreda",
+            "@OG_036_II_P2_Q10_4_1",
+            "@OG_036_II_P2_Q10_4_2"
+          ],
+          [
+            "jura",
+            "@OG_036_II_P2_Q10_5_1",
+            "@OG_036_II_P2_Q10_5_2"
+          ],
+          [
+            "trias",
+            "@OG_036_II_P2_Q10_6_1",
+            "@OG_036_II_P2_Q10_6_2"
+          ],
+          [
+            "perm",
+            "@OG_036_II_P2_Q10_7_1",
+            "@OG_036_II_P2_Q10_7_2"
+          ],
+          [
+            "karbon",
+            "@OG_036_II_P2_Q10_8_1",
+            "@OG_036_II_P2_Q10_8_2"
+          ],
+          [
+            "dewon",
+            "@OG_036_II_P2_Q10_9_1",
+            "@OG_036_II_P2_Q10_9_2"
+          ],
+          [
+            "kambr",
+            "@OG_036_II_P2_Q10_10_1",
+            "@OG_036_II_P2_Q10_10_2"
+          ]
+        ]
+      },
+      {
+        "text": "Skały: dolomity kruszconośne, glina zwałowa, kreda pisząca, kwarcyty, piaskowce ciężkowickie,\n       sól kamienna, wapienie, wapienie, węgiel brunatny, węgiel kamienny\nMiejsce występowania: Chełm (miasto), okolice Chęcin, Górny Śląsk, Kłodawa, Konin, Łysica,\n      „Maczuga Herkulesa” k. Ojcowa, okolice Olkusza, rezerwat „Prządki” k. Krosna, Wieżyca"
+      }
+    ]
+  },
+  "assets": {}
+}

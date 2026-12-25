@@ -1,0 +1,203 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "questions",
+  "items": [
+    {
+      "id": "OG_049_II_P1_Q05_A",
+      "edition_id": "OG_049",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_049_II_P1_Q05",
+      "question_number": 5,
+      "subpart_id": "A",
+      "pdf_page": 4,
+      "prompt": "Najwyższe emisje CO2 w przeliczeniu na jednostkę wytworzonej energii powoduje spalanie:",
+      "answer": "torfu",
+      "data": {
+        "options": [
+          "gazu ziemnego",
+          "oleju opałowego",
+          "torfu",
+          "węgla kamiennego"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_049.p1.q5"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P1.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P1-odp.pdf",
+        "worksheet_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_049_II_P1_Q05_B",
+      "edition_id": "OG_049",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_049_II_P1_Q05",
+      "question_number": 5,
+      "subpart_id": "B",
+      "pdf_page": 4,
+      "prompt": "Koks:",
+      "answer": "jest uzyskiwany z węgla kamiennego, a produktem ubocznym jest gaz (mieszanina węglowodorów)",
+      "data": {
+        "options": [
+          "jest produktem ubocznym wytopu stali w wielkim piecu",
+          "jest uzyskiwany z węgla kamiennego, a produktem ubocznym jest mazut",
+          "jest uzyskiwany z węgla kamiennego, a produktem ubocznym jest gaz (mieszanina węglowodorów)",
+          "jest wykorzystywany jako surowiec w hutnictwie metali nieżelaznych ze względu na wysoką zawartość ołowiu"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_049.p1.q5"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P1.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P1-odp.pdf",
+        "worksheet_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_049_II_P1_Q05_C",
+      "edition_id": "OG_049",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_049_II_P1_Q05",
+      "question_number": 5,
+      "subpart_id": "C",
+      "pdf_page": 4,
+      "prompt": "Torf:",
+      "answer": "pochodzący z tzw. torfowisk wysokich jest mniej żyzny niż pochodzący z tzw. torfowisk niskich",
+      "data": {
+        "options": [
+          "jest typową skałą macierzystą dla gleb brunatnych",
+          "ma pH zwykle powyżej 8",
+          "pochodzący z tzw. torfowisk wysokich jest mniej żyzny niż pochodzący z tzw. torfowisk niskich",
+          "zawiera co najmniej 75% pierwiastkowego węgla"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_049.p1.q5"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P1.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P1-odp.pdf",
+        "worksheet_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_049_II_P1_Q05_D",
+      "edition_id": "OG_049",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_049_II_P1_Q05",
+      "question_number": 5,
+      "subpart_id": "D",
+      "pdf_page": 4,
+      "prompt": "Młoda geografka zaobserwowała na ścianie klifu morskiego w pobliżu Jastrzębiej Góry warstwę brunatnej, kruchej i słabo zwięzłej skały, wyraźnie odznaczającą się od piasków, mułków, iłu i gliny. Jest to:",
+      "answer": "węgiel brunatny z epoki miocenu",
+      "data": {
+        "options": [
+          "lateryt z okresu czwartorzędu",
+          "łupek bitumiczny z okresu paleogenu",
+          "sól potasowa z okresu czwartorzędu",
+          "węgiel brunatny z epoki miocenu"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_049.p1.q5"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P1.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2023/02/P1-odp.pdf",
+        "worksheet_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    }
+  ],
+  "edition_id": "OG_049",
+  "parents": [
+    {
+      "id": "OG_049_II_P1_Q05",
+      "edition_id": "OG_049",
+      "question_number": 5,
+      "pdf_pages": [
+        4
+      ],
+      "part_ids": [
+        "OG_049_II_P1_Q05_A",
+        "OG_049_II_P1_Q05_B",
+        "OG_049_II_P1_Q05_C",
+        "OG_049_II_P1_Q05_D"
+      ],
+      "original_source_text_with_key": "Uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie kwadraty (w każdym przypadku poprawna\n jest jedna odpowiedź).\n\n A. Najwyższe emisje CO2 w przeliczeniu na jednostkę wytworzonej energii powoduje spalanie:\n     gazu ziemnego           oleju opałowego              torfu       węgla kamiennego\n\n B. Koks:\n     jest produktem ubocznym wytopu stali w wielkim piecu\n     jest uzyskiwany z węgla kamiennego, a produktem ubocznym jest mazut\n     jest uzyskiwany z węgla kamiennego, a produktem ubocznym jest gaz (mieszanina węglowodorów)\n     jest wykorzystywany jako surowiec w hutnictwie metali nieżelaznych ze względu na wysoką\n      zawartość ołowiu\n\n C. Torf:\n     jest typową skałą macierzystą dla gleb brunatnych\n     ma pH zwykle powyżej 8\n     pochodzący z tzw. torfowisk wysokich jest mniej żyzny niż pochodzący z tzw. torfowisk niskich\n     zawiera co najmniej 75% pierwiastkowego węgla\n\n D. Młoda geografka zaobserwowała na ścianie klifu morskiego w pobliżu Jastrzębiej Góry warstwę brunatnej,\n    kruchej i słabo zwięzłej skały, wyraźnie odznaczającą się od piasków, mułków, iłu i gliny. Jest to:\n     lateryt z okresu czwartorzędu\n     łupek bitumiczny z okresu paleogenu\n     sól potasowa z okresu czwartorzędu\n     węgiel brunatny z epoki miocenu",
+      "exercise_text": "Uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie kwadraty (w każdym przypadku poprawna\n jest jedna odpowiedź).\n\nA. Najwyższe emisje CO2 w przeliczeniu na jednostkę wytworzonej energii powoduje spalanie:\n□ gazu ziemnego\n□ oleju opałowego\n□ torfu\n□ węgla kamiennego\n\nB. Koks:\n□ jest produktem ubocznym wytopu stali w wielkim piecu\n□ jest uzyskiwany z węgla kamiennego, a produktem ubocznym jest mazut\n□ jest uzyskiwany z węgla kamiennego, a produktem ubocznym jest gaz (mieszanina węglowodorów)\n□ jest wykorzystywany jako surowiec w hutnictwie metali nieżelaznych ze względu na wysoką zawartość ołowiu\n\nC. Torf:\n□ jest typową skałą macierzystą dla gleb brunatnych\n□ ma pH zwykle powyżej 8\n□ pochodzący z tzw. torfowisk wysokich jest mniej żyzny niż pochodzący z tzw. torfowisk niskich\n□ zawiera co najmniej 75% pierwiastkowego węgla\n\nD. Młoda geografka zaobserwowała na ścianie klifu morskiego w pobliżu Jastrzębiej Góry warstwę brunatnej, kruchej i słabo zwięzłej skały, wyraźnie odznaczającą się od piasków, mułków, iłu i gliny. Jest to:\n□ lateryt z okresu czwartorzędu\n□ łupek bitumiczny z okresu paleogenu\n□ sól potasowa z okresu czwartorzędu\n□ węgiel brunatny z epoki miocenu"
+    }
+  ],
+  "school_year": "2022/2023",
+  "archive_selection": true
+}

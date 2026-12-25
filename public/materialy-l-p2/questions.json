@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "questions",
+  "items": [
+    {
+      "id": "OG_050_II_P2_Q09_B",
+      "edition_id": "OG_050",
+      "stage": 2,
+      "session": 2,
+      "parent_id": "OG_050_II_P2_Q09",
+      "question_number": 9,
+      "subpart_id": "B",
+      "pdf_page": 2,
+      "prompt": "Prostoliniowość i jednakowa długość wszystkich równoleżników to cechy odwzorowania:",
+      "answer": "walcowego w położeniu normalnym.",
+      "data": {
+        "options": [
+          "azymutalnego w położeniu biegunowym.",
+          "azymutalnego w położeniu poprzecznym.",
+          "walcowego w położeniu normalnym."
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_050.p2.q9"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2024/02/P2-zielone-1.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2024/02/P2-zielone.pdf",
+        "worksheet_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    }
+  ],
+  "edition_id": "OG_050",
+  "parents": [
+    {
+      "id": "OG_050_II_P2_Q09",
+      "edition_id": "OG_050",
+      "question_number": 9,
+      "pdf_pages": [
+        2
+      ],
+      "part_ids": [
+        "OG_050_II_P2_Q09_B"
+      ],
+      "original_source_text_with_key": "Uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie kwadraty (w każdy przypadku poprawna\njest jedna odpowiedź).\nA. W celu zminimalizowania zniekształceń kartograficznych do pokazania na mapie Antarktydy najlepiej\n   użyć odwzorowania:\n    azymutalnego w położeniu normalnym,\n    azymutalnego w położeniu poprzecznym,\n    walcowego w położeniu normalnym,\n   a do pokazania Ekwadoru odwzorowania:\n    azymutalnego w położeniu normalnym,\n    stożkowego w położeniu normalnym,\n    walcowego w położeniu normalnym.\nB. Prostoliniowość i jednakowa długość wszystkich równoleżników to cechy odwzorowania:\n    azymutalnego w położeniu biegunowym.\n    azymutalnego w położeniu poprzecznym.\n    walcowego w położeniu normalnym.",
+      "exercise_text": "Uzupełnij poniższe zdania, wstawiając znak „X” w odpowiednie kwadraty (w każdy przypadku poprawna\njest jedna odpowiedź).\n\nB. Prostoliniowość i jednakowa długość wszystkich równoleżników to cechy odwzorowania:\n□ azymutalnego w położeniu biegunowym.\n□ azymutalnego w położeniu poprzecznym.\n□ walcowego w położeniu normalnym."
+    }
+  ],
+  "school_year": "2023/2024",
+  "archive_selection": true
+}

@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "texts": {
+    "OG_039_II_P2_Q09": "Rozpoznaj cechy typowe dla rzeki górskiej i nizinnej. Wstaw „X” w odpowiednie komórki w tabeli.\n\n                                     Cecha                                  Rzeka górska           Rzeka nizinna\n Intensywny transport materiału skalnego po dnie\n Liczne starorzecza\n Niewielkie zmiany przepływu po opadach deszczu o lokalnym zasięgu\n Przewaga erozji dennej nad boczną\n Transport materiału skalnego głównie w postaci zawiesiny"
+  },
+  "layouts": {
+    "OG_039_II_P2_Q09": [
+      {
+        "text": "Rozpoznaj cechy typowe dla rzeki górskiej i nizinnej. Wstaw „X” w odpowiednie komórki w tabeli."
+      },
+      {
+        "matrix": [
+          "OG_039_II_P2_Q09_1",
+          "OG_039_II_P2_Q09_2",
+          "OG_039_II_P2_Q09_3",
+          "OG_039_II_P2_Q09_4",
+          "OG_039_II_P2_Q09_5"
+        ],
+        "heading": "Cecha",
+        "options": [
+          "Rzeka górska",
+          "Rzeka nizinna"
+        ],
+        "maxPerRow": 1,
+        "maxTotal": 5
+      }
+    ]
+  },
+  "assets": {}
+}

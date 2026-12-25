@@ -49,7 +49,7 @@
     "excluded_subparts": {}
   },
   "18": {
-    "state": "wymagające weryfikacji",
+    "state": "zakwalifikowane",
     "source_pages": [
       4,
       5
@@ -58,7 +58,11 @@
       4,
       5
     ],
-    "check_currency": false
+    "check_currency": false,
+    "excluded_subparts": {
+      "B": "diagram do weryfikacji",
+      "C": "tabela do weryfikacji"
+    }
   },
   "19": {
     "state": "wymagające weryfikacji",

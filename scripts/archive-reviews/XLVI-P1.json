@@ -1,0 +1,42 @@
+{
+  "archive_id": "OG_046/P1",
+  "sha256": {
+    "source": "d600f6fdcb0bb143367c466b939e3152cde167cb60ade1a230abd8dea7dcc683",
+    "key": "da9c30ba72dcec00ad0ea1b8a78be95a1ee538dc6956560c7f7776485bac366c"
+  },
+  "tasks": [
+    {
+      "number": 3,
+      "key_page": 2,
+      "kind": "matched-boxes",
+      "topic": "Interpretacja mapy frontów",
+      "department": "Klimatologia",
+      "groups": [
+        "B",
+        "C"
+      ],
+      "pictures": [
+        {
+          "file": "p02-28.png",
+          "label": "Mapa frontów"
+        }
+      ],
+      "excluded_subparts": {
+        "A": "odpowiedzi opisowe do weryfikacji"
+      },
+      "intro_before": "A. Rozpoznaj"
+    },
+    {
+      "number": 4,
+      "key_page": 2,
+      "kind": "matched-boxes",
+      "topic": "Fronty atmosferyczne",
+      "department": "Klimatologia",
+      "groups": [
+        "A",
+        "B",
+        "C"
+      ]
+    }
+  ]
+}

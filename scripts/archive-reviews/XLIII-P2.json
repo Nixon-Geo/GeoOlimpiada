@@ -1,0 +1,17 @@
+{
+  "archive_id": "OG_043/P2",
+  "sha256": {
+    "source": "64c79b624e0b483b303d4de8578aaf1e117b9ff222c6035bbbfc49c5cc7a2f8e",
+    "key": "ac8710f4c8b9cef2bc4e700fdc016dacbb77ad82e10b7954efcb830148ce28c3"
+  },
+  "tasks": [
+    {
+      "number": 9,
+      "key_page": 3,
+      "kind": "matched-choices",
+      "topic": "Ozon i ozonosfera",
+      "department": "Klimatologia",
+      "count": 6
+    }
+  ]
+}

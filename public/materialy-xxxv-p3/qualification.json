@@ -1,0 +1,49 @@
+{
+  "11": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      1
+    ],
+    "key_pages": [
+      1
+    ],
+    "check_currency": false
+  },
+  "12": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      1,
+      2
+    ],
+    "key_pages": [
+      1,
+      2
+    ],
+    "check_currency": false
+  },
+  "13": {
+    "state": "zakwalifikowane",
+    "source_pages": [
+      2,
+      3
+    ],
+    "key_pages": [
+      2,
+      3
+    ],
+    "check_currency": false,
+    "excluded_subparts": {
+      "pozostałe wiersze": "zmienne dane, współczesny stan prawny lub odległe odniesienie czasowe"
+    }
+  },
+  "14": {
+    "state": "wymagające weryfikacji",
+    "source_pages": [
+      3
+    ],
+    "key_pages": [
+      3
+    ],
+    "check_currency": false
+  }
+}

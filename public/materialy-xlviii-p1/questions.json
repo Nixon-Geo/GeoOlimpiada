@@ -1,0 +1,698 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "questions",
+  "items": [
+    {
+      "id": "OG_048_II_P1_Q06_A1",
+      "edition_id": "OG_048",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_048_II_P1_Q06",
+      "question_number": 6,
+      "subpart_id": "A1",
+      "pdf_page": 5,
+      "prompt": "Uzupełnij lukę A1",
+      "answer": "karbonie",
+      "data": {
+        "options": [
+          "jurze",
+          "kambrze",
+          "karbonie",
+          "neogenie"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_048.p1.q6"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P1-zielone.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P1-odp-zielone.pdf",
+        "worksheet_pages": [
+          5,
+          6
+        ],
+        "key_pages": [
+          5
+        ]
+      }
+    },
+    {
+      "id": "OG_048_II_P1_Q06_A2",
+      "edition_id": "OG_048",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_048_II_P1_Q06",
+      "question_number": 6,
+      "subpart_id": "A2",
+      "pdf_page": 5,
+      "prompt": "Uzupełnij lukę A2",
+      "answer": "neogenie",
+      "data": {
+        "options": [
+          "kambrze",
+          "karbonie",
+          "jurze",
+          "neogenie"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_048.p1.q6"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P1-zielone.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P1-odp-zielone.pdf",
+        "worksheet_pages": [
+          5,
+          6
+        ],
+        "key_pages": [
+          5
+        ]
+      }
+    },
+    {
+      "id": "OG_048_II_P1_Q06_A3",
+      "edition_id": "OG_048",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_048_II_P1_Q06",
+      "question_number": 6,
+      "subpart_id": "A3",
+      "pdf_page": 5,
+      "prompt": "Uzupełnij lukę A3",
+      "answer": "mrozowe",
+      "data": {
+        "options": [
+          "chemiczne",
+          "insolacyjne",
+          "laterytowe",
+          "mrozowe"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_048.p1.q6"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P1-zielone.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P1-odp-zielone.pdf",
+        "worksheet_pages": [
+          5,
+          6
+        ],
+        "key_pages": [
+          5
+        ]
+      }
+    },
+    {
+      "id": "OG_048_II_P1_Q07_B1",
+      "edition_id": "OG_048",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_048_II_P1_Q07",
+      "question_number": 7,
+      "subpart_id": "B1",
+      "pdf_page": 6,
+      "prompt": "Uzupełnij lukę B1",
+      "answer": "miejska wyspa ciepła",
+      "data": {
+        "options": [
+          "cyklogeneza miejska",
+          "inwersja adwekcyjna",
+          "miejska wyspa ciepła",
+          "miejskie okno atmosferyczne"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_048.p1.q7"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P1-zielone.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P1-odp-zielone.pdf",
+        "worksheet_pages": [
+          6
+        ],
+        "key_pages": [
+          6
+        ]
+      }
+    },
+    {
+      "id": "OG_048_II_P1_Q07_B2",
+      "edition_id": "OG_048",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_048_II_P1_Q07",
+      "question_number": 7,
+      "subpart_id": "B2",
+      "pdf_page": 6,
+      "prompt": "Uzupełnij lukę B2",
+      "answer": "znad obszarów pozamiejskich ku centrum miasta",
+      "data": {
+        "options": [
+          "wokół miasta, zgodnie z ruchem wskazówek zegara",
+          "wokół miasta, przeciwnie do ruchu wskazówek zegara",
+          "znad centrum miasta ku obszarom pozamiejskim",
+          "znad obszarów pozamiejskich ku centrum miasta"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_048.p1.q7"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P1-zielone.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P1-odp-zielone.pdf",
+        "worksheet_pages": [
+          6
+        ],
+        "key_pages": [
+          6
+        ]
+      }
+    },
+    {
+      "id": "OG_048_II_P1_Q07_B3",
+      "edition_id": "OG_048",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_048_II_P1_Q07",
+      "question_number": 7,
+      "subpart_id": "B3",
+      "pdf_page": 6,
+      "prompt": "Uzupełnij lukę B3",
+      "answer": "w dzień, przy dużym usłonecznieniu",
+      "data": {
+        "options": [
+          "w dzień, przy dużym usłonecznieniu",
+          "w dzień, przy dużym zachmurzeniu",
+          "w nocy, przy silnym wietrze",
+          "w nocy, przy dużej wilgotności powietrza"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_048.p1.q7"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P1-zielone.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P1-odp-zielone.pdf",
+        "worksheet_pages": [
+          6
+        ],
+        "key_pages": [
+          6
+        ]
+      }
+    },
+    {
+      "id": "OG_048_II_P1_Q04_B",
+      "edition_id": "OG_048",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_048_II_P1_Q04",
+      "question_number": 4,
+      "subpart_id": "B",
+      "pdf_page": 4,
+      "prompt": "Krajobraz młodoglacjalny w Polsce powstał w czasie zlodowacenia (wstaw jeden znak „X”, w odpowiedni kwadrat):",
+      "answer": "Wisły",
+      "data": {
+        "options": [
+          "Narwi",
+          "Odry",
+          "Warty",
+          "Wisły"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_048.p1.q4"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P1-zielone.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P1-odp-zielone.pdf",
+        "worksheet_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_048_II_P1_Q04_D",
+      "edition_id": "OG_048",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_048_II_P1_Q04",
+      "question_number": 4,
+      "subpart_id": "D",
+      "pdf_page": 4,
+      "prompt": "Poza Polską w Europie krajobraz młodoglacjalny występuje m.in. w (wstaw jeden znak „X”, w odpowiedni kwadrat):",
+      "answer": "Meklemburgii",
+      "data": {
+        "options": [
+          "Bretanii",
+          "Dalmacji",
+          "Lotaryngii",
+          "Meklemburgii"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_048.p1.q4"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P1-zielone.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P1-odp-zielone.pdf",
+        "worksheet_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_048_II_P1_Q05_A",
+      "edition_id": "OG_048",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_048_II_P1_Q05",
+      "question_number": 5,
+      "subpart_id": "A",
+      "pdf_page": 4,
+      "prompt": "Na mapie zaznaczono obszar naturalnego występowania pewnego gatunku drzewa. Jego gałązkę z szyszką przedstawiono obok. Drzewem tym jest:",
+      "answer": "jodła pospolita",
+      "data": {
+        "options": [
+          "jodła pospolita",
+          "modrzew europejski",
+          "sosna zwyczajna",
+          "świerk pospolity"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_048.p1.q5"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p04-31.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            459.3500061035156,
+            430.08001708984375,
+            523.6500244140625,
+            521.6300048828125
+          ],
+          "description": "Gałązka z szyszką"
+        },
+        {
+          "path": "illustrations/p04-33.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            322.1499938964844,
+            433.77996826171875,
+            446.8299865722656,
+            516.2799682617188
+          ],
+          "description": "Mapa zasięgu drzewa"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P1-zielone.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P1-odp-zielone.pdf",
+        "worksheet_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_048_II_P1_Q05_B",
+      "edition_id": "OG_048",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_048_II_P1_Q05",
+      "question_number": 5,
+      "subpart_id": "B",
+      "pdf_page": 4,
+      "prompt": "Drzewa iglaste są szczególnie wrażliwe na zanieczyszczenie powietrza. Z tego powodu ich kondycja w wielu regionach Europy jest niepokojąca. Dotyczy to m.in. unikatowego zespołu leśnego w Polsce, w którego nazwie – w nawiązaniu do tytułu dzieła wybitnego polskiego pisarza – upamiętniono pewne drzewo iglaste. Las ten znajduje się w:",
+      "answer": "Górach Świętokrzyskich",
+      "data": {
+        "options": [
+          "Beskidzie Niskim",
+          "Górach Świętokrzyskich",
+          "Karkonoszach",
+          "Pieninach"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_048.p1.q5"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p04-31.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            459.3500061035156,
+            430.08001708984375,
+            523.6500244140625,
+            521.6300048828125
+          ],
+          "description": "Gałązka z szyszką"
+        },
+        {
+          "path": "illustrations/p04-33.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            322.1499938964844,
+            433.77996826171875,
+            446.8299865722656,
+            516.2799682617188
+          ],
+          "description": "Mapa zasięgu drzewa"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P1-zielone.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P1-odp-zielone.pdf",
+        "worksheet_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_048_II_P1_Q05_C",
+      "edition_id": "OG_048",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_048_II_P1_Q05",
+      "question_number": 5,
+      "subpart_id": "C",
+      "pdf_page": 4,
+      "prompt": "W okresie ostatniego zlodowacenia flora Polski wyraźnie różniła się od współczesnej. Po ociepleniu się klimatu niektóre gatunki roślin z tamtego okresu nie wyginęły i przetrwały na obszarach o sprzyjających dla nich warunkach klimatycznych. Przykładem reliktu glacjalnego we florze Polski, występującym m.in. na torfowiskach Pojezierza Chełmińskiego i w Górach Izerskich, jest:",
+      "answer": "brzoza karłowata",
+      "data": {
+        "options": [
+          "brzoza karłowata",
+          "mak alpejski",
+          "skrzyp olbrzymi",
+          "szczaw zwyczajny"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_048.p1.q5"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p04-31.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            459.3500061035156,
+            430.08001708984375,
+            523.6500244140625,
+            521.6300048828125
+          ],
+          "description": "Gałązka z szyszką"
+        },
+        {
+          "path": "illustrations/p04-33.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            322.1499938964844,
+            433.77996826171875,
+            446.8299865722656,
+            516.2799682617188
+          ],
+          "description": "Mapa zasięgu drzewa"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P1-zielone.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P1-odp-zielone.pdf",
+        "worksheet_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_048_II_P1_Q05_D",
+      "edition_id": "OG_048",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_048_II_P1_Q05",
+      "question_number": 5,
+      "subpart_id": "D",
+      "pdf_page": 4,
+      "prompt": "Zakłada się, że postępujące ocieplenie klimatu pozwoli na większą skalę wprowadzić w Polsce niektóre rośliny uprawne. Dotyczy to m.in. rośliny, która była szerzej wykorzystywana w naszym kraju w ciepłym okresie średniowiecza, a obecnie jest coraz bardziej popularna w uprawie w niektórych regionach. Jest to:",
+      "answer": "winorośl",
+      "data": {
+        "options": [
+          "kukurydza",
+          "oliwka",
+          "soja",
+          "winorośl"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_048.p1.q5"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/p04-31.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            459.3500061035156,
+            430.08001708984375,
+            523.6500244140625,
+            521.6300048828125
+          ],
+          "description": "Gałązka z szyszką"
+        },
+        {
+          "path": "illustrations/p04-33.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            322.1499938964844,
+            433.77996826171875,
+            446.8299865722656,
+            516.2799682617188
+          ],
+          "description": "Mapa zasięgu drzewa"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P1-zielone.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2022/02/P1-odp-zielone.pdf",
+        "worksheet_pages": [
+          4,
+          5
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    }
+  ],
+  "edition_id": "OG_048",
+  "parents": [
+    {
+      "id": "OG_048_II_P1_Q06",
+      "edition_id": "OG_048",
+      "question_number": 6,
+      "pdf_pages": [
+        5
+      ],
+      "part_ids": [
+        "OG_048_II_P1_Q06_A1",
+        "OG_048_II_P1_Q06_A2",
+        "OG_048_II_P1_Q06_A3"
+      ],
+      "original_source_text_with_key": "A. Uzupełnij poniższe zdania, podkreślając jedną spośród czterech odpowiedzi podanych w nawiasach\n   (w każdym przypadku tylko jedna odpowiedź jest poprawna).\n   • Wiek granitów występujących w Tatrach Wysokich został określony na 320±20 mln lat temu,\n     a zatem powstały w (jurze / kambrze / karbonie / neogenie).\n   • Tatry stały się elementem dominującym we współczesnej rzeźbie terenu dzięki wypiętrzeniu tego\n     obszaru, które rozpoczęło się w (kambrze / karbonie / jurze / neogenie).\n   • Obecnie w Tatrach Wysokich dominującą rolę odgrywa wietrzenie (chemiczne / insolacyjne /\n     laterytowe / mrozowe).\n\nB. Charakterystycznym dla Tatr zjawiskiem meteorologicznym jest wiatr halny. Wypełnij poniższą tabelę,\n   wpisując w odpowiednie rubryki informacje o zjawiskach zachodzących po północnej i południowej\n   stronie gór w przypadku występowania tego wiatru w Zakopanem. Odpowiedzi wybierz spośród\n   propozycji podanych w pierwszej kolumnie tabeli.\n\n          Element meteorologiczny\n                                              Po północnej stronie Tatr     Po południowej stronie Tatr\n      (warunki typowe w czasie halnego)\n\n    wiatr (ruch powietrza)\n    (w kierunku N i wstępujący,\n                                                   w kierunku N                     w kierunku N\n     w kierunku N i zstępujący,\n                                                    i zstępujący                    i wstępujący\n     w kierunku S i wstępujący,\n     w kierunku S i zstępujący)\n\n    ciśnienie atmosferyczne u podnóża gór\n                                                niższe niż po drugiej         wyższe niż po drugiej\n    (wyższe niż po drugiej stronie gór,\n                                                     stronie gór                  stronie gór\n    niższe niż po drugiej stronie gór)\n\n    temperatura powietrza u podnóża gór\n                                               wyższa niż po drugiej          niższa niż po drugiej\n    (wyższa niż po drugiej stronie gór,\n                                                   stronie gór                     stronie gór\n    niższa niż po drugiej stronie gór)\n\n    zachmurzenie\n                                                         małe                           duże\n    (duże, małe)\n\n   Dopuszcza się wpisanie odpowiedzi w skróconej postaci, np. w trzecim wierszu „niższe” i „wyższe”.\n\nC. Wiatr typu halnego znany jest również z innych części świata, gdzie nosi lokalne nazwy. Uzupełnij\n   poniższą tabelę, wpisując w odpowiednie rubryki nazwy regionów (należy wybrać trzy spośród\n   sześciu nazw regionów).\n   Alpy, Alpy Australijskie, Góry Dynarskie, Karpaty Rumuńskie, Góry Orlickie, Góry Skaliste\n\n                    Nazwa wiatru                                           Region\n\n                       chinook                                          Góry Skaliste\n\n                         föhn                                               Alpy\n\n                         polak                                          Góry Orlickie",
+      "exercise_text": "A. Uzupełnij poniższe zdania, podkreślając jedną spośród czterech odpowiedzi podanych w nawiasach\n   (w każdym przypadku tylko jedna odpowiedź jest poprawna).\n\n   • Wiek granitów występujących w Tatrach Wysokich został określony na 320±20 mln lat temu,\n     a zatem powstały w (jurze / kambrze / karbonie / neogenie).\n\n   • Tatry stały się elementem dominującym we współczesnej rzeźbie terenu dzięki wypiętrzeniu tego\n     obszaru, które rozpoczęło się w (kambrze / karbonie / jurze / neogenie).\n\n   • Obecnie w Tatrach Wysokich dominującą rolę odgrywa wietrzenie (chemiczne / insolacyjne /\n     laterytowe / mrozowe).\n\n"
+    },
+    {
+      "id": "OG_048_II_P1_Q07",
+      "edition_id": "OG_048",
+      "question_number": 7,
+      "pdf_pages": [
+        6
+      ],
+      "part_ids": [
+        "OG_048_II_P1_Q07_B1",
+        "OG_048_II_P1_Q07_B2",
+        "OG_048_II_P1_Q07_B3"
+      ],
+      "original_source_text_with_key": "A. Obok każdego zdania w tabeli wstaw znak „X” w kolumnie P (jeśli zdanie jest prawdziwe) lub\n   w kolumnie F (jeśli zdanie jest fałszywe).\n                                                                                    P    F\n    Za bardzo prawdopodobne uważa się, że z powodu zmian klimatu częstość fal upałów\n    w Europie w najbliższych dziesięcioleciach wzrośnie.\n                                                                                                 X\n\n    W najnowszym (wydanym w 2021 r.) raporcie Międzyrządowego Zespołu ds. Zmian Klimatu\n    (IPCC) stwierdzono, że tempo globalnego ocieplenia klimatu Ziemi zaczęło się zmniejszać.\n                                                                                                        X\n\n    26. konferencja ONZ w sprawie zmian klimatu (COP26) odbyła się w listopadzie 2021 r.\n    w Paryżu.\n                                                                                                        X\n\nB. Uzupełnij poniższy tekst dotyczący specyfiki warunków klimatycznych miasta na tle jego otoczenia.\n   W każdym przypadku podkreśl jedną, prawidłową odpowiedź spośród czterech podanych w nawiasach.\n   Na tle swojego otoczenia duże miasta wyróżniają się wyższą średnią temperaturą powietrza. Zjawisko\n   to nosi nazwę (cyklogeneza miejska / inwersja adwekcyjna / miejska wyspa ciepła / miejskie okno\n   atmosferyczne). Silne nagrzewanie się terenów miejskich może sprzyjać powstawaniu bryzy miejskiej,\n   która oznacza ruch powietrza (wokół miasta, zgodnie z ruchem wskazówek zegara / wokół miasta,\n   przeciwnie do ruchu wskazówek zegara / znad centrum miasta ku obszarom pozamiejskim /\n   znad obszarów pozamiejskich ku centrum miasta). Najlepsze warunki do powstawania w miastach\n   smogu typu Los Angeles (fotochemicznego) występują (w dzień, przy dużym usłonecznieniu / w dzień,\n   przy dużym zachmurzeniu / w nocy, przy silnym wietrze / w nocy, przy dużej wilgotności powietrza).",
+      "exercise_text": "B. Uzupełnij poniższy tekst dotyczący specyfiki warunków klimatycznych miasta na tle jego otoczenia.\n   W każdym przypadku podkreśl jedną, prawidłową odpowiedź spośród czterech podanych w nawiasach.\n   Na tle swojego otoczenia duże miasta wyróżniają się wyższą średnią temperaturą powietrza. Zjawisko\n   to nosi nazwę (cyklogeneza miejska / inwersja adwekcyjna / miejska wyspa ciepła / miejskie okno\n   atmosferyczne). Silne nagrzewanie się terenów miejskich może sprzyjać powstawaniu bryzy miejskiej,\n   która oznacza ruch powietrza (wokół miasta, zgodnie z ruchem wskazówek zegara / wokół miasta,\n   przeciwnie do ruchu wskazówek zegara / znad centrum miasta ku obszarom pozamiejskim /\n   znad obszarów pozamiejskich ku centrum miasta). Najlepsze warunki do powstawania w miastach\n   smogu typu Los Angeles (fotochemicznego) występują (w dzień, przy dużym usłonecznieniu / w dzień,\n   przy dużym zachmurzeniu / w nocy, przy silnym wietrze / w nocy, przy dużej wilgotności powietrza)."
+    },
+    {
+      "id": "OG_048_II_P1_Q04",
+      "edition_id": "OG_048",
+      "question_number": 4,
+      "pdf_pages": [
+        4
+      ],
+      "part_ids": [
+        "OG_048_II_P1_Q04_B",
+        "OG_048_II_P1_Q04_D"
+      ],
+      "original_source_text_with_key": "A. Granicę między krajobrazem młodoglacjalnym\n   i staroglacjalnym w Polsce wyznacza na mapie linia\n   powstała ze złożenia odcinków oznaczonych literami\n   (wstaw jeden znak „X”, w odpowiedni kwadrat):\n    A, D i F             AiC\n    B, D i E             B, D i F\nB. Krajobraz młodoglacjalny w Polsce powstał w czasie\n   zlodowacenia (wstaw jeden znak „X”, w odpowiedni kwadrat):\n    Narwi        Odry        Warty         Wisły\nC. W krajobrazie młodoglacjalnym Polski północnej typowe są następujące formy rzeźby terenu (podkreśl\n   cztery prawidłowe odpowiedzi):\n   cyrki polodowcowe, drumliny, kary, kemy, mogoty, ozy, sandry, żłoby lodowcowe\nD. Poza Polską w Europie krajobraz młodoglacjalny występuje m.in. w (wstaw jeden znak „X”,\n   w odpowiedni kwadrat):\n    Bretanii             Dalmacji              Lotaryngii             Meklemburgii",
+      "exercise_text": "\n\nB. Krajobraz młodoglacjalny w Polsce powstał w czasie zlodowacenia (wstaw jeden znak „X”, w odpowiedni kwadrat):\n□ Narwi\n□ Odry\n□ Warty\n□ Wisły\n\nD. Poza Polską w Europie krajobraz młodoglacjalny występuje m.in. w (wstaw jeden znak „X”, w odpowiedni kwadrat):\n□ Bretanii\n□ Dalmacji\n□ Lotaryngii\n□ Meklemburgii"
+    },
+    {
+      "id": "OG_048_II_P1_Q05",
+      "edition_id": "OG_048",
+      "question_number": 5,
+      "pdf_pages": [
+        4
+      ],
+      "part_ids": [
+        "OG_048_II_P1_Q05_A",
+        "OG_048_II_P1_Q05_B",
+        "OG_048_II_P1_Q05_C",
+        "OG_048_II_P1_Q05_D"
+      ],
+      "original_source_text_with_key": "Uzupełnij poniższe zdania, wstawiając znak „X” w kwadraty obok właściwych odpowiedzi (w każdym\nprzypadku tylko jedna odpowiedź jest poprawna).\nA. Na mapie zaznaczono obszar naturalnego występowania pewnego gatunku drzewa. Jego gałązkę\n   z szyszką przedstawiono obok. Drzewem tym jest:\n    jodła pospolita\n    modrzew europejski\n    sosna zwyczajna\n    świerk pospolity\nB. Drzewa iglaste są szczególnie wrażliwe na zanieczyszczenie powietrza. Z tego powodu ich kondycja\n   w wielu regionach Europy jest niepokojąca. Dotyczy to m.in. unikatowego zespołu leśnego w Polsce,\n   w którego nazwie – w nawiązaniu do tytułu dzieła wybitnego polskiego pisarza – upamiętniono pewne\n   drzewo iglaste. Las ten znajduje się w:\n    Beskidzie Niskim        Górach Świętokrzyskich           Karkonoszach         Pieninach\nC. W okresie ostatniego zlodowacenia flora Polski wyraźnie różniła się od współczesnej. Po ociepleniu się\n   klimatu niektóre gatunki roślin z tamtego okresu nie wyginęły i przetrwały na obszarach o sprzyjających\n   dla nich warunkach klimatycznych. Przykładem reliktu glacjalnego we florze Polski, występującym\n   m.in. na torfowiskach Pojezierza Chełmińskiego i w Górach Izerskich, jest:\n    brzoza karłowata          mak alpejski        skrzyp olbrzymi         szczaw zwyczajny\nD. Zakłada się, że postępujące ocieplenie klimatu pozwoli na większą skalę wprowadzić w Polsce niektóre\n   rośliny uprawne. Dotyczy to m.in. rośliny, która była szerzej wykorzystywana w naszym kraju w ciepłym\n   okresie średniowiecza, a obecnie jest coraz bardziej popularna w uprawie w niektórych regionach.\n   Jest to:\n    kukurydza              oliwka              soja            winorośl",
+      "exercise_text": "Uzupełnij poniższe zdania, wstawiając znak „X” w kwadraty obok właściwych odpowiedzi (w każdym\nprzypadku tylko jedna odpowiedź jest poprawna).\n\nA. Na mapie zaznaczono obszar naturalnego występowania pewnego gatunku drzewa. Jego gałązkę z szyszką przedstawiono obok. Drzewem tym jest:\n□ jodła pospolita\n□ modrzew europejski\n□ sosna zwyczajna\n□ świerk pospolity\n\nB. Drzewa iglaste są szczególnie wrażliwe na zanieczyszczenie powietrza. Z tego powodu ich kondycja w wielu regionach Europy jest niepokojąca. Dotyczy to m.in. unikatowego zespołu leśnego w Polsce, w którego nazwie – w nawiązaniu do tytułu dzieła wybitnego polskiego pisarza – upamiętniono pewne drzewo iglaste. Las ten znajduje się w:\n□ Beskidzie Niskim\n□ Górach Świętokrzyskich\n□ Karkonoszach\n□ Pieninach\n\nC. W okresie ostatniego zlodowacenia flora Polski wyraźnie różniła się od współczesnej. Po ociepleniu się klimatu niektóre gatunki roślin z tamtego okresu nie wyginęły i przetrwały na obszarach o sprzyjających dla nich warunkach klimatycznych. Przykładem reliktu glacjalnego we florze Polski, występującym m.in. na torfowiskach Pojezierza Chełmińskiego i w Górach Izerskich, jest:\n□ brzoza karłowata\n□ mak alpejski\n□ skrzyp olbrzymi\n□ szczaw zwyczajny\n\nD. Zakłada się, że postępujące ocieplenie klimatu pozwoli na większą skalę wprowadzić w Polsce niektóre rośliny uprawne. Dotyczy to m.in. rośliny, która była szerzej wykorzystywana w naszym kraju w ciepłym okresie średniowiecza, a obecnie jest coraz bardziej popularna w uprawie w niektórych regionach. Jest to:\n□ kukurydza\n□ oliwka\n□ soja\n□ winorośl"
+    }
+  ],
+  "school_year": "2021/2022",
+  "archive_selection": true
+}

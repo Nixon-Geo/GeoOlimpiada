@@ -1,0 +1,223 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "questions",
+  "items": [
+    {
+      "id": "OG_039_II_P1_Q04_1_1",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q04",
+      "question_number": 4,
+      "subpart_id": "1_1",
+      "pdf_page": 3,
+      "prompt": "Linia jednakowej gęstości zjawiska · Nazwa izolinii",
+      "answer": "izodensa",
+      "data": {
+        "options": [
+          "izobara",
+          "izobata",
+          "izochrona",
+          "izodensa",
+          "izohieta",
+          "izohipsa",
+          "izotacha",
+          "izoterma"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q4"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q04_2_1",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q04",
+      "question_number": 4,
+      "subpart_id": "2_1",
+      "pdf_page": 3,
+      "prompt": "Linia jednakowej głębokości wód · Nazwa izolinii",
+      "answer": "izobata",
+      "data": {
+        "options": [
+          "izobara",
+          "izobata",
+          "izochrona",
+          "izodensa",
+          "izohieta",
+          "izohipsa",
+          "izotacha",
+          "izoterma"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q4"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q04_3_1",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q04",
+      "question_number": 4,
+      "subpart_id": "3_1",
+      "pdf_page": 3,
+      "prompt": "Linia jednakowej odległości czasowej · Nazwa izolinii",
+      "answer": "izochrona",
+      "data": {
+        "options": [
+          "izobara",
+          "izobata",
+          "izochrona",
+          "izodensa",
+          "izohieta",
+          "izohipsa",
+          "izotacha",
+          "izoterma"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q4"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q04_4_1",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q04",
+      "question_number": 4,
+      "subpart_id": "4_1",
+      "pdf_page": 3,
+      "prompt": "Linia jednakowych opadów atmosferycznych · Nazwa izolinii",
+      "answer": "izohieta",
+      "data": {
+        "options": [
+          "izobara",
+          "izobata",
+          "izochrona",
+          "izodensa",
+          "izohieta",
+          "izohipsa",
+          "izotacha",
+          "izoterma"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q4"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          3,
+          4
+        ],
+        "key_pages": [
+          3
+        ]
+      }
+    }
+  ],
+  "edition_id": "OG_039",
+  "parents": [
+    {
+      "id": "OG_039_II_P1_Q04",
+      "edition_id": "OG_039",
+      "question_number": 4,
+      "pdf_pages": [
+        3
+      ],
+      "part_ids": [
+        "OG_039_II_P1_Q04_1_1",
+        "OG_039_II_P1_Q04_2_1",
+        "OG_039_II_P1_Q04_3_1",
+        "OG_039_II_P1_Q04_4_1"
+      ],
+      "original_source_text_with_key": "Podaj nazwy izolinii, których opisy zamieszczono w tabeli. Odpowiedzi wybierz spośród poniższych.\nizobara, izobata, izochrona, izodensa, izohieta, izohipsa, izotacha, izoterma\n\n\n                          Opis izolinii                                  Nazwa izolinii\n\n      Linia jednakowej gęstości zjawiska                                      izodensa\n\n      Linia jednakowej głębokości wód                                         izobata\n\n      Linia jednakowej odległości czasowej                                 izochrona\n\n      Linia jednakowych opadów atmosferycznych                                izohieta",
+      "exercise_text": "Podaj nazwy izolinii, których opisy zamieszczono w tabeli. Odpowiedzi wybierz spośród poniższych.\nizobara, izobata, izochrona, izodensa, izohieta, izohipsa, izotacha, izoterma\n\n\n                          Opis izolinii                                 Nazwa izolinii\n\n      Linia jednakowej gęstości zjawiska\n\n      Linia jednakowej głębokości wód\n\n      Linia jednakowej odległości czasowej\n\n      Linia jednakowych opadów atmosferycznych"
+    }
+  ],
+  "school_year": "2012/2013",
+  "archive_selection": true
+}

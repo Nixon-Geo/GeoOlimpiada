@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "topics",
+  "items": [
+    {
+      "id": "OG_047.p2.q11",
+      "department": "Kartografia",
+      "theme": "Kartografia",
+      "topic": "Porównanie wielkości i skala",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_047_II_P2_Q11_A",
+        "OG_047_II_P2_Q11_B"
+      ]
+    },
+    {
+      "id": "OG_047.p2.q12",
+      "department": "Astronomia",
+      "theme": "Astronomia",
+      "topic": "Kształt Ziemi i orbity",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_047_II_P2_Q12_A",
+        "OG_047_II_P2_Q12_B",
+        "OG_047_II_P2_Q12_D",
+        "OG_047_II_P2_Q12_E"
+      ]
+    }
+  ]
+}

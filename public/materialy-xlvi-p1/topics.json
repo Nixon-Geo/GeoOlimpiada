@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "topics",
+  "items": [
+    {
+      "id": "OG_046.p1.q3",
+      "department": "Klimatologia",
+      "theme": "Klimatologia",
+      "topic": "Interpretacja mapy frontów",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_046_II_P1_Q03_B",
+        "OG_046_II_P1_Q03_C"
+      ]
+    },
+    {
+      "id": "OG_046.p1.q4",
+      "department": "Klimatologia",
+      "theme": "Klimatologia",
+      "topic": "Fronty atmosferyczne",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_046_II_P1_Q04_A",
+        "OG_046_II_P1_Q04_B",
+        "OG_046_II_P1_Q04_C"
+      ]
+    }
+  ]
+}

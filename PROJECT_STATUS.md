@@ -1,5 +1,13 @@
 # Stan projektu
 
+## Finalizacja przed II etapem
+
+Wersja użytkowa korzysta z 25 arkuszy, 68 zadań i 365 podpunktów. W stosunku do wersji z 6 arkuszami doszły 32 zadania i 125 podpunktów. Dodatkowe arkusze są wyborem zakwalifikowanych zadań z edycji XXXV–L. Sprawdzono zgodność identyfikatorów, odpowiedzi i punktacji wszystkich 240 dotychczasowych podpunktów z wydaniem poprzedniej partii.
+
+Wśród 343 kandydatów z istniejącego rejestru jest 38 zakwalifikowanych zadań, 9 odrzuconych i 296 wciąż wymagających weryfikacji. Niektóre zakwalifikowane zadania zawierają tylko niezależne, sprawdzone podpunkty. Rejestr wskazuje wyłączenia. Skrypty archive_marks.py i archive_checks.py wiążą dokładne brzmienie odpowiedzi z kolorem tekstu lub wektorowym krzyżykiem w kluczu. archive_release.py przypina sumy PDF-ów i dopuszcza wyłącznie pozycje z manifestu przeglądu. Zalecenia dotyczące danych zmiennych i stan nieukończonych prac znajdują się w scripts/archive-reviews/registry.json. Przetwarzanie korzystało z PDF-ów już pobranych w archive-work.
+
+Biblioteka na telefonie pokazuje wydania, zwinięte wiersze arkuszy i mały licznik. Na ekranie startowym działają trzy kolejki. Niezrobione uwzględniają szkice i niedokończone zadania. Do poprawy pokazuje podpunkty z błędną ostatnią odpowiedzią. W kolejkach wynik zadania ocenianego automatycznie zapisuje się po sprawdzeniu, a przy samoocenie można go zapisać po zatwierdzeniu oceny. Po informacji zwrotnej przycisk prowadzi do kolejnego zadania odpowiedniego dla danej kolejki. Format IndexedDB i Firebase pozostał zgodny z dotychczasowym zapisem.
+
 ## Archiwum II stopnia
 
 Oficjalny indeks XXXIII–LII obejmuje 60 pozycji. Pierwszy przebieg pominął 4 arkusze w bazie i 9 pozycji bez osobnej oficjalnej pary. Dla 47 par wyodrębniono 343 zadania z dopasowaniem numeru w kluczu. To kandydaci, nie zatwierdzone odpowiedzi. Wyniki w archive-work i migawka w scripts/archive-reviews/registry.json. Skrypty archive_worksheets.py i archive_release.py oraz instrukcja w DATA_CONTRACT.md.

@@ -1,0 +1,36 @@
+{
+  "archive_id": "OG_047/P2",
+  "sha256": {
+    "source": "d2b25b353ba1ea02ede2a6d12663f9a94d3486774d1452f4cefff0ca69d41f04",
+    "key": "5af652be377e03e830cc4a5ec7d06bcd454317046370341de1e374553a013c3d"
+  },
+  "tasks": [
+    {
+      "number": 11,
+      "key_page": 4,
+      "kind": "matched-boxes",
+      "topic": "Porównanie wielkości i skala",
+      "department": "Kartografia",
+      "groups": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "number": 12,
+      "key_page": 5,
+      "kind": "matched-boxes",
+      "topic": "Kształt Ziemi i orbity",
+      "department": "Astronomia",
+      "groups": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "excluded_subparts": {
+        "C": "zmienna wysokość orbity ISS"
+      }
+    }
+  ]
+}

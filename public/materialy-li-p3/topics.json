@@ -57,6 +57,24 @@
         "OG_051_II_P3_Q17_D",
         "OG_051_II_P3_Q17_E"
       ]
+    },
+    {
+      "id": "OG_051.p3.q18",
+      "department": "Geomorfologia",
+      "theme": "Geomorfologia",
+      "topic": "Osuwiska",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_051_II_P3_Q18_A1",
+        "OG_051_II_P3_Q18_A2",
+        "OG_051_II_P3_Q18_A3",
+        "OG_051_II_P3_Q18_A4",
+        "OG_051_II_P3_Q18_A5",
+        "OG_051_II_P3_Q18_A6"
+      ]
     }
   ]
 }

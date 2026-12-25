@@ -1,6 +1,6 @@
 # GeoOlympiad
 
-Polska aplikacja PWA do przygotowań do II etapu Olimpiady Geograficznej. Biblioteka startowa zawiera części 1–3 LI i LII Olimpiady, w tym zweryfikowany wybór zadań z części 2 i 3 LI.
+Polska aplikacja PWA do przygotowań do II etapu Olimpiady Geograficznej. Biblioteka zawiera oryginalne arkusze oraz zweryfikowane zadania z oficjalnego archiwum. Zobacz bieżące wydanie w [stanie projektu](PROJECT_STATUS.md).
 
 ## Uruchamianie
 

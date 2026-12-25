@@ -1,0 +1,55 @@
+{
+  "archive_id": "OG_039/P2",
+  "sha256": {
+    "source": "f4dcc9eba77a90d6b8a5607bbdf894b998335be69785be99815d24200d630bb2",
+    "key": "cb2ed28db4b8f96efe84e2dcda093fb10e35a438080890149e849ca56e76a15b"
+  },
+  "tasks": [
+    {
+      "number": 9,
+      "key_page": 2,
+      "kind": "table",
+      "topic": "Rzeki górskie i nizinne",
+      "department": "Hydrologia",
+      "table_marker": "Cecha",
+      "columns": [
+        "Rzeka górska",
+        "Rzeka nizinna"
+      ],
+      "max_per_row": 1,
+      "max_total": 5,
+      "rows": [
+        [
+          "Intensywny transport materiału skalnego po dnie",
+          [
+            1
+          ]
+        ],
+        [
+          "Liczne starorzecza",
+          [
+            2
+          ]
+        ],
+        [
+          "Niewielkie zmiany przepływu po opadach deszczu o lokalnym zasięgu",
+          [
+            2
+          ]
+        ],
+        [
+          "Przewaga erozji dennej nad boczną",
+          [
+            1
+          ]
+        ],
+        [
+          "Transport materiału skalnego głównie w postaci zawiesiny",
+          [
+            2
+          ]
+        ]
+      ]
+    }
+  ]
+}

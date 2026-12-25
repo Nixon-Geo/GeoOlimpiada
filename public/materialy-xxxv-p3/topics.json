@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_type": "topics",
+  "items": [
+    {
+      "id": "OG_035.p3.q13",
+      "department": "Geografia fizyczna",
+      "theme": "Geografia fizyczna",
+      "topic": "Arktyka i Antarktyda",
+      "skills": [],
+      "concepts": [],
+      "lesson": "",
+      "related_topic_ids": [],
+      "question_ids": [
+        "OG_035_II_P3_Q13_1",
+        "OG_035_II_P3_Q13_2",
+        "OG_035_II_P3_Q13_3",
+        "OG_035_II_P3_Q13_4",
+        "OG_035_II_P3_Q13_5",
+        "OG_035_II_P3_Q13_6"
+      ]
+    }
+  ]
+}
