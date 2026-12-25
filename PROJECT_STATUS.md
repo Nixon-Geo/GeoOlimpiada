@@ -2,6 +2,8 @@
 
 ## Aktywna biblioteka LI i LII
 
+LII P1 · ded03b4 · Pages 51820819157. 7 zadań, 41 pól. Porównano klucz, poprawiono nagłówki 2 i wybór 7C. Sześć testów oraz sprawdzenie publiczne wszystkich 7 widoków, 375 i 1280 px.
+
 Wdrożenie 69f15c8, GitHub Pages 51820547896, sprawdzone publicznie. 6 arkuszy, 37 zadań, 246 jednostek. Starsze materiały i historia zachowane. Przywracać pojedynczo w src/content/worksheet-folders.ts po kontroli LII i LI. Wcześniejsze liczby poniżej dotyczą historii projektu.
 
 ## Ponowna kontrola PDF

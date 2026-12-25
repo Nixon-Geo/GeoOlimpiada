@@ -111,6 +111,7 @@ function QuestionField({ q, fields, value, set, live, reviewScore }: { q: Questi
       const valid = Array.isArray(q.answer) && q.answer.some(answer => matchesResponse(answer,option))
       const verdict = mark(true,valid,live,checked)
       return <label key={String(option)} data-verdict={verdict}><input type="checkbox" aria-label={optionLabel(option,legend,q)} checked={checked} {...indicator(verdict)}
+        disabled={!checked && typeof data.selection_count === 'number' && current.length >= data.selection_count}
         onChange={e => set(e.target.checked ? [...current, option] : current.filter(v => v !== option))} />{optionLabel(option,legend,q)}</label>
     })}</div>
     return select(q.prompt, value, data.options, set, mark(q.answer,value,live),false,q)

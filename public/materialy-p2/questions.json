@@ -783,6 +783,7 @@
       "pdf_page": 2,
       "prompt": "Miasta",
       "data": {
+        "selection_count": 2,
         "options": [
           "Ateny",
           "Kijów",

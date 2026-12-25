@@ -10,6 +10,8 @@ const statuses = Object.keys(labels) as Status[]
 
 function complete(q: Question, response: Value) {
   if (!answered(response)) return false
+  const count = record(q.data).selection_count
+  if (typeof count === 'number') return Array.isArray(response) && response.length === count
   const fields = Object.keys(record(q.answer)).filter(field=>field !== 'unit' && !(field === 'rock' && record(q.data).prefilled_rock))
   if (fields.length) {
     const values = record(response)
