@@ -4,6 +4,8 @@
 
 Wersja `43ddefb` została opublikowana w [oficjalnym wydaniu GitHub Pages](https://nixon-geo.github.io/GeoOlimpiada/) w [uruchomieniu 51816613135](https://github.com/Nixon-Geo/GeoOlimpiada/actions/runs/51816613135). Sumy kontrolne wszystkich 25 publicznych zestawów pytań są zgodne z kompilacją.
 
+Na oficjalnej stronie w mobilnym Chromium sprawdzono kolejkę niezrobionych, automatyczny zapis wyniku, przejście dalej, kolejkę błędów oraz pełną etykietę odpowiedzi po przywróceniu szkicu. W pełnym przebiegu Playwright zaliczono 48 z 53 testów. Pozostałe pięć zaliczono w powtórkach z jednym procesem testowym. W dwóch testach offline wydłużono oczekiwanie na instalację pamięci podręcznej większego archiwum.
+
 Pełne opisy wariantów są wyświetlane w listach, przy wyborach na diagramach, po zaznaczeniu i po sprawdzeniu. Słownik może pochodzić z legendy w oryginalnym tekście albo z metadanych zweryfikowanego arkusza. Zapis i ocenianie nadal korzystają z oryginalnego kodu.
 
 Wersja użytkowa korzysta z 25 arkuszy, 68 zadań i 365 podpunktów. W stosunku do wersji z 6 arkuszami doszły 32 zadania i 125 podpunktów. Dodatkowe arkusze są wyborem zakwalifikowanych zadań z edycji XXXV–L. Sprawdzono zgodność identyfikatorów, odpowiedzi i punktacji wszystkich 240 dotychczasowych podpunktów z wydaniem poprzedniej partii.

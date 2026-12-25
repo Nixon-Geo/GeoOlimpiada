@@ -44,7 +44,7 @@ for (const [folder, count] of [['materialy-li-p1',59],['materialy-p2',53]] as co
 
 test('two exercises numbered 8 have separate drafts offline',async ({page,context})=>{
   await page.goto('#/tasks/OG_051_II_P1_Q08')
-  await expect.poll(()=>page.evaluate(()=>Boolean(navigator.serviceWorker.controller))).toBe(true)
+  await expect.poll(()=>page.evaluate(()=>Boolean(navigator.serviceWorker.controller)), { timeout: 20_000 }).toBe(true)
   await context.setOffline(true)
   const madrid = page.getByLabel('Madryt-Barajas (MAD) · mile morskie')
   await madrid.selectOption('1225')

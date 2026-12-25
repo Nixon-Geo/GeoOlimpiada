@@ -40,7 +40,7 @@ test('LII part 3 on mobile shows reviewed illustrations and grades all 46 fields
 
 test('part 3 simulation is available offline and keeps answers after reload', async ({page,context}) => {
   await page.goto('#/simulation')
-  await expect.poll(()=>page.evaluate(()=>Boolean(navigator.serviceWorker.controller))).toBe(true)
+  await expect.poll(()=>page.evaluate(()=>Boolean(navigator.serviceWorker.controller)), { timeout: 20_000 }).toBe(true)
   await context.setOffline(true)
   await page.reload()
   await page.locator('section').filter({has:page.getByRole('heading',{name:'LII Olimpiada Geograficzna · część 3',exact:true})}).getByRole('button',{name:'Rozpocznij symulację'}).click()
