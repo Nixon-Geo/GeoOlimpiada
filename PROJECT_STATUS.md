@@ -2,6 +2,10 @@
 
 ## Finalizacja przed II etapem
 
+Wersja `43ddefb` została opublikowana w [oficjalnym wydaniu GitHub Pages](https://nixon-geo.github.io/GeoOlimpiada/) w [uruchomieniu 51816613135](https://github.com/Nixon-Geo/GeoOlimpiada/actions/runs/51816613135). Sumy kontrolne wszystkich 25 publicznych zestawów pytań są zgodne z kompilacją.
+
+Pełne opisy wariantów są wyświetlane w listach, przy wyborach na diagramach, po zaznaczeniu i po sprawdzeniu. Słownik może pochodzić z legendy w oryginalnym tekście albo z metadanych zweryfikowanego arkusza. Zapis i ocenianie nadal korzystają z oryginalnego kodu.
+
 Wersja użytkowa korzysta z 25 arkuszy, 68 zadań i 365 podpunktów. W stosunku do wersji z 6 arkuszami doszły 32 zadania i 125 podpunktów. Dodatkowe arkusze są wyborem zakwalifikowanych zadań z edycji XXXV–L. Sprawdzono zgodność identyfikatorów, odpowiedzi i punktacji wszystkich 240 dotychczasowych podpunktów z wydaniem poprzedniej partii.
 
 Wśród 343 kandydatów z istniejącego rejestru jest 38 zakwalifikowanych zadań, 9 odrzuconych i 296 wciąż wymagających weryfikacji. Niektóre zakwalifikowane zadania zawierają tylko niezależne, sprawdzone podpunkty. Rejestr wskazuje wyłączenia. Skrypty archive_marks.py i archive_checks.py wiążą dokładne brzmienie odpowiedzi z kolorem tekstu lub wektorowym krzyżykiem w kluczu. archive_release.py przypina sumy PDF-ów i dopuszcza wyłącznie pozycje z manifestu przeglądu. Zalecenia dotyczące danych zmiennych i stan nieukończonych prac znajdują się w scripts/archive-reviews/registry.json. Przetwarzanie korzystało z PDF-ów już pobranych w archive-work.
