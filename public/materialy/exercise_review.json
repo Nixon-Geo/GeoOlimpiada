@@ -417,9 +417,6 @@
         "text": "C. Oszacuj, na jakiej wysokości n.p.m. przebywał tego dnia Młody Geograf. Na podstawie szacunku wskaż, w którym spośród podanych niżej miast wybrał się na wycieczkę. Wstaw znak „X” w odpowiedni kwadrat."
       },
       {
-        "text": "Oszacowana wysokość: {{OG_052_II_P1_Q07_C:height_m}} m n.p.m."
-      },
-      {
         "part": "OG_052_II_P1_Q07_C",
         "kind": "options"
       }

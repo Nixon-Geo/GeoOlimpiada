@@ -1,5 +1,9 @@
 # Stan projektu
 
+## Aktywna biblioteka LI i LII
+
+Wdrożenie 69f15c8, GitHub Pages 51820547896, sprawdzone publicznie. 6 arkuszy, 37 zadań, 246 jednostek. Starsze materiały i historia zachowane. Przywracać pojedynczo w src/content/worksheet-folders.ts po kontroli LII i LI. Wcześniejsze liczby poniżej dotyczą historii projektu.
+
 ## Ponowna kontrola PDF
 
 ZIP zawiera 38 plików, 37 różnych kluczy, jeden duplikat XLVIII P3. scripts/audit_zip.py porównał sumy i zarejestrował 274 numery zadań w scripts/archive-reviews/inventory.json. Znaczniki literowe wymagają ręcznego rozwinięcia do wierszy i pól. Poprzednie odrzucenia ze względu na datę wymagają ponownej oceny.

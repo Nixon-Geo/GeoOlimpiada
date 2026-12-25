@@ -139,11 +139,16 @@ function QuestionField({ q, fields, value, set, live, reviewScore }: { q: Questi
 }
 
 function RockTable({ questions, answers, change, live }: { questions: Question[]; answers: Answers; change: (id: string, value: Value) => void; live: boolean }) {
-  return <div className="table-scroll"><table className="answer-table rock-table responsive-table"><thead><tr><th>Nazwa wzniesienia</th><th>Jednostka geograficzna</th><th>Nazwa skały</th><th>Wiek</th><th>Geneza</th></tr></thead><tbody>
+  return <div className="table-scroll"><table className="answer-table rock-table responsive-table"><thead>
+    <tr>{[1,2,3,4,5].map(n => <th key={n}>{n}</th>)}</tr>
+    <tr><th rowSpan={2}>Nazwa wzniesienia</th><th rowSpan={2}>Jednostka geograficzna</th>
+      <th colSpan={2}>Główne skały budujące wzniesienie</th><th rowSpan={2}>Geneza lub pozycja geologiczna skał</th></tr>
+    <tr><th>nazwa</th><th>wiek</th></tr>
+  </thead><tbody>
     {questions.map(q => {
       const data = record(q.data)
       const row = record(answers[q.id])
-      return <tr key={q.id} id={q.id}><th scope="row">{String(data.name)}</th><td className="rock-region">{String(data.region)}</td>{['rock','age','genesis'].map(field => <td key={field} data-label={labels[field]}>{field === 'rock' && data.prefilled_rock ? <span className="muted">{String(data.prefilled_rock)}</span> : select(String(data.name) + ' — ' + labels[field], row[field], field === 'rock' ? ['bazalty','gipsy','granity','hornfelsy','piaski i gliny','piaskowce i łupki','piaskowce kwarcytowe'] : field === 'age' ? ['P','M','K'] : [...'ABCDEFG'], value => change(q.id, {...row,[field]:value}), mark(record(q.answer)[field],row[field],live),false,q,field)}</td>)}</tr>
+      return <tr key={q.id} id={q.id}><th scope="row">{String(data.name)}</th><td className="rock-region">{String(data.region)}</td>{['rock','age','genesis'].map(field => <td key={field} data-label={field === 'genesis' ? '5. Geneza lub pozycja geologiczna skał' : (field === 'age' ? '4. Wiek' : '3. Nazwa skały')}>{field === 'rock' && data.prefilled_rock ? <span className="muted">{String(data.prefilled_rock)}</span> : select(String(data.name) + ' — ' + labels[field], row[field], field === 'rock' ? ['bazalty','gipsy','granity','hornfelsy','piaski i gliny','piaskowce i łupki','piaskowce kwarcytowe'] : field === 'age' ? ['P','M','K'] : [...'ABCDEFG'], value => change(q.id, {...row,[field]:value}), mark(record(q.answer)[field],row[field],live),false,q,field)}</td>)}</tr>
     })}
   </tbody></table></div>
 }
@@ -212,7 +217,7 @@ function OptionGroup({ q, value, change, live }: { q: Question; value?: Value; c
     const verdict = mark(expected,option,live,checked)
     return <label key={String(option)} data-verdict={verdict}>
       <input type="radio" name={q.id} value={String(option)} aria-label={label + (city ? ' około ' + String(record(options)[String(option)]) + ' m n.p.m.' : '')} checked={checked} {...indicator(verdict)}
-        onChange={() => change(city ? { ...record(value), city: option } : option)} />
+        onChange={() => change(city ? { ...record(value), city: option, height_m: record(options)[String(option)] } : option)} />
       {label}{city && <small> (~{String(record(options)[String(option)])} m n.p.m.)</small>}
     </label>
   })}</div>
