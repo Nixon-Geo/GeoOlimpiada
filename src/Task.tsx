@@ -551,7 +551,7 @@ function Hint({ q, data, pack, level }: { q: Question; data: Catalog; pack: Pack
   if (level === 3) return <p>{q.required_skills.join(' · ') || 'Porównaj dostępne dane i uzasadnij, które pasują do polecenia.'}</p>
   return <p>{coaching?.hint || 'Porównaj każdą odpowiedź z informacjami w poleceniu. Pełne omówienie zobaczysz po sprawdzeniu zadania.'}</p>
 }
-export function Practice({ pack, parent, questionId, data, status, nextUnsolved, onSave }: { pack: Pack; parent: Parent; questionId?: string; data: Catalog; status: Parameters<typeof StatusBadge>[0]['status']; nextUnsolved?: string; onSave: (items: Attempt[], draft: string) => Promise<void> }) {
+export function Practice({ pack, parent, questionId, data, status, nextHref, autoSave, onSave }: { pack: Pack; parent: Parent; questionId?: string; data: Catalog; status: Parameters<typeof StatusBadge>[0]['status']; nextHref?: string; autoSave?: boolean; onSave: (items: Attempt[], draft: string) => Promise<void> }) {
   const questions = questionGroup(pack, parent)
   const focus = questions.find(q => q.id === questionId)
   const draftId = parent.id
@@ -575,7 +575,7 @@ export function Practice({ pack, parent, questionId, data, status, nextUnsolved,
     }).catch(() => { if (active) setError('Nie można odczytać szkicu.') })
     return () => { active = false }
   }, [draftId, parent.part_ids])
-  useEffect(() => { if (phase === 'grade') resultRef.current?.scrollIntoView({ behavior:'smooth', block:'start' }) }, [phase])
+  useEffect(() => { if (phase !== 'solve') resultRef.current?.scrollIntoView({ behavior:'smooth', block:'start' }) }, [phase])
   function update(draft: Draft) {
     setAnswers(draft.answers); setPartHints(draft.partHints ?? {})
     put('drafts', draftId, draft).catch(() => setError('Nie zapisano szkicu odpowiedzi.'))
@@ -600,17 +600,21 @@ export function Practice({ pack, parent, questionId, data, status, nextUnsolved,
   }
   return <>
     <a className="back" href="#/tasks"><ArrowLeft size={17} /> Wszystkie zadania</a>
-    <Heading title={'Zadanie ' + parent.question_number}>{pack.name} · etap {pack.stage} · arkusz {pack.session} · <StatusBadge status={status === 'fresh' && done ? 'started' : status}/></Heading>
+    <Heading title={'Zadanie ' + parent.question_number}>{pack.name} · etap {pack.stage} · arkusz {pack.session} · <StatusBadge status={status}/></Heading>
     {!questions.length || !isReady(pack, parent) ? <Empty title="Zadanie wymaga przeglądu" /> : <div className="detail-grid practice-grid">
       <section ref={exerciseRef} className={'panel padded task-main' + (phase !== 'solve' ? ' checked-sheet' : '')}>
         <h2>{phase === 'solve' ? 'Polecenie i materiały' : 'Twoje odpowiedzi w arkuszu'}</h2>
         {phase !== 'solve' && <AnswerLegend />}
         {focus && phase === 'solve' && <div className="exercise-focus"><p>Na początek podpunkt {focus.subpart_id}. Możesz też uzupełnić pozostałe pola. Sprawdzenie obejmie wpisane odpowiedzi.</p><button className="button secondary" onClick={jumpToResponse} disabled={!loaded}>Przejdź do podpunktu {focus.subpart_id}</button></div>}
         {loaded ? <Exercise pack={pack} parent={parent} questions={questions} answers={answers} focusId={focus?.id} locked={phase !== 'solve'} scores={scores} change={(id,v) => update({id:draftId,answers:{...answers,[id]:v},hints:legacyHints,partHints})} /> : <p>Wczytywanie szkicu…</p>}
-        {phase === 'solve' && <div className="task-actions"><button className="button primary" disabled={!loaded || !done} onClick={() => setPhase('grade')}>Sprawdź odpowiedzi <ArrowRight size={17} /></button><span className="muted">{done} z {questions.length} uzupełnionych</span></div>}
+        {phase === 'solve' && <div className="task-actions"><button className="button primary" disabled={!loaded || !done} onClick={() => {
+          setPhase('grade')
+          if (autoSave && !missingGrades(graded,answers,scores)) void save()
+        }}>Sprawdź odpowiedzi <ArrowRight size={17} /></button><span className="muted">{done} z {questions.length} uzupełnionych</span></div>}
       </section>
       {phase !== 'solve' && <section ref={resultRef} className="panel padded results">
-        <h2>{phase === 'saved' ? 'Wynik zapisany' : 'Sprawdzenie odpowiedzi'}</h2><p className="muted">{percent(total)} skuteczności · {hintsUsed ? 'próba z podpowiedzią' : 'próba samodzielna'}{graded.every(q => q.points !== null) ? ' · ' + attemptsFor(graded, answers, scores, { mode:'practice', at:0 }).reduce((sum, a) => sum + (a.points ?? 0), 0).toLocaleString('pl') + ' pkt' : ' · pakiet nie podaje pełnej punktacji'}</p>
+        <h2>{phase === 'saved' ? 'Wynik zapisany' : 'Sprawdzenie odpowiedzi'}</h2>
+        {phase === 'saved' && nextHref && <a className="button primary" href={nextHref}>Kolejne zadanie <ArrowRight size={17} /></a>}<p className="muted">{percent(total)} skuteczności · {hintsUsed ? 'próba z podpowiedzią' : 'próba samodzielna'}{graded.every(q => q.points !== null) ? ' · ' + attemptsFor(graded, answers, scores, { mode:'practice', at:0 }).reduce((sum, a) => sum + (a.points ?? 0), 0).toLocaleString('pl') + ' pkt' : ' · pakiet nie podaje pełnej punktacji'}</p>
         <button className="button secondary" onClick={() => exerciseRef.current?.scrollIntoView({block:'start'})}>Zobacz zaznaczenia w arkuszu</button>
         {phase === 'saved' && <Transfer topics={[...(focus?.topic_ids ?? []), ...graded.flatMap(q => q.topic_ids)]}/>}
         <Feedback pack={pack} questions={graded} answers={answers} scores={scores} setScore={(id, value) => { if (phase === 'grade') setScores({...scores,[id]:value}) }} />
@@ -618,7 +622,6 @@ export function Practice({ pack, parent, questionId, data, status, nextUnsolved,
           {phase === 'grade' ? <button className="button primary" disabled={pending || missingGrades(graded,answers,scores)} onClick={save}><Check size={17} /> Zapisz wynik</button> : <>
             <a className="button secondary" href="#/">Wróć do planu</a>
             <button className="button secondary" onClick={() => { setAnswers({}); setLegacyHints(0); setPartHints({}); setScores({}); setPhase('solve'); window.scrollTo(0,0) }}>Rozwiąż ponownie</button>
-            {nextUnsolved && <a className="button primary" href={'#/tasks/' + nextUnsolved}>Następne niezrobione zadanie <ArrowRight size={17} /></a>}
             {focus && <a className="button primary" href="#/reviews">Wróć do powtórek <ArrowRight size={17} /></a>}
           </>}
         </div>

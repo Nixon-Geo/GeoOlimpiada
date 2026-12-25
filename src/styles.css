@@ -514,3 +514,12 @@ dialog .network-tile {margin:12px auto;max-width: min(100%,60vh)}
 .material-shortcut {position:sticky;top:56px;z-index:3;display:flex;justify-content:flex-end;pointer-events:none;margin:0 0 8px}
 .material-shortcut > button,.material-shortcut dialog {pointer-events:auto}
 .import-report {white-space:pre-line}
+.compact-edition {padding:8px 12px;border-radius:8px;margin-bottom:8px}
+.compact-edition h2 {font-size:15px;line-height:1.35;margin:0 0 3px}
+.compact-edition .library-sheet {padding:0}
+.compact-edition summary {min-height:44px;padding:12px 0;font-size:14px}
+.compact-edition summary span {float:right;font-weight:500;color:var(--muted);font-size:12px}
+.compact-edition .study-row {min-height:44px;padding-inline:8px}
+.queue-item {padding:0 12px;margin-bottom:5px}
+.queue-parts {display:flex;flex-wrap:wrap;gap:4px;padding-bottom:5px}
+.queue-parts a {display:grid;place-items:center;min-height:44px;min-width:44px;border:1px solid var(--line);border-radius:8px}

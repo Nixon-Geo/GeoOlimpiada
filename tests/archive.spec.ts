@@ -29,7 +29,7 @@ for (const part of [2,3]) {
       await page.getByRole('button',{name:'Zapisz wynik'}).click()
       await expect(page.getByRole('heading',{name:'Wynik zapisany'})).toBeVisible()
     }
-    await page.goto('#/tasks')
-    await expect(page.locator('.library-overview').getByText('Rozwiązane 3/36 · Opanowane 3/36')).toBeVisible()
+    await page.goto('#/tasks/opanowane')
+    await expect(page.locator('.queue-item')).toHaveCount(parents.length)
   })
 }

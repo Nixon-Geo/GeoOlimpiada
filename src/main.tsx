@@ -1,4 +1,4 @@
-import { TaskLibrary, taskProgress } from './TaskLibrary'
+import { TaskLibrary, taskProgress, queueEntries, queuePath, type StudyMode } from './TaskLibrary'
 import { lazy, Suspense, useEffect, useMemo, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { BarChart3, BookOpen, ChevronRight, CircleCheck, UserRound, FileText, House, Map as MapIcon, Menu, Moon, RotateCcw, Settings as Gear, Sun, Timer, WifiOff, X } from 'lucide-react'
@@ -54,14 +54,17 @@ function App() {
   const [online,setOnline] = useState(navigator.onLine)
   const [offlineReady,setOfflineReady] = useState(Boolean(navigator.serviceWorker?.controller))
   const [now,setNow] = useState(Date.now())
-  const [page,id,sub] = route
+  const [page,id,sub,modeParam] = route
+  const queueViews = {poprawki:'retry',opanowane:'mastered',niezrobione:'fresh'} as const
+  const libraryMode = id && Object.hasOwn(queueViews,id) ? queueViews[id as keyof typeof queueViews] : undefined
+  const mode: StudyMode | undefined = modeParam === 'fresh' || modeParam === 'retry' || modeParam === 'mastered' ? modeParam : undefined
   const packs = useMemo(() => [...base, ...imported.filter(pack => !base.some(item => item.id === pack.id))], [base,imported])
   const data = useMemo(() => catalog(packs), [packs])
   const stats = useMemo(() => evidence(attempts.filter(a => data.questions.has(a.questionId)),now), [attempts,data,now])
 
   const progress = useMemo(()=>taskProgress(packs,stats,drafts,exams),[packs,stats,drafts,exams])
   useEffect(()=>{
-    if (page === '' || (page === 'tasks' && (!id || id === 'poprawki'))) void refreshDrafts()
+    if (page === '' || (page === 'tasks' && (!id || libraryMode))) void refreshDrafts()
   },[page,id,ready])
   async function refreshDrafts() { setDrafts((await all<Draft | null>('drafts')).filter((d): d is Draft=>!!d)) }
 
@@ -130,10 +133,12 @@ function App() {
     switch(page) {
       case 'learn': return <Learn key={id ?? 'learn'} data={data} packs={packs} stats={stats} id={id}/>
       case 'tasks': {
-        if (!id || id === 'poprawki') return <TaskLibrary key={id} entries={progress} repair={id === 'poprawki'}/>
+        if (!id || libraryMode) return <TaskLibrary key={id} entries={progress} mode={libraryMode}/>
         const pack = packs.find(p => p.parents.some(parent => parent.id===id))
         const parent = pack?.parents.find(p => p.id===id)
-        return pack && parent ? <Practice key={id + ':' + sub + ':' + revision} pack={pack} parent={parent} questionId={sub} data={data} status={progress.find(e=>e.parent.id===id)!.status} nextUnsolved={progress.find(e=>e.ready && e.status==='fresh' && e.parent.id!==id)?.path} onSave={savePractice}/> : <Empty title="Brak takiego zadania" />
+        const next = queueEntries(progress,mode ?? 'fresh').find(e=>e.parent.id!==id)
+        const nextHref = next && queuePath(next,mode ?? 'fresh',mode === 'retry' ? next.errors[0] : undefined)
+        return pack && parent ? <Practice key={id + ':' + sub + ':' + mode + ':' + revision} pack={pack} parent={parent} questionId={sub} data={data} status={progress.find(e=>e.parent.id===id)!.status} nextHref={nextHref} autoSave={!!mode} onSave={savePractice}/> : <Empty title="Brak takiego zadania" />
       }
       case 'reviews': return <Reviews data={data} stats={stats} topic={id}/>
       case 'simulation': return <Simulation key={revision} packs={packs} exams={exams} attempts={attempts} id={id} update={changeExam}/>
