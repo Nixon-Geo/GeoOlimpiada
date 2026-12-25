@@ -58,7 +58,8 @@ function App() {
   const queueViews = {poprawki:'retry',opanowane:'mastered',niezrobione:'fresh'} as const
   const libraryMode = id && Object.hasOwn(queueViews,id) ? queueViews[id as keyof typeof queueViews] : undefined
   const mode: StudyMode | undefined = modeParam === 'fresh' || modeParam === 'retry' || modeParam === 'mastered' ? modeParam : undefined
-  const packs = useMemo(() => [...base, ...imported.filter(pack => !base.some(item => item.id === pack.id))], [base,imported])
+  const packs = useMemo(() => [...base, ...imported.filter(pack => !hiddenEdition(pack) && !base.some(item => item.id === pack.id))], [base,imported])
+  const visibleExams = useMemo(() => exams.filter(exam => packs.some(pack => pack.id === exam.packId)), [exams,packs])
   const data = useMemo(() => catalog(packs), [packs])
   const stats = useMemo(() => evidence(attempts.filter(a => data.questions.has(a.questionId)),now), [attempts,data,now])
 
@@ -119,6 +120,7 @@ function App() {
     setExams(list => [...list.filter(e => e.id!==exam.id),exam])
   }
   async function addPack(pack: Pack) {
+    if (hiddenEdition(pack)) throw Error('Starsze arkusze są tymczasowo wyłączone na czas weryfikacji.')
     if (packs.some(p => p.id===pack.id)) throw Error('Ten arkusz jest już w bibliotece. Zachowano materiały i postępy.')
     const parentIds = new Set(packs.flatMap(p => p.parents.map(x => x.id)))
     if (pack.parents.some(p => parentIds.has(p.id)) || pack.questions.some(q => data.questions.has(q.id))) throw Error('Identyfikatory zadań kolidują z innym pakietem.')
@@ -141,11 +143,11 @@ function App() {
         return pack && parent ? <Practice key={id + ':' + sub + ':' + mode + ':' + revision} pack={pack} parent={parent} questionId={sub} data={data} status={progress.find(e=>e.parent.id===id)!.status} nextHref={nextHref} autoSave={!!mode} onSave={savePractice}/> : <Empty title="Brak takiego zadania" />
       }
       case 'reviews': return <Reviews data={data} stats={stats} topic={id}/>
-      case 'simulation': return <Simulation key={revision} packs={packs} exams={exams} attempts={attempts} id={id} update={changeExam}/>
+      case 'simulation': return <Simulation key={revision} packs={packs} exams={visibleExams} attempts={attempts} id={id} update={changeExam}/>
       case 'atlas': return <Suspense fallback={<Empty title="Ładowanie atlasu…" />}><Atlas data={data} key={id ?? 'atlas'} initial={id}/></Suspense>
       case 'analytics': return <Analytics data={data} packs={packs} stats={stats}/>
       case 'settings': return <Settings key={settings.minutes + settings.date} preferences={settings} change={changeSettings} packs={packs} add={addPack} reload={reload}/>
-      default: return <Dashboard progress={progress} data={data} packs={packs} stats={stats} settings={settings} exams={exams} updateMinutes={minutes=>changeSettings({...settings,minutes}).catch(()=>setError('Nie zapisano czasu nauki.'))}/>
+      default: return <Dashboard progress={progress} data={data} packs={packs} stats={stats} settings={settings} exams={visibleExams} updateMinutes={minutes=>changeSettings({...settings,minutes}).catch(()=>setError('Nie zapisano czasu nauki.'))}/>
     }
   }
   return <div className={'app-shell' + (id && ['tasks','simulation'].includes(page) ? ' exercise-shell' : '')}>
@@ -180,4 +182,9 @@ initializeCloud().catch(()=>{ cloud.configured=false }).finally(()=>{
 })
 if (import.meta.env.PROD && import.meta.env.MODE !== 'private-preview' && 'serviceWorker' in navigator) {
   navigator.serviceWorker.register(import.meta.env.BASE_URL + 'sw.js').catch(error => console.error('Rejestracja trybu offline',error))
+}
+
+function hiddenEdition(pack: Pack) {
+  const match = /^OG_(\d+)$/.exec(pack.edition)
+  return match && Number(match[1]) < 51
 }
