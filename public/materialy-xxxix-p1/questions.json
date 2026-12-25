@@ -3,6 +3,1469 @@
   "dataset_type": "questions",
   "items": [
     {
+      "id": "OG_039_II_P1_Q01_A_tok",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q01",
+      "question_number": 1,
+      "subpart_id": "A_tok",
+      "pdf_page": 1,
+      "prompt": "A · Obliczenia",
+      "answer": "Przykładowy sposób rozwiązania: 1/800 000 × 80% = 1/800 000 × 8/10 = 1/1 000 000",
+      "data": {},
+      "type": "otwarte",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q1"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q01_A",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q01",
+      "question_number": 1,
+      "subpart_id": "A",
+      "pdf_page": 1,
+      "prompt": "A · Mianownik skali",
+      "answer": 1000000,
+      "data": {
+        "answer_format": "exact_text"
+      },
+      "type": "otwarte",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q1"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q01_B_tok",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q01",
+      "question_number": 1,
+      "subpart_id": "B_tok",
+      "pdf_page": 1,
+      "prompt": "B · Obliczenia",
+      "answer": "Przykładowy sposób rozwiązania: 23 mm – 115 m, 2,3 cm – 115 m, 1 cm – 50 m",
+      "data": {},
+      "type": "otwarte",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q1"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q01_B",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q01",
+      "question_number": 1,
+      "subpart_id": "B",
+      "pdf_page": 1,
+      "prompt": "B · Mianownik skali",
+      "answer": 5000,
+      "data": {
+        "answer_format": "exact_text"
+      },
+      "type": "otwarte",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q1"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q01_C_tok",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q01",
+      "question_number": 1,
+      "subpart_id": "C_tok",
+      "pdf_page": 1,
+      "prompt": "C · Obliczenia",
+      "answer": "Przykładowy sposób rozwiązania: Skala pozioma jest 5 razy mniejsza niż skala pionowa, więc 1/20 000 × 1/5 = 1/100 000",
+      "data": {},
+      "type": "otwarte",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q1"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q01_C",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q01",
+      "question_number": 1,
+      "subpart_id": "C",
+      "pdf_page": 1,
+      "prompt": "C · Mianownik skali",
+      "answer": 100000,
+      "data": {
+        "answer_format": "exact_text"
+      },
+      "type": "otwarte",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q1"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          1
+        ],
+        "key_pages": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q02_1",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q02",
+      "question_number": 2,
+      "subpart_id": "1",
+      "pdf_page": 2,
+      "prompt": "Pozycja 1",
+      "answer": "B",
+      "data": {
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q2"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q2-1.png",
+          "pdf_page": 2,
+          "bbox_pt": [
+            51,
+            111,
+            466,
+            273
+          ],
+          "description": "Skale A–E"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q02_2",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q02",
+      "question_number": 2,
+      "subpart_id": "2",
+      "pdf_page": 2,
+      "prompt": "Pozycja 2",
+      "answer": "D",
+      "data": {
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q2"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q2-1.png",
+          "pdf_page": 2,
+          "bbox_pt": [
+            51,
+            111,
+            466,
+            273
+          ],
+          "description": "Skale A–E"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q02_3",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q02",
+      "question_number": 2,
+      "subpart_id": "3",
+      "pdf_page": 2,
+      "prompt": "Pozycja 3",
+      "answer": "C",
+      "data": {
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q2"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q2-1.png",
+          "pdf_page": 2,
+          "bbox_pt": [
+            51,
+            111,
+            466,
+            273
+          ],
+          "description": "Skale A–E"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q02_4",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q02",
+      "question_number": 2,
+      "subpart_id": "4",
+      "pdf_page": 2,
+      "prompt": "Pozycja 4",
+      "answer": "E",
+      "data": {
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q2"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q2-1.png",
+          "pdf_page": 2,
+          "bbox_pt": [
+            51,
+            111,
+            466,
+            273
+          ],
+          "description": "Skale A–E"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q02_5",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q02",
+      "question_number": 2,
+      "subpart_id": "5",
+      "pdf_page": 2,
+      "prompt": "Pozycja 5",
+      "answer": "A",
+      "data": {
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ]
+      },
+      "type": "wybór z czterech",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q2"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q2-1.png",
+          "pdf_page": 2,
+          "bbox_pt": [
+            51,
+            111,
+            466,
+            273
+          ],
+          "description": "Skale A–E"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          2
+        ],
+        "key_pages": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q03_A1",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q03",
+      "question_number": 3,
+      "subpart_id": "A1",
+      "pdf_page": 2,
+      "prompt": "a",
+      "answer": [
+        "żadne z podanych"
+      ],
+      "data": {
+        "options": [
+          "azymutalne",
+          "stożkowe",
+          "walcowe",
+          "żadne z podanych"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q3"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q3-1.png",
+          "pdf_page": 2,
+          "bbox_pt": [
+            62,
+            503,
+            536,
+            805
+          ],
+          "description": "Mapy a–f"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q03_A2",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q03",
+      "question_number": 3,
+      "subpart_id": "A2",
+      "pdf_page": 2,
+      "prompt": "b",
+      "answer": [
+        "walcowe"
+      ],
+      "data": {
+        "options": [
+          "azymutalne",
+          "stożkowe",
+          "walcowe",
+          "żadne z podanych"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q3"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q3-1.png",
+          "pdf_page": 2,
+          "bbox_pt": [
+            62,
+            503,
+            536,
+            805
+          ],
+          "description": "Mapy a–f"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q03_A3",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q03",
+      "question_number": 3,
+      "subpart_id": "A3",
+      "pdf_page": 2,
+      "prompt": "c",
+      "answer": [
+        "żadne z podanych"
+      ],
+      "data": {
+        "options": [
+          "azymutalne",
+          "stożkowe",
+          "walcowe",
+          "żadne z podanych"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q3"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q3-1.png",
+          "pdf_page": 2,
+          "bbox_pt": [
+            62,
+            503,
+            536,
+            805
+          ],
+          "description": "Mapy a–f"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q03_A4",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q03",
+      "question_number": 3,
+      "subpart_id": "A4",
+      "pdf_page": 2,
+      "prompt": "d",
+      "answer": [
+        "azymutalne"
+      ],
+      "data": {
+        "options": [
+          "azymutalne",
+          "stożkowe",
+          "walcowe",
+          "żadne z podanych"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q3"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q3-1.png",
+          "pdf_page": 2,
+          "bbox_pt": [
+            62,
+            503,
+            536,
+            805
+          ],
+          "description": "Mapy a–f"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q03_A5",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q03",
+      "question_number": 3,
+      "subpart_id": "A5",
+      "pdf_page": 2,
+      "prompt": "e",
+      "answer": [
+        "stożkowe"
+      ],
+      "data": {
+        "options": [
+          "azymutalne",
+          "stożkowe",
+          "walcowe",
+          "żadne z podanych"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q3"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q3-1.png",
+          "pdf_page": 2,
+          "bbox_pt": [
+            62,
+            503,
+            536,
+            805
+          ],
+          "description": "Mapy a–f"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q03_A6",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q03",
+      "question_number": 3,
+      "subpart_id": "A6",
+      "pdf_page": 2,
+      "prompt": "f",
+      "answer": [
+        "żadne z podanych"
+      ],
+      "data": {
+        "options": [
+          "azymutalne",
+          "stożkowe",
+          "walcowe",
+          "żadne z podanych"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q3"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q3-1.png",
+          "pdf_page": 2,
+          "bbox_pt": [
+            62,
+            503,
+            536,
+            805
+          ],
+          "description": "Mapy a–f"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q03_B1",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q03",
+      "question_number": 3,
+      "subpart_id": "B1",
+      "pdf_page": 2,
+      "prompt": "Antarktyda",
+      "answer": [
+        "azymutalne"
+      ],
+      "data": {
+        "options": [
+          "azymutalne",
+          "stożkowe",
+          "walcowe"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q3"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q3-1.png",
+          "pdf_page": 2,
+          "bbox_pt": [
+            62,
+            503,
+            536,
+            805
+          ],
+          "description": "Mapy a–f"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q03_B2",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q03",
+      "question_number": 3,
+      "subpart_id": "B2",
+      "pdf_page": 2,
+      "prompt": "Australia",
+      "answer": [
+        "stożkowe"
+      ],
+      "data": {
+        "options": [
+          "azymutalne",
+          "stożkowe",
+          "walcowe"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q3"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q3-1.png",
+          "pdf_page": 2,
+          "bbox_pt": [
+            62,
+            503,
+            536,
+            805
+          ],
+          "description": "Mapy a–f"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q03_B3",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q03",
+      "question_number": 3,
+      "subpart_id": "B3",
+      "pdf_page": 2,
+      "prompt": "Obszary o niskich szerokościach geograficznych",
+      "answer": [
+        "walcowe"
+      ],
+      "data": {
+        "options": [
+          "azymutalne",
+          "stożkowe",
+          "walcowe"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q3"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q3-1.png",
+          "pdf_page": 2,
+          "bbox_pt": [
+            62,
+            503,
+            536,
+            805
+          ],
+          "description": "Mapy a–f"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q03_B4",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q03",
+      "question_number": 3,
+      "subpart_id": "B4",
+      "pdf_page": 2,
+      "prompt": "Organizacje gospodarcze w Europie",
+      "answer": [
+        "stożkowe"
+      ],
+      "data": {
+        "options": [
+          "azymutalne",
+          "stożkowe",
+          "walcowe"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q3"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q3-1.png",
+          "pdf_page": 2,
+          "bbox_pt": [
+            62,
+            503,
+            536,
+            805
+          ],
+          "description": "Mapy a–f"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q03_B5",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q03",
+      "question_number": 3,
+      "subpart_id": "B5",
+      "pdf_page": 2,
+      "prompt": "Strefy czasowe na świecie",
+      "answer": [
+        "walcowe"
+      ],
+      "data": {
+        "options": [
+          "azymutalne",
+          "stożkowe",
+          "walcowe"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q3"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q3-1.png",
+          "pdf_page": 2,
+          "bbox_pt": [
+            62,
+            503,
+            536,
+            805
+          ],
+          "description": "Mapy a–f"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q03_C1",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q03",
+      "question_number": 3,
+      "subpart_id": "C1",
+      "pdf_page": 2,
+      "prompt": "Obrazami południków są równoległe odcinki o jednakowej długości",
+      "answer": [
+        "walcowe"
+      ],
+      "data": {
+        "options": [
+          "azymutalne",
+          "stożkowe",
+          "walcowe"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q3"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q3-1.png",
+          "pdf_page": 2,
+          "bbox_pt": [
+            62,
+            503,
+            536,
+            805
+          ],
+          "description": "Mapy a–f"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q03_C2",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q03",
+      "question_number": 3,
+      "subpart_id": "C2",
+      "pdf_page": 2,
+      "prompt": "Obrazami równoleżników są łuki okręgów współśrodkowych",
+      "answer": [
+        "stożkowe"
+      ],
+      "data": {
+        "options": [
+          "azymutalne",
+          "stożkowe",
+          "walcowe"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q3"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q3-1.png",
+          "pdf_page": 2,
+          "bbox_pt": [
+            62,
+            503,
+            536,
+            805
+          ],
+          "description": "Mapy a–f"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q03_C3",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q03",
+      "question_number": 3,
+      "subpart_id": "C3",
+      "pdf_page": 2,
+      "prompt": "Obrazami równoleżników są okręgi współśrodkowe",
+      "answer": [
+        "azymutalne"
+      ],
+      "data": {
+        "options": [
+          "azymutalne",
+          "stożkowe",
+          "walcowe"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q3"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q3-1.png",
+          "pdf_page": 2,
+          "bbox_pt": [
+            62,
+            503,
+            536,
+            805
+          ],
+          "description": "Mapy a–f"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q03_C4",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q03",
+      "question_number": 3,
+      "subpart_id": "C4",
+      "pdf_page": 2,
+      "prompt": "Obrazem równika jest odcinek",
+      "answer": [
+        "walcowe"
+      ],
+      "data": {
+        "options": [
+          "azymutalne",
+          "stożkowe",
+          "walcowe"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q3"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q3-1.png",
+          "pdf_page": 2,
+          "bbox_pt": [
+            62,
+            503,
+            536,
+            805
+          ],
+          "description": "Mapy a–f"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q03_C5",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q03",
+      "question_number": 3,
+      "subpart_id": "C5",
+      "pdf_page": 2,
+      "prompt": "Obrazem bieguna jest punkt, z którego we wszystkich kierunkach odchodzą południki",
+      "answer": [
+        "azymutalne"
+      ],
+      "data": {
+        "options": [
+          "azymutalne",
+          "stożkowe",
+          "walcowe"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q3"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q3-1.png",
+          "pdf_page": 2,
+          "bbox_pt": [
+            62,
+            503,
+            536,
+            805
+          ],
+          "description": "Mapy a–f"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          2,
+          3
+        ],
+        "key_pages": [
+          2,
+          3
+        ]
+      }
+    },
+    {
       "id": "OG_039_II_P1_Q04_1_1",
       "edition_id": "OG_039",
       "stage": 2,
@@ -197,10 +1660,878 @@
           3
         ]
       }
+    },
+    {
+      "id": "OG_039_II_P1_Q05_A1",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q05",
+      "question_number": 5,
+      "subpart_id": "A1",
+      "pdf_page": 4,
+      "prompt": "gęstość występowania dębu bezszypułkowego?",
+      "answer": [
+        "NIE"
+      ],
+      "data": {
+        "options": [
+          "TAK",
+          "NIE"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q5"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q5-1.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            21,
+            459,
+            296,
+            758
+          ],
+          "description": "Zasięgi wybranych gatunków drzew"
+        },
+        {
+          "path": "illustrations/q5-2.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            305,
+            459,
+            581,
+            747
+          ],
+          "description": "Oczyszczalnie ścieków"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q05_A2",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q05",
+      "question_number": 5,
+      "subpart_id": "A2",
+      "pdf_page": 4,
+      "prompt": "konkretne miejsce, w którym na pewno rośnie jodła europejska?",
+      "answer": [
+        "NIE"
+      ],
+      "data": {
+        "options": [
+          "TAK",
+          "NIE"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q5"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q5-1.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            21,
+            459,
+            296,
+            758
+          ],
+          "description": "Zasięgi wybranych gatunków drzew"
+        },
+        {
+          "path": "illustrations/q5-2.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            305,
+            459,
+            581,
+            747
+          ],
+          "description": "Oczyszczalnie ścieków"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q05_A3",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q05",
+      "question_number": 5,
+      "subpart_id": "A3",
+      "pdf_page": 4,
+      "prompt": "konkretne miejsce, w którym na pewno rosną cis europejski i jodła pospolita?",
+      "answer": [
+        "NIE"
+      ],
+      "data": {
+        "options": [
+          "TAK",
+          "NIE"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q5"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q5-1.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            21,
+            459,
+            296,
+            758
+          ],
+          "description": "Zasięgi wybranych gatunków drzew"
+        },
+        {
+          "path": "illustrations/q5-2.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            305,
+            459,
+            581,
+            747
+          ],
+          "description": "Oczyszczalnie ścieków"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q05_A4",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q05",
+      "question_number": 5,
+      "subpart_id": "A4",
+      "pdf_page": 4,
+      "prompt": "obszar, na którym może rosnąć cis europejski?",
+      "answer": [
+        "TAK"
+      ],
+      "data": {
+        "options": [
+          "TAK",
+          "NIE"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q5"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q5-1.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            21,
+            459,
+            296,
+            758
+          ],
+          "description": "Zasięgi wybranych gatunków drzew"
+        },
+        {
+          "path": "illustrations/q5-2.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            305,
+            459,
+            581,
+            747
+          ],
+          "description": "Oczyszczalnie ścieków"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q05_A5",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q05",
+      "question_number": 5,
+      "subpart_id": "A5",
+      "pdf_page": 4,
+      "prompt": "obszar, na którym nie występują żadne z prezentowanych gatunków drzew?",
+      "answer": [
+        "NIE"
+      ],
+      "data": {
+        "options": [
+          "TAK",
+          "NIE"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q5"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q5-1.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            21,
+            459,
+            296,
+            758
+          ],
+          "description": "Zasięgi wybranych gatunków drzew"
+        },
+        {
+          "path": "illustrations/q5-2.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            305,
+            459,
+            581,
+            747
+          ],
+          "description": "Oczyszczalnie ścieków"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q05_A6",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q05",
+      "question_number": 5,
+      "subpart_id": "A6",
+      "pdf_page": 4,
+      "prompt": "obszar występowania w Polsce co najmniej trzech prezentowanych gatunków drzew?",
+      "answer": [
+        "TAK"
+      ],
+      "data": {
+        "options": [
+          "TAK",
+          "NIE"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q5"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q5-1.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            21,
+            459,
+            296,
+            758
+          ],
+          "description": "Zasięgi wybranych gatunków drzew"
+        },
+        {
+          "path": "illustrations/q5-2.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            305,
+            459,
+            581,
+            747
+          ],
+          "description": "Oczyszczalnie ścieków"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q05_B1",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q05",
+      "question_number": 5,
+      "subpart_id": "B1",
+      "pdf_page": 4,
+      "prompt": "gęstość zaludnienia w konkretnym powiecie?",
+      "answer": [
+        "NIE"
+      ],
+      "data": {
+        "options": [
+          "TAK",
+          "NIE"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q5"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q5-1.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            21,
+            459,
+            296,
+            758
+          ],
+          "description": "Zasięgi wybranych gatunków drzew"
+        },
+        {
+          "path": "illustrations/q5-2.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            305,
+            459,
+            581,
+            747
+          ],
+          "description": "Oczyszczalnie ścieków"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q05_B2",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q05",
+      "question_number": 5,
+      "subpart_id": "B2",
+      "pdf_page": 4,
+      "prompt": "liczbę ludności w powiecie?",
+      "answer": [
+        "NIE"
+      ],
+      "data": {
+        "options": [
+          "TAK",
+          "NIE"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q5"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q5-1.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            21,
+            459,
+            296,
+            758
+          ],
+          "description": "Zasięgi wybranych gatunków drzew"
+        },
+        {
+          "path": "illustrations/q5-2.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            305,
+            459,
+            581,
+            747
+          ],
+          "description": "Oczyszczalnie ścieków"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q05_B3",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q05",
+      "question_number": 5,
+      "subpart_id": "B3",
+      "pdf_page": 4,
+      "prompt": "liczbę oczyszczalni ścieków w powiecie?",
+      "answer": [
+        "NIE"
+      ],
+      "data": {
+        "options": [
+          "TAK",
+          "NIE"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q5"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q5-1.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            21,
+            459,
+            296,
+            758
+          ],
+          "description": "Zasięgi wybranych gatunków drzew"
+        },
+        {
+          "path": "illustrations/q5-2.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            305,
+            459,
+            581,
+            747
+          ],
+          "description": "Oczyszczalnie ścieków"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q05_B4",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q05",
+      "question_number": 5,
+      "subpart_id": "B4",
+      "pdf_page": 4,
+      "prompt": "powiaty, w których ponad 60% ludności jest obsługiwana przez oczyszczalnie ścieków?",
+      "answer": [
+        "TAK"
+      ],
+      "data": {
+        "options": [
+          "TAK",
+          "NIE"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q5"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q5-1.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            21,
+            459,
+            296,
+            758
+          ],
+          "description": "Zasięgi wybranych gatunków drzew"
+        },
+        {
+          "path": "illustrations/q5-2.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            305,
+            459,
+            581,
+            747
+          ],
+          "description": "Oczyszczalnie ścieków"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q05_B5",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q05",
+      "question_number": 5,
+      "subpart_id": "B5",
+      "pdf_page": 4,
+      "prompt": "wartość odsetka ludności nie korzystającej z oczyszczalni ścieków w powiecie?",
+      "answer": [
+        "NIE"
+      ],
+      "data": {
+        "options": [
+          "TAK",
+          "NIE"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q5"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q5-1.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            21,
+            459,
+            296,
+            758
+          ],
+          "description": "Zasięgi wybranych gatunków drzew"
+        },
+        {
+          "path": "illustrations/q5-2.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            305,
+            459,
+            581,
+            747
+          ],
+          "description": "Oczyszczalnie ścieków"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ]
+      }
+    },
+    {
+      "id": "OG_039_II_P1_Q05_B6",
+      "edition_id": "OG_039",
+      "stage": 2,
+      "session": 1,
+      "parent_id": "OG_039_II_P1_Q05",
+      "question_number": 5,
+      "subpart_id": "B6",
+      "pdf_page": 4,
+      "prompt": "wszystkie gminy, w których ponad 60% ludności jest obsługiwana przez oczyszczalnie ścieków?",
+      "answer": [
+        "NIE"
+      ],
+      "data": {
+        "options": [
+          "TAK",
+          "NIE"
+        ]
+      },
+      "type": "wielokrotny wybór",
+      "points": null,
+      "grading_criteria": null,
+      "difficulty": 3,
+      "topic_ids": [
+        "OG_039.p1.q5"
+      ],
+      "required_skills": [],
+      "solution_steps": [],
+      "geographic_explanation": "",
+      "verification_status": "verified_pdf",
+      "explanation_provenance": "official_key",
+      "illustrations": [
+        {
+          "path": "illustrations/q5-1.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            21,
+            459,
+            296,
+            758
+          ],
+          "description": "Zasięgi wybranych gatunków drzew"
+        },
+        {
+          "path": "illustrations/q5-2.png",
+          "pdf_page": 4,
+          "bbox_pt": [
+            305,
+            459,
+            581,
+            747
+          ],
+          "description": "Oczyszczalnie ścieków"
+        }
+      ],
+      "source": "source.pdf",
+      "official_source": {
+        "worksheet": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_T.pdf",
+        "key": "https://www.olimpiadageograficzna.edu.pl/wp-content/uploads/2013/03/XXXIX_O_1_O.pdf",
+        "worksheet_pages": [
+          4
+        ],
+        "key_pages": [
+          4
+        ]
+      }
     }
   ],
   "edition_id": "OG_039",
   "parents": [
+    {
+      "id": "OG_039_II_P1_Q01",
+      "edition_id": "OG_039",
+      "question_number": 1,
+      "pdf_pages": [
+        1
+      ],
+      "part_ids": [
+        "OG_039_II_P1_Q01_A_tok",
+        "OG_039_II_P1_Q01_A",
+        "OG_039_II_P1_Q01_B_tok",
+        "OG_039_II_P1_Q01_B",
+        "OG_039_II_P1_Q01_C_tok",
+        "OG_039_II_P1_Q01_C"
+      ],
+      "original_source_text_with_key": "A. Mapę w skali 1:800 000 zmniejszono do 80% jej pierwotnych wymiarów (w znaczeniu liniowym). Oblicz\n   skalę zmniejszonej mapy.\n  Miejsce na obowiązkowe obliczenia:\n\n   Przykładowy sposób rozwiązania:\n      1                  1       8          1\n              80%                 \n   800 000             800 000 10        1 000 000\n\n\n   Odpowiedź: Skala zmniejszonej mapy wynosi 1:1 000 000.\n\n\nB. Na podstawie mapy topograficznej narysowano profil rzeźby terenu, na którym różnica wysokości między\n   najwyżej i najniżej położonym punktem wynosi 23 mm. W rzeczywistości różnica wysokości wynosi 115 m.\n   Oblicz skalę pionową profilu.\n  Miejsce na obowiązkowe obliczenia:\n\n   Przykładowy sposób rozwiązania:\n   23 mm – 115 m                     2,3 cm – 115 m           1 cm – 50 m\n\n  Odpowiedź: Skala pionowa profilu wynosi 1:5 000.\n\n\nC. Na podstawie mapy topograficznej narysowano profil rzeźby terenu, którego skala pionowa wynosi 1:20 000.\n   Oblicz skalę poziomą mapy topograficznej wiedząc, że do narysowania profilu zastosowano przewyższenie\n   5:1.\n  Miejsce na obowiązkowe obliczenia:\n\n   Przykładowy sposób rozwiązania:\n                                                                    1       1         1\n   Skala pozioma jest 5 razy mniejsza niż skala pionowa, więc                  \n                                                                  20 000 5          100 000\n\n  Odpowiedź: Skala pozioma mapy topograficznej wynosi 1:100 000.",
+      "exercise_text": "A. Mapę w skali 1:800 000 zmniejszono do 80% jej pierwotnych wymiarów (w znaczeniu liniowym). Oblicz\n   skalę zmniejszonej mapy.\n  Miejsce na obowiązkowe obliczenia:\n\n\n\n\n   Odpowiedź: Skala zmniejszonej mapy wynosi 1: ...........................\n\nB. Na podstawie mapy topograficznej narysowano profil rzeźby terenu, na którym różnica wysokości między\n   najwyżej i najniżej położonym punktem wynosi 23 mm. W rzeczywistości różnica wysokości wynosi 115 m.\n   Oblicz skalę pionową profilu.\n  Miejsce na obowiązkowe obliczenia:\n\n\n\n\n  Odpowiedź: Skala pionowa profilu wynosi 1: ...........................\n\nC. Na podstawie mapy topograficznej narysowano profil rzeźby terenu, którego skala pionowa wynosi 1:20 000.\n   Oblicz skalę poziomą mapy topograficznej wiedząc, że do narysowania profilu zastosowano przewyższenie\n   5:1.\n  Miejsce na obowiązkowe obliczenia:\n\n\n\n\n  Odpowiedź: Skala pozioma mapy topograficznej wynosi 1: ..........................."
+    },
+    {
+      "id": "OG_039_II_P1_Q02",
+      "edition_id": "OG_039",
+      "question_number": 2,
+      "pdf_pages": [
+        2
+      ],
+      "part_ids": [
+        "OG_039_II_P1_Q02_1",
+        "OG_039_II_P1_Q02_2",
+        "OG_039_II_P1_Q02_3",
+        "OG_039_II_P1_Q02_4",
+        "OG_039_II_P1_Q02_5"
+      ],
+      "original_source_text_with_key": "Uszereguj skale od największej do najmniejszej. Wpisz odpowiednie litery (A-E) w wykropkowane miejsca.\n(skala największa) B – D – C – E – A (skala najmniejsza)\n                                                                1\nA. 1 cm – 25 km                B. 1:2000               C.\n                                                            100 000\n\n\nD.\n\n\n\nE.\n\n\n      4           0            4           8               12           16      20 km",
+      "exercise_text": "Uszereguj skale od największej do najmniejszej. Wpisz odpowiednie litery (A-E) w wykropkowane miejsca.\n(skala największa) .......... – .......... – .......... – .......... – .......... (skala najmniejsza)\n                                                                              1\nA. 1 cm – 25 km                         B. 1:2000                     C.\n                                                                           100 000\n\n\nD.\n\n\n\nE.\n\n\n        4               0               4               8                12             16              20 km"
+    },
+    {
+      "id": "OG_039_II_P1_Q03",
+      "edition_id": "OG_039",
+      "question_number": 3,
+      "pdf_pages": [
+        2,
+        3
+      ],
+      "part_ids": [
+        "OG_039_II_P1_Q03_A1",
+        "OG_039_II_P1_Q03_A2",
+        "OG_039_II_P1_Q03_A3",
+        "OG_039_II_P1_Q03_A4",
+        "OG_039_II_P1_Q03_A5",
+        "OG_039_II_P1_Q03_A6",
+        "OG_039_II_P1_Q03_B1",
+        "OG_039_II_P1_Q03_B2",
+        "OG_039_II_P1_Q03_B3",
+        "OG_039_II_P1_Q03_B4",
+        "OG_039_II_P1_Q03_B5",
+        "OG_039_II_P1_Q03_C1",
+        "OG_039_II_P1_Q03_C2",
+        "OG_039_II_P1_Q03_C3",
+        "OG_039_II_P1_Q03_C4",
+        "OG_039_II_P1_Q03_C5"
+      ],
+      "original_source_text_with_key": "A. Rozpoznaj, które odwzorowanie wykorzystano do narysowania niżej zamieszczonych map. Odpowiedź\n   zaznacz w postaci „X” w odpowiednich komórkach w tabeli.\n\n                                                   Odwzorowanie\n     Mapa\n                  azymutalne               stożkowe                   walcowe     żadne z podanych\n       a                                                                                 X\n       b                                                                X\n       c                                                                                 X\n       d               X\n       e                                       X\n          f                                                                              X\n\nB. Które z wymienionych odwzorowań w położeniu normalnym jest najczęściej stosowane do prezentacji\n   następujących obszarów i zagadnień? Wstaw „X” w odpowiednie komórki w tabeli.\n\n                                                          Odwzorowanie w położeniu normalnym\n         Obszar / zagadnienie\n                                               azymutalne              stożkowe                 walcowe\n\n Antarktyda                                         X\n\n Australia                                                                X\n Obszary o niskich szerokościach\n                                                                                                    X\n geograficznych\n Organizacje gospodarcze w Europie                                        X\n\n Strefy czasowe na świecie                                                                          X\n\n\nC. Rozpoznaj rodzaj odwzorowania na podstawie opisu kształtu wybranych elementów siatki kartograficznej.\n   Wstaw „X” w odpowiednie komórki w tabeli.\n\n                                                                      Odwzorowanie w położeniu normalnym\n             Opis kształtu elementów siatki kartograficznej\n                                                                      azymutalne         stożkowe       walcowe\n\n Obrazami południków są równoległe odcinki o jednakowej długości                                          X\n\n Obrazami równoleżników są łuki okręgów współśrodkowych                                     X\n\n Obrazami równoleżników są okręgi współśrodkowe                           X\n\n Obrazem równika jest odcinek                                                                             X\n Obrazem bieguna jest punkt, z którego we wszystkich kierunkach\n                                                                          X\n odchodzą południki",
+      "exercise_text": "A. Rozpoznaj, które odwzorowanie wykorzystano do narysowania niżej zamieszczonych map. Odpowiedź\n   zaznacz w postaci „X” w odpowiednich komórkach w tabeli.\n\n                                                                  Odwzorowanie\n       Mapa\n                         azymutalne                    stożkowe                      walcowe              żadne z podanych\n          a\n         b\n          c\n         d\n          e\n            f\n\nB. Które z wymienionych odwzorowań w położeniu normalnym jest najczęściej stosowane do prezentacji\n   następujących obszarów i zagadnień? Wstaw „X” w odpowiednie komórki w tabeli.\n\n                                                         Odwzorowanie w położeniu normalnym\n         Obszar / zagadnienie\n                                               azymutalne             stożkowe                walcowe\n\n Antarktyda\n\n Australia\n Obszary o niskich szerokościach\n geograficznych\n Organizacje gospodarcze w Europie\n\n Strefy czasowe na świecie\n\n\nC. Rozpoznaj rodzaj odwzorowania na podstawie opisu kształtu wybranych elementów siatki kartograficznej.\n   Wstaw „X” w odpowiednie komórki w tabeli.\n\n                                                                     Odwzorowanie w położeniu normalnym\n             Opis kształtu elementów siatki kartograficznej\n                                                                     azymutalne     stożkowe      walcowe\n\n Obrazami południków są równoległe odcinki o jednakowej długości\n\n Obrazami równoleżników są łuki okręgów współśrodkowych\n\n Obrazami równoleżników są okręgi współśrodkowe\n\n Obrazem równika jest odcinek\n Obrazem bieguna jest punkt, z którego we wszystkich kierunkach\n odchodzą południki"
+    },
     {
       "id": "OG_039_II_P1_Q04",
       "edition_id": "OG_039",
@@ -216,6 +2547,30 @@
       ],
       "original_source_text_with_key": "Podaj nazwy izolinii, których opisy zamieszczono w tabeli. Odpowiedzi wybierz spośród poniższych.\nizobara, izobata, izochrona, izodensa, izohieta, izohipsa, izotacha, izoterma\n\n\n                          Opis izolinii                                  Nazwa izolinii\n\n      Linia jednakowej gęstości zjawiska                                      izodensa\n\n      Linia jednakowej głębokości wód                                         izobata\n\n      Linia jednakowej odległości czasowej                                 izochrona\n\n      Linia jednakowych opadów atmosferycznych                                izohieta",
       "exercise_text": "Podaj nazwy izolinii, których opisy zamieszczono w tabeli. Odpowiedzi wybierz spośród poniższych.\nizobara, izobata, izochrona, izodensa, izohieta, izohipsa, izotacha, izoterma\n\n\n                          Opis izolinii                                 Nazwa izolinii\n\n      Linia jednakowej gęstości zjawiska\n\n      Linia jednakowej głębokości wód\n\n      Linia jednakowej odległości czasowej\n\n      Linia jednakowych opadów atmosferycznych"
+    },
+    {
+      "id": "OG_039_II_P1_Q05",
+      "edition_id": "OG_039",
+      "question_number": 5,
+      "pdf_pages": [
+        4
+      ],
+      "part_ids": [
+        "OG_039_II_P1_Q05_A1",
+        "OG_039_II_P1_Q05_A2",
+        "OG_039_II_P1_Q05_A3",
+        "OG_039_II_P1_Q05_A4",
+        "OG_039_II_P1_Q05_A5",
+        "OG_039_II_P1_Q05_A6",
+        "OG_039_II_P1_Q05_B1",
+        "OG_039_II_P1_Q05_B2",
+        "OG_039_II_P1_Q05_B3",
+        "OG_039_II_P1_Q05_B4",
+        "OG_039_II_P1_Q05_B5",
+        "OG_039_II_P1_Q05_B6"
+      ],
+      "original_source_text_with_key": "Zaznacz prawidłowe odpowiedzi („X” w komórce „tak” lub „nie”).\n\nA. Czy na podstawie mapy „Zasięgi wybranych gatunków drzew” (patrz niżej) można określić:\n\n                                                                                                  TAK         NIE\n gęstość występowania dębu bezszypułkowego?                                                                   X\n konkretne miejsce, w którym na pewno rośnie jodła europejska?                                                X\n konkretne miejsce, w którym na pewno rosną cis europejski i jodła pospolita?                                 X\n obszar, na którym może rosnąć cis europejski?                                                      X\n obszar, na którym nie występują żadne z prezentowanych gatunków drzew?                                       X\n obszar występowania w Polsce co najmniej trzech prezentowanych gatunków drzew?                     X\n\n\nB. Czy na podstawie mapy „Oczyszczalnie ścieków” (patrz niżej) można określić:\n                                                                                                  TAK         NIE\n gęstość zaludnienia w konkretnym powiecie?                                                                   X\n liczbę ludności w powiecie?                                                                                  X\n liczbę oczyszczalni ścieków w powiecie?                                                                      X\n powiaty, w których ponad 60% ludności jest obsługiwana przez oczyszczalnie ścieków?               X\n wartość odsetka ludności nie korzystającej z oczyszczalni ścieków w powiecie?                                X\n wszystkie gminy, w których ponad 60% ludności jest obsługiwana przez oczyszczalnie ścieków?                  X\n\n\n\n\n                                                             źródło map: Wieczorek M., Byer B. (red.), 2005",
+      "exercise_text": "Zaznacz prawidłowe odpowiedzi („X” w komórce „tak” lub „nie”).\n\nA. Czy na podstawie mapy „Zasięgi wybranych gatunków drzew” (patrz niżej) można określić:\n\n                                                                                                  TAK         NIE\n gęstość występowania dębu bezszypułkowego?\n konkretne miejsce, w którym na pewno rośnie jodła europejska?\n konkretne miejsce, w którym na pewno rosną cis europejski i jodła pospolita?\n obszar, na którym może rosnąć cis europejski?\n obszar, na którym nie występują żadne z prezentowanych gatunków drzew?\n obszar występowania w Polsce co najmniej trzech prezentowanych gatunków drzew?\n\n\nB. Czy na podstawie mapy „Oczyszczalnie ścieków” (patrz niżej) można określić:\n                                                                                                  TAK         NIE\n gęstość zaludnienia w konkretnym powiecie?\n liczbę ludności w powiecie?\n liczbę oczyszczalni ścieków w powiecie?\n powiaty, w których ponad 60% ludności jest obsługiwana przez oczyszczalnie ścieków?\n wartość odsetka ludności nie korzystającej z oczyszczalni ścieków w powiecie?\n wszystkie gminy, w których ponad 60% ludności jest obsługiwana przez oczyszczalnie ścieków?\n\n\n\n\n                                                             źródło map: Wieczorek M., Byer B. (red.), 2005"
     }
   ],
   "school_year": "2012/2013",

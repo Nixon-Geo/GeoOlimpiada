@@ -1,9 +1,176 @@
 {
   "version": 1,
   "texts": {
-    "OG_039_II_P1_Q04": "Podaj nazwy izolinii, których opisy zamieszczono w tabeli. Odpowiedzi wybierz spośród poniższych.\nizobara, izobata, izochrona, izodensa, izohieta, izohipsa, izotacha, izoterma\n\n\n                          Opis izolinii                                 Nazwa izolinii\n\n      Linia jednakowej gęstości zjawiska\n\n      Linia jednakowej głębokości wód\n\n      Linia jednakowej odległości czasowej\n\n      Linia jednakowych opadów atmosferycznych"
+    "OG_039_II_P1_Q01": "A. Mapę w skali 1:800 000 zmniejszono do 80% jej pierwotnych wymiarów (w znaczeniu liniowym). Oblicz\n   skalę zmniejszonej mapy.\n  Miejsce na obowiązkowe obliczenia:\n\n\n\n\n   Odpowiedź: Skala zmniejszonej mapy wynosi 1: ...........................\n\nB. Na podstawie mapy topograficznej narysowano profil rzeźby terenu, na którym różnica wysokości między\n   najwyżej i najniżej położonym punktem wynosi 23 mm. W rzeczywistości różnica wysokości wynosi 115 m.\n   Oblicz skalę pionową profilu.\n  Miejsce na obowiązkowe obliczenia:\n\n\n\n\n  Odpowiedź: Skala pionowa profilu wynosi 1: ...........................\n\nC. Na podstawie mapy topograficznej narysowano profil rzeźby terenu, którego skala pionowa wynosi 1:20 000.\n   Oblicz skalę poziomą mapy topograficznej wiedząc, że do narysowania profilu zastosowano przewyższenie\n   5:1.\n  Miejsce na obowiązkowe obliczenia:\n\n\n\n\n  Odpowiedź: Skala pozioma mapy topograficznej wynosi 1: ...........................",
+    "OG_039_II_P1_Q02": "Uszereguj skale od największej do najmniejszej. Wpisz odpowiednie litery (A-E) w wykropkowane miejsca.\n(skala największa) .......... – .......... – .......... – .......... – .......... (skala najmniejsza)\n                                                                              1\nA. 1 cm – 25 km                         B. 1:2000                     C.\n                                                                           100 000\n\n\nD.\n\n\n\nE.\n\n\n        4               0               4               8                12             16              20 km",
+    "OG_039_II_P1_Q03": "A. Rozpoznaj, które odwzorowanie wykorzystano do narysowania niżej zamieszczonych map. Odpowiedź\n   zaznacz w postaci „X” w odpowiednich komórkach w tabeli.\n\n                                                                  Odwzorowanie\n       Mapa\n                         azymutalne                    stożkowe                      walcowe              żadne z podanych\n          a\n         b\n          c\n         d\n          e\n            f\n\nB. Które z wymienionych odwzorowań w położeniu normalnym jest najczęściej stosowane do prezentacji\n   następujących obszarów i zagadnień? Wstaw „X” w odpowiednie komórki w tabeli.\n\n                                                         Odwzorowanie w położeniu normalnym\n         Obszar / zagadnienie\n                                               azymutalne             stożkowe                walcowe\n\n Antarktyda\n\n Australia\n Obszary o niskich szerokościach\n geograficznych\n Organizacje gospodarcze w Europie\n\n Strefy czasowe na świecie\n\n\nC. Rozpoznaj rodzaj odwzorowania na podstawie opisu kształtu wybranych elementów siatki kartograficznej.\n   Wstaw „X” w odpowiednie komórki w tabeli.\n\n                                                                     Odwzorowanie w położeniu normalnym\n             Opis kształtu elementów siatki kartograficznej\n                                                                     azymutalne     stożkowe      walcowe\n\n Obrazami południków są równoległe odcinki o jednakowej długości\n\n Obrazami równoleżników są łuki okręgów współśrodkowych\n\n Obrazami równoleżników są okręgi współśrodkowe\n\n Obrazem równika jest odcinek\n Obrazem bieguna jest punkt, z którego we wszystkich kierunkach\n odchodzą południki",
+    "OG_039_II_P1_Q04": "Podaj nazwy izolinii, których opisy zamieszczono w tabeli. Odpowiedzi wybierz spośród poniższych.\nizobara, izobata, izochrona, izodensa, izohieta, izohipsa, izotacha, izoterma\n\n\n                          Opis izolinii                                 Nazwa izolinii\n\n      Linia jednakowej gęstości zjawiska\n\n      Linia jednakowej głębokości wód\n\n      Linia jednakowej odległości czasowej\n\n      Linia jednakowych opadów atmosferycznych",
+    "OG_039_II_P1_Q05": "Zaznacz prawidłowe odpowiedzi („X” w komórce „tak” lub „nie”).\n\nA. Czy na podstawie mapy „Zasięgi wybranych gatunków drzew” (patrz niżej) można określić:\n\n                                                                                                  TAK         NIE\n gęstość występowania dębu bezszypułkowego?\n konkretne miejsce, w którym na pewno rośnie jodła europejska?\n konkretne miejsce, w którym na pewno rosną cis europejski i jodła pospolita?\n obszar, na którym może rosnąć cis europejski?\n obszar, na którym nie występują żadne z prezentowanych gatunków drzew?\n obszar występowania w Polsce co najmniej trzech prezentowanych gatunków drzew?\n\n\nB. Czy na podstawie mapy „Oczyszczalnie ścieków” (patrz niżej) można określić:\n                                                                                                  TAK         NIE\n gęstość zaludnienia w konkretnym powiecie?\n liczbę ludności w powiecie?\n liczbę oczyszczalni ścieków w powiecie?\n powiaty, w których ponad 60% ludności jest obsługiwana przez oczyszczalnie ścieków?\n wartość odsetka ludności nie korzystającej z oczyszczalni ścieków w powiecie?\n wszystkie gminy, w których ponad 60% ludności jest obsługiwana przez oczyszczalnie ścieków?\n\n\n\n\n                                                             źródło map: Wieczorek M., Byer B. (red.), 2005"
   },
   "layouts": {
+    "OG_039_II_P1_Q01": [
+      {
+        "text": "A. Mapę w skali 1:800 000 zmniejszono do 80% jej pierwotnych wymiarów (w znaczeniu liniowym). Oblicz skalę zmniejszonej mapy."
+      },
+      {
+        "text": "Miejsce na obowiązkowe obliczenia:"
+      },
+      {
+        "part": "OG_039_II_P1_Q01_A_tok",
+        "kind": "field"
+      },
+      {
+        "text": "Odpowiedź: Skala zmniejszonej mapy wynosi 1:"
+      },
+      {
+        "part": "OG_039_II_P1_Q01_A",
+        "kind": "field"
+      },
+      {
+        "text": "B. Na podstawie mapy topograficznej narysowano profil rzeźby terenu, na którym różnica wysokości między najwyżej i najniżej położonym punktem wynosi 23 mm. W rzeczywistości różnica wysokości wynosi 115 m. Oblicz skalę pionową profilu."
+      },
+      {
+        "text": "Miejsce na obowiązkowe obliczenia:"
+      },
+      {
+        "part": "OG_039_II_P1_Q01_B_tok",
+        "kind": "field"
+      },
+      {
+        "text": "Odpowiedź: Skala pionowa profilu wynosi 1:"
+      },
+      {
+        "part": "OG_039_II_P1_Q01_B",
+        "kind": "field"
+      },
+      {
+        "text": "C. Na podstawie mapy topograficznej narysowano profil rzeźby terenu, którego skala pionowa wynosi 1:20 000. Oblicz skalę poziomą mapy topograficznej wiedząc, że do narysowania profilu zastosowano przewyższenie 5:1."
+      },
+      {
+        "text": "Miejsce na obowiązkowe obliczenia:"
+      },
+      {
+        "part": "OG_039_II_P1_Q01_C_tok",
+        "kind": "field"
+      },
+      {
+        "text": "Odpowiedź: Skala pozioma mapy topograficznej wynosi 1:"
+      },
+      {
+        "part": "OG_039_II_P1_Q01_C",
+        "kind": "field"
+      }
+    ],
+    "OG_039_II_P1_Q02": [
+      {
+        "text": "Uszereguj skale od największej do najmniejszej. Wpisz odpowiednie litery (A-E) w wykropkowane miejsca."
+      },
+      {
+        "art": "illustrations/q2-1.png"
+      },
+      {
+        "text": "(skala największa)"
+      },
+      {
+        "part": "OG_039_II_P1_Q02_1",
+        "kind": "field"
+      },
+      {
+        "part": "OG_039_II_P1_Q02_2",
+        "kind": "field"
+      },
+      {
+        "part": "OG_039_II_P1_Q02_3",
+        "kind": "field"
+      },
+      {
+        "part": "OG_039_II_P1_Q02_4",
+        "kind": "field"
+      },
+      {
+        "part": "OG_039_II_P1_Q02_5",
+        "kind": "field"
+      },
+      {
+        "text": "(skala najmniejsza)"
+      }
+    ],
+    "OG_039_II_P1_Q03": [
+      {
+        "text": "A. Rozpoznaj, które odwzorowanie wykorzystano do narysowania niżej zamieszczonych map. Odpowiedź zaznacz w postaci „X” w odpowiednich komórkach w tabeli."
+      },
+      {
+        "art": "illustrations/q3-1.png"
+      },
+      {
+        "text": "Odwzorowanie"
+      },
+      {
+        "matrix": [
+          "OG_039_II_P1_Q03_A1",
+          "OG_039_II_P1_Q03_A2",
+          "OG_039_II_P1_Q03_A3",
+          "OG_039_II_P1_Q03_A4",
+          "OG_039_II_P1_Q03_A5",
+          "OG_039_II_P1_Q03_A6"
+        ],
+        "heading": "Mapa",
+        "options": [
+          "azymutalne",
+          "stożkowe",
+          "walcowe",
+          "żadne z podanych"
+        ],
+        "maxPerRow": 1,
+        "maxTotal": 6
+      },
+      {
+        "text": "B. Które z wymienionych odwzorowań w położeniu normalnym jest najczęściej stosowane do prezentacji następujących obszarów i zagadnień? Wstaw „X” w odpowiednie komórki w tabeli."
+      },
+      {
+        "text": "Odwzorowanie w położeniu normalnym"
+      },
+      {
+        "matrix": [
+          "OG_039_II_P1_Q03_B1",
+          "OG_039_II_P1_Q03_B2",
+          "OG_039_II_P1_Q03_B3",
+          "OG_039_II_P1_Q03_B4",
+          "OG_039_II_P1_Q03_B5"
+        ],
+        "heading": "Obszar / zagadnienie",
+        "options": [
+          "azymutalne",
+          "stożkowe",
+          "walcowe"
+        ],
+        "maxPerRow": 1,
+        "maxTotal": 5
+      },
+      {
+        "text": "C. Rozpoznaj rodzaj odwzorowania na podstawie opisu kształtu wybranych elementów siatki kartograficznej. Wstaw „X” w odpowiednie komórki w tabeli."
+      },
+      {
+        "text": "Odwzorowanie w położeniu normalnym"
+      },
+      {
+        "matrix": [
+          "OG_039_II_P1_Q03_C1",
+          "OG_039_II_P1_Q03_C2",
+          "OG_039_II_P1_Q03_C3",
+          "OG_039_II_P1_Q03_C4",
+          "OG_039_II_P1_Q03_C5"
+        ],
+        "heading": "Opis kształtu elementów siatki kartograficznej",
+        "options": [
+          "azymutalne",
+          "stożkowe",
+          "walcowe"
+        ],
+        "maxPerRow": 1,
+        "maxTotal": 5
+      }
+    ],
     "OG_039_II_P1_Q04": [
       {
         "text": "Podaj nazwy izolinii, których opisy zamieszczono w tabeli. Odpowiedzi wybierz spośród poniższych.\nizobara, izobata, izochrona, izodensa, izohieta, izohipsa, izotacha, izoterma"
@@ -32,7 +199,72 @@
           ]
         ]
       }
+    ],
+    "OG_039_II_P1_Q05": [
+      {
+        "text": "Zaznacz prawidłowe odpowiedzi („X” w komórce „tak” lub „nie”)."
+      },
+      {
+        "text": "A. Czy na podstawie mapy „Zasięgi wybranych gatunków drzew” (patrz niżej) można określić:"
+      },
+      {
+        "art": "illustrations/q5-1.png"
+      },
+      {
+        "matrix": [
+          "OG_039_II_P1_Q05_A1",
+          "OG_039_II_P1_Q05_A2",
+          "OG_039_II_P1_Q05_A3",
+          "OG_039_II_P1_Q05_A4",
+          "OG_039_II_P1_Q05_A5",
+          "OG_039_II_P1_Q05_A6"
+        ],
+        "heading": "A",
+        "options": [
+          "TAK",
+          "NIE"
+        ],
+        "maxPerRow": 1,
+        "maxTotal": 6
+      },
+      {
+        "text": "B. Czy na podstawie mapy „Oczyszczalnie ścieków” (patrz niżej) można określić:"
+      },
+      {
+        "art": "illustrations/q5-2.png"
+      },
+      {
+        "matrix": [
+          "OG_039_II_P1_Q05_B1",
+          "OG_039_II_P1_Q05_B2",
+          "OG_039_II_P1_Q05_B3",
+          "OG_039_II_P1_Q05_B4",
+          "OG_039_II_P1_Q05_B5",
+          "OG_039_II_P1_Q05_B6"
+        ],
+        "heading": "B",
+        "options": [
+          "TAK",
+          "NIE"
+        ],
+        "maxPerRow": 1,
+        "maxTotal": 6
+      }
     ]
   },
-  "assets": {}
+  "assets": {
+    "illustrations/q2-1.png": "illustrations/q2-1.png",
+    "illustrations/q3-1.png": "illustrations/q3-1.png",
+    "illustrations/q5-1.png": "illustrations/q5-1.png",
+    "illustrations/q5-2.png": "illustrations/q5-2.png"
+  },
+  "option_texts": {
+    "OG_039_II_P1_Q02": {
+      "A": "1 cm – 25 km",
+      "B": "1:2000",
+      "C": "1/100 000",
+      "D": "podziałka liniowa w metrach (do 1000 m)",
+      "E": "podziałka transwersalna w kilometrach (do 20 km)"
+    }
+  }
 }

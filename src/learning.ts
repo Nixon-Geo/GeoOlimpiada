@@ -135,7 +135,7 @@ function comparable(value: Value | undefined): string {
   return value == null ? '' : normalize(String(value))
 }
 export function matchesResponse(expected: Value | undefined, response: Value | undefined) {
-  if (typeof expected === 'number' && typeof response === 'string') return response.trim() !== '' && Number(response.replace(',', '.')) === expected
+  if (typeof expected === 'number' && typeof response === 'string') return response.trim() !== '' && Number(response.trim().replace(/(?<=\d)[ \u00a0\u202f](?=\d{3}(?:\D|$))/g, '').replace(',', '.')) === expected
   return comparable(expected) === comparable(response)
 }
 export function scoreResponse(question: Question, response: Value | undefined): number | undefined {

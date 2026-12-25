@@ -1,0 +1,5484 @@
+{
+  "OG_038/P1": {
+    "copies": [
+      "XXXVIII_O_1_O.pdf"
+    ],
+    "sha256": "5a342ee5ce677607668a4f57701986d492e5bff73397486a4e4bd79e03148ee1",
+    "tasks": {
+      "1": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "2": {
+        "pages": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji",
+          "E": "Wymagające weryfikacji",
+          "F": "Wymagające weryfikacji",
+          "G": "Wymagające weryfikacji"
+        }
+      },
+      "3": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "4": {
+        "pages": [
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji",
+          "E": "Wymagające weryfikacji"
+        }
+      },
+      "5": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "6": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji",
+          "E": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_038/P2": {
+    "copies": [
+      "XXXVIII_O_2_O.pdf"
+    ],
+    "sha256": "2873ad592e2a3ae6a2528acecb9cd2bcfc3ce7e40bc12290be27cca82ccf33d7",
+    "tasks": {
+      "7": {
+        "pages": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji",
+          "E": "Wymagające weryfikacji"
+        }
+      },
+      "8": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "9": {
+        "pages": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji"
+        }
+      },
+      "10": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "11": {
+        "pages": [
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji"
+        }
+      },
+      "12": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji"
+        }
+      },
+      "13": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji",
+          "E": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_038/P3": {
+    "copies": [
+      "XXXVIII_O_3_O.pdf"
+    ],
+    "sha256": "dbfb3f29b4194ea0fb13462bc1389bc9ae0e0c7cab02d3f8c47bea316f111828",
+    "tasks": {
+      "14": {
+        "pages": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "15": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "16": {
+        "pages": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "17": {
+        "pages": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "18": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "19": {
+        "pages": [
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "20": {
+        "pages": [
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "21": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "22": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_039/P1": {
+    "copies": [
+      "XXXIX_O_1_O.pdf"
+    ],
+    "sha256": "638602033322918b25d6b026a13cb5be375cee4749fc0493a6f2e10d7f318510",
+    "tasks": {
+      "1": {
+        "pages": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "fields": [
+          "A_tok",
+          "A",
+          "B_tok",
+          "B",
+          "C_tok",
+          "C"
+        ],
+        "state": "Zaimportowane",
+        "markers": {
+          "A_tok": "Zaimportowane",
+          "A": "Zaimportowane",
+          "B_tok": "Zaimportowane",
+          "B": "Zaimportowane",
+          "C_tok": "Zaimportowane",
+          "C": "Zaimportowane"
+        }
+      },
+      "2": {
+        "pages": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "fields": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "state": "Zaimportowane",
+        "markers": {
+          "1": "Zaimportowane",
+          "2": "Zaimportowane",
+          "3": "Zaimportowane",
+          "4": "Zaimportowane",
+          "5": "Zaimportowane"
+        }
+      },
+      "3": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A6",
+          "B1",
+          "B2",
+          "B3",
+          "B4",
+          "B5",
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5"
+        ],
+        "state": "Zaimportowane",
+        "markers": {
+          "A1": "Zaimportowane",
+          "A2": "Zaimportowane",
+          "A3": "Zaimportowane",
+          "A4": "Zaimportowane",
+          "A5": "Zaimportowane",
+          "A6": "Zaimportowane",
+          "B1": "Zaimportowane",
+          "B2": "Zaimportowane",
+          "B3": "Zaimportowane",
+          "B4": "Zaimportowane",
+          "B5": "Zaimportowane",
+          "C1": "Zaimportowane",
+          "C2": "Zaimportowane",
+          "C3": "Zaimportowane",
+          "C4": "Zaimportowane",
+          "C5": "Zaimportowane"
+        }
+      },
+      "4": {
+        "pages": [
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ],
+        "fields": [
+          "1_1",
+          "2_1",
+          "3_1",
+          "4_1"
+        ],
+        "state": "Już poprawne",
+        "markers": {
+          "1_1": "Już poprawne",
+          "2_1": "Już poprawne",
+          "3_1": "Już poprawne",
+          "4_1": "Już poprawne"
+        }
+      },
+      "5": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A6",
+          "B1",
+          "B2",
+          "B3",
+          "B4",
+          "B5",
+          "B6"
+        ],
+        "state": "Zaimportowane",
+        "markers": {
+          "A1": "Zaimportowane",
+          "A2": "Zaimportowane",
+          "A3": "Zaimportowane",
+          "A4": "Zaimportowane",
+          "A5": "Zaimportowane",
+          "A6": "Zaimportowane",
+          "B1": "Zaimportowane",
+          "B2": "Zaimportowane",
+          "B3": "Zaimportowane",
+          "B4": "Zaimportowane",
+          "B5": "Zaimportowane",
+          "B6": "Zaimportowane"
+        }
+      }
+    }
+  },
+  "OG_039/P2": {
+    "copies": [
+      "XXXIX_O_2_O.pdf"
+    ],
+    "sha256": "cb2ed28db4b8f96efe84e2dcda093fb10e35a438080890149e849ca56e76a15b",
+    "tasks": {
+      "6": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji"
+        }
+      },
+      "7": {
+        "pages": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "8": {
+        "pages": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "9": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "state": "Wymagające weryfikacji",
+        "reason": "Sprawdzić układ pól i klucz",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "10": {
+        "pages": [
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji"
+        }
+      },
+      "11": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji"
+        }
+      },
+      "12": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji"
+        }
+      },
+      "13": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_039/P3": {
+    "copies": [
+      "XXXIX_O_3_O.pdf"
+    ],
+    "sha256": "55465e738e7ab20032a6b1b41c92dcbdbc7e958d349da6cfb28947983e925dae",
+    "tasks": {
+      "14": {
+        "pages": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji",
+          "E": "Wymagające weryfikacji",
+          "F": "Wymagające weryfikacji",
+          "G": "Wymagające weryfikacji",
+          "H": "Wymagające weryfikacji",
+          "I": "Wymagające weryfikacji",
+          "J": "Wymagające weryfikacji",
+          "K": "Wymagające weryfikacji",
+          "L": "Wymagające weryfikacji"
+        }
+      },
+      "15": {
+        "pages": [
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji",
+          "E": "Wymagające weryfikacji",
+          "F": "Wymagające weryfikacji",
+          "G": "Wymagające weryfikacji",
+          "H": "Wymagające weryfikacji",
+          "I": "Wymagające weryfikacji",
+          "J": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_040/P1": {
+    "copies": [
+      "P1_odp (2).pdf"
+    ],
+    "sha256": "2f92fbfa6eec3ef18594743198be34015159f784203b7fe81ddcb36266806ac7",
+    "tasks": {
+      "1": {
+        "pages": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "2": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji",
+          "E": "Wymagające weryfikacji",
+          "F": "Wymagające weryfikacji",
+          "G": "Wymagające weryfikacji",
+          "H": "Wymagające weryfikacji"
+        }
+      },
+      "3": {
+        "pages": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "4": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "5": {
+        "pages": [
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "6": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_040/P2": {
+    "copies": [
+      "P2_odp (2).pdf"
+    ],
+    "sha256": "aa7ebc9ba2d4287bd8b0d23f6faf5bf3c5108a6d6b62bc0a4387feb81d67d337",
+    "tasks": {
+      "7": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [
+          "B1",
+          "B2",
+          "B3"
+        ],
+        "state": "Wymagające weryfikacji",
+        "reason": "Sprawdzić układ pól i klucz",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "8": {
+        "pages": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji"
+        }
+      },
+      "9": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "10": {
+        "pages": [
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji"
+        }
+      },
+      "11": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "12": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "13": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_040/P3": {
+    "copies": [
+      "P3_odp (2).pdf"
+    ],
+    "sha256": "5bbf045288b1a36b6684ae7e3f38f4b376f984d33a7b501f8a26ac628280afe3",
+    "tasks": {
+      "14": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji"
+        }
+      },
+      "15": {
+        "pages": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "16": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "17": {
+        "pages": [
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "18": {
+        "pages": [
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_041/P1": {
+    "copies": [
+      "P1_odp (1).pdf"
+    ],
+    "sha256": "c1e0db86ce59da8fa845e5a481a96b450c62419337c7802639e21125c63eab70",
+    "tasks": {
+      "1": {
+        "pages": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "2": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "3": {
+        "pages": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "4": {
+        "pages": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "5": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "6": {
+        "pages": [
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "7": {
+        "pages": [
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "8": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "9": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "10": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "11": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_041/P2": {
+    "copies": [
+      "P2_odp (1).pdf"
+    ],
+    "sha256": "7a1eba3231c99968015ca10486e2b13f67e7987e4010c5560b504ad1b4cfdc46",
+    "tasks": {
+      "12": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji",
+          "E": "Wymagające weryfikacji",
+          "F": "Wymagające weryfikacji",
+          "G": "Wymagające weryfikacji"
+        }
+      },
+      "13": {
+        "pages": [
+          [
+            2
+          ],
+          [
+            1
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji",
+          "E": "Wymagające weryfikacji",
+          "F": "Wymagające weryfikacji"
+        }
+      },
+      "14": {
+        "pages": [
+          [
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "15": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "16": {
+        "pages": [
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "17": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji",
+          "E": "Wymagające weryfikacji",
+          "F": "Wymagające weryfikacji",
+          "G": "Wymagające weryfikacji"
+        }
+      },
+      "18": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji"
+        }
+      },
+      "19": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_041/P3": {
+    "copies": [
+      "P3_odp (1).pdf"
+    ],
+    "sha256": "33740d3e5cc6a9434607f6ca3a40a09031cb393fa0083347a2d637452d9b8f6e",
+    "tasks": {
+      "20": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji",
+          "E": "Wymagające weryfikacji"
+        }
+      },
+      "21": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "22": {
+        "pages": [
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "23": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "24": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_042/P1": {
+    "copies": [
+      "P1_odp.pdf"
+    ],
+    "sha256": "f65220679aa4b2b33357455e1724d1f6a6d714380ce25039eaf9290649c9a968",
+    "tasks": {
+      "1": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "2": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji",
+          "E": "Wymagające weryfikacji",
+          "F": "Wymagające weryfikacji",
+          "G": "Wymagające weryfikacji",
+          "H": "Wymagające weryfikacji",
+          "I": "Wymagające weryfikacji",
+          "J": "Wymagające weryfikacji"
+        }
+      },
+      "3": {
+        "pages": [
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "4": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "5": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_042/P2": {
+    "copies": [
+      "P2_odp.pdf"
+    ],
+    "sha256": "86e46659a492bfeb1fd3278cc28f5135cd47cdfe6fb2aaebf1e83d615eb65a2a",
+    "tasks": {
+      "6": {
+        "pages": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "7": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "8": {
+        "pages": [
+          [
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "9": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "10": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "11": {
+        "pages": [
+          [
+            4,
+            5
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "12": {
+        "pages": [
+          [
+            5
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "13": {
+        "pages": [
+          [
+            5,
+            6
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "14": {
+        "pages": [
+          [
+            6
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_042/P3": {
+    "copies": [
+      "P3_odp.pdf"
+    ],
+    "sha256": "98bfee248cecc551b1b529797d043847f98c3a12e55c288de1ffcaa200185622",
+    "tasks": {
+      "15": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji"
+        }
+      },
+      "16": {
+        "pages": [
+          [
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji"
+        }
+      },
+      "17": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "18": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "19": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "20": {
+        "pages": [
+          [
+            4,
+            5
+          ],
+          [
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "21": {
+        "pages": [
+          [
+            5
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "22": {
+        "pages": [
+          [
+            5,
+            6
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "23": {
+        "pages": [
+          [
+            6
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_043/P1": {
+    "copies": [
+      "P1_odp_XLIII_okregi.pdf"
+    ],
+    "sha256": "3ced2980c1a4396ff9fc7512ca30c4ad905bb83838bd2c6ccf3a4fa383e10cf6",
+    "tasks": {
+      "1": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "2": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "3": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "4": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_043/P2": {
+    "copies": [
+      "P2_odp_XLIII_okregi.pdf"
+    ],
+    "sha256": "ac8710f4c8b9cef2bc4e700fdc016dacbb77ad82e10b7954efcb830148ce28c3",
+    "tasks": {
+      "5": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji",
+          "E": "Wymagające weryfikacji"
+        }
+      },
+      "6": {
+        "pages": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "7": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "8": {
+        "pages": [
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "9": {
+        "pages": [
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ],
+        "fields": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "state": "Wymagające weryfikacji",
+        "reason": "Sprawdzić układ pól i klucz",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "10": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "11": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "12": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji",
+          "E": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_043/P3": {
+    "copies": [
+      "P3_odp_XLIII_okregi.pdf"
+    ],
+    "sha256": "be7c380a0ae7a49d825424c2286384b80b57141d886fc2212782f2d226e5db65",
+    "tasks": {
+      "13": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji"
+        }
+      },
+      "14": {
+        "pages": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "15": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "16": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji"
+        }
+      },
+      "17": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "18": {
+        "pages": [
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "19": {
+        "pages": [
+          [
+            5
+          ],
+          [
+            5
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "20": {
+        "pages": [
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "21": {
+        "pages": [
+          [
+            6
+          ],
+          [
+            6
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_044/P1": {
+    "copies": [
+      "P1_odp_zielone_II_XLIV.pdf"
+    ],
+    "sha256": "4e1cfd9673069d702f8de76bc3a3f3b67c5e1854a24adb7a06cf7b11ad692b10",
+    "tasks": {
+      "1": {
+        "pages": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "2": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "3": {
+        "pages": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "4": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "5": {
+        "pages": [
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "6": {
+        "pages": [
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_044/P2": {
+    "copies": [
+      "P2_odp_zielone_II_XLIV.pdf"
+    ],
+    "sha256": "b6e6934cbf9cd1938f1fe9dd8075093c5469405631dfa307d377172ef3742c06",
+    "tasks": {
+      "7": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "8": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "9": {
+        "pages": [
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "10": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "11": {
+        "pages": [
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji"
+        }
+      },
+      "12": {
+        "pages": [
+          [
+            5
+          ],
+          [
+            5
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_044/P3": {
+    "copies": [
+      "P3_odp_zielone_II_XLIV.pdf"
+    ],
+    "sha256": "d8605899286e9a3fc8e90b58b0594de8134876674442228c8da19fe5f7398cb8",
+    "tasks": {
+      "13": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "14": {
+        "pages": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "15": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "16": {
+        "pages": [
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "17": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "18": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "19": {
+        "pages": [
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "20": {
+        "pages": [
+          [
+            5
+          ],
+          [
+            5
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "21": {
+        "pages": [
+          [
+            5
+          ],
+          [
+            5
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_046/P2": {
+    "copies": [
+      "P2_odp_XLVIOG.pdf"
+    ],
+    "sha256": "76544c536a275c0e47cee470d7e515b12502697de2f77d3e5b2f36cc89ddc227",
+    "tasks": {
+      "11": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "12": {
+        "pages": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "13": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "state": "Wymagające weryfikacji",
+        "reason": "Sprawdzić układ pól i klucz",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji",
+          "E": "Wymagające weryfikacji"
+        }
+      },
+      "14": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji",
+          "E": "Wymagające weryfikacji"
+        }
+      },
+      "15": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "16": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "17": {
+        "pages": [
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "18": {
+        "pages": [
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji",
+          "E": "Wymagające weryfikacji"
+        }
+      },
+      "19": {
+        "pages": [
+          [
+            6
+          ],
+          [
+            6
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "20": {
+        "pages": [
+          [
+            6
+          ],
+          [
+            6
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_046/P3": {
+    "copies": [
+      "P3_odp_XLVIOG.pdf"
+    ],
+    "sha256": "a00a2380ed737ed0979b9c98edea5245935d7c3b91c79ddab5d324de32e754dc",
+    "tasks": {
+      "21": {
+        "pages": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "22": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "23": {
+        "pages": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "24": {
+        "pages": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "25": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "26": {
+        "pages": [
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "27": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "28": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [
+          "A",
+          "B"
+        ],
+        "state": "Wymagające weryfikacji",
+        "reason": "Sprawdzić układ pól i klucz",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "29": {
+        "pages": [
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "30": {
+        "pages": [
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji"
+        }
+      },
+      "31": {
+        "pages": [
+          [
+            6
+          ],
+          [
+            6
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_047/P1": {
+    "copies": [
+      "P1-odp-zielone (1).pdf"
+    ],
+    "sha256": "2198d86cca5236b3677a0eda302fcbc25ac23853180ae9c6d0abf879bea23e72",
+    "tasks": {
+      "1": {
+        "pages": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji"
+        }
+      },
+      "2": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "3": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "4": {
+        "pages": [
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "5": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "6": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "7": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_047/P2": {
+    "copies": [
+      "P2-odp-zielone (1).pdf"
+    ],
+    "sha256": "5af652be377e03e830cc4a5ec7d06bcd454317046370341de1e374553a013c3d",
+    "tasks": {
+      "8": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji"
+        }
+      },
+      "9": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji"
+        }
+      },
+      "10": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "11": {
+        "pages": [
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "fields": [
+          "A",
+          "B"
+        ],
+        "state": "Wymagające weryfikacji",
+        "reason": "Sprawdzić układ pól i klucz",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji"
+        }
+      },
+      "12": {
+        "pages": [
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "fields": [
+          "A",
+          "B",
+          "D",
+          "E"
+        ],
+        "state": "Wymagające weryfikacji",
+        "reason": "Sprawdzić układ pól i klucz",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji",
+          "E": "Wymagające weryfikacji"
+        }
+      },
+      "13": {
+        "pages": [
+          [
+            6,
+            7
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "14": {
+        "pages": [
+          [
+            7
+          ],
+          [
+            7
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "15": {
+        "pages": [
+          [
+            7,
+            8
+          ],
+          [
+            7
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_047/P3": {
+    "copies": [
+      "P3-odp-zielone (2).pdf"
+    ],
+    "sha256": "b4fb0c6c8187f7aefa1344715fdcf4580936abe726bca429b6465a83eda60b22",
+    "tasks": {
+      "16": {
+        "pages": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "17": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "18": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "19": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "20": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "21": {
+        "pages": [
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "22": {
+        "pages": [
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "23": {
+        "pages": [
+          [
+            6
+          ],
+          [
+            6
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "24": {
+        "pages": [
+          [
+            6
+          ],
+          [
+            6
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_048/P1": {
+    "copies": [
+      "P1-odp-zielone.pdf"
+    ],
+    "sha256": "1275eb92456e8d4251f099d36dac9ef1cf3d6dfbba66e1a81c187d4b839e0280",
+    "tasks": {
+      "1": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "2": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji"
+        }
+      },
+      "3": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "4": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [
+          "B",
+          "D"
+        ],
+        "state": "Wymagające weryfikacji",
+        "reason": "Sprawdzić układ pól i klucz",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji"
+        }
+      },
+      "5": {
+        "pages": [
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "fields": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "state": "Wymagające weryfikacji",
+        "reason": "Sprawdzić układ pól i klucz",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji"
+        }
+      },
+      "6": {
+        "pages": [
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "fields": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "state": "Wymagające weryfikacji",
+        "reason": "Sprawdzić układ pól i klucz",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji"
+        }
+      },
+      "7": {
+        "pages": [
+          [
+            6
+          ],
+          [
+            6
+          ]
+        ],
+        "fields": [
+          "B1",
+          "B2",
+          "B3"
+        ],
+        "state": "Wymagające weryfikacji",
+        "reason": "Sprawdzić układ pól i klucz",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "8": {
+        "pages": [
+          [
+            6
+          ],
+          [
+            6
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_048/P2": {
+    "copies": [
+      "P2-odp-zielone.pdf"
+    ],
+    "sha256": "b3444679f19bd209eaf11c546a0ecfba77fe3debc0732866493f8170a6b74c2b",
+    "tasks": {
+      "9": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "10": {
+        "pages": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji"
+        }
+      },
+      "11": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "12": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "13": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "14": {
+        "pages": [
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "15": {
+        "pages": [
+          [
+            5
+          ],
+          [
+            5
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "16": {
+        "pages": [
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "17": {
+        "pages": [
+          [
+            6
+          ],
+          [
+            6
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_048/P3": {
+    "copies": [
+      "P3-odp-zielone (1).pdf",
+      "P3-odp-zielone.pdf"
+    ],
+    "sha256": "5abc242aded8918345bdea0d0a3afa089496c264d95b54b833be8244f0b171d9",
+    "tasks": {
+      "18": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "19": {
+        "pages": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "E": "Wymagające weryfikacji"
+        }
+      },
+      "20": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "21": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "22": {
+        "pages": [
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "fields": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "state": "Wymagające weryfikacji",
+        "reason": "Sprawdzić układ pól i klucz",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji",
+          "E": "Wymagające weryfikacji"
+        }
+      },
+      "23": {
+        "pages": [
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "24": {
+        "pages": [
+          [
+            6
+          ],
+          [
+            6
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "25": {
+        "pages": [
+          [
+            6
+          ],
+          [
+            6
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_049/P1": {
+    "copies": [
+      "P1-odp.pdf"
+    ],
+    "sha256": "f1ab2238c36aec06b2bfcb0b218cf2bfd05e4bb3decaeafc493bb0706132c0e7",
+    "tasks": {
+      "1": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "2": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "3": {
+        "pages": [
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "4": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "5": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "state": "Wymagające weryfikacji",
+        "reason": "Sprawdzić układ pól i klucz",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji"
+        }
+      },
+      "6": {
+        "pages": [
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "7": {
+        "pages": [
+          [
+            5
+          ],
+          [
+            5
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "8": {
+        "pages": [
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "9": {
+        "pages": [
+          [
+            6
+          ],
+          [
+            6
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_049/P2": {
+    "copies": [
+      "P2-odp (1).pdf"
+    ],
+    "sha256": "7b1a02cda38de853a33fdd827624ac54ae6cea7b161848f2fbf654132f18b910",
+    "tasks": {
+      "10": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "11": {
+        "pages": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "12": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "13": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "14": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "15": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "16": {
+        "pages": [
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "17": {
+        "pages": [
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "18": {
+        "pages": [
+          [
+            6
+          ],
+          [
+            6
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "19": {
+        "pages": [
+          [
+            6
+          ],
+          [
+            6
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_049/P3": {
+    "copies": [
+      "P3-odp (1).pdf"
+    ],
+    "sha256": "a085294413917a877b280df267245bb32d16f0d304dace5f48d7e096064bc055",
+    "tasks": {
+      "20": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "state": "Wymagające weryfikacji",
+        "reason": "Sprawdzić układ pól i klucz",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji",
+          "E": "Wymagające weryfikacji",
+          "F": "Wymagające weryfikacji"
+        }
+      },
+      "21": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [
+          "A",
+          "B",
+          "C"
+        ],
+        "state": "Wymagające weryfikacji",
+        "reason": "Sprawdzić układ pól i klucz",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji"
+        }
+      },
+      "22": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [
+          "A",
+          "C"
+        ],
+        "state": "Wymagające weryfikacji",
+        "reason": "Sprawdzić układ pól i klucz",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji"
+        }
+      },
+      "23": {
+        "pages": [
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "fields": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "state": "Wymagające weryfikacji",
+        "reason": "Sprawdzić układ pól i klucz",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji"
+        }
+      },
+      "24": {
+        "pages": [
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "fields": [
+          "A",
+          "B",
+          "C"
+        ],
+        "state": "Wymagające weryfikacji",
+        "reason": "Sprawdzić układ pól i klucz",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji"
+        }
+      },
+      "25": {
+        "pages": [
+          [
+            6,
+            7
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "fields": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G"
+        ],
+        "state": "Wymagające weryfikacji",
+        "reason": "Sprawdzić układ pól i klucz",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji",
+          "E": "Wymagające weryfikacji",
+          "F": "Wymagające weryfikacji",
+          "G": "Wymagające weryfikacji"
+        }
+      },
+      "26": {
+        "pages": [
+          [
+            7,
+            8
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji"
+        }
+      },
+      "27": {
+        "pages": [
+          [
+            8
+          ],
+          [
+            8
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji"
+        }
+      },
+      "28": {
+        "pages": [
+          [
+            8
+          ],
+          [
+            8
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_050/P1": {
+    "copies": [
+      "P1-zielone.pdf"
+    ],
+    "sha256": "6d07de66bbbbb60ee7c17f22d69f4f22fbea897e9f8e81cf2a787f7530eb49f4",
+    "tasks": {
+      "1": {
+        "pages": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "2": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji"
+        }
+      },
+      "3": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "4": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji"
+        }
+      },
+      "5": {
+        "pages": [
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "6": {
+        "pages": [
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "7": {
+        "pages": [
+          [
+            6
+          ],
+          [
+            6
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_050/P2": {
+    "copies": [
+      "P2-zielone.pdf"
+    ],
+    "sha256": "33fa22169f16b7856f4889913c0a22af6fe18ded9d0dc895be8421c80f5fd364",
+    "tasks": {
+      "8": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "9": {
+        "pages": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "fields": [
+          "B"
+        ],
+        "state": "Wymagające weryfikacji",
+        "reason": "Sprawdzić układ pól i klucz",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "10": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "11": {
+        "pages": [
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji"
+        }
+      },
+      "12": {
+        "pages": [
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji"
+        }
+      },
+      "13": {
+        "pages": [
+          [
+            6
+          ],
+          [
+            6
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_050/P3": {
+    "copies": [
+      "P3-zielone.pdf"
+    ],
+    "sha256": "5f02068e6f97a219919838e14c0e59828a60f2f9dcb2d517c88ca325c0895681",
+    "tasks": {
+      "14": {
+        "pages": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "15": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji"
+        }
+      },
+      "16": {
+        "pages": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "17": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "18": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "19": {
+        "pages": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "20": {
+        "pages": [
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "fields": [
+          "A",
+          "B",
+          "C"
+        ],
+        "state": "Wymagające weryfikacji",
+        "reason": "Sprawdzić układ pól i klucz",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji"
+        }
+      },
+      "21": {
+        "pages": [
+          [
+            5
+          ],
+          [
+            5
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_051/P2": {
+    "copies": [
+      "P2-odp.pdf"
+    ],
+    "sha256": "ecd538ebe99c2139695e55f8ab967a55f518bfc005b55828009a6371b6d26e67",
+    "tasks": {
+      "9": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14"
+        ],
+        "state": "Wymagające weryfikacji",
+        "reason": "Sprawdzić układ pól i klucz",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "10": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji"
+        }
+      },
+      "11": {
+        "pages": [
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ],
+        "fields": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "state": "Wymagające weryfikacji",
+        "reason": "Sprawdzić układ pól i klucz",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "12": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [
+          "B",
+          "D"
+        ],
+        "state": "Wymagające weryfikacji",
+        "reason": "Sprawdzić układ pól i klucz",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji"
+        }
+      },
+      "13": {
+        "pages": [
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji",
+          "E": "Wymagające weryfikacji"
+        }
+      }
+    }
+  },
+  "OG_051/P3": {
+    "copies": [
+      "P3-odp.pdf"
+    ],
+    "sha256": "9f9b92bddc3d6b0b769ac418f9af72463889c414e38dcd6a4fed5f25592f6d24",
+    "tasks": {
+      "14": {
+        "pages": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "fields": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "state": "Wymagające weryfikacji",
+        "reason": "Sprawdzić układ pól i klucz",
+        "markers": {
+          "całość": "Wymagające weryfikacji"
+        }
+      },
+      "15": {
+        "pages": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji"
+        }
+      },
+      "16": {
+        "pages": [
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ],
+        "fields": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "B1",
+          "B2",
+          "B3",
+          "B4",
+          "B5"
+        ],
+        "state": "Wymagające weryfikacji",
+        "reason": "Sprawdzić układ pól i klucz",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji"
+        }
+      },
+      "17": {
+        "pages": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fields": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "state": "Wymagające weryfikacji",
+        "reason": "Sprawdzić układ pól i klucz",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji",
+          "D": "Wymagające weryfikacji",
+          "E": "Wymagające weryfikacji"
+        }
+      },
+      "18": {
+        "pages": [
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "fields": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A6"
+        ],
+        "state": "Wymagające weryfikacji",
+        "reason": "Sprawdzić układ pól i klucz",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji"
+        }
+      },
+      "19": {
+        "pages": [
+          [
+            5
+          ],
+          [
+            5
+          ]
+        ],
+        "fields": [],
+        "state": "Wymagające weryfikacji",
+        "reason": "Do opracowania pola i powiązania z kluczem",
+        "markers": {
+          "A": "Wymagające weryfikacji",
+          "B": "Wymagające weryfikacji",
+          "C": "Wymagające weryfikacji"
+        }
+      }
+    }
+  }
+}

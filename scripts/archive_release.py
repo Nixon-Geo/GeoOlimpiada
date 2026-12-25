@@ -87,7 +87,34 @@ def qualified(root, spec, output):
                 official_source=dict(worksheet=row['source'][0],key=row['key'][0],worksheet_pages=candidate['pages'],key_pages=[task['key_page']])))
             return id
         kind = task['kind']
-        if kind == 'matched-choices':
+        if kind == 'reviewed':
+            def reviewed_field(entry):
+                options = entry.get('options')
+                field_type = 'otwarte' if not options else 'wielokrotny wybór' if isinstance(entry['answer'],list) else 'wybór z czterech'
+                identifier = add(entry['label'],entry['prompt'],entry['answer'],options,field_type)
+                if entry.get('manual'):
+                    items[-1]['data'] = {}
+                return identifier
+            if task.get('legend'):
+                review.setdefault('option_texts',{})[parent] = task['legend']
+            for block in task['blocks']:
+                if 'crop' in block:
+                    name = f"illustrations/q{number}-{len(illustrations)+1}.png"
+                    with fitz.open(source) as pdf:
+                        pdf[block['page']-1].get_pixmap(matrix=fitz.Matrix(3,3),clip=fitz.Rect(block['crop'])).save(output/name)
+                    illustrations.append(dict(path=name,pdf_page=block['page'],bbox_pt=block['crop'],description=block['title']))
+                    review['assets'][name] = name
+                    layout.append(dict(art=name))
+                elif 'entries' in block:
+                    ids = [reviewed_field(entry) for entry in block['entries']]
+                    layout.append(dict(matrix=ids,heading=block['heading'],options=block['options'],maxPerRow=1,maxTotal=len(ids)))
+                elif 'label' in block:
+                    layout.append(dict(part=reviewed_field(block),kind='field'))
+                else:
+                    layout.append(block)
+            for item in items[-len(parts):]:
+                item['official_source'].update(worksheet_pages=task['pages'],key_pages=task['pages'])
+        elif kind == 'matched-choices':
             from archive_marks import GROUP, key_regions, marks, normalized
             source_text = text
             # Marks are selected only within the numbered task in the pinned key.
@@ -245,7 +272,7 @@ def qualified(root, spec, output):
         else:
             raise ValueError('Nieobsługiwany format '+kind)
         original = question_text(key_task)
-        parents.append(dict(id=parent,edition_id=edition,question_number=number,pdf_pages=[page],part_ids=parts,
+        parents.append(dict(id=parent,edition_id=edition,question_number=number,pdf_pages=task.get('pages',[page]),part_ids=parts,
                             original_source_text_with_key=original,exercise_text=text))
         topics.append(dict(id=topic,department=task['department'],theme=task['department'],topic=task['topic'],
                            skills=[],concepts=[],lesson='',related_topic_ids=[],question_ids=parts))
@@ -261,6 +288,8 @@ def qualified(root, spec, output):
     shutil.copyfile(key,output/'key.pdf')
     report = json.loads((folder/'candidates.json').read_text())
     for task in spec['tasks']:
+        if 'pages' in task:
+            report[str(task['number'])].update(source_pages=task['pages'],key_pages=task['pages'])
         report[str(task['number'])].update(state='zakwalifikowane',excluded_subparts=task.get('excluded_subparts',{}))
     save(output/'qualification.json',report)
     print(spec['archive_id'],len(parents),'zadań,',len(items),'podpunktów')

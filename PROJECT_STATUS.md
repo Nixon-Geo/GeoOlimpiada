@@ -1,5 +1,11 @@
 # Stan projektu
 
+## Ponowna kontrola PDF
+
+ZIP zawiera 38 plików, 37 różnych kluczy, jeden duplikat XLVIII P3. scripts/audit_zip.py porównał sumy i zarejestrował 274 numery zadań w scripts/archive-reviews/inventory.json. Znaczniki literowe wymagają ręcznego rozwinięcia do wierszy i pól. Poprzednie odrzucenia ze względu na datę wymagają ponownej oceny.
+
+XXXIX P1 zweryfikowano z oryginałami. Uzupełniono zadania 1, 2, 3 i 5, zachowano zadanie 4. Razem 5 zadań i 43 pola, w tym 3 samooceny obliczeń. Brak podanej punktacji. Kontrola widoku w Chromium 375 i 1280 px. Baza po partii ma 25 arkuszy, 72 zadania i 404 pola. Pozostałe 36 arkuszy w trakcie audytu.
+
 ## Finalizacja przed II etapem
 
 Wersja `43ddefb` została opublikowana w [oficjalnym wydaniu GitHub Pages](https://nixon-geo.github.io/GeoOlimpiada/) w [uruchomieniu 51816613135](https://github.com/Nixon-Geo/GeoOlimpiada/actions/runs/51816613135). Sumy kontrolne wszystkich 25 publicznych zestawów pytań są zgodne z kompilacją.

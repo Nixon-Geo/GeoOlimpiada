@@ -27,6 +27,7 @@ for (const folder of folders.filter(f=>f.startsWith('materialy-') && !['material
         }
       }
       await page.getByRole('button',{name:'Sprawdź odpowiedzi'}).click()
+      for (const grade of await page.locator('.self-grade select').all()) await grade.selectOption('1')
       await expect(page.getByText(/100% skuteczności/)).toBeVisible()
       await expect(page.getByRole('link',{name:/Oficjalny klucz/}).first()).toHaveAttribute('href',/olimpiadageograficzna\.edu\.pl.+#page=/)
       await page.getByRole('button',{name:'Zapisz wynik'}).click()

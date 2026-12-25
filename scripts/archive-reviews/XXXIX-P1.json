@@ -6,6 +6,452 @@
   },
   "tasks": [
     {
+      "kind": "reviewed",
+      "number": 1,
+      "key_page": 1,
+      "pages": [
+        1
+      ],
+      "topic": "Skala mapy i profilu",
+      "department": "Kartografia",
+      "blocks": [
+        {
+          "text": "A. Mapę w skali 1:800 000 zmniejszono do 80% jej pierwotnych wymiarów (w znaczeniu liniowym). Oblicz skalę zmniejszonej mapy."
+        },
+        {
+          "text": "Miejsce na obowiązkowe obliczenia:"
+        },
+        {
+          "label": "A_tok",
+          "prompt": "A · Obliczenia",
+          "answer": "Przykładowy sposób rozwiązania: 1/800 000 × 80% = 1/800 000 × 8/10 = 1/1 000 000",
+          "manual": true
+        },
+        {
+          "text": "Odpowiedź: Skala zmniejszonej mapy wynosi 1:"
+        },
+        {
+          "label": "A",
+          "prompt": "A · Mianownik skali",
+          "answer": 1000000,
+          "options": null
+        },
+        {
+          "text": "B. Na podstawie mapy topograficznej narysowano profil rzeźby terenu, na którym różnica wysokości między najwyżej i najniżej położonym punktem wynosi 23 mm. W rzeczywistości różnica wysokości wynosi 115 m. Oblicz skalę pionową profilu."
+        },
+        {
+          "text": "Miejsce na obowiązkowe obliczenia:"
+        },
+        {
+          "label": "B_tok",
+          "prompt": "B · Obliczenia",
+          "answer": "Przykładowy sposób rozwiązania: 23 mm – 115 m, 2,3 cm – 115 m, 1 cm – 50 m",
+          "manual": true
+        },
+        {
+          "text": "Odpowiedź: Skala pionowa profilu wynosi 1:"
+        },
+        {
+          "label": "B",
+          "prompt": "B · Mianownik skali",
+          "answer": 5000,
+          "options": null
+        },
+        {
+          "text": "C. Na podstawie mapy topograficznej narysowano profil rzeźby terenu, którego skala pionowa wynosi 1:20 000. Oblicz skalę poziomą mapy topograficznej wiedząc, że do narysowania profilu zastosowano przewyższenie 5:1."
+        },
+        {
+          "text": "Miejsce na obowiązkowe obliczenia:"
+        },
+        {
+          "label": "C_tok",
+          "prompt": "C · Obliczenia",
+          "answer": "Przykładowy sposób rozwiązania: Skala pozioma jest 5 razy mniejsza niż skala pionowa, więc 1/20 000 × 1/5 = 1/100 000",
+          "manual": true
+        },
+        {
+          "text": "Odpowiedź: Skala pozioma mapy topograficznej wynosi 1:"
+        },
+        {
+          "label": "C",
+          "prompt": "C · Mianownik skali",
+          "answer": 100000,
+          "options": null
+        }
+      ],
+      "audit": "Zaimportowane"
+    },
+    {
+      "kind": "reviewed",
+      "number": 2,
+      "key_page": 2,
+      "pages": [
+        2
+      ],
+      "topic": "Porządkowanie skal",
+      "department": "Kartografia",
+      "blocks": [
+        {
+          "text": "Uszereguj skale od największej do najmniejszej. Wpisz odpowiednie litery (A-E) w wykropkowane miejsca."
+        },
+        {
+          "crop": [
+            51,
+            111,
+            466,
+            273
+          ],
+          "page": 2,
+          "title": "Skale A–E"
+        },
+        {
+          "text": "(skala największa)"
+        },
+        {
+          "label": "1",
+          "prompt": "Pozycja 1",
+          "answer": "B",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ]
+        },
+        {
+          "label": "2",
+          "prompt": "Pozycja 2",
+          "answer": "D",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ]
+        },
+        {
+          "label": "3",
+          "prompt": "Pozycja 3",
+          "answer": "C",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ]
+        },
+        {
+          "label": "4",
+          "prompt": "Pozycja 4",
+          "answer": "E",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ]
+        },
+        {
+          "label": "5",
+          "prompt": "Pozycja 5",
+          "answer": "A",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ]
+        },
+        {
+          "text": "(skala najmniejsza)"
+        }
+      ],
+      "legend": {
+        "A": "1 cm – 25 km",
+        "B": "1:2000",
+        "C": "1/100 000",
+        "D": "podziałka liniowa w metrach (do 1000 m)",
+        "E": "podziałka transwersalna w kilometrach (do 20 km)"
+      },
+      "audit": "Zaimportowane"
+    },
+    {
+      "kind": "reviewed",
+      "number": 3,
+      "key_page": 2,
+      "pages": [
+        2,
+        3
+      ],
+      "topic": "Odwzorowania kartograficzne",
+      "department": "Kartografia",
+      "blocks": [
+        {
+          "text": "A. Rozpoznaj, które odwzorowanie wykorzystano do narysowania niżej zamieszczonych map. Odpowiedź zaznacz w postaci „X” w odpowiednich komórkach w tabeli."
+        },
+        {
+          "crop": [
+            62,
+            503,
+            536,
+            805
+          ],
+          "page": 2,
+          "title": "Mapy a–f"
+        },
+        {
+          "text": "Odwzorowanie"
+        },
+        {
+          "heading": "Mapa",
+          "options": [
+            "azymutalne",
+            "stożkowe",
+            "walcowe",
+            "żadne z podanych"
+          ],
+          "entries": [
+            {
+              "label": "A1",
+              "prompt": "a",
+              "answer": [
+                "żadne z podanych"
+              ],
+              "options": [
+                "azymutalne",
+                "stożkowe",
+                "walcowe",
+                "żadne z podanych"
+              ]
+            },
+            {
+              "label": "A2",
+              "prompt": "b",
+              "answer": [
+                "walcowe"
+              ],
+              "options": [
+                "azymutalne",
+                "stożkowe",
+                "walcowe",
+                "żadne z podanych"
+              ]
+            },
+            {
+              "label": "A3",
+              "prompt": "c",
+              "answer": [
+                "żadne z podanych"
+              ],
+              "options": [
+                "azymutalne",
+                "stożkowe",
+                "walcowe",
+                "żadne z podanych"
+              ]
+            },
+            {
+              "label": "A4",
+              "prompt": "d",
+              "answer": [
+                "azymutalne"
+              ],
+              "options": [
+                "azymutalne",
+                "stożkowe",
+                "walcowe",
+                "żadne z podanych"
+              ]
+            },
+            {
+              "label": "A5",
+              "prompt": "e",
+              "answer": [
+                "stożkowe"
+              ],
+              "options": [
+                "azymutalne",
+                "stożkowe",
+                "walcowe",
+                "żadne z podanych"
+              ]
+            },
+            {
+              "label": "A6",
+              "prompt": "f",
+              "answer": [
+                "żadne z podanych"
+              ],
+              "options": [
+                "azymutalne",
+                "stożkowe",
+                "walcowe",
+                "żadne z podanych"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "B. Które z wymienionych odwzorowań w położeniu normalnym jest najczęściej stosowane do prezentacji następujących obszarów i zagadnień? Wstaw „X” w odpowiednie komórki w tabeli."
+        },
+        {
+          "text": "Odwzorowanie w położeniu normalnym"
+        },
+        {
+          "heading": "Obszar / zagadnienie",
+          "options": [
+            "azymutalne",
+            "stożkowe",
+            "walcowe"
+          ],
+          "entries": [
+            {
+              "label": "B1",
+              "prompt": "Antarktyda",
+              "answer": [
+                "azymutalne"
+              ],
+              "options": [
+                "azymutalne",
+                "stożkowe",
+                "walcowe"
+              ]
+            },
+            {
+              "label": "B2",
+              "prompt": "Australia",
+              "answer": [
+                "stożkowe"
+              ],
+              "options": [
+                "azymutalne",
+                "stożkowe",
+                "walcowe"
+              ]
+            },
+            {
+              "label": "B3",
+              "prompt": "Obszary o niskich szerokościach geograficznych",
+              "answer": [
+                "walcowe"
+              ],
+              "options": [
+                "azymutalne",
+                "stożkowe",
+                "walcowe"
+              ]
+            },
+            {
+              "label": "B4",
+              "prompt": "Organizacje gospodarcze w Europie",
+              "answer": [
+                "stożkowe"
+              ],
+              "options": [
+                "azymutalne",
+                "stożkowe",
+                "walcowe"
+              ]
+            },
+            {
+              "label": "B5",
+              "prompt": "Strefy czasowe na świecie",
+              "answer": [
+                "walcowe"
+              ],
+              "options": [
+                "azymutalne",
+                "stożkowe",
+                "walcowe"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "C. Rozpoznaj rodzaj odwzorowania na podstawie opisu kształtu wybranych elementów siatki kartograficznej. Wstaw „X” w odpowiednie komórki w tabeli."
+        },
+        {
+          "text": "Odwzorowanie w położeniu normalnym"
+        },
+        {
+          "heading": "Opis kształtu elementów siatki kartograficznej",
+          "options": [
+            "azymutalne",
+            "stożkowe",
+            "walcowe"
+          ],
+          "entries": [
+            {
+              "label": "C1",
+              "prompt": "Obrazami południków są równoległe odcinki o jednakowej długości",
+              "answer": [
+                "walcowe"
+              ],
+              "options": [
+                "azymutalne",
+                "stożkowe",
+                "walcowe"
+              ]
+            },
+            {
+              "label": "C2",
+              "prompt": "Obrazami równoleżników są łuki okręgów współśrodkowych",
+              "answer": [
+                "stożkowe"
+              ],
+              "options": [
+                "azymutalne",
+                "stożkowe",
+                "walcowe"
+              ]
+            },
+            {
+              "label": "C3",
+              "prompt": "Obrazami równoleżników są okręgi współśrodkowe",
+              "answer": [
+                "azymutalne"
+              ],
+              "options": [
+                "azymutalne",
+                "stożkowe",
+                "walcowe"
+              ]
+            },
+            {
+              "label": "C4",
+              "prompt": "Obrazem równika jest odcinek",
+              "answer": [
+                "walcowe"
+              ],
+              "options": [
+                "azymutalne",
+                "stożkowe",
+                "walcowe"
+              ]
+            },
+            {
+              "label": "C5",
+              "prompt": "Obrazem bieguna jest punkt, z którego we wszystkich kierunkach odchodzą południki",
+              "answer": [
+                "azymutalne"
+              ],
+              "options": [
+                "azymutalne",
+                "stożkowe",
+                "walcowe"
+              ]
+            }
+          ]
+        }
+      ],
+      "audit": "Zaimportowane"
+    },
+    {
       "number": 4,
       "key_page": 3,
       "kind": "aligned-table",
@@ -33,7 +479,203 @@
         "Linia jednakowej głębokości wód",
         "Linia jednakowej odległości czasowej",
         "Linia jednakowych opadów atmosferycznych"
-      ]
+      ],
+      "pages": [
+        3
+      ],
+      "audit": "Już poprawne"
+    },
+    {
+      "kind": "reviewed",
+      "number": 5,
+      "key_page": 4,
+      "pages": [
+        4
+      ],
+      "topic": "Interpretacja map tematycznych",
+      "department": "Kartografia",
+      "blocks": [
+        {
+          "text": "Zaznacz prawidłowe odpowiedzi („X” w komórce „tak” lub „nie”)."
+        },
+        {
+          "text": "A. Czy na podstawie mapy „Zasięgi wybranych gatunków drzew” (patrz niżej) można określić:"
+        },
+        {
+          "crop": [
+            21,
+            459,
+            296,
+            758
+          ],
+          "page": 4,
+          "title": "Zasięgi wybranych gatunków drzew"
+        },
+        {
+          "heading": "A",
+          "options": [
+            "TAK",
+            "NIE"
+          ],
+          "entries": [
+            {
+              "label": "A1",
+              "prompt": "gęstość występowania dębu bezszypułkowego?",
+              "answer": [
+                "NIE"
+              ],
+              "options": [
+                "TAK",
+                "NIE"
+              ]
+            },
+            {
+              "label": "A2",
+              "prompt": "konkretne miejsce, w którym na pewno rośnie jodła europejska?",
+              "answer": [
+                "NIE"
+              ],
+              "options": [
+                "TAK",
+                "NIE"
+              ]
+            },
+            {
+              "label": "A3",
+              "prompt": "konkretne miejsce, w którym na pewno rosną cis europejski i jodła pospolita?",
+              "answer": [
+                "NIE"
+              ],
+              "options": [
+                "TAK",
+                "NIE"
+              ]
+            },
+            {
+              "label": "A4",
+              "prompt": "obszar, na którym może rosnąć cis europejski?",
+              "answer": [
+                "TAK"
+              ],
+              "options": [
+                "TAK",
+                "NIE"
+              ]
+            },
+            {
+              "label": "A5",
+              "prompt": "obszar, na którym nie występują żadne z prezentowanych gatunków drzew?",
+              "answer": [
+                "NIE"
+              ],
+              "options": [
+                "TAK",
+                "NIE"
+              ]
+            },
+            {
+              "label": "A6",
+              "prompt": "obszar występowania w Polsce co najmniej trzech prezentowanych gatunków drzew?",
+              "answer": [
+                "TAK"
+              ],
+              "options": [
+                "TAK",
+                "NIE"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "B. Czy na podstawie mapy „Oczyszczalnie ścieków” (patrz niżej) można określić:"
+        },
+        {
+          "crop": [
+            305,
+            459,
+            581,
+            747
+          ],
+          "page": 4,
+          "title": "Oczyszczalnie ścieków"
+        },
+        {
+          "heading": "B",
+          "options": [
+            "TAK",
+            "NIE"
+          ],
+          "entries": [
+            {
+              "label": "B1",
+              "prompt": "gęstość zaludnienia w konkretnym powiecie?",
+              "answer": [
+                "NIE"
+              ],
+              "options": [
+                "TAK",
+                "NIE"
+              ]
+            },
+            {
+              "label": "B2",
+              "prompt": "liczbę ludności w powiecie?",
+              "answer": [
+                "NIE"
+              ],
+              "options": [
+                "TAK",
+                "NIE"
+              ]
+            },
+            {
+              "label": "B3",
+              "prompt": "liczbę oczyszczalni ścieków w powiecie?",
+              "answer": [
+                "NIE"
+              ],
+              "options": [
+                "TAK",
+                "NIE"
+              ]
+            },
+            {
+              "label": "B4",
+              "prompt": "powiaty, w których ponad 60% ludności jest obsługiwana przez oczyszczalnie ścieków?",
+              "answer": [
+                "TAK"
+              ],
+              "options": [
+                "TAK",
+                "NIE"
+              ]
+            },
+            {
+              "label": "B5",
+              "prompt": "wartość odsetka ludności nie korzystającej z oczyszczalni ścieków w powiecie?",
+              "answer": [
+                "NIE"
+              ],
+              "options": [
+                "TAK",
+                "NIE"
+              ]
+            },
+            {
+              "label": "B6",
+              "prompt": "wszystkie gminy, w których ponad 60% ludności jest obsługiwana przez oczyszczalnie ścieków?",
+              "answer": [
+                "NIE"
+              ],
+              "options": [
+                "TAK",
+                "NIE"
+              ]
+            }
+          ]
+        }
+      ],
+      "audit": "Zaimportowane"
     }
   ]
 }

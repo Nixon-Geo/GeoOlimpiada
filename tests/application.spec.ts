@@ -24,7 +24,7 @@ const task = (n:number) => '#/tasks/OG_052_II_P1_Q0' + n
 test('dashboard renders real counts, lesson and illustration zoom', async ({page}) => {
   await page.goto('/')
   await head(page,'Centrum nauki')
-  await expect(page.getByText('0 z 365 jedn. odpowiedzi')).toBeVisible()
+  await expect(page.getByText('0 z 404 jedn. odpowiedzi')).toBeVisible()
   await page.getByRole('link',{name:'Niezrobione',exact:true}).click()
   await expect(page).toHaveURL(/#\/tasks\/[^/]+\/\/fresh$/)
   await head(page,'Polecenie i materiały')
@@ -57,7 +57,7 @@ test('practice persists draft, records result, prepares review, and rejects dupl
   await expect(page.getByRole('alert')).toContainText('jest już w bibliotece')
   await page.reload()
   await page.getByRole('link',{name:'Centrum nauki',exact:true}).click()
-  await expect(page.getByText('10 z 365 jedn. odpowiedzi')).toBeVisible()
+  await expect(page.getByText('10 z 404 jedn. odpowiedzi')).toBeVisible()
 })
 
 test('complex tasks grade tables, units, and open answers appropriately', async ({page}) => {
@@ -171,7 +171,7 @@ test('backup restores answers and settings into another browser profile',async (
     await next.getByLabel('Przywróć kopię').setInputFiles(path!)
     await expect(next.getByRole('status')).toContainText('Przywrócono postępy')
     await next.getByRole('link',{name:'Centrum nauki',exact:true}).click()
-    await expect(next.getByText('1 z 365 jedn. odpowiedzi')).toBeVisible()
+    await expect(next.getByText('1 z 404 jedn. odpowiedzi')).toBeVisible()
     await expect(next.getByText('50%',{exact:true})).toBeVisible()
   } finally { await other.close() }
 })
@@ -418,7 +418,7 @@ test('plan and readiness distinguish delayed recall, hints and immediate repairs
     buffer:Buffer.from(JSON.stringify({version:1,settings,attempts,drafts:[],exams:[]}))})
   await expect(page.getByRole('status')).toContainText('Przywrócono postępy')
   await page.goto('/#/analytics')
-  await expect(page.getByText('1 z 365 podpunktów',{exact:true})).toBeVisible()
+  await expect(page.getByText('1 z 404 podpunktów',{exact:true})).toBeVisible()
   await expect(page.getByText('Poprawnie z pomocą · 1')).toBeVisible()
   await page.goto('/#/')
   const links = page.locator('.plan-panel').first().locator('.study-row')
