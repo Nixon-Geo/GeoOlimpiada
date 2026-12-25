@@ -523,3 +523,8 @@ dialog .network-tile {margin:12px auto;max-width: min(100%,60vh)}
 .queue-item {padding:0 12px;margin-bottom:5px}
 .queue-parts {display:flex;flex-wrap:wrap;gap:4px;padding-bottom:5px}
 .queue-parts a {display:grid;place-items:center;min-height:44px;min-width:44px;border:1px solid var(--line);border-radius:8px}
+.choice-select {flex-wrap:wrap}
+.choice-select select {flex:1 1 4rem}
+.choice-current {flex:1 0 100%;min-width:0;font-size:12px;line-height:1.35;overflow-wrap:anywhere}
+.diagram-choices {margin:8px 0;font-size:13px}
+.network-chosen {display:block;padding:5px 8px;font-size:13px;overflow-wrap:anywhere}

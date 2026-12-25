@@ -488,3 +488,25 @@ test('library separates first-pass progress from repair and mastery', async ({pa
   await expect(page.locator('.queue-item')).toHaveCount(1)
   await expect(page.locator('.queue-item')).toContainText('Zadanie 1')
 })
+
+test('numbered museum options keep original values and show full names after selection',async ({page})=>{
+  await page.setViewportSize({width:375,height:812})
+  await page.goto('#/tasks/OG_051_II_P1_Q08/OG_051_II_P1_Q08_1b')
+  const field = page.locator('#OG_051_II_P1_Q08_1b')
+  const answer = field.getByRole('combobox')
+  await expect(answer.getByRole('option',{name:'2 – Muzeum Prado',exact:true})).toHaveCount(1)
+  await answer.selectOption('2')
+  await expect(field.locator('.choice-current')).toHaveText('2 – Muzeum Prado')
+  await page.reload()
+  await expect(answer).toHaveValue('2')
+  await page.getByRole('button',{name:'Sprawdź odpowiedzi'}).click()
+  await expect(page.getByText('Twoja odpowiedź: 2 – Muzeum Prado',{exact:true})).toBeVisible()
+})
+
+test('diagram legend shows the original code with its combination of features',async ({page})=>{
+  await page.goto('#/tasks/OG_052_II_P3_Q19')
+  const field = page.locator('#OG_052_II_P3_Q19_1')
+  await expect(field.getByRole('option',{name:'G – UTC+1 zimą, członek NATO i populacja ponad 7 mln',exact:true})).toHaveCount(1)
+  await field.getByRole('combobox').selectOption('G')
+  await expect(field.locator('.choice-current')).toHaveText('G – UTC+1 zimą, członek NATO i populacja ponad 7 mln')
+})

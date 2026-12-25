@@ -49,6 +49,7 @@ interface Review {
   coaching?: Record<string, Coaching>;
   layouts?: Record<string, LayoutBlock[]>;
   duration_minutes?: number;
+  option_texts?: Record<string,Record<string,string>>;
 }
 export interface Pack {
   id: string; edition: string; stage: number; session: number; name: string; schoolYear?: string; selection?: boolean;
@@ -171,7 +172,14 @@ function readReview(raw: unknown, parents: Map<string, Parent>, questions: Map<s
   }
   const duration = root.duration_minutes
   if (duration !== undefined && (typeof duration !== 'number' || !Number.isInteger(duration) || duration < 1 || duration > 600)) throw Error('Błędny limit czasu.')
-  return { version: 1, texts: record(root.texts) as Review['texts'], assets: record(root.assets) as Review['assets'], fields: record(root.fields) as Review['fields'], coaching, layouts, duration_minutes: duration as number | undefined }
+  const optionTexts: Record<string,Record<string,string>> = Object.create(null)
+  for (const [id, mapping] of Object.entries(record(root.option_texts))) {
+    const entries = Object.entries(record(mapping))
+    if (!parents.has(id) || !entries.length || entries.some(([code,label])=>!code || typeof label!=='string' || !label.trim()))
+      throw Error('Błędny słownik wariantów ' + id)
+    optionTexts[id] = Object.fromEntries(entries) as Record<string,string>
+  }
+  return { version: 1, texts: record(root.texts) as Review['texts'], assets: record(root.assets) as Review['assets'], fields: record(root.fields) as Review['fields'], coaching, layouts, option_texts: optionTexts, duration_minutes: duration as number | undefined }
 }
 
 export function parsePack(files: Record<string, unknown>, paths: Set<string>, assets: Record<string, Blob> = {}, base?: string): Pack {

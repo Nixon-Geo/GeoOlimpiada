@@ -529,5 +529,33 @@
       "reasoning": "Pas wybrzeża, pojezierza i góry wyróżniają się dużą bazą noclegową w stosunku do liczby mieszkańców.",
       "trap": "Każda legenda ma własne granice klas. Ten sam odcień na dwóch mapach może oznaczać zupełnie inne wartości."
     }
+  },
+  "option_texts": {
+    "OG_052_II_P3_Q19": {
+      "A": "tylko UTC+1 zimą",
+      "B": "tylko członek NATO",
+      "C": "tylko populacja ponad 7 mln",
+      "D": "UTC+1 zimą i członek NATO",
+      "E": "UTC+1 zimą i populacja ponad 7 mln",
+      "F": "członek NATO i populacja ponad 7 mln",
+      "G": "UTC+1 zimą, członek NATO i populacja ponad 7 mln",
+      "H": "żadna z trzech charakterystyk"
+    },
+    "OG_052_II_P3_Q20": {
+      "A": "punkt na wykresie pozyskania drewna",
+      "B": "punkt na wykresie pozyskania drewna",
+      "C": "punkt na wykresie pozyskania drewna",
+      "D": "punkt na wykresie pozyskania drewna",
+      "E": "punkt na wykresie pozyskania drewna",
+      "F": "punkt na wykresie pozyskania drewna"
+    },
+    "OG_052_II_P3_Q22": {
+      "A": "kartogram oznaczony tą literą",
+      "B": "kartogram oznaczony tą literą",
+      "C": "kartogram oznaczony tą literą",
+      "D": "kartogram oznaczony tą literą",
+      "E": "kartogram oznaczony tą literą",
+      "F": "kartogram oznaczony tą literą"
+    }
   }
 }

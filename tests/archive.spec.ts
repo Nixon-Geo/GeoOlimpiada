@@ -17,14 +17,10 @@ for (const folder of folders.filter(f=>f.startsWith('materialy-') && !['material
         const field = page.locator('[id="'+q.id+'"]')
         await expect(field).toBeVisible()
         if (Array.isArray(q.answer)) {
-          for (const label of q.answer) await field.getByRole('checkbox',{name:String(label),exact:true}).check()
+          for (const label of q.answer) await field.locator('input[type=checkbox][value='+JSON.stringify(String(label))+']').check()
         } else if (await field.getByRole('combobox').count()) {
           await field.getByRole('combobox').selectOption(String(q.answer))
         } else if (await field.getByRole('radio').count()) {
-          await field.locator('input[type=radio]').filter({visible:true}).evaluateAll((radios,value)=>{
-            const item = radios.find(r => (r as HTMLInputElement).value === value) as HTMLInputElement | undefined
-            if (!item) throw new Error('Brak wariantu '+value)
-          },String(q.answer))
           await field.locator('input[type=radio][value='+JSON.stringify(String(q.answer))+']').check()
         } else {
           await field.getByRole('textbox').fill(String(q.answer))

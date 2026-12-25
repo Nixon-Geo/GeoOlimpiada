@@ -47,12 +47,14 @@ function ChoiceSelect({label,value,options,change,verdict,inline,q,field}: {
   const legend = useContext(AnswerLegendContext)
   const [open,setOpen] = useState(false)
   const items = options.map(v=>[v,optionLabel(v,legend,q,field)] as const)
+  const current = items.find(([v])=>v===value)?.[1]
   return <span className="choice-select">
     <select className={inline ? 'inline-choice' : undefined} aria-label={label} {...indicator(verdict)} value={value == null ? '' : String(value)} onChange={event => change(options.find(o => String(o) === event.target.value) ?? '')}>
       <option value="">Wybierz odpowiedź</option>
       {items.map(([v,text]) => <option value={String(v)} key={String(v)}>{text}</option>)}
     </select>
     {items.some(([,text])=>text.length > 32) && <button type="button" className="choice-read" aria-label={'Pokaż pełne warianty · '+label} onClick={()=>setOpen(true)}>…</button>}
+    {current && (current !== String(value) || current.length > 32) && <span className="choice-current">{current}</span>}
     {open && <Modal title="Warianty odpowiedzi" close={()=>setOpen(false)}><ul>{items.map(([v,text])=><li key={String(v)}>{text}</li>)}</ul></Modal>}
   </span>
 }
@@ -185,7 +187,6 @@ function InlineField({ question: q, field, value, change, live, focusId }: {
   if (Array.isArray(variants)) return <span id={q.id} className={className}>
     <span className="cloze-number" aria-hidden="true">{q.subpart_id}</span>
     {select(field ? labels[field] ?? field : q.prompt, current, variants, write, mark(expected,current,live), true,q,field)}
-    {String(value ?? '').length > 32 && <span className="cloze-value" aria-hidden="true">{String(value).replace(/\s+/g,' ')}</span>}
   </span>
   if (!field && record(q.data).answer_format === 'exact_text') {
     return <span id={q.id} className={className + ' inline-input'}>
@@ -300,10 +301,20 @@ function Diagram({ block, label, pack, parts, answers, change, live, locked, foc
       })}
     </div></div>
   }
+  const current = [...new Set(block.slots.map(slot=>slot[0]))].flatMap(id=>{
+    const value = answers[id]
+    if (value === undefined || !answered(value)) return []
+    const q = parts.get(id)!
+    const description = optionLabel(value,legend,q)
+    return description === String(value) ? [] : [{id,prompt:q.prompt,description}]
+  })
+  const chosen = current.length > 0 && <ul className="diagram-choices">{current.map(item=><li key={item.id}>
+    <strong>{item.prompt}</strong> · {item.description}
+  </li>)}</ul>
   return <section className="exercise-fields interactive-diagram">
-    {draw(false)}
+    {draw(false)}{chosen}
     <button className="button secondary" type="button" onClick={()=>setZoom(true)}><Maximize2 size={16}/>Powiększ · {label}</button>
-    {zoom && <Modal title={label} close={()=>setZoom(false)}>{draw(true)}</Modal>}
+    {zoom && <Modal title={label} close={()=>setZoom(false)}>{draw(true)}{chosen}</Modal>}
   </section>
 }
 
@@ -327,11 +338,13 @@ function ResponseTable({ block, parts, answers, change, live, locked, focusId }:
 function ChoiceMatrix({block,parts,answers,change,live,locked,focusId}: Omit<SheetProps,'pack'> & {
   block: Extract<LayoutBlock,{matrix:string[]}>
 }) {
+  const legend = useContext(AnswerLegendContext)
+  const columnName = (code:string) => optionLabel(code,legend,parts.get(block.matrix[0]))
   const count = block.matrix.reduce((sum,id)=>sum+(Array.isArray(answers[id]) ? answers[id].length : 0),0)
   return <fieldset className="exercise-fields" disabled={locked}>
     <table className="answer-table responsive-table check-table"><thead><tr>
       <th scope="col">{block.heading}</th>
-      {block.options.map(option=><th key={option} scope="col">{option}</th>)}
+      {block.options.map(option=><th key={option} scope="col">{columnName(option)}</th>)}
     </tr></thead><tbody>
       {block.matrix.map(id=>{
         const q = parts.get(id)!
@@ -340,7 +353,7 @@ function ChoiceMatrix({block,parts,answers,change,live,locked,focusId}: Omit<She
           {block.options.map(option=>{
             const checked = current.includes(option)
             const verdict = mark(true,Array.isArray(q.answer) && q.answer.includes(option),live,checked)
-            return <td key={option} data-label={option}><input type="checkbox" checked={checked} aria-label={option}
+            return <td key={option} data-label={columnName(option)}><input type="checkbox" checked={checked} value={option} aria-label={columnName(option)}
               disabled={!checked && (count >= block.maxTotal || current.length >= block.maxPerRow)}
               {...indicator(verdict)} onChange={()=>change(id,checked ? current.filter(v=>v!==option) : [...current,option])}/></td>
           })}
@@ -451,7 +464,7 @@ function NetworkMaps({ pack, parent, questions, answers, change, hiddenResults, 
     )}</div>
     <small className="muted">Źródła map · Geoportal i Gaz-System</small>
     {zoom !== undefined && <Modal title={questions[zoom].prompt} close={()=>setZoom(undefined)}>
-      <div className="network-tile exercise-fields">{box(questions[zoom])}{map(zoom)}</div>
+      <div className="network-tile exercise-fields">{box(questions[zoom])}{map(zoom)}{answered(answers[questions[zoom].id]) && <span className="network-chosen">{String(answers[questions[zoom].id])}</span>}</div>
       {legend}
     </Modal>}
   </div>
@@ -459,7 +472,8 @@ function NetworkMaps({ pack, parent, questions, answers, change, hiddenResults, 
 
 export function Exercise({ pack, parent, questions, answers, change, hiddenResults, focusId, locked, scores }: { pack: Pack; parent: Parent; questions: Question[]; answers: Answers; change: (id: string, value: Value) => void; hiddenResults?: boolean; focusId?: string; locked?: boolean; scores?: Record<string, number> }) {
   const textSource = pack.review?.texts[parent.id] ?? ''
-  const legend = useMemo(()=>readLegend(textSource),[textSource])
+  const labels = pack.review?.option_texts?.[parent.id]
+  const legend = useMemo(()=>readLegend(textSource,labels),[textSource,labels])
   const [materials,setMaterials] = useState(false)
   if (!isReady(pack, parent)) return <Empty title="Zadanie wymaga przeglądu">Sprawdź polecenie bez klucza i dostępność wszystkich ilustracji w ustawieniach pakietu.</Empty>
   const layout = pack.review?.layouts?.[parent.id]
@@ -491,7 +505,6 @@ export function Exercise({ pack, parent, questions, answers, change, hiddenResul
       return q ? <span id={q.id} className={'cloze-control' + (q.id === focusId ? ' focus-part' : '')} key={i}>
         <span className="cloze-number" aria-hidden="true">{q.subpart_id}</span>
         {select(q.prompt, answers[q.id], record(q.data).options as Value[], v => change(q.id,v), mark(q.answer,answers[q.id],showResults), true,q)}
-        {String(answers[q.id] ?? '').length > 32 && <span className="cloze-value" aria-hidden="true">{String(answers[q.id]).replace(/\s+/g,' ')}</span>}
       </span> : <Fragment key={i}>{matches.has(i - 1) && /^[.,;:]/.test(part)
         ? <><span className="cloze-punctuation">{part[0]}</span>{part.slice(1)}</> : part}</Fragment>
     })}</fieldset>
@@ -510,15 +523,31 @@ function answerText(value: Value): string {
   if (typeof value === 'object') return Object.entries(value).map(([key,v]) => (labels[key] ?? key) + ': ' + answerText(v)).join(' · ')
   return String(value)
 }
+function labeledAnswer(value: Value, q: Question, legend: Legend, field?: string): string {
+  if (value === null) return 'brak'
+  if (Array.isArray(value)) return value.map(item=>labeledAnswer(item,q,legend,field)).join(', ')
+  if (typeof value === 'object') return Object.entries(value).map(([key,v])=>
+    (labels[key] ?? key) + ' · ' + labeledAnswer(v,q,legend,key)).join(' · ')
+  const data = record(q.data)
+  const metadata = record(data.option_texts)
+  const choices = field ? fieldOptions(q,field) : data.options
+  // Expanded captions must not turn a numeric calculation into an unrelated legend code.
+  if (!field && !Array.isArray(choices) && !Object.hasOwn(metadata,String(value)) &&
+    q.type !== 'kartograficzne') return String(value)
+  if (field && !choices && field!=='age' && field!=='genesis' && !legend.has(String(value))) return String(value)
+  return optionLabel(value,legend,q,field)
+}
 export function Feedback({ pack, questions, answers, scores, setScore }: { pack: Pack; questions: Question[]; answers: Answers; scores: Record<string, number>; setScore: (id: string, value: number) => void }) {
+  const parentId = questions[0]?.parent_id
+  const legend = readLegend(pack.review?.texts[parentId] ?? '',pack.review?.option_texts?.[parentId])
   return <div className="feedback-list">{questions.map(q => {
     const automatic = scoreResponse(q, answers[q.id])
     const score = scores[q.id] ?? automatic
     const coaching = pack.review?.coaching?.[q.id]
     return <section className="feedback" key={q.id}>
       <div className="question-label"><span>{q.subpart_id}</span><h3>{q.prompt}</h3>{score !== undefined && <span className={'score ' + (score === 1 ? 'correct' : '')}>{score === 1 ? <Check size={15} /> : score === 0 ? <X size={15} /> : null}{percent(score)}</span>}</div>
-      <p className="muted">Twoja odpowiedź: {answered(answers[q.id]) ? answerText(answers[q.id]) : 'pominięta'}</p>
-      <p><strong>Klucz:</strong> {answerText(q.answer)}</p>
+      <p className="muted">Twoja odpowiedź: {answered(answers[q.id]) ? labeledAnswer(answers[q.id],q,legend) : 'pominięta'}</p>
+      <p><strong>Klucz:</strong> {labeledAnswer(q.answer,q,legend)}</p>
       {q.official_source && <p className="source-note">
         <a href={q.official_source.worksheet+'#page='+q.official_source.worksheet_pages[0]} target="_blank" rel="noreferrer">Oryginalny arkusz</a>
         {' · '}<a href={q.official_source.key+'#page='+q.official_source.key_pages[0]} target="_blank" rel="noreferrer">Oficjalny klucz, str. {q.official_source.key_pages.join(', ')}</a>
